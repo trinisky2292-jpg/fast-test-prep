@@ -1,6 +1,6 @@
 ---
 name: money-playbook
-description: Turn a money-making idea into a researched go/no-go verdict and a build plan. Use this whenever the owner shares a YouTube video, article, post or their own idea about making money, side income, a SaaS, an "AI for <trade>" product, an open-source clone, a lead-gen site, or asks "can this work for us", "how do we make $X a month", "what should we build to make money", or "watch this and tell me if we should do it". Also use it when re-checking an earlier verdict or picking the next product to build. It covers pulling the full source, extracting the playbook, testing it against what the owner already has, sending cheaper agents out for evidence, checking real search demand, scoring the options, and the Cloudflare + Stripe build pattern.
+description: Turn a money-making idea into a researched go/no-go verdict and a build plan. Use this whenever the owner shares a YouTube video, article, post or their own idea about making money, side income, a SaaS, an "AI for a trade" product, an open-source clone, a lead-gen site, or asks "can this work for us", "how do we make $X a month", "what should we build to make money", or "watch this and tell me if we should do it". Also use it when re-checking an earlier verdict or picking the next product to build. It covers pulling the full source, extracting the playbook, testing it against what the owner already has, sending cheaper agents out for evidence, checking real search demand, scoring the options, and the Cloudflare + Stripe build pattern.
 ---
 
 # Money Playbook
