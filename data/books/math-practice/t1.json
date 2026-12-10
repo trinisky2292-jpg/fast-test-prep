@@ -17,7 +17,17 @@
         "correctAnswer": "B",
         "explanation": "Line up the decimals: 3.40 + 5.27. Adding gives 8.67.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so every number has 2 decimal places: 3.40, 5.27.",
+          "Hundredths: 0 + 7 = 7.",
+          "Tenths: 4 + 2 = 6.",
+          "Ones: 3 + 5 = 8.",
+          "Bring the decimal point straight down. The sum is 8.67."
+        ],
+        "work": "  3.40\n+ 5.27\n------\n  8.67",
+        "check": "Check by rounding each number: 3 + 5 = 8. 8.67 is close to that."
       },
       {
         "id": "1-1-q2",
@@ -32,7 +42,21 @@
         "correctAnswer": "B",
         "explanation": "Line up as 12.50 - 4.83. Subtracting gives 7.67.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 2 decimal places: 12.50 and 4.83.",
+          "Hundredths: 0 is less than 3, so regroup 1 from the next place to make 10. 10 - 3 = 7.",
+          "Tenths: the 5 became 4 after regrouping. 4 is less than 8, so regroup 1 from the next place to make 14. 14 - 8 = 6.",
+          "Ones: the 2 became 1 after regrouping. 1 is less than 4, so regroup 1 from the next place to make 11. 11 - 4 = 7.",
+          "Tens: the 1 became 0 after regrouping, so nothing is left here.",
+          "Bring the decimal point straight down. The difference is 7.67."
+        ],
+        "work": "  12.50\n-  4.83\n-------\n   7.67",
+        "check": "Check by adding back: 7.67 + 4.83 = 12.50.",
+        "mistakes": {
+          "A": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q3",
@@ -47,7 +71,17 @@
         "correctAnswer": "C",
         "explanation": "6 x 7 = 42, and there are 2 decimal places total, so 0.42.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 6 x 7 = 42.",
+          "Count the decimal places in the question: 0.6 has 1 decimal place and 0.7 has 1 decimal place. That is 2 decimal places in all.",
+          "Start at the right end of 42 and move the decimal point 2 places to the left: 0.42."
+        ],
+        "check": "Check: multiplying 0.6 by a number less than 1 should give an answer less than 0.6. 0.42 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q4",
@@ -62,7 +96,19 @@
         "correctAnswer": "B",
         "explanation": "12 x 5 = 60, with 3 decimal places total: 0.060 = 0.06.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 12 x 5 = 60.",
+          "Count the decimal places in the question: 1.2 has 1 decimal place and 0.05 has 2 decimal places. That is 3 decimal places in all.",
+          "Start at the right end of 60 and move the decimal point 3 places to the left: 0.060.",
+          "Zeros at the end of a decimal can be dropped: 0.060 = 0.06."
+        ],
+        "check": "Check: multiplying 1.2 by a number less than 1 should give an answer less than 1.2. 0.06 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q5",
@@ -77,7 +123,20 @@
         "correctAnswer": "B",
         "explanation": "Line up as 4.25 + 0.70 = 4.95.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so every number has 2 decimal places: 4.25, 0.70.",
+          "Hundredths: 5 + 0 = 5.",
+          "Tenths: 2 + 7 = 9.",
+          "Ones: 4, with nothing to add.",
+          "Bring the decimal point straight down. The sum is 4.95."
+        ],
+        "work": "  4.25\n+ 0.70\n------\n  4.95",
+        "check": "Check by rounding each number: 4 + 1 = 5. 4.95 is close to that.",
+        "mistakes": {
+          "A": "The digits were added without lining up the decimal points first."
+        }
       },
       {
         "id": "1-1-q6",
@@ -92,7 +151,20 @@
         "correctAnswer": "A",
         "explanation": "Write 9 as 9.0, then 9.0 - 2.6 = 6.4.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 1 decimal place: 9.0 and 2.6.",
+          "Tenths: 0 is less than 6, so regroup 1 from the next place to make 10. 10 - 6 = 4.",
+          "Ones: the 9 became 8 after regrouping. 8 - 2 = 6.",
+          "Bring the decimal point straight down. The difference is 6.4."
+        ],
+        "work": "  9.0\n- 2.6\n-----\n  6.4",
+        "check": "Check by adding back: 6.4 + 2.6 = 9.0.",
+        "mistakes": {
+          "B": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "D": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q7",
@@ -107,7 +179,18 @@
         "correctAnswer": "C",
         "explanation": "3 x 3 = 9, with 2 decimal places total: 0.09.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 3 x 3 = 9.",
+          "Count the decimal places in the question: 0.3 has 1 decimal place and 0.3 has 1 decimal place. That is 2 decimal places in all.",
+          "Start at the right end of 9 and move the decimal point 2 places to the left: 0.09."
+        ],
+        "check": "Check: multiplying 0.3 by a number less than 1 should give an answer less than 0.3. 0.09 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "B": "This is what you get by adding the two numbers. The question asks you to multiply.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q8",
@@ -122,7 +205,18 @@
         "correctAnswer": "B",
         "explanation": "25 x 4 = 100, with 1 decimal place: 10.0 = 10.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 25 x 4 = 100.",
+          "Count the decimal places in the question: 2.5 has 1 decimal place and 4 has 0 decimal places. That is 1 decimal place in all.",
+          "Start at the right end of 100 and move the decimal point 1 place to the left: 10.0.",
+          "Zeros at the end of a decimal can be dropped: 10.0 = 10."
+        ],
+        "check": "Check: multiplying 2.5 by a number more than 1 should give an answer more than 2.5. 10 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q9",
@@ -137,7 +231,21 @@
         "correctAnswer": "A",
         "explanation": "Line up as 8.07 - 3.90 = 4.17.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 2 decimal places: 8.07 and 3.90.",
+          "Hundredths: 7 - 0 = 7.",
+          "Tenths: 0 is less than 9, so regroup 1 from the next place to make 10. 10 - 9 = 1.",
+          "Ones: the 8 became 7 after regrouping. 7 - 3 = 4.",
+          "Bring the decimal point straight down. The difference is 4.17."
+        ],
+        "work": "  8.07\n- 3.90\n------\n  4.17",
+        "check": "Check by adding back: 4.17 + 3.90 = 8.07.",
+        "mistakes": {
+          "B": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "D": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q10",
@@ -152,7 +260,17 @@
         "correctAnswer": "A",
         "explanation": "15 x 15 = 225, with 2 decimal places total: 2.25.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 15 x 15: break it up. 15 x 10 = 150, and 15 x 5 = 75. Add them: 150 + 75 = 225.",
+          "Count the decimal places in the question: 1.5 has 1 decimal place and 1.5 has 1 decimal place. That is 2 decimal places in all.",
+          "Start at the right end of 225 and move the decimal point 2 places to the left: 2.25."
+        ],
+        "check": "Check: multiplying 1.5 by a number more than 1 should give an answer more than 1.5. 2.25 fits.",
+        "mistakes": {
+          "B": "This is what you get by adding the two numbers. The question asks you to multiply.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q11",
@@ -167,7 +285,19 @@
         "correctAnswer": "D",
         "explanation": "6.3 + 2.8: 3+8=11, write 1 carry 1; 6+2+1=9, so 9.1.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Tenths: 3 + 8 = 11. Write 1 and carry 1.",
+          "Ones: 6 + 2 + 1 carried = 9.",
+          "Bring the decimal point straight down. The sum is 9.1."
+        ],
+        "work": "  6.3\n+ 2.8\n-----\n  9.1",
+        "check": "Check by rounding each number: 6 + 3 = 9. 9.1 is close to that.",
+        "mistakes": {
+          "A": "This is close. Check each column again and make sure every carried 1 was added.",
+          "C": "This is close. Check each column again and make sure every carried 1 was added."
+        }
       },
       {
         "id": "1-1-q12",
@@ -182,7 +312,22 @@
         "correctAnswer": "C",
         "explanation": "0.45 + 0.55 = 1.00 = 1.0.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Hundredths: 5 + 5 = 10. Write 0 and carry 1.",
+          "Tenths: 4 + 5 + 1 carried = 10. Write 0 and carry 1.",
+          "Ones: the carried 1 goes here.",
+          "Bring the decimal point straight down. The sum is 1.00.",
+          "1.00 is the same as 1."
+        ],
+        "work": "  0.45\n+ 0.55\n------\n  1.00",
+        "check": "Check by rounding each number: 0 + 1 = 1. 1 is close to that.",
+        "mistakes": {
+          "A": "This is close. Check each column again and make sure every carried 1 was added.",
+          "B": "The digits were added without lining up the decimal points first.",
+          "D": "This is close. Check each column again and make sure every carried 1 was added."
+        }
       },
       {
         "id": "1-1-q13",
@@ -197,7 +342,18 @@
         "correctAnswer": "C",
         "explanation": "7.5 - 2.3 = 5.2.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Tenths: 5 - 3 = 2.",
+          "Ones: 7 - 2 = 5.",
+          "Bring the decimal point straight down. The difference is 5.2."
+        ],
+        "work": "  7.5\n- 2.3\n-----\n  5.2",
+        "check": "Check by adding back: 5.2 + 2.3 = 7.5.",
+        "mistakes": {
+          "B": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q14",
@@ -212,7 +368,20 @@
         "correctAnswer": "C",
         "explanation": "Write 10 as 10.0: 10.0 - 3.6 = 6.4.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 1 decimal place: 10.0 and 3.6.",
+          "Tenths: 0 is less than 6, so regroup 1 from the next place to make 10. 10 - 6 = 4.",
+          "Ones: the 0 became 9 after regrouping. 9 - 3 = 6.",
+          "Tens: the 1 became 0 after regrouping, so nothing is left here.",
+          "Bring the decimal point straight down. The difference is 6.4."
+        ],
+        "work": "  10.0\n-  3.6\n------\n   6.4",
+        "check": "Check by adding back: 6.4 + 3.6 = 10.0.",
+        "mistakes": {
+          "A": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q15",
@@ -227,7 +396,18 @@
         "correctAnswer": "C",
         "explanation": "4 x 2 = 8, with 2 decimal places total: 0.08.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 4 x 2 = 8.",
+          "Count the decimal places in the question: 0.4 has 1 decimal place and 0.2 has 1 decimal place. That is 2 decimal places in all.",
+          "Start at the right end of 8 and move the decimal point 2 places to the left: 0.08."
+        ],
+        "check": "Check: multiplying 0.4 by a number less than 1 should give an answer less than 0.4. 0.08 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "D": "This is what you get by adding the two numbers. The question asks you to multiply."
+        }
       },
       {
         "id": "1-1-q16",
@@ -242,7 +422,18 @@
         "correctAnswer": "C",
         "explanation": "3 x 5 = 15, with 1 decimal place: 1.5.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 3 x 5 = 15.",
+          "Count the decimal places in the question: 3 has 0 decimal places and 0.5 has 1 decimal place. That is 1 decimal place in all.",
+          "Start at the right end of 15 and move the decimal point 1 place to the left: 1.5."
+        ],
+        "check": "Check: multiplying 3 by a number less than 1 should give an answer less than 3. 1.5 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "D": "This is what you get by adding the two numbers. The question asks you to multiply."
+        }
       },
       {
         "id": "1-1-q17",
@@ -257,7 +448,21 @@
         "correctAnswer": "B",
         "explanation": "Line up as 12.60 + 7.45 = 20.05.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so every number has 2 decimal places: 12.60, 7.45.",
+          "Hundredths: 0 + 5 = 5.",
+          "Tenths: 6 + 4 = 10. Write 0 and carry 1.",
+          "Ones: 2 + 7 + 1 carried = 10. Write 0 and carry 1.",
+          "Tens: 1 + 0 + 1 carried = 2.",
+          "Bring the decimal point straight down. The sum is 20.05."
+        ],
+        "work": "  12.60\n+  7.45\n-------\n  20.05",
+        "check": "Check by rounding each number: 13 + 7 = 20. 20.05 is close to that.",
+        "mistakes": {
+          "A": "This is close. Check each column again and make sure every carried 1 was added."
+        }
       },
       {
         "id": "1-1-q18",
@@ -272,7 +477,22 @@
         "correctAnswer": "A",
         "explanation": "Line up as 15.20 - 6.75 = 8.45.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 2 decimal places: 15.20 and 6.75.",
+          "Hundredths: 0 is less than 5, so regroup 1 from the next place to make 10. 10 - 5 = 5.",
+          "Tenths: the 2 became 1 after regrouping. 1 is less than 7, so regroup 1 from the next place to make 11. 11 - 7 = 4.",
+          "Ones: the 5 became 4 after regrouping. 4 is less than 6, so regroup 1 from the next place to make 14. 14 - 6 = 8.",
+          "Tens: the 1 became 0 after regrouping, so nothing is left here.",
+          "Bring the decimal point straight down. The difference is 8.45."
+        ],
+        "work": "  15.20\n-  6.75\n-------\n   8.45",
+        "check": "Check by adding back: 8.45 + 6.75 = 15.20.",
+        "mistakes": {
+          "B": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "C": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q19",
@@ -287,7 +507,17 @@
         "correctAnswer": "D",
         "explanation": "24 x 3 = 72, with 2 decimal places total: 0.72.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 24 x 3 = 72.",
+          "Count the decimal places in the question: 2.4 has 1 decimal place and 0.3 has 1 decimal place. That is 2 decimal places in all.",
+          "Start at the right end of 72 and move the decimal point 2 places to the left: 0.72."
+        ],
+        "check": "Check: multiplying 2.4 by a number less than 1 should give an answer less than 2.4. 0.72 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q20",
@@ -302,7 +532,17 @@
         "correctAnswer": "D",
         "explanation": "12 x 13 = 156, with 2 decimal places total: 1.56.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 12 x 13: break it up. 12 x 10 = 120, and 12 x 3 = 36. Add them: 120 + 36 = 156.",
+          "Count the decimal places in the question: 1.2 has 1 decimal place and 1.3 has 1 decimal place. That is 2 decimal places in all.",
+          "Start at the right end of 156 and move the decimal point 2 places to the left: 1.56."
+        ],
+        "check": "Check: multiplying 1.2 by a number more than 1 should give an answer more than 1.2. 1.56 fits.",
+        "mistakes": {
+          "A": "This is what you get by adding the two numbers. The question asks you to multiply.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q21",
@@ -317,7 +557,22 @@
         "correctAnswer": "B",
         "explanation": "0.90 + 0.85 = 1.75, plus 0.05 = 1.80.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so every number has 2 decimal places: 0.90, 0.85, 0.05.",
+          "Hundredths: 0 + 5 + 5 = 10. Write 0 and carry 1.",
+          "Tenths: 9 + 8 + 0 + 1 carried = 18. Write 8 and carry 1.",
+          "Ones: the carried 1 goes here.",
+          "Bring the decimal point straight down. The sum is 1.80.",
+          "1.80 is the same as 1.8."
+        ],
+        "work": "  0.90\n  0.85\n+ 0.05\n------\n  1.80",
+        "check": "Check by rounding each number: 1 + 1 + 0 = 2. 1.8 is close to that.",
+        "mistakes": {
+          "A": "This is close. Check each column again and make sure every carried 1 was added.",
+          "D": "This is close. Check each column again and make sure every carried 1 was added."
+        }
       },
       {
         "id": "1-1-q22",
@@ -332,7 +587,21 @@
         "correctAnswer": "B",
         "explanation": "Line up as 5.06 - 1.80 = 3.26.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 2 decimal places: 5.06 and 1.80.",
+          "Hundredths: 6 - 0 = 6.",
+          "Tenths: 0 is less than 8, so regroup 1 from the next place to make 10. 10 - 8 = 2.",
+          "Ones: the 5 became 4 after regrouping. 4 - 1 = 3.",
+          "Bring the decimal point straight down. The difference is 3.26."
+        ],
+        "work": "  5.06\n- 1.80\n------\n  3.26",
+        "check": "Check by adding back: 3.26 + 1.80 = 5.06.",
+        "mistakes": {
+          "A": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "D": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q23",
@@ -347,7 +616,16 @@
         "correctAnswer": "B",
         "explanation": "5 x 125 = 625, with 2 decimal places: 6.25.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 5 x 125 = 625.",
+          "Count the decimal places in the question: 5 has 0 decimal places and 1.25 has 2 decimal places. That is 2 decimal places in all.",
+          "Start at the right end of 625 and move the decimal point 2 places to the left: 6.25."
+        ],
+        "check": "Check: multiplying 5 by a number more than 1 should give an answer more than 5. 6.25 fits.",
+        "mistakes": {
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q24",
@@ -362,7 +640,23 @@
         "correctAnswer": "B",
         "explanation": "8.99 + 1.01 = 10.00 = 10.0.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Hundredths: 9 + 1 = 10. Write 0 and carry 1.",
+          "Tenths: 9 + 0 + 1 carried = 10. Write 0 and carry 1.",
+          "Ones: 8 + 1 + 1 carried = 10. Write 0 and carry 1.",
+          "Tens: the carried 1 goes here.",
+          "Bring the decimal point straight down. The sum is 10.00.",
+          "10.00 is the same as 10."
+        ],
+        "work": "   8.99\n+  1.01\n-------\n  10.00",
+        "check": "Check by rounding each number: 9 + 1 = 10. 10 is close to that.",
+        "mistakes": {
+          "A": "This is close. Check each column again and make sure every carried 1 was added.",
+          "C": "This is close. Check each column again and make sure every carried 1 was added.",
+          "D": "This is close. Check each column again and make sure every carried 1 was added."
+        }
       },
       {
         "id": "1-1-q25",
@@ -377,7 +671,20 @@
         "correctAnswer": "A",
         "explanation": "Write 4 as 4.00: 4.00 - 0.07 = 3.93.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 2 decimal places: 4.00 and 0.07.",
+          "Hundredths: 0 is less than 7, so regroup 1 from the next place to make 10. 10 - 7 = 3.",
+          "Tenths: the 0 became 9 after regrouping. 9 - 0 = 9.",
+          "Ones: the 4 became 3 after regrouping. 3 - 0 = 3.",
+          "Bring the decimal point straight down. The difference is 3.93."
+        ],
+        "work": "  4.00\n- 0.07\n------\n  3.93",
+        "check": "Check by adding back: 3.93 + 0.07 = 4.00.",
+        "mistakes": {
+          "D": "This is what you get by adding. The question asks you to subtract."
+        }
       },
       {
         "id": "1-1-q26",
@@ -392,7 +699,19 @@
         "correctAnswer": "D",
         "explanation": "25 x 4 = 100, with 3 decimal places total: 0.100 = 0.1.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 25 x 4 = 100.",
+          "Count the decimal places in the question: 0.25 has 2 decimal places and 0.4 has 1 decimal place. That is 3 decimal places in all.",
+          "Start at the right end of 100 and move the decimal point 3 places to the left: 0.100.",
+          "Zeros at the end of a decimal can be dropped: 0.100 = 0.1."
+        ],
+        "check": "Check: multiplying 0.25 by a number less than 1 should give an answer less than 0.25. 0.1 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q27",
@@ -407,7 +726,18 @@
         "correctAnswer": "B",
         "explanation": "12 x 5 = 60, with 3 decimal places total: 0.060 = 0.06.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 12 x 5 = 60.",
+          "Count the decimal places in the question: 0.12 has 2 decimal places and 0.5 has 1 decimal place. That is 3 decimal places in all.",
+          "Start at the right end of 60 and move the decimal point 3 places to the left: 0.060.",
+          "Zeros at the end of a decimal can be dropped: 0.060 = 0.06."
+        ],
+        "check": "Check: multiplying 0.12 by a number less than 1 should give an answer less than 0.12. 0.06 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q28",
@@ -422,7 +752,22 @@
         "correctAnswer": "B",
         "explanation": "Line up as 20.10 - 13.46 = 6.64.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 2 decimal places: 20.10 and 13.46.",
+          "Hundredths: 0 is less than 6, so regroup 1 from the next place to make 10. 10 - 6 = 4.",
+          "Tenths: the 1 became 0 after regrouping. 0 is less than 4, so regroup 1 from the next place to make 10. 10 - 4 = 6.",
+          "Ones: the 0 became 9 after regrouping. 9 - 3 = 6.",
+          "Tens: the 2 became 1 after regrouping. 1 - 1 = 0.",
+          "Bring the decimal point straight down. The difference is 6.64."
+        ],
+        "work": "  20.10\n- 13.46\n-------\n   6.64",
+        "check": "Check by adding back: 6.64 + 13.46 = 20.10.",
+        "mistakes": {
+          "A": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "C": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q29",
@@ -437,7 +782,18 @@
         "correctAnswer": "C",
         "explanation": "15 x 8 = 120, with 2 decimal places total: 1.20 = 1.2.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 15 x 8 = 120.",
+          "Count the decimal places in the question: 1.5 has 1 decimal place and 0.8 has 1 decimal place. That is 2 decimal places in all.",
+          "Start at the right end of 120 and move the decimal point 2 places to the left: 1.20.",
+          "Zeros at the end of a decimal can be dropped: 1.20 = 1.2."
+        ],
+        "check": "Check: multiplying 1.5 by a number less than 1 should give an answer less than 1.5. 1.2 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q30",
@@ -452,7 +808,13 @@
         "correctAnswer": "C",
         "explanation": "0.5 + 0.5 = 1.0; the others misplace the decimal point.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Add the tenths: 5 tenths + 5 tenths = 10 tenths.",
+          "10 tenths is the same as 1 whole, so write 1.0.",
+          "Look at the other choices: 0.55, 0.10 and 10 all have the decimal point in the wrong place."
+        ],
+        "check": "Check: 0.5 is one half, and two halves make 1."
       },
       {
         "id": "1-1-q31",
@@ -467,7 +829,13 @@
         "correctAnswer": "B",
         "explanation": "Each factor has 1 decimal place, so the product has 1+1 = 2 places (0.09).",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Count the decimal places in each number: 0.3 has 1 and 0.3 has 1.",
+          "Add the counts: 1 + 1 = 2 decimal places in the answer.",
+          "Test it: 3 x 3 = 9, and with 2 decimal places that is 0.09."
+        ],
+        "check": ""
       },
       {
         "id": "1-1-q32",
@@ -482,7 +850,23 @@
         "correctAnswer": "A",
         "explanation": "7.08 + 2.92 = 10.00 = 10.0.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Hundredths: 8 + 2 = 10. Write 0 and carry 1.",
+          "Tenths: 0 + 9 + 1 carried = 10. Write 0 and carry 1.",
+          "Ones: 7 + 2 + 1 carried = 10. Write 0 and carry 1.",
+          "Tens: the carried 1 goes here.",
+          "Bring the decimal point straight down. The sum is 10.00.",
+          "10.00 is the same as 10."
+        ],
+        "work": "   7.08\n+  2.92\n-------\n  10.00",
+        "check": "Check by rounding each number: 7 + 3 = 10. 10 is close to that.",
+        "mistakes": {
+          "B": "This is close. Check each column again and make sure every carried 1 was added.",
+          "C": "This is close. Check each column again and make sure every carried 1 was added.",
+          "D": "This is close. Check each column again and make sure every carried 1 was added."
+        }
       },
       {
         "id": "1-1-q33",
@@ -497,7 +881,18 @@
         "correctAnswer": "A",
         "explanation": "45 x 2 = 90, with 1 decimal place: 9.0.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 45 x 2 = 90.",
+          "Count the decimal places in the question: 4.5 has 1 decimal place and 2 has 0 decimal places. That is 1 decimal place in all.",
+          "Start at the right end of 90 and move the decimal point 1 place to the left: 9.0.",
+          "Zeros at the end of a decimal can be dropped: 9.0 = 9."
+        ],
+        "check": "Check: multiplying 4.5 by a number more than 1 should give an answer more than 4.5. 9 fits.",
+        "mistakes": {
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "D": "This is what you get by adding the two numbers. The question asks you to multiply."
+        }
       },
       {
         "id": "1-1-q34",
@@ -512,7 +907,21 @@
         "correctAnswer": "A",
         "explanation": "Line up as 6.40 - 6.04 = 0.36.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 2 decimal places: 6.40 and 6.04.",
+          "Hundredths: 0 is less than 4, so regroup 1 from the next place to make 10. 10 - 4 = 6.",
+          "Tenths: the 4 became 3 after regrouping. 3 - 0 = 3.",
+          "Ones: 6 - 6 = 0.",
+          "Bring the decimal point straight down. The difference is 0.36."
+        ],
+        "work": "  6.40\n- 6.04\n------\n  0.36",
+        "check": "Check by adding back: 0.36 + 6.04 = 6.40.",
+        "mistakes": {
+          "C": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "D": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q35",
@@ -527,7 +936,17 @@
         "correctAnswer": "D",
         "explanation": "7 x 8 = 56, with 1 decimal place: 5.6.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 7 x 8 = 56.",
+          "Count the decimal places in the question: 0.7 has 1 decimal place and 8 has 0 decimal places. That is 1 decimal place in all.",
+          "Start at the right end of 56 and move the decimal point 1 place to the left: 5.6."
+        ],
+        "check": "Check: multiplying 0.7 by a number more than 1 should give an answer more than 0.7. 5.6 fits.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q36",
@@ -542,7 +961,23 @@
         "correctAnswer": "A",
         "explanation": "13.75 + 6.25 = 20.00 = 20.0.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Hundredths: 5 + 5 = 10. Write 0 and carry 1.",
+          "Tenths: 7 + 2 + 1 carried = 10. Write 0 and carry 1.",
+          "Ones: 3 + 6 + 1 carried = 10. Write 0 and carry 1.",
+          "Tens: 1 + 0 + 1 carried = 2.",
+          "Bring the decimal point straight down. The sum is 20.00.",
+          "20.00 is the same as 20."
+        ],
+        "work": "  13.75\n+  6.25\n-------\n  20.00",
+        "check": "Check by rounding each number: 14 + 6 = 20. 20 is close to that.",
+        "mistakes": {
+          "B": "This is close. Check each column again and make sure every carried 1 was added.",
+          "C": "This is close. Check each column again and make sure every carried 1 was added.",
+          "D": "This is close. Check each column again and make sure every carried 1 was added."
+        }
       },
       {
         "id": "1-1-q37",
@@ -557,7 +992,17 @@
         "correctAnswer": "D",
         "explanation": "25 x 25 = 625, with 2 decimal places total: 6.25.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 25 x 25: break it up. 25 x 20 = 500, and 25 x 5 = 125. Add them: 500 + 125 = 625.",
+          "Count the decimal places in the question: 2.5 has 1 decimal place and 2.5 has 1 decimal place. That is 2 decimal places in all.",
+          "Start at the right end of 625 and move the decimal point 2 places to the left: 6.25."
+        ],
+        "check": "Check: multiplying 2.5 by a number more than 1 should give an answer more than 2.5. 6.25 fits.",
+        "mistakes": {
+          "B": "This is what you get by adding the two numbers. The question asks you to multiply.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       },
       {
         "id": "1-1-q38",
@@ -572,7 +1017,21 @@
         "correctAnswer": "A",
         "explanation": "Line up as 9.30 - 0.45 = 8.85.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so both numbers have 2 decimal places: 9.30 and 0.45.",
+          "Hundredths: 0 is less than 5, so regroup 1 from the next place to make 10. 10 - 5 = 5.",
+          "Tenths: the 3 became 2 after regrouping. 2 is less than 4, so regroup 1 from the next place to make 12. 12 - 4 = 8.",
+          "Ones: the 9 became 8 after regrouping. 8 - 0 = 8.",
+          "Bring the decimal point straight down. The difference is 8.85."
+        ],
+        "work": "  9.30\n- 0.45\n------\n  8.85",
+        "check": "Check by adding back: 8.85 + 0.45 = 9.30.",
+        "mistakes": {
+          "C": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "D": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+        }
       },
       {
         "id": "1-1-q39",
@@ -587,7 +1046,21 @@
         "correctAnswer": "D",
         "explanation": "1.50 + 2.75 = 4.25, plus 0.25 = 4.50.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write the numbers one under the other with the decimal points lined up.",
+          "Fill the empty places with zeros so every number has 2 decimal places: 1.50, 2.75, 0.25.",
+          "Hundredths: 0 + 5 + 5 = 10. Write 0 and carry 1.",
+          "Tenths: 5 + 7 + 2 + 1 carried = 15. Write 5 and carry 1.",
+          "Ones: 1 + 2 + 0 + 1 carried = 4.",
+          "Bring the decimal point straight down. The sum is 4.50.",
+          "4.50 is the same as 4.5."
+        ],
+        "work": "  1.50\n  2.75\n+ 0.25\n------\n  4.50",
+        "check": "Check by rounding each number: 2 + 3 + 0 = 5. 4.5 is close to that.",
+        "mistakes": {
+          "C": "This is close. Check each column again and make sure every carried 1 was added."
+        }
       },
       {
         "id": "1-1-q40",
@@ -602,7 +1075,18 @@
         "correctAnswer": "A",
         "explanation": "5 x 5 = 25, with 4 decimal places total: 0.0025.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points for now and multiply the whole numbers. 5 x 5 = 25.",
+          "Count the decimal places in the question: 0.05 has 2 decimal places and 0.05 has 2 decimal places. That is 4 decimal places in all.",
+          "Start at the right end of 25 and move the decimal point 4 places to the left: 0.0025."
+        ],
+        "check": "Check: multiplying 0.05 by a number less than 1 should give an answer less than 0.05. 0.0025 fits.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+        }
       }
     ]
   },

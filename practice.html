@@ -87,11 +87,18 @@
 
   function ansText(q) { return q._type === 'type' ? esc(q.choices[q.correctAnswer]) : `${q.correctAnswer} — ${esc(q.choices[q.correctAnswer])}`; }
 
-  function helpHtml(q, open) {
-    const steps = esc(q.explanation || '').replace(/([.!?])\s+(?=[A-Z0-9(])/g, '$1<br>');
+  function helpHtml(q, open, s) {
+    let steps = esc(q.explanation || '').replace(/([.!?])\s+(?=[A-Z0-9(])/g, '$1<br>');
+    if (Array.isArray(q.steps) && q.steps.length) {
+      steps = (q.work ? `<pre class="work">${esc(q.work)}</pre>` : '') +
+        `<ol class="steps">${q.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` +
+        (q.check ? `<div class="check">${esc(q.check)}</div>` : '');
+    }
+    const why = s && s.checked && !s.correct && q._type !== 'type' && q.mistakes && q.mistakes[s.pick]
+      ? `<div class="wrongwhy"><b>Where you went wrong:</b> ${esc(q.mistakes[s.pick])}</div>` : '';
     const tip = lesson.teach ? `<div class="tip"><b>Remember:</b> ${esc(lesson.teach)}</div>` : '';
     const vid = lesson.videoId ? `<button class="vidbtn" data-video="1"><span class="play">▶</span>Watch a short lesson: ${esc(lesson.videoTitle || lesson.title)}</button><div class="vidslot"></div>` : '';
-    return `<div class="ansbox"><b>Answer</b><span>${ansText(q)}</span></div>
+    return `<div class="ansbox"><b>Answer</b><span>${ansText(q)}</span></div>${why}
       <details class="how"${open ? ' open' : ''}><summary>How to do it</summary><div class="body">${steps}${tip}</div></details>${vid}`;
   }
 
@@ -114,7 +121,7 @@
       }).join('');
     }
     let fb = '';
-    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? 'Correct. Nice work!' : 'Not quite. Here is the right answer.'}</h3>${helpHtml(q, !s.correct)}</div>`;
+    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? 'Correct. Nice work!' : 'Not quite. Here is the right answer.'}</h3>${helpHtml(q, !s.correct, s)}</div>`;
     const last = idx === qs.length - 1;
     const primary = MODE === 'learn' && !s.checked
       ? (q._type === 'type' ? `<button class="btn" id="check"${answered(idx) ? '' : ' disabled'}>Check answer</button>` : '<span class="hint">Tap an answer to see if you are right.</span>')
@@ -133,7 +140,7 @@
       const yours = q._type === 'type' ? esc(s.typed || '(blank)') : (s.pick ? `${s.pick} — ${esc(q.choices[s.pick])}` : '(blank)');
       return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}</div>
         <span class="tag ${s.correct ? 'ok' : 'no'}">${s.correct ? 'Correct' : 'Missed'}</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span>
-        <div class="yours">Your answer: ${yours}</div>${helpHtml(q, false)}</div>`;
+        <div class="yours">Your answer: ${yours}</div>${helpHtml(q, false, s)}</div>`;
     }).join('');
     const msg = right === qs.length ? 'Perfect score!' : right >= qs.length * 0.7 ? 'Strong work. Look over the ones you missed.' : 'Good effort. Open "How to do it" on the ones you missed, then try a new test.';
     $('main').innerHTML = `<div class="card"><div class="score"><div class="big">${right} of ${qs.length}</div><p>${msg}</p><p style="font-size:.85em">${savedNote}</p></div>
