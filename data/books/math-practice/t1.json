@@ -6101,7 +6101,15 @@
         "correctAnswer": "B",
         "explanation": "Divide: 3/4 / 1/8 = 3/4 x 8/1 = 24/4 = 6 pieces.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "How many pieces fit means divide the ribbon by one piece: 3/4 / 1/8.",
+          "Keep the first fraction, change / to x, and flip the second fraction: 3/4 x 8/1.",
+          "Multiply the tops: 3 x 8 = 24. Multiply the bottoms: 4 x 1 = 4. That gives 24/4.",
+          "Divide: 24 / 4 = 6.",
+          "So you get 6 pieces."
+        ],
+        "check": "Check: 6 x 1/8 = 6/8, which is 3/4, the length of the ribbon."
       },
       {
         "id": "1-7-q2",
@@ -6116,7 +6124,19 @@
         "correctAnswer": "A",
         "explanation": "Multiply: 1.25 x 4 = 5.00.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Each apple costs $1.25, so multiply the price by the number of apples: 1.25 x 4.",
+          "Ignore the decimal point and multiply: 125 x 4 = 500.",
+          "1.25 has 2 decimal places, so the answer has 2: 5.00.",
+          "So 4 apples cost $5.00."
+        ],
+        "check": "Check: 5.00 / 4 = 1.25, the price of one apple.",
+        "mistakes": {
+          "B": "This is 1 x 4 = 4 plus 0.25 left as it was. The 0.25 must also be multiplied by 4.",
+          "C": "This is 4 + 1.25 = 5.25. Apples at a price each means multiply, not add.",
+          "D": "This is 1 x 4 = 4. The 0.25 part of the price was left out."
+        }
       },
       {
         "id": "1-7-q3",
@@ -6131,7 +6151,13 @@
         "correctAnswer": "B",
         "explanation": "Subtract: 20.00 - 7.45 = 12.55.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "How much is left means subtract: 20.00 - 7.45.",
+          "Line up the decimal points and subtract: 20.00 - 7.45 = 12.55.",
+          "So $12.55 is left."
+        ],
+        "check": "Check: 12.55 + 7.45 = 20.00, the money you started with."
       },
       {
         "id": "1-7-q4",
@@ -6146,7 +6172,19 @@
         "correctAnswer": "A",
         "explanation": "Half of 2/3: 1/2 x 2/3 = 2/6 = 1/3 cup.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Half of the recipe means multiply by 1/2: 1/2 x 2/3.",
+          "Multiply the tops: 1 x 2 = 2. Multiply the bottoms: 2 x 3 = 6. That gives 2/6.",
+          "Divide the top and the bottom by 2: 2/6 = 1/3.",
+          "So you need 1/3 cup of sugar."
+        ],
+        "check": "Check: 2 x 1/3 = 2/3, which is the whole recipe.",
+        "mistakes": {
+          "B": "This is 2/3 x 2 = 4/3, which is 1 1/3. That doubles the recipe. Half means multiply by 1/2.",
+          "C": "2/6 is the right answer before simplifying, but it is not in simplest form. Divide the top and bottom by 2 to get 1/3. It is also less than 1/2, not more.",
+          "D": "This is 2/3 x 2 = 4/3. That doubles the recipe. Half means multiply by 1/2."
+        }
       },
       {
         "id": "1-7-q5",
@@ -6161,7 +6199,18 @@
         "correctAnswer": "C",
         "explanation": "Multiply: 2.5 x 6 = 15 miles.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "In total, each day for 6 days means multiply: 2.5 x 6.",
+          "Ignore the decimal point and multiply: 25 x 6 = 150.",
+          "2.5 has 1 decimal place, so the answer has 1: 15.0.",
+          "So the runner goes 15 miles."
+        ],
+        "check": "Check: 15 / 6 = 2.5, the miles for one day.",
+        "mistakes": {
+          "A": "This is 2.5 + 6 = 8.5. A distance each day for 6 days means multiply, not add.",
+          "B": "This is 2 x 6 = 12 plus 0.5 left as it was. The 0.5 must also be multiplied by 6."
+        }
       },
       {
         "id": "1-7-q6",
@@ -6176,7 +6225,16 @@
         "correctAnswer": "B",
         "explanation": "Divide: 9/2 / 3/4 = 9/2 x 4/3 = 36/6 = 6 servings.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write 4 1/2 as a fraction: 4 x 2 + 1 = 9, so it is 9/2.",
+          "How many servings means divide: 9/2 / 3/4.",
+          "Keep the first fraction, change / to x, and flip the second fraction: 9/2 x 4/3.",
+          "Multiply the tops: 9 x 4 = 36. Multiply the bottoms: 2 x 3 = 6. That gives 36/6.",
+          "Divide: 36 / 6 = 6.",
+          "So there are 6 servings."
+        ],
+        "check": "Check: 6 x 3/4 = 18/4, which is 4 1/2 pounds, the whole bag."
       },
       {
         "id": "1-7-q7",
@@ -6191,7 +6249,14 @@
         "correctAnswer": "A",
         "explanation": "Divide: 8.40 / 3 = 2.80.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Sharing equally means divide: 8.40 / 3.",
+          "Ignore the decimal point and divide: 840 / 3 = 280.",
+          "8.40 has 2 decimal places, so put 2 back: 2.80.",
+          "So each friend gets $2.80."
+        ],
+        "check": "Check: 2.80 x 3 = 8.40, the whole amount."
       },
       {
         "id": "1-7-q8",
@@ -6206,7 +6271,17 @@
         "correctAnswer": "C",
         "explanation": "Multiply: 3.5 x 2.00 = 7.00.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Cost is pounds times price per pound: 3.5 x 2.00.",
+          "Multiply: 3.5 x 2 = 7.0.",
+          "So the cost is $7.00."
+        ],
+        "check": "Check: 7.00 / 2.00 = 3.5, the pounds of grapes.",
+        "mistakes": {
+          "A": "This is 3.5 + 2 = 5.5. A price per pound means multiply, not add.",
+          "B": "This is 3 x 2 = 6. The 0.5 pound was left out."
+        }
       },
       {
         "id": "1-7-q9",
@@ -6221,7 +6296,19 @@
         "correctAnswer": "A",
         "explanation": "Subtract: 5/6 - 1/3 = 5/6 - 2/6 = 3/6 = 1/2 meter.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "How much is left means subtract: 5/6 - 1/3.",
+          "Make the bottoms the same. 1/3 = 2/6, because 1 x 2 = 2 and 3 x 2 = 6.",
+          "Subtract the tops: 5/6 - 2/6 = 3/6.",
+          "Divide the top and the bottom by 3: 3/6 = 1/2.",
+          "So 1/2 meter is left."
+        ],
+        "check": "Check: 1/2 is 3/6 and 1/3 is 2/6. Add them: 3/6 + 2/6 = 5/6, the board you started with.",
+        "mistakes": {
+          "B": "This subtracts the tops (5 - 1 = 4) and the bottoms (6 - 3 = 3) to get 4/3. Fractions need the same bottom first, and then only the tops are subtracted.",
+          "D": "This subtracts only the tops, 5 - 1 = 4, over the 6 without changing 1/3 to 2/6. The tops should be 5 - 2 = 3. 4/6 = 2/3."
+        }
       },
       {
         "id": "1-7-q10",
@@ -6236,7 +6323,14 @@
         "correctAnswer": "B",
         "explanation": "Multiply: 0.75 x 8 = 6 liters.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "8 bottles with 0.75 liter each means multiply: 0.75 x 8.",
+          "Ignore the decimal point and multiply: 75 x 8 = 600.",
+          "0.75 has 2 decimal places, so the answer has 2: 6.00.",
+          "So 8 bottles hold 6 liters."
+        ],
+        "check": "Check: 6 / 8 = 0.75, the liters in one bottle."
       },
       {
         "id": "1-7-q11",
@@ -6251,7 +6345,18 @@
         "correctAnswer": "A",
         "explanation": "Divide: 2 / (1/8) = 2 x 8 = 16 slices.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "How many slices fit in 2 pizzas means divide: 2 / 1/8.",
+          "Keep 2, change / to x, and flip 1/8 to 8/1: 2 x 8/1.",
+          "Multiply: 2 x 8 = 16.",
+          "So there are 16 slices."
+        ],
+        "check": "Check: 16 x 1/8 = 16/8, which is 2 whole pizzas.",
+        "mistakes": {
+          "B": "8 slices is only 1 pizza. There are 2 pizzas, so 2 x 8 = 16.",
+          "C": "This is 2 + 8 = 10. How many slices fit means divide, not add."
+        }
       },
       {
         "id": "1-7-q12",
@@ -6266,7 +6371,17 @@
         "correctAnswer": "C",
         "explanation": "Multiply: 0.85 x 5 = 4.25.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "5 pens at $0.85 each means multiply: 0.85 x 5.",
+          "Ignore the decimal point and multiply: 85 x 5 = 425.",
+          "0.85 has 2 decimal places, so the answer has 2: 4.25.",
+          "So 5 pens cost $4.25."
+        ],
+        "check": "Check: 4.25 / 5 = 0.85, the price of one pen.",
+        "mistakes": {
+          "B": "This is 0.8 x 5 = 4 plus 0.05 left as it was. The 0.05 must also be multiplied by 5."
+        }
       },
       {
         "id": "1-7-q13",
@@ -6281,7 +6396,13 @@
         "correctAnswer": "A",
         "explanation": "Subtract: 50.00 - 18.75 = 31.25.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "How much is left means subtract: 50.00 - 18.75.",
+          "Line up the decimal points and subtract: 50.00 - 18.75 = 31.25.",
+          "So $31.25 is left."
+        ],
+        "check": "Check: 31.25 + 18.75 = 50.00, the money you started with."
       },
       {
         "id": "1-7-q14",
@@ -6296,7 +6417,19 @@
         "correctAnswer": "C",
         "explanation": "Multiply: 3/4 x 2 = 6/4 = 3/2 = 1 1/2 cups.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "A double batch means 2 times as much: 3/4 x 2.",
+          "Write 2 as 2/1: 3/4 x 2/1.",
+          "Multiply the tops: 3 x 2 = 6. Multiply the bottoms: 4 x 1 = 4. That gives 6/4.",
+          "Divide the top and the bottom by 2: 6/4 = 3/2.",
+          "3/2 is 3 / 2, which is 1 with 1 left over, so it is 1 1/2.",
+          "So you need 1 1/2 cups of flour."
+        ],
+        "check": "Check: 3/2 / 2 = 3/4, the flour for one batch.",
+        "mistakes": {
+          "A": "This is 3/4 / 2 = 3/8. That cuts the recipe in half. A double batch means multiply by 2."
+        }
       },
       {
         "id": "1-7-q15",
@@ -6311,7 +6444,18 @@
         "correctAnswer": "C",
         "explanation": "Multiply: 1.2 x 5 = 6 gallons.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "1.2 gallons each hour for 5 hours means multiply: 1.2 x 5.",
+          "Ignore the decimal point and multiply: 12 x 5 = 60.",
+          "1.2 has 1 decimal place, so the answer has 1: 6.0.",
+          "So the car uses 6 gallons."
+        ],
+        "check": "Check: 6 / 5 = 1.2, the gallons for one hour.",
+        "mistakes": {
+          "A": "This is 1.2 + 5 = 6.2. Gallons each hour for 5 hours means multiply, not add.",
+          "B": "This is 1 x 5 = 5 plus 0.2 left as it was. The 0.2 must also be multiplied by 5."
+        }
       },
       {
         "id": "1-7-q16",
@@ -6326,7 +6470,15 @@
         "correctAnswer": "A",
         "explanation": "Divide: 6 / (3/4) = 6 x 4/3 = 24/3 = 8 bags.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "How many bags means divide: 6 / 3/4.",
+          "Keep 6, change / to x, and flip 3/4 to 4/3: 6 x 4/3.",
+          "Multiply the tops: 6 x 4 = 24. The bottom stays 3. That gives 24/3.",
+          "Divide: 24 / 3 = 8.",
+          "So you can fill 8 bags."
+        ],
+        "check": "Check: 8 x 3/4 = 24/4, which is 6 pounds, the whole bag."
       },
       {
         "id": "1-7-q17",
@@ -6341,7 +6493,18 @@
         "correctAnswer": "B",
         "explanation": "Divide: 26.00 / 4 = 6.50.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Sharing equally means divide: 26.00 / 4.",
+          "Dividing 26 by 4 gives 6 with 2 left over.",
+          "Divide the 2 left over: 2.00 / 4 = 0.50.",
+          "Add: 6 + 0.50 = 6.50.",
+          "So each friend pays $6.50."
+        ],
+        "check": "Check: 6.50 x 4 = 26.00, the whole bill.",
+        "mistakes": {
+          "A": "This stops at 6 and ignores the 2 left over from 26 / 4. Keep dividing the 2 dollars to get the 0.50."
+        }
       },
       {
         "id": "1-7-q18",
@@ -6356,7 +6519,17 @@
         "correctAnswer": "C",
         "explanation": "Multiply: 2.5 x 4.00 = 10.00.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Cost is pounds times price per pound: 2.5 x 4.00.",
+          "Ignore the decimal point and multiply: 25 x 4 = 100.",
+          "2.5 has 1 decimal place, so the answer has 1: 10.0.",
+          "So the cost is $10.00."
+        ],
+        "check": "Check: 10.00 / 4.00 = 2.5, the pounds of cheese.",
+        "mistakes": {
+          "D": "This is 2 x 4 = 8. The 0.5 pound was left out."
+        }
       },
       {
         "id": "1-7-q19",
@@ -6371,7 +6544,19 @@
         "correctAnswer": "A",
         "explanation": "Subtract: 7/8 - 1/4 = 7/8 - 2/8 = 5/8 meter.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "How much is left means subtract: 7/8 - 1/4.",
+          "Make the bottoms the same. 1/4 = 2/8, because 1 x 2 = 2 and 4 x 2 = 8.",
+          "Subtract the tops: 7/8 - 2/8 = 5/8.",
+          "5/8 is already in simplest form.",
+          "So 5/8 meter is left."
+        ],
+        "check": "Check: 5/8 + 2/8 = 7/8, the rope you started with.",
+        "mistakes": {
+          "B": "This subtracts 1 from 7 without changing 1/4 to 2/8, which gives 6/8 = 3/4. The tops must be 7 - 2 = 5.",
+          "C": "This subtracts 1 from 7 without changing 1/4 to 2/8. The tops must be 7 - 2 = 5."
+        }
       },
       {
         "id": "1-7-q20",
@@ -6386,7 +6571,17 @@
         "correctAnswer": "C",
         "explanation": "Multiply: 0.2 x 15 = 3 liters.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "15 juice boxes with 0.2 liter each means multiply: 0.2 x 15.",
+          "Ignore the decimal point and multiply: 2 x 15 = 30.",
+          "0.2 has 1 decimal place, so the answer has 1: 3.0.",
+          "So 15 juice boxes hold 3 liters."
+        ],
+        "check": "Check: 3 / 15 = 0.2, the liters in one box.",
+        "mistakes": {
+          "D": "This is 2 x 15 = 30 with the decimal point forgotten. 0.2 has 1 decimal place, so the answer has 1."
+        }
       },
       {
         "id": "1-7-q21",
@@ -6401,7 +6596,17 @@
         "correctAnswer": "B",
         "explanation": "Multiply: 3.25 x 8 = 26.00.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "8 weeks at $3.25 each week means multiply: 3.25 x 8.",
+          "Ignore the decimal point and multiply: 325 x 8 = 2600.",
+          "3.25 has 2 decimal places, so the answer has 2: 26.00.",
+          "So she saves $26.00."
+        ],
+        "check": "Check: 26.00 / 8 = 3.25, the amount for one week.",
+        "mistakes": {
+          "A": "This is 3 x 8 = 24. The $0.25 part was left out."
+        }
       },
       {
         "id": "1-7-q22",
@@ -6416,7 +6621,19 @@
         "correctAnswer": "A",
         "explanation": "Divide: 5/2 / (1/2) = 5/2 x 2/1 = 10/2 = 5 posters.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "How many posters fit means divide: 2 1/2 / 1/2.",
+          "Write 2 1/2 as a fraction: 2 x 2 + 1 = 5, so it is 5/2.",
+          "Keep 5/2, change / to x, and flip 1/2 to 2/1: 5/2 x 2/1.",
+          "Multiply the tops: 5 x 2 = 10. Multiply the bottoms: 2 x 1 = 2. That gives 10/2.",
+          "Divide: 10 / 2 = 5.",
+          "So 5 posters fill the wall."
+        ],
+        "check": "Check: 5 x 1/2 = 5/2, which is 2 1/2 meters, the height of the wall.",
+        "mistakes": {
+          "B": "This divides only the 2 whole meters: 2 / 1/2 = 4. The extra 1/2 meter holds one more poster."
+        }
       },
       {
         "id": "1-7-q23",
@@ -6431,7 +6648,18 @@
         "correctAnswer": "B",
         "explanation": "Multiply: 12.50 x 3 = 37.50.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "3 books at $12.50 each means multiply: 12.50 x 3.",
+          "Ignore the decimal point and multiply: 1250 x 3 = 3750.",
+          "12.50 has 2 decimal places, so the answer has 2: 37.50.",
+          "So 3 books cost $37.50."
+        ],
+        "check": "Check: 37.50 / 3 = 12.50, the price of one book.",
+        "mistakes": {
+          "A": "This is 12 x 3 = 36 plus 0.50 left as it was. The 0.50 must also be multiplied by 3.",
+          "D": "This is 12 x 3 = 36. The $0.50 part was left out."
+        }
       },
       {
         "id": "1-7-q24",
@@ -6446,7 +6674,18 @@
         "correctAnswer": "D",
         "explanation": "Each day is 0.6 + 0.6 = 1.2 miles; 1.2 x 5 = 6 miles.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "One school day is to school and back home: 0.6 + 0.6 = 1.2 miles.",
+          "5 school days means multiply: 1.2 x 5.",
+          "Ignore the decimal point and multiply: 12 x 5 = 60.",
+          "1.2 has 1 decimal place, so the answer has 1: 6.0.",
+          "So you walk 6 miles."
+        ],
+        "check": "Check: 6 / 5 = 1.2 miles a day, and 1.2 / 2 = 0.6 mile each way.",
+        "mistakes": {
+          "C": "This is 0.6 x 5 = 3. That counts only the walk to school. You also walk home each day."
+        }
       },
       {
         "id": "1-7-q25",
@@ -6461,7 +6700,18 @@
         "correctAnswer": "D",
         "explanation": "Divide: 3/4 / 3 = 3/4 x 1/3 = 3/12 = 1/4 pound.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Shared equally by 3 people means divide: 3/4 / 3.",
+          "Write 3 as 3/1. Keep 3/4, change / to x, and flip 3/1 to 1/3: 3/4 x 1/3.",
+          "Multiply the tops: 3 x 1 = 3. Multiply the bottoms: 4 x 3 = 12. That gives 3/12.",
+          "Divide the top and the bottom by 3: 3/12 = 1/4.",
+          "So each person gets 1/4 pound."
+        ],
+        "check": "Check: 1/4 x 3 = 3/4, the whole bag.",
+        "mistakes": {
+          "A": "This is 3/4 x 3 = 9/4. Sharing means divide, not multiply."
+        }
       },
       {
         "id": "1-7-q26",
@@ -6476,7 +6726,13 @@
         "correctAnswer": "B",
         "explanation": "Add what is in the tank: 3.2 + 4.8 = 8.0 gallons.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The 12.5 gallons is how much the tank can hold. It is not needed to find how much is in it now.",
+          "Start with 3.2 gallons and add 4.8 gallons: 3.2 + 4.8 = 8.0.",
+          "So there are 8.0 gallons in the tank now."
+        ],
+        "check": "Check: 8.0 - 4.8 = 3.2, the gallons it started with."
       },
       {
         "id": "1-7-q27",
@@ -6491,7 +6747,19 @@
         "correctAnswer": "D",
         "explanation": "Multiply: 3/2 x 4 = 12/2 = 6 miles.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write 1 1/2 as a fraction: 1 x 2 + 1 = 3, so it is 3/2.",
+          "4 mornings means multiply: 3/2 x 4.",
+          "Write 4 as 4/1. Multiply the tops: 3 x 4 = 12. Multiply the bottoms: 2 x 1 = 2. That gives 12/2.",
+          "Divide: 12 / 2 = 6.",
+          "So Lia jogs 6 miles."
+        ],
+        "check": "Check: 6 / 4 = 3/2, which is 1 1/2 miles for one morning.",
+        "mistakes": {
+          "B": "This adds instead of multiplying: 3/2 + 4 = 11/2, which is 5 1/2. Each morning for 4 mornings means multiply.",
+          "C": "This is 1 x 4 = 4 plus the 1/2 left as it was. The 1/2 must also be multiplied by 4."
+        }
       },
       {
         "id": "1-7-q28",
@@ -6506,7 +6774,16 @@
         "correctAnswer": "B",
         "explanation": "Divide: 21/4 / (3/4) = 21/4 x 4/3 = 84/12 = 7 pieces.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write 5 1/4 as a fraction: 5 x 4 + 1 = 21, so it is 21/4.",
+          "How many pieces means divide: 21/4 / 3/4.",
+          "Keep the first fraction, change / to x, and flip the second fraction: 21/4 x 4/3.",
+          "Multiply the tops: 21 x 4 = 84. Multiply the bottoms: 4 x 3 = 12. That gives 84/12.",
+          "Divide: 84 / 12 = 7.",
+          "So you get 7 pieces."
+        ],
+        "check": "Check: 7 x 3/4 = 21/4, which is 5 1/4 feet, the whole board."
       },
       {
         "id": "1-7-q29",
@@ -6521,7 +6798,15 @@
         "correctAnswer": "D",
         "explanation": "Cost: 1.50 x 2.5 = 3.75; change: 10.00 - 3.75 = 6.25.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "First find the cost of the apples: 1.50 x 2.5.",
+          "Ignore the decimal points and multiply: 150 x 25 = 3750.",
+          "1.50 has 2 decimal places and 2.5 has 1, so the answer has 3: 3.750, which is 3.75.",
+          "Change is what is left from $10: 10.00 - 3.75 = 6.25.",
+          "So the change is $6.25."
+        ],
+        "check": "Check: 6.25 + 3.75 = 10.00, the money you paid."
       },
       {
         "id": "1-7-q30",
@@ -6536,7 +6821,17 @@
         "correctAnswer": "D",
         "explanation": "Multiply: 2/3 x 24 = 48/3 = 16 girls.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Of means multiply: 2/3 x 24.",
+          "Write 24 as 24/1. Multiply the tops: 2 x 24 = 48. Multiply the bottoms: 3 x 1 = 3. That gives 48/3.",
+          "Divide: 48 / 3 = 16.",
+          "So 16 students are girls."
+        ],
+        "check": "Check: 24 - 16 = 8 boys, and 8 is 1/3 of 24, so the girls are 2/3.",
+        "mistakes": {
+          "B": "This is 24 / 3 = 8, which is only 1/3 of the class. You need 2 of those thirds, so 2 x 8 = 16."
+        }
       },
       {
         "id": "1-7-q31",
@@ -6551,7 +6846,14 @@
         "correctAnswer": "C",
         "explanation": "'How many fit' means divide: 3 / (1/2) = 6 scoops.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "The question asks how many 1/2 cup scoops fit into 3 cups.",
+          "How many fit means divide the total by the size of one scoop: 3 / 1/2.",
+          "Keep 3, change / to x, and flip 1/2 to 2/1: 3 x 2/1 = 6, so there are 6 scoops.",
+          "So the operation is division."
+        ],
+        "check": "Check: 6 x 1/2 = 3, so 6 scoops of 1/2 cup do fill 3 cups."
       },
       {
         "id": "1-7-q32",
@@ -6566,7 +6868,14 @@
         "correctAnswer": "D",
         "explanation": "Divide: 45.60 / 4 = 11.40.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Splitting evenly means divide: 45.60 / 4.",
+          "Ignore the decimal point and divide: 4560 / 4 = 1140.",
+          "45.60 has 2 decimal places, so put 2 back: 11.40.",
+          "So each person pays $11.40."
+        ],
+        "check": "Check: 11.40 x 4 = 45.60, the whole bill."
       },
       {
         "id": "1-7-q33",
@@ -6581,7 +6890,14 @@
         "correctAnswer": "C",
         "explanation": "Multiply: 0.25 x 6 = 1.5 liters.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "6 hours at 0.25 liter an hour means multiply: 0.25 x 6.",
+          "Ignore the decimal point and multiply: 25 x 6 = 150.",
+          "0.25 has 2 decimal places, so the answer has 2: 1.50, which is 1.5.",
+          "So the tank loses 1.5 liters."
+        ],
+        "check": "Check: 1.5 / 6 = 0.25, the liters lost in one hour."
       },
       {
         "id": "1-7-q34",
@@ -6596,7 +6912,19 @@
         "correctAnswer": "D",
         "explanation": "Subtract: 4 1/2 - 1 3/4 = 9/2 - 7/4 = 18/4 - 7/4 = 11/4 = 2 3/4 yards.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write both as fractions. 4 1/2: 4 x 2 + 1 = 9, so 9/2. 1 3/4: 1 x 4 + 3 = 7, so 7/4.",
+          "Make the bottoms the same: 9/2 = 18/4, because 9 x 2 = 18 and 2 x 2 = 4.",
+          "Subtract the tops: 18/4 - 7/4 = 11/4.",
+          "Write 11/4 as a mixed number: 11 divided by 4 is 2 with 3 left over, so 2 3/4.",
+          "So 2 3/4 yards are left."
+        ],
+        "check": "Check: 11/4 + 7/4 = 18/4, which is 4 1/2 yards, the fabric you started with.",
+        "mistakes": {
+          "A": "This is 4 - 1 = 3 and ignores the fractions 1/2 and 3/4.",
+          "B": "This subtracts the wholes (4 - 1 = 3) and then takes the smaller fraction from the larger: 3/4 - 1/2 = 1/4. But 1/2 is less than 3/4, so you must borrow 1 whole first."
+        }
       },
       {
         "id": "1-7-q35",
@@ -6611,7 +6939,14 @@
         "correctAnswer": "A",
         "explanation": "Multiply: 0.15 x 20 = 3.00.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "20 stickers at $0.15 each means multiply: 0.15 x 20.",
+          "Ignore the decimal point and multiply: 15 x 20 = 300.",
+          "0.15 has 2 decimal places, so the answer has 2: 3.00.",
+          "So 20 stickers cost $3.00."
+        ],
+        "check": "Check: 3.00 / 20 = 0.15, the price of one sticker."
       },
       {
         "id": "1-7-q36",
@@ -6626,7 +6961,14 @@
         "correctAnswer": "A",
         "explanation": "Multiply: 2/3 x 3/4 = 6/12 = 1/2 acre.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Of means multiply: 2/3 x 3/4.",
+          "Multiply the tops: 2 x 3 = 6. Multiply the bottoms: 3 x 4 = 12. That gives 6/12.",
+          "Divide the top and the bottom by 6: 6/12 = 1/2.",
+          "So 1/2 acre is corn."
+        ],
+        "check": "Check: the 3s cancel, which leaves 2/1 x 1/4 = 2/4, and 2/4 is 1/2."
       },
       {
         "id": "1-7-q37",
@@ -6641,7 +6983,13 @@
         "correctAnswer": "B",
         "explanation": "Subtract: 2.25 - 1.5 = 0.75 hour.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "How much is left means subtract. Line up the decimal points: 2.25 - 1.50.",
+          "Subtract: 2.25 - 1.50 = 0.75.",
+          "So 0.75 hour is left."
+        ],
+        "check": "Check: 0.75 + 1.50 = 2.25, the length of the movie."
       },
       {
         "id": "1-7-q38",
@@ -6656,7 +7004,14 @@
         "correctAnswer": "B",
         "explanation": "Add: 4.5 + 3.25 + 2.75 = 10.5 lb.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Total means add: 4.50 + 3.25 + 2.75.",
+          "Add the first two: 4.50 + 3.25 = 7.75.",
+          "Add the third: 7.75 + 2.75 = 10.50.",
+          "So the total weight is 10.5 lb."
+        ],
+        "check": "Check: 3.25 + 2.75 = 6.00, and 4.50 + 6.00 = 10.50."
       },
       {
         "id": "1-7-q39",
@@ -6671,7 +7026,16 @@
         "correctAnswer": "B",
         "explanation": "Divide: 9/4 / (3/8) = 9/4 x 8/3 = 72/12 = 6 cups.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write 2 1/4 as a fraction: 2 x 4 + 1 = 9, so it is 9/4.",
+          "How many cups means divide: 9/4 / 3/8.",
+          "Keep the first fraction, change / to x, and flip the second fraction: 9/4 x 8/3.",
+          "Multiply the tops: 9 x 8 = 72. Multiply the bottoms: 4 x 3 = 12. That gives 72/12.",
+          "Divide: 72 / 12 = 6.",
+          "So you can fill 6 cups."
+        ],
+        "check": "Check: 6 x 3/8 = 18/8, which is 9/4, or 2 1/4 liters, the whole jug."
       },
       {
         "id": "1-7-q40",
@@ -6686,7 +7050,17 @@
         "correctAnswer": "A",
         "explanation": "Multiply: 13.50 x 6 = 81.00.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "6 hours at $13.50 an hour means multiply: 13.50 x 6.",
+          "Ignore the decimal point and multiply: 1350 x 6 = 8100.",
+          "13.50 has 2 decimal places, so the answer has 2: 81.00.",
+          "So the worker earns $81.00."
+        ],
+        "check": "Check: 81.00 / 6 = 13.50, the pay for one hour.",
+        "mistakes": {
+          "B": "This is 13 x 6 = 78. The $0.50 part of the hourly pay was left out."
+        }
       }
     ]
   }
