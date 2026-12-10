@@ -1715,7 +1715,14 @@
         "correctAnswer": "A",
         "explanation": "2x3=6 over 3x4=12, and 6/12 simplifies to 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 2 x 3 = 6.",
+          "Multiply the bottoms: 3 x 4 = 12.",
+          "That gives 6/12.",
+          "Simplify: divide the top and the bottom by 6. 6 ÷ 6 = 1 and 12 ÷ 6 = 2. That is 1/2."
+        ],
+        "check": "Check: 2/3 of 3/4 should be smaller than 3/4. 1/2 fits."
       },
       {
         "id": "1-3-q2",
@@ -1730,7 +1737,14 @@
         "correctAnswer": "B",
         "explanation": "1x4=4 over 2x5=10, and 4/10 simplifies to 2/5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 1 x 4 = 4.",
+          "Multiply the bottoms: 2 x 5 = 10.",
+          "That gives 4/10.",
+          "Simplify: divide the top and the bottom by 2. 4 ÷ 2 = 2 and 10 ÷ 2 = 5. That is 2/5."
+        ],
+        "check": "Check: 1/2 of 4/5 should be smaller than 4/5. 2/5 fits."
       },
       {
         "id": "1-3-q3",
@@ -1745,7 +1759,14 @@
         "correctAnswer": "C",
         "explanation": "3x2=6 over 4x9=36, and 6/36 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Multiply the tops: 3 x 2 = 6.",
+          "Multiply the bottoms: 4 x 9 = 36.",
+          "That gives 6/36.",
+          "Simplify: divide the top and the bottom by 6. 6 ÷ 6 = 1 and 36 ÷ 6 = 6. That is 1/6."
+        ],
+        "check": "Check: 3/4 of 2/9 should be smaller than 2/9. 1/6 fits."
       },
       {
         "id": "1-3-q4",
@@ -1760,7 +1781,14 @@
         "correctAnswer": "A",
         "explanation": "5x3=15 over 6x10=60, and 15/60 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 5 x 3 = 15.",
+          "Multiply the bottoms: 6 x 10 = 60.",
+          "That gives 15/60.",
+          "Simplify: divide the top and the bottom by 15. 15 ÷ 15 = 1 and 60 ÷ 15 = 4. That is 1/4."
+        ],
+        "check": "Check: 5/6 of 3/10 should be smaller than 3/10. 1/4 fits."
       },
       {
         "id": "1-3-q5",
@@ -1775,7 +1803,14 @@
         "correctAnswer": "B",
         "explanation": "2x7=14 over 7x8=56, and 14/56 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Multiply the tops: 2 x 7 = 14.",
+          "Multiply the bottoms: 7 x 8 = 56.",
+          "That gives 14/56.",
+          "Simplify: divide the top and the bottom by 14. 14 ÷ 14 = 1 and 56 ÷ 14 = 4. That is 1/4."
+        ],
+        "check": "Check: 2/7 of 7/8 should be smaller than 7/8. 1/4 fits."
       },
       {
         "id": "1-3-q6",
@@ -1790,7 +1825,18 @@
         "correctAnswer": "C",
         "explanation": "Write 10 as 10/1: 3x10=30 over 5x1=5, and 30/5 = 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the whole number 10 as a fraction: 10/1.",
+          "Multiply the tops: 3 x 10 = 30.",
+          "Multiply the bottoms: 5 x 1 = 5.",
+          "That gives 30/5.",
+          "30 ÷ 5 = 6, so the answer is 6."
+        ],
+        "check": "Check: 3/5 of 10 should be smaller than 10. 6 fits.",
+        "mistakes": {
+          "D": "This is what you get by dividing. The question asks you to multiply."
+        }
       },
       {
         "id": "1-3-q7",
@@ -1805,7 +1851,17 @@
         "correctAnswer": "D",
         "explanation": "1x1=1 over 3x3=9, which is 1/9.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 1 x 1 = 1.",
+          "Multiply the bottoms: 3 x 3 = 9.",
+          "That gives 1/9.",
+          "1/9 is already in simplest form."
+        ],
+        "check": "Check: 1/3 of 1/3 should be smaller than 1/3. 1/9 fits.",
+        "mistakes": {
+          "C": "This is what you get by adding. The question asks you to multiply."
+        }
       },
       {
         "id": "1-3-q8",
@@ -1820,7 +1876,14 @@
         "correctAnswer": "A",
         "explanation": "4x3=12 over 9x8=72, and 12/72 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 4 x 3 = 12.",
+          "Multiply the bottoms: 9 x 8 = 72.",
+          "That gives 12/72.",
+          "Simplify: divide the top and the bottom by 12. 12 ÷ 12 = 1 and 72 ÷ 12 = 6. That is 1/6."
+        ],
+        "check": "Check: 4/9 of 3/8 should be smaller than 3/8. 1/6 fits."
       },
       {
         "id": "1-3-q9",
@@ -1835,7 +1898,14 @@
         "correctAnswer": "B",
         "explanation": "7x5=35 over 10x14=140, and 35/140 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 7 x 5 = 35.",
+          "Multiply the bottoms: 10 x 14 = 140.",
+          "That gives 35/140.",
+          "Simplify: divide the top and the bottom by 35. 35 ÷ 35 = 1 and 140 ÷ 35 = 4. That is 1/4."
+        ],
+        "check": "Check: 7/10 of 5/14 should be smaller than 5/14. 1/4 fits."
       },
       {
         "id": "1-3-q10",
@@ -1850,7 +1920,16 @@
         "correctAnswer": "A",
         "explanation": "'Of' means multiply: 2/3 x 9 = 18/3 = 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "\"Of\" means multiply, so this is 2/3 x 9.",
+          "Write the whole number 9 as a fraction: 9/1.",
+          "Multiply the tops: 2 x 9 = 18.",
+          "Multiply the bottoms: 3 x 1 = 3.",
+          "That gives 18/3.",
+          "18 ÷ 3 = 6, so the answer is 6."
+        ],
+        "check": "Check: 2/3 of 9 should be smaller than 9. 6 fits."
       },
       {
         "id": "1-3-q11",
@@ -1865,7 +1944,17 @@
         "correctAnswer": "B",
         "explanation": "1x1=1 over 2x2=4, which is 1/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 1 x 1 = 1.",
+          "Multiply the bottoms: 2 x 2 = 4.",
+          "That gives 1/4.",
+          "1/4 is already in simplest form."
+        ],
+        "check": "Check: 1/2 of 1/2 should be smaller than 1/2. 1/4 fits.",
+        "mistakes": {
+          "D": "This is what you get by adding. The question asks you to multiply."
+        }
       },
       {
         "id": "1-3-q12",
@@ -1880,7 +1969,14 @@
         "correctAnswer": "C",
         "explanation": "2x1=2 over 5x3=15, which is 2/15.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 2 x 1 = 2.",
+          "Multiply the bottoms: 5 x 3 = 15.",
+          "That gives 2/15.",
+          "2/15 is already in simplest form."
+        ],
+        "check": "Check: 2/5 of 1/3 should be smaller than 1/3. 2/15 fits."
       },
       {
         "id": "1-3-q13",
@@ -1895,7 +1991,14 @@
         "correctAnswer": "A",
         "explanation": "3x1=3 over 4x2=8, which is 3/8.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 3 x 1 = 3.",
+          "Multiply the bottoms: 4 x 2 = 8.",
+          "That gives 3/8.",
+          "3/8 is already in simplest form."
+        ],
+        "check": "Check: 3/4 of 1/2 should be smaller than 1/2. 3/8 fits."
       },
       {
         "id": "1-3-q14",
@@ -1910,7 +2013,14 @@
         "correctAnswer": "B",
         "explanation": "1x1=1 over 4x5=20, which is 1/20.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 1 x 1 = 1.",
+          "Multiply the bottoms: 4 x 5 = 20.",
+          "That gives 1/20.",
+          "1/20 is already in simplest form."
+        ],
+        "check": "Check: 1/4 of 1/5 should be smaller than 1/5. 1/20 fits."
       },
       {
         "id": "1-3-q15",
@@ -1925,7 +2035,18 @@
         "correctAnswer": "A",
         "explanation": "Write 6 as 6/1: 2x6=12 over 3x1=3, and 12/3 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the whole number 6 as a fraction: 6/1.",
+          "Multiply the tops: 2 x 6 = 12.",
+          "Multiply the bottoms: 3 x 1 = 3.",
+          "That gives 12/3.",
+          "12 ÷ 3 = 4, so the answer is 4."
+        ],
+        "check": "Check: 2/3 of 6 should be smaller than 6. 4 fits.",
+        "mistakes": {
+          "D": "This is what you get by dividing. The question asks you to multiply."
+        }
       },
       {
         "id": "1-3-q16",
@@ -1940,7 +2061,14 @@
         "correctAnswer": "D",
         "explanation": "3x4=12 over 8x9=72, and 12/72 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 3 x 4 = 12.",
+          "Multiply the bottoms: 8 x 9 = 72.",
+          "That gives 12/72.",
+          "Simplify: divide the top and the bottom by 12. 12 ÷ 12 = 1 and 72 ÷ 12 = 6. That is 1/6."
+        ],
+        "check": "Check: 3/8 of 4/9 should be smaller than 4/9. 1/6 fits."
       },
       {
         "id": "1-3-q17",
@@ -1955,7 +2083,14 @@
         "correctAnswer": "A",
         "explanation": "5x2=10 over 8x5=40, and 10/40 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Multiply the tops: 5 x 2 = 10.",
+          "Multiply the bottoms: 8 x 5 = 40.",
+          "That gives 10/40.",
+          "Simplify: divide the top and the bottom by 10. 10 ÷ 10 = 1 and 40 ÷ 10 = 4. That is 1/4."
+        ],
+        "check": "Check: 5/8 of 2/5 should be smaller than 2/5. 1/4 fits."
       },
       {
         "id": "1-3-q18",
@@ -1970,7 +2105,16 @@
         "correctAnswer": "A",
         "explanation": "'Of' means multiply: 3/4 x 8 = 24/4 = 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "\"Of\" means multiply, so this is 3/4 x 8.",
+          "Write the whole number 8 as a fraction: 8/1.",
+          "Multiply the tops: 3 x 8 = 24.",
+          "Multiply the bottoms: 4 x 1 = 4.",
+          "That gives 24/4.",
+          "24 ÷ 4 = 6, so the answer is 6."
+        ],
+        "check": "Check: 3/4 of 8 should be smaller than 8. 6 fits."
       },
       {
         "id": "1-3-q19",
@@ -1985,7 +2129,14 @@
         "correctAnswer": "D",
         "explanation": "4x5=20 over 5x8=40, and 20/40 simplifies to 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Multiply the tops: 4 x 5 = 20.",
+          "Multiply the bottoms: 5 x 8 = 40.",
+          "That gives 20/40.",
+          "Simplify: divide the top and the bottom by 20. 20 ÷ 20 = 1 and 40 ÷ 20 = 2. That is 1/2."
+        ],
+        "check": "Check: 4/5 of 5/8 should be smaller than 5/8. 1/2 fits."
       },
       {
         "id": "1-3-q20",
@@ -2000,7 +2151,14 @@
         "correctAnswer": "B",
         "explanation": "2x3=6 over 9x4=36, and 6/36 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 2 x 3 = 6.",
+          "Multiply the bottoms: 9 x 4 = 36.",
+          "That gives 6/36.",
+          "Simplify: divide the top and the bottom by 6. 6 ÷ 6 = 1 and 36 ÷ 6 = 6. That is 1/6."
+        ],
+        "check": "Check: 2/9 of 3/4 should be smaller than 3/4. 1/6 fits."
       },
       {
         "id": "1-3-q21",
@@ -2015,7 +2173,14 @@
         "correctAnswer": "B",
         "explanation": "1x2=2 over 6x3=18, and 2/18 simplifies to 1/9.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Multiply the tops: 1 x 2 = 2.",
+          "Multiply the bottoms: 6 x 3 = 18.",
+          "That gives 2/18.",
+          "Simplify: divide the top and the bottom by 2. 2 ÷ 2 = 1 and 18 ÷ 2 = 9. That is 1/9."
+        ],
+        "check": "Check: 1/6 of 2/3 should be smaller than 2/3. 1/9 fits."
       },
       {
         "id": "1-3-q22",
@@ -2030,7 +2195,14 @@
         "correctAnswer": "B",
         "explanation": "3x7=21 over 7x9=63, and 21/63 simplifies to 1/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 3 x 7 = 21.",
+          "Multiply the bottoms: 7 x 9 = 63.",
+          "That gives 21/63.",
+          "Simplify: divide the top and the bottom by 21. 21 ÷ 21 = 1 and 63 ÷ 21 = 3. That is 1/3."
+        ],
+        "check": "Check: 3/7 of 7/9 should be smaller than 7/9. 1/3 fits."
       },
       {
         "id": "1-3-q23",
@@ -2045,7 +2217,19 @@
         "correctAnswer": "C",
         "explanation": "Write 8 as 8/1: 1x8=8 over 2x1=2, and 8/2 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the whole number 8 as a fraction: 8/1.",
+          "Multiply the tops: 1 x 8 = 8.",
+          "Multiply the bottoms: 2 x 1 = 2.",
+          "That gives 8/2.",
+          "8 ÷ 2 = 4, so the answer is 4."
+        ],
+        "check": "Check: 1/2 of 8 should be smaller than 8. 4 fits.",
+        "mistakes": {
+          "B": "This is what you get by dividing. The question asks you to multiply.",
+          "D": "This is what you get by adding. The question asks you to multiply."
+        }
       },
       {
         "id": "1-3-q24",
@@ -2060,7 +2244,14 @@
         "correctAnswer": "B",
         "explanation": "5x4=20 over 6x5=30, and 20/30 simplifies to 2/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Multiply the tops: 5 x 4 = 20.",
+          "Multiply the bottoms: 6 x 5 = 30.",
+          "That gives 20/30.",
+          "Simplify: divide the top and the bottom by 10. 20 ÷ 10 = 2 and 30 ÷ 10 = 3. That is 2/3."
+        ],
+        "check": "Check: 5/6 of 4/5 should be smaller than 4/5. 2/3 fits."
       },
       {
         "id": "1-3-q25",
@@ -2075,7 +2266,16 @@
         "correctAnswer": "A",
         "explanation": "'Of' means multiply: 1/3 x 12 = 12/3 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "\"Of\" means multiply, so this is 1/3 x 12.",
+          "Write the whole number 12 as a fraction: 12/1.",
+          "Multiply the tops: 1 x 12 = 12.",
+          "Multiply the bottoms: 3 x 1 = 3.",
+          "That gives 12/3.",
+          "12 ÷ 3 = 4, so the answer is 4."
+        ],
+        "check": "Check: 1/3 of 12 should be smaller than 12. 4 fits."
       },
       {
         "id": "1-3-q26",
@@ -2090,7 +2290,17 @@
         "correctAnswer": "A",
         "explanation": "2x2=4 over 3x3=9, which is 4/9.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 2 x 2 = 4.",
+          "Multiply the bottoms: 3 x 3 = 9.",
+          "That gives 4/9.",
+          "4/9 is already in simplest form."
+        ],
+        "check": "Check: 2/3 of 2/3 should be smaller than 2/3. 4/9 fits.",
+        "mistakes": {
+          "D": "This is what you get by adding. The question asks you to multiply."
+        }
       },
       {
         "id": "1-3-q27",
@@ -2105,7 +2315,14 @@
         "correctAnswer": "D",
         "explanation": "9x5=45 over 10x6=60, and 45/60 simplifies to 3/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 9 x 5 = 45.",
+          "Multiply the bottoms: 10 x 6 = 60.",
+          "That gives 45/60.",
+          "Simplify: divide the top and the bottom by 15. 45 ÷ 15 = 3 and 60 ÷ 15 = 4. That is 3/4."
+        ],
+        "check": "Check: 9/10 of 5/6 should be smaller than 5/6. 3/4 fits."
       },
       {
         "id": "1-3-q28",
@@ -2120,7 +2337,13 @@
         "correctAnswer": "A",
         "explanation": "To multiply fractions, multiply numerators together and denominators together; no common denominator needed.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the two top numbers to get the new top.",
+          "Multiply the two bottom numbers to get the new bottom.",
+          "Simplify the answer if you can.",
+          "Example: 2/3 x 3/4. Tops: 2 x 3 = 6. Bottoms: 3 x 4 = 12. 6/12 simplifies to 1/2."
+        ]
       },
       {
         "id": "1-3-q29",
@@ -2135,7 +2358,14 @@
         "correctAnswer": "D",
         "explanation": "3x5=15 over 10x9=90, and 15/90 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 3 x 5 = 15.",
+          "Multiply the bottoms: 10 x 9 = 90.",
+          "That gives 15/90.",
+          "Simplify: divide the top and the bottom by 15. 15 ÷ 15 = 1 and 90 ÷ 15 = 6. That is 1/6."
+        ],
+        "check": "Check: 3/10 of 5/9 should be smaller than 5/9. 1/6 fits."
       },
       {
         "id": "1-3-q30",
@@ -2150,7 +2380,14 @@
         "correctAnswer": "B",
         "explanation": "4x1=4 over 7x2=14, and 4/14 simplifies to 2/7.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Multiply the tops: 4 x 1 = 4.",
+          "Multiply the bottoms: 7 x 2 = 14.",
+          "That gives 4/14.",
+          "Simplify: divide the top and the bottom by 2. 4 ÷ 2 = 2 and 14 ÷ 2 = 7. That is 2/7."
+        ],
+        "check": "Check: 4/7 of 1/2 should be smaller than 1/2. 2/7 fits."
       },
       {
         "id": "1-3-q31",
@@ -2165,7 +2402,16 @@
         "correctAnswer": "D",
         "explanation": "'Of' means multiply: 2/5 x 20 = 40/5 = 8.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "\"Of\" means multiply, so this is 2/5 x 20.",
+          "Write the whole number 20 as a fraction: 20/1.",
+          "Multiply the tops: 2 x 20 = 40.",
+          "Multiply the bottoms: 5 x 1 = 5.",
+          "That gives 40/5.",
+          "40 ÷ 5 = 8, so the answer is 8."
+        ],
+        "check": "Check: 2/5 of 20 should be smaller than 20. 8 fits."
       },
       {
         "id": "1-3-q32",
@@ -2180,7 +2426,14 @@
         "correctAnswer": "B",
         "explanation": "1x1=1 over 5x4=20, which is 1/20.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 1 x 1 = 1.",
+          "Multiply the bottoms: 5 x 4 = 20.",
+          "That gives 1/20.",
+          "1/20 is already in simplest form."
+        ],
+        "check": "Check: 1/5 of 1/4 should be smaller than 1/4. 1/20 fits."
       },
       {
         "id": "1-3-q33",
@@ -2195,7 +2448,14 @@
         "correctAnswer": "C",
         "explanation": "6x7=42 over 7x8=56, and 42/56 simplifies to 3/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 6 x 7 = 42.",
+          "Multiply the bottoms: 7 x 8 = 56.",
+          "That gives 42/56.",
+          "Simplify: divide the top and the bottom by 14. 42 ÷ 14 = 3 and 56 ÷ 14 = 4. That is 3/4."
+        ],
+        "check": "Check: 6/7 of 7/8 should be smaller than 7/8. 3/4 fits."
       },
       {
         "id": "1-3-q34",
@@ -2210,7 +2470,19 @@
         "correctAnswer": "C",
         "explanation": "Write 12 as 12/1: 1x12=12 over 4x1=4, and 12/4 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the whole number 12 as a fraction: 12/1.",
+          "Multiply the tops: 1 x 12 = 12.",
+          "Multiply the bottoms: 4 x 1 = 4.",
+          "That gives 12/4.",
+          "12 ÷ 4 = 3, so the answer is 3."
+        ],
+        "check": "Check: 1/4 of 12 should be smaller than 12. 3 fits.",
+        "mistakes": {
+          "B": "This is what you get by dividing. The question asks you to multiply.",
+          "D": "This is what you get by adding. The question asks you to multiply."
+        }
       },
       {
         "id": "1-3-q35",
@@ -2225,7 +2497,14 @@
         "correctAnswer": "C",
         "explanation": "5x3=15 over 9x10=90, and 15/90 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 5 x 3 = 15.",
+          "Multiply the bottoms: 9 x 10 = 90.",
+          "That gives 15/90.",
+          "Simplify: divide the top and the bottom by 15. 15 ÷ 15 = 1 and 90 ÷ 15 = 6. That is 1/6."
+        ],
+        "check": "Check: 5/9 of 3/10 should be smaller than 3/10. 1/6 fits."
       },
       {
         "id": "1-3-q36",
@@ -2240,7 +2519,14 @@
         "correctAnswer": "C",
         "explanation": "3x2=6 over 5x3=15, and 6/15 simplifies to 2/5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Multiply the tops: 3 x 2 = 6.",
+          "Multiply the bottoms: 5 x 3 = 15.",
+          "That gives 6/15.",
+          "Simplify: divide the top and the bottom by 3. 6 ÷ 3 = 2 and 15 ÷ 3 = 5. That is 2/5."
+        ],
+        "check": "Check: 3/5 of 2/3 should be smaller than 2/3. 2/5 fits."
       },
       {
         "id": "1-3-q37",
@@ -2255,7 +2541,16 @@
         "correctAnswer": "D",
         "explanation": "'Of' means multiply: 5/6 x 12 = 60/6 = 10.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "\"Of\" means multiply, so this is 5/6 x 12.",
+          "Write the whole number 12 as a fraction: 12/1.",
+          "Multiply the tops: 5 x 12 = 60.",
+          "Multiply the bottoms: 6 x 1 = 6.",
+          "That gives 60/6.",
+          "60 ÷ 6 = 10, so the answer is 10."
+        ],
+        "check": "Check: 5/6 of 12 should be smaller than 12. 10 fits."
       },
       {
         "id": "1-3-q38",
@@ -2270,7 +2565,14 @@
         "correctAnswer": "D",
         "explanation": "7x6=42 over 12x7=84, and 42/84 simplifies to 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 7 x 6 = 42.",
+          "Multiply the bottoms: 12 x 7 = 84.",
+          "That gives 42/84.",
+          "Simplify: divide the top and the bottom by 42. 42 ÷ 42 = 1 and 84 ÷ 42 = 2. That is 1/2."
+        ],
+        "check": "Check: 7/12 of 6/7 should be smaller than 6/7. 1/2 fits."
       },
       {
         "id": "1-3-q39",
@@ -2285,7 +2587,14 @@
         "correctAnswer": "A",
         "explanation": "2x1=2 over 3x5=15, which is 2/15.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the tops: 2 x 1 = 2.",
+          "Multiply the bottoms: 3 x 5 = 15.",
+          "That gives 2/15.",
+          "2/15 is already in simplest form."
+        ],
+        "check": "Check: 2/3 of 1/5 should be smaller than 1/5. 2/15 fits."
       },
       {
         "id": "1-3-q40",
@@ -2300,7 +2609,14 @@
         "correctAnswer": "C",
         "explanation": "8x3=24 over 9x4=36, and 24/36 simplifies to 2/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Multiply the tops: 8 x 3 = 24.",
+          "Multiply the bottoms: 9 x 4 = 36.",
+          "That gives 24/36.",
+          "Simplify: divide the top and the bottom by 12. 24 ÷ 12 = 2 and 36 ÷ 12 = 3. That is 2/3."
+        ],
+        "check": "Check: 8/9 of 3/4 should be smaller than 3/4. 2/3 fits."
       }
     ]
   },
@@ -2929,7 +3245,19 @@
         "correctAnswer": "B",
         "explanation": "Keep-Change-Flip: 1/2 x 4/1 = 4/2 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/2 x 4/1.",
+          "Multiply the tops: 1 x 4 = 4.",
+          "Multiply the bottoms: 2 x 1 = 2.",
+          "That gives 4/2.",
+          "4 ÷ 2 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1/4 = 1/2.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "C": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q2",
@@ -2944,7 +3272,19 @@
         "correctAnswer": "C",
         "explanation": "2/3 x 6/1 = 12/3 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 2/3 x 6/1.",
+          "Multiply the tops: 2 x 6 = 12.",
+          "Multiply the bottoms: 3 x 1 = 3.",
+          "That gives 12/3.",
+          "12 ÷ 3 = 4, so the answer is 4."
+        ],
+        "check": "Check by multiplying back: 4 x 1/6 = 2/3.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "D": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q3",
@@ -2959,7 +3299,19 @@
         "correctAnswer": "B",
         "explanation": "3/4 x 8/1 = 24/4 = 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/4 x 8/1.",
+          "Multiply the tops: 3 x 8 = 24.",
+          "Multiply the bottoms: 4 x 1 = 4.",
+          "That gives 24/4.",
+          "24 ÷ 4 = 6, so the answer is 6."
+        ],
+        "check": "Check by multiplying back: 6 x 1/8 = 3/4.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "D": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q4",
@@ -2974,7 +3326,19 @@
         "correctAnswer": "C",
         "explanation": "5/6 x 12/5 = 60/30 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/6 x 12/5.",
+          "Multiply the tops: 5 x 12 = 60.",
+          "Multiply the bottoms: 6 x 5 = 30.",
+          "That gives 60/30.",
+          "60 ÷ 30 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 5/12 = 5/6.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "B": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q5",
@@ -2989,7 +3353,19 @@
         "correctAnswer": "A",
         "explanation": "2/5 x 5/4 = 10/20 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 2/5 x 5/4.",
+          "Multiply the tops: 2 x 5 = 10.",
+          "Multiply the bottoms: 5 x 4 = 20.",
+          "That gives 10/20.",
+          "Simplify: divide the top and the bottom by 10. 10 ÷ 10 = 1 and 20 ÷ 10 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 4/5 = 2/5.",
+        "mistakes": {
+          "B": "This is what you get by multiplying without flipping the second fraction first.",
+          "C": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q6",
@@ -3004,7 +3380,20 @@
         "correctAnswer": "C",
         "explanation": "1/2 x 3/1 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/2 x 3/1.",
+          "Multiply the tops: 1 x 3 = 3.",
+          "Multiply the bottoms: 2 x 1 = 2.",
+          "That gives 3/2.",
+          "3/2 is already in simplest form.",
+          "Write it as a mixed number: 3 ÷ 2 = 1 with 1 left over, so 1 1/2."
+        ],
+        "check": "Check by multiplying back: 1 1/2 x 1/3 = 1/2.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "B": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q7",
@@ -3019,7 +3408,18 @@
         "correctAnswer": "B",
         "explanation": "3/4 x 4/3 = 12/12 = 1. Any number divided by itself is 1.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/4 x 4/3.",
+          "Multiply the tops: 3 x 4 = 12.",
+          "Multiply the bottoms: 4 x 3 = 12.",
+          "That gives 12/12.",
+          "12 ÷ 12 = 1, so the answer is 1."
+        ],
+        "check": "Check by multiplying back: 1 x 3/4 = 3/4.",
+        "mistakes": {
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q8",
@@ -3034,7 +3434,19 @@
         "correctAnswer": "C",
         "explanation": "7/8 x 4/1 = 28/8 = 7/2 = 3 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 7/8 x 4/1.",
+          "Multiply the tops: 7 x 4 = 28.",
+          "Multiply the bottoms: 8 x 1 = 8.",
+          "That gives 28/8.",
+          "Simplify: divide the top and the bottom by 4. 28 ÷ 4 = 7 and 8 ÷ 4 = 2. That is 7/2.",
+          "Write it as a mixed number: 7 ÷ 2 = 3 with 1 left over, so 3 1/2."
+        ],
+        "check": "Check by multiplying back: 3 1/2 x 1/4 = 7/8.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q9",
@@ -3049,7 +3461,18 @@
         "correctAnswer": "B",
         "explanation": "4/5 x 15/2 = 60/10 = 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 4/5 x 15/2.",
+          "Multiply the tops: 4 x 15 = 60.",
+          "Multiply the bottoms: 5 x 2 = 10.",
+          "That gives 60/10.",
+          "60 ÷ 10 = 6, so the answer is 6."
+        ],
+        "check": "Check by multiplying back: 6 x 2/15 = 4/5.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q10",
@@ -3064,7 +3487,19 @@
         "correctAnswer": "B",
         "explanation": "1/3 x 3/2 = 3/6 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/3 x 3/2.",
+          "Multiply the tops: 1 x 3 = 3.",
+          "Multiply the bottoms: 3 x 2 = 6.",
+          "That gives 3/6.",
+          "Simplify: divide the top and the bottom by 3. 3 ÷ 3 = 1 and 6 ÷ 3 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 2/3 = 1/3.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q11",
@@ -3079,7 +3514,19 @@
         "correctAnswer": "B",
         "explanation": "Keep-Change-Flip: 1/2 x 8/1 = 8/2 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/2 x 8/1.",
+          "Multiply the tops: 1 x 8 = 8.",
+          "Multiply the bottoms: 2 x 1 = 2.",
+          "That gives 8/2.",
+          "8 ÷ 2 = 4, so the answer is 4."
+        ],
+        "check": "Check by multiplying back: 4 x 1/8 = 1/2.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "C": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q12",
@@ -3094,7 +3541,19 @@
         "correctAnswer": "D",
         "explanation": "1/4 x 8/1 = 8/4 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/4 x 8/1.",
+          "Multiply the tops: 1 x 8 = 8.",
+          "Multiply the bottoms: 4 x 1 = 4.",
+          "That gives 8/4.",
+          "8 ÷ 4 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1/8 = 1/4.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q13",
@@ -3109,7 +3568,19 @@
         "correctAnswer": "B",
         "explanation": "2/3 x 3/1 = 6/3 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 2/3 x 3/1.",
+          "Multiply the tops: 2 x 3 = 6.",
+          "Multiply the bottoms: 3 x 1 = 3.",
+          "That gives 6/3.",
+          "6 ÷ 3 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1/3 = 2/3.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q14",
@@ -3124,7 +3595,19 @@
         "correctAnswer": "B",
         "explanation": "3/5 x 5/1 = 15/5 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/5 x 5/1.",
+          "Multiply the tops: 3 x 5 = 15.",
+          "Multiply the bottoms: 5 x 1 = 5.",
+          "That gives 15/5.",
+          "15 ÷ 5 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 1/5 = 3/5.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q15",
@@ -3139,7 +3622,19 @@
         "correctAnswer": "C",
         "explanation": "5/8 x 4/1 = 20/8 = 5/2 = 2 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/8 x 4/1.",
+          "Multiply the tops: 5 x 4 = 20.",
+          "Multiply the bottoms: 8 x 1 = 8.",
+          "That gives 20/8.",
+          "Simplify: divide the top and the bottom by 4. 20 ÷ 4 = 5 and 8 ÷ 4 = 2. That is 5/2.",
+          "Write it as a mixed number: 5 ÷ 2 = 2 with 1 left over, so 2 1/2."
+        ],
+        "check": "Check by multiplying back: 2 1/2 x 1/4 = 5/8.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q16",
@@ -3154,7 +3649,19 @@
         "correctAnswer": "C",
         "explanation": "4/9 x 3/2 = 12/18 = 2/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 4/9 x 3/2.",
+          "Multiply the tops: 4 x 3 = 12.",
+          "Multiply the bottoms: 9 x 2 = 18.",
+          "That gives 12/18.",
+          "Simplify: divide the top and the bottom by 6. 12 ÷ 6 = 2 and 18 ÷ 6 = 3. That is 2/3."
+        ],
+        "check": "Check by multiplying back: 2/3 x 2/3 = 4/9.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "B": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q17",
@@ -3169,7 +3676,19 @@
         "correctAnswer": "D",
         "explanation": "3/8 x 4/3 = 12/24 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/8 x 4/3.",
+          "Multiply the tops: 3 x 4 = 12.",
+          "Multiply the bottoms: 8 x 3 = 24.",
+          "That gives 12/24.",
+          "Simplify: divide the top and the bottom by 12. 12 ÷ 12 = 1 and 24 ÷ 12 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 3/4 = 3/8.",
+        "mistakes": {
+          "B": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q18",
@@ -3184,7 +3703,19 @@
         "correctAnswer": "C",
         "explanation": "5/6 x 2/1 = 10/6 = 5/3 = 1 2/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/6 x 2/1.",
+          "Multiply the tops: 5 x 2 = 10.",
+          "Multiply the bottoms: 6 x 1 = 6.",
+          "That gives 10/6.",
+          "Simplify: divide the top and the bottom by 2. 10 ÷ 2 = 5 and 6 ÷ 2 = 3. That is 5/3.",
+          "Write it as a mixed number: 5 ÷ 3 = 1 with 2 left over, so 1 2/3."
+        ],
+        "check": "Check by multiplying back: 1 2/3 x 1/2 = 5/6.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q19",
@@ -3199,7 +3730,19 @@
         "correctAnswer": "C",
         "explanation": "7/10 x 5/1 = 35/10 = 7/2 = 3 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 7/10 x 5/1.",
+          "Multiply the tops: 7 x 5 = 35.",
+          "Multiply the bottoms: 10 x 1 = 10.",
+          "That gives 35/10.",
+          "Simplify: divide the top and the bottom by 5. 35 ÷ 5 = 7 and 10 ÷ 5 = 2. That is 7/2.",
+          "Write it as a mixed number: 7 ÷ 2 = 3 with 1 left over, so 3 1/2."
+        ],
+        "check": "Check by multiplying back: 3 1/2 x 1/5 = 7/10.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q20",
@@ -3214,7 +3757,19 @@
         "correctAnswer": "A",
         "explanation": "2/3 x 9/4 = 18/12 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 2/3 x 9/4.",
+          "Multiply the tops: 2 x 9 = 18.",
+          "Multiply the bottoms: 3 x 4 = 12.",
+          "That gives 18/12.",
+          "Simplify: divide the top and the bottom by 6. 18 ÷ 6 = 3 and 12 ÷ 6 = 2. That is 3/2.",
+          "Write it as a mixed number: 3 ÷ 2 = 1 with 1 left over, so 1 1/2."
+        ],
+        "check": "Check by multiplying back: 1 1/2 x 4/9 = 2/3.",
+        "mistakes": {
+          "B": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q21",
@@ -3229,7 +3784,18 @@
         "correctAnswer": "C",
         "explanation": "1/2 x 2/1 = 2/2 = 1. Any number divided by itself is 1.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/2 x 2/1.",
+          "Multiply the tops: 1 x 2 = 2.",
+          "Multiply the bottoms: 2 x 1 = 2.",
+          "That gives 2/2.",
+          "2 ÷ 2 = 1, so the answer is 1."
+        ],
+        "check": "Check by multiplying back: 1 x 1/2 = 1/2.",
+        "mistakes": {
+          "B": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q22",
@@ -3244,7 +3810,20 @@
         "correctAnswer": "D",
         "explanation": "9/10 x 5/3 = 45/30 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 9/10 x 5/3.",
+          "Multiply the tops: 9 x 5 = 45.",
+          "Multiply the bottoms: 10 x 3 = 30.",
+          "That gives 45/30.",
+          "Simplify: divide the top and the bottom by 15. 45 ÷ 15 = 3 and 30 ÷ 15 = 2. That is 3/2.",
+          "Write it as a mixed number: 3 ÷ 2 = 1 with 1 left over, so 1 1/2."
+        ],
+        "check": "Check by multiplying back: 1 1/2 x 3/5 = 9/10.",
+        "mistakes": {
+          "B": "This is what you get by multiplying without flipping the second fraction first.",
+          "C": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q23",
@@ -3259,7 +3838,19 @@
         "correctAnswer": "B",
         "explanation": "3/4 x 2/1 = 6/4 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/4 x 2/1.",
+          "Multiply the tops: 3 x 2 = 6.",
+          "Multiply the bottoms: 4 x 1 = 4.",
+          "That gives 6/4.",
+          "Simplify: divide the top and the bottom by 2. 6 ÷ 2 = 3 and 4 ÷ 2 = 2. That is 3/2.",
+          "Write it as a mixed number: 3 ÷ 2 = 1 with 1 left over, so 1 1/2."
+        ],
+        "check": "Check by multiplying back: 1 1/2 x 1/2 = 3/4.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q24",
@@ -3274,7 +3865,19 @@
         "correctAnswer": "A",
         "explanation": "1/4 x 2/1 = 2/4 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/4 x 2/1.",
+          "Multiply the tops: 1 x 2 = 2.",
+          "Multiply the bottoms: 4 x 1 = 4.",
+          "That gives 2/4.",
+          "Simplify: divide the top and the bottom by 2. 2 ÷ 2 = 1 and 4 ÷ 2 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 1/2 = 1/4.",
+        "mistakes": {
+          "B": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q25",
@@ -3289,7 +3892,13 @@
         "correctAnswer": "B",
         "explanation": "Keep the first fraction, change divide to multiply, and flip the SECOND fraction.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction exactly as it is.",
+          "Change the division sign to a multiplication sign.",
+          "Flip the second fraction, so its top and bottom trade places.",
+          "Example: 1/2 ÷ 1/4 becomes 1/2 x 4/1."
+        ]
       },
       {
         "id": "1-5-q26",
@@ -3304,7 +3913,19 @@
         "correctAnswer": "C",
         "explanation": "5/12 x 6/5 = 30/60 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/12 x 6/5.",
+          "Multiply the tops: 5 x 6 = 30.",
+          "Multiply the bottoms: 12 x 5 = 60.",
+          "That gives 30/60.",
+          "Simplify: divide the top and the bottom by 30. 30 ÷ 30 = 1 and 60 ÷ 30 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 5/6 = 5/12.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "B": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q27",
@@ -3319,7 +3940,18 @@
         "correctAnswer": "D",
         "explanation": "2/3 x 3/2 = 6/6 = 1. Any number divided by itself is 1.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 2/3 x 3/2.",
+          "Multiply the tops: 2 x 3 = 6.",
+          "Multiply the bottoms: 3 x 2 = 6.",
+          "That gives 6/6.",
+          "6 ÷ 6 = 1, so the answer is 1."
+        ],
+        "check": "Check by multiplying back: 1 x 2/3 = 2/3.",
+        "mistakes": {
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q28",
@@ -3334,7 +3966,19 @@
         "correctAnswer": "A",
         "explanation": "7/8 x 2/1 = 14/8 = 7/4 = 1 3/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 7/8 x 2/1.",
+          "Multiply the tops: 7 x 2 = 14.",
+          "Multiply the bottoms: 8 x 1 = 8.",
+          "That gives 14/8.",
+          "Simplify: divide the top and the bottom by 2. 14 ÷ 2 = 7 and 8 ÷ 2 = 4. That is 7/4.",
+          "Write it as a mixed number: 7 ÷ 4 = 1 with 3 left over, so 1 3/4."
+        ],
+        "check": "Check by multiplying back: 1 3/4 x 1/2 = 7/8.",
+        "mistakes": {
+          "B": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q29",
@@ -3349,7 +3993,19 @@
         "correctAnswer": "A",
         "explanation": "3/10 x 5/3 = 15/30 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/10 x 5/3.",
+          "Multiply the tops: 3 x 5 = 15.",
+          "Multiply the bottoms: 10 x 3 = 30.",
+          "That gives 15/30.",
+          "Simplify: divide the top and the bottom by 15. 15 ÷ 15 = 1 and 30 ÷ 15 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 3/5 = 3/10.",
+        "mistakes": {
+          "B": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q30",
@@ -3364,7 +4020,19 @@
         "correctAnswer": "D",
         "explanation": "4/5 x 5/2 = 20/10 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 4/5 x 5/2.",
+          "Multiply the tops: 4 x 5 = 20.",
+          "Multiply the bottoms: 5 x 2 = 10.",
+          "That gives 20/10.",
+          "20 ÷ 10 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 2/5 = 4/5.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q31",
@@ -3379,7 +4047,19 @@
         "correctAnswer": "D",
         "explanation": "1/6 x 3/1 = 3/6 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/6 x 3/1.",
+          "Multiply the tops: 1 x 3 = 3.",
+          "Multiply the bottoms: 6 x 1 = 6.",
+          "That gives 3/6.",
+          "Simplify: divide the top and the bottom by 3. 3 ÷ 3 = 1 and 6 ÷ 3 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 1/3 = 1/6.",
+        "mistakes": {
+          "B": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q32",
@@ -3394,7 +4074,19 @@
         "correctAnswer": "A",
         "explanation": "5/6 x 3/1 = 15/6 = 5/2 = 2 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/6 x 3/1.",
+          "Multiply the tops: 5 x 3 = 15.",
+          "Multiply the bottoms: 6 x 1 = 6.",
+          "That gives 15/6.",
+          "Simplify: divide the top and the bottom by 3. 15 ÷ 3 = 5 and 6 ÷ 3 = 2. That is 5/2.",
+          "Write it as a mixed number: 5 ÷ 2 = 2 with 1 left over, so 2 1/2."
+        ],
+        "check": "Check by multiplying back: 2 1/2 x 1/3 = 5/6.",
+        "mistakes": {
+          "B": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q33",
@@ -3409,7 +4101,19 @@
         "correctAnswer": "A",
         "explanation": "1/2 x 6/1 = 6/2 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/2 x 6/1.",
+          "Multiply the tops: 1 x 6 = 6.",
+          "Multiply the bottoms: 2 x 1 = 2.",
+          "That gives 6/2.",
+          "6 ÷ 2 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 1/6 = 1/2.",
+        "mistakes": {
+          "B": "This is what you get by multiplying without flipping the second fraction first.",
+          "C": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q34",
@@ -3424,7 +4128,19 @@
         "correctAnswer": "B",
         "explanation": "8/9 x 9/4 = 72/36 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 8/9 x 9/4.",
+          "Multiply the tops: 8 x 9 = 72.",
+          "Multiply the bottoms: 9 x 4 = 36.",
+          "That gives 72/36.",
+          "72 ÷ 36 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 4/9 = 8/9.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q35",
@@ -3439,7 +4155,19 @@
         "correctAnswer": "C",
         "explanation": "1/5 x 10/1 = 10/5 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 1/5 x 10/1.",
+          "Multiply the tops: 1 x 10 = 10.",
+          "Multiply the bottoms: 5 x 1 = 5.",
+          "That gives 10/5.",
+          "10 ÷ 5 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1/10 = 1/5.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "B": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q36",
@@ -3454,7 +4182,19 @@
         "correctAnswer": "B",
         "explanation": "3/4 x 8/1 = 24/4 = 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/4 x 8/1.",
+          "Multiply the tops: 3 x 8 = 24.",
+          "Multiply the bottoms: 4 x 1 = 4.",
+          "That gives 24/4.",
+          "24 ÷ 4 = 6, so the answer is 6."
+        ],
+        "check": "Check by multiplying back: 6 x 1/8 = 3/4.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "D": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-5-q37",
@@ -3469,7 +4209,19 @@
         "correctAnswer": "A",
         "explanation": "2/7 x 7/4 = 14/28 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 2/7 x 7/4.",
+          "Multiply the tops: 2 x 7 = 14.",
+          "Multiply the bottoms: 7 x 4 = 28.",
+          "That gives 14/28.",
+          "Simplify: divide the top and the bottom by 14. 14 ÷ 14 = 1 and 28 ÷ 14 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 4/7 = 2/7.",
+        "mistakes": {
+          "B": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q38",
@@ -3484,7 +4236,18 @@
         "correctAnswer": "A",
         "explanation": "5/8 x 8/5 = 40/40 = 1. Any number divided by itself is 1.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/8 x 8/5.",
+          "Multiply the tops: 5 x 8 = 40.",
+          "Multiply the bottoms: 8 x 5 = 40.",
+          "That gives 40/40.",
+          "40 ÷ 40 = 1, so the answer is 1."
+        ],
+        "check": "Check by multiplying back: 1 x 5/8 = 5/8.",
+        "mistakes": {
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q39",
@@ -3499,7 +4262,19 @@
         "correctAnswer": "B",
         "explanation": "9/10 x 5/1 = 45/10 = 9/2 = 4 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 9/10 x 5/1.",
+          "Multiply the tops: 9 x 5 = 45.",
+          "Multiply the bottoms: 10 x 1 = 10.",
+          "That gives 45/10.",
+          "Simplify: divide the top and the bottom by 5. 45 ÷ 5 = 9 and 10 ÷ 5 = 2. That is 9/2.",
+          "Write it as a mixed number: 9 ÷ 2 = 4 with 1 left over, so 4 1/2."
+        ],
+        "check": "Check by multiplying back: 4 1/2 x 1/5 = 9/10.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-5-q40",
@@ -3514,7 +4289,19 @@
         "correctAnswer": "D",
         "explanation": "4/5 x 10/1 = 40/5 = 8.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 4/5 x 10/1.",
+          "Multiply the tops: 4 x 10 = 40.",
+          "Multiply the bottoms: 5 x 1 = 5.",
+          "That gives 40/5.",
+          "40 ÷ 5 = 8, so the answer is 8."
+        ],
+        "check": "Check by multiplying back: 8 x 1/10 = 4/5.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "B": "The wrong fraction was flipped. Flip only the second one."
+        }
       }
     ]
   },
@@ -3536,7 +4323,17 @@
         "correctAnswer": "A",
         "explanation": "5/2 / 5/4 = 5/2 x 4/5 = 20/10 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Change 1 1/4 to an improper fraction: 1 x 4 = 4, then 4 + 1 = 5. So 1 1/4 = 5/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/2 x 4/5.",
+          "Multiply the tops: 5 x 4 = 20.",
+          "Multiply the bottoms: 2 x 5 = 10.",
+          "That gives 20/10.",
+          "20 ÷ 10 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1 1/4 = 2 1/2."
       },
       {
         "id": "1-6-q2",
@@ -3551,7 +4348,17 @@
         "correctAnswer": "B",
         "explanation": "10/3 / 5/3 = 10/3 x 3/5 = 30/15 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 3 1/3 to an improper fraction: 3 x 3 = 9, then 9 + 1 = 10. So 3 1/3 = 10/3.",
+          "Change 1 2/3 to an improper fraction: 1 x 3 = 3, then 3 + 2 = 5. So 1 2/3 = 5/3.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 10/3 x 3/5.",
+          "Multiply the tops: 10 x 3 = 30.",
+          "Multiply the bottoms: 3 x 5 = 15.",
+          "That gives 30/15.",
+          "30 ÷ 15 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1 2/3 = 3 1/3."
       },
       {
         "id": "1-6-q3",
@@ -3566,7 +4373,17 @@
         "correctAnswer": "B",
         "explanation": "9/2 / 3/2 = 9/2 x 2/3 = 18/6 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Change 4 1/2 to an improper fraction: 4 x 2 = 8, then 8 + 1 = 9. So 4 1/2 = 9/2.",
+          "Change 1 1/2 to an improper fraction: 1 x 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 9/2 x 2/3.",
+          "Multiply the tops: 9 x 2 = 18.",
+          "Multiply the bottoms: 2 x 3 = 6.",
+          "That gives 18/6.",
+          "18 ÷ 6 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 1 1/2 = 4 1/2."
       },
       {
         "id": "1-6-q4",
@@ -3581,7 +4398,18 @@
         "correctAnswer": "A",
         "explanation": "9/4 / 3/2 = 9/4 x 2/3 = 18/12 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 2 1/4 to an improper fraction: 2 x 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
+          "Change 1 1/2 to an improper fraction: 1 x 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 9/4 x 2/3.",
+          "Multiply the tops: 9 x 2 = 18.",
+          "Multiply the bottoms: 4 x 3 = 12.",
+          "That gives 18/12.",
+          "Simplify: divide the top and the bottom by 6. 18 ÷ 6 = 3 and 12 ÷ 6 = 2. That is 3/2.",
+          "Write it as a mixed number: 3 ÷ 2 = 1 with 1 left over, so 1 1/2."
+        ],
+        "check": "Check by multiplying back: 1 1/2 x 1 1/2 = 2 1/4."
       },
       {
         "id": "1-6-q5",
@@ -3596,7 +4424,21 @@
         "correctAnswer": "A",
         "explanation": "3/2 / 3 = 3/2 x 1/3 = 3/6 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 1 1/2 to an improper fraction: 1 x 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
+          "Write the whole number 3 as a fraction: 3/1.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/2 x 1/3.",
+          "Multiply the tops: 3 x 1 = 3.",
+          "Multiply the bottoms: 2 x 3 = 6.",
+          "That gives 3/6.",
+          "Simplify: divide the top and the bottom by 3. 3 ÷ 3 = 1 and 6 ÷ 3 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 3 = 1 1/2.",
+        "mistakes": {
+          "B": "The wrong fraction was flipped. Flip only the second one.",
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q6",
@@ -3611,7 +4453,21 @@
         "correctAnswer": "A",
         "explanation": "5 / 5/4 = 5 x 4/5 = 20/5 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the whole number 5 as a fraction: 5/1.",
+          "Change 1 1/4 to an improper fraction: 1 x 4 = 4, then 4 + 1 = 5. So 1 1/4 = 5/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/1 x 4/5.",
+          "Multiply the tops: 5 x 4 = 20.",
+          "Multiply the bottoms: 1 x 5 = 5.",
+          "That gives 20/5.",
+          "20 ÷ 5 = 4, so the answer is 4."
+        ],
+        "check": "Check by multiplying back: 4 x 1 1/4 = 5.",
+        "mistakes": {
+          "C": "This is what you get by multiplying without flipping the second fraction first.",
+          "D": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-6-q7",
@@ -3626,7 +4482,21 @@
         "correctAnswer": "A",
         "explanation": "20/3 / 2 = 20/3 x 1/2 = 20/6 = 10/3 = 3 1/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 6 2/3 to an improper fraction: 6 x 3 = 18, then 18 + 2 = 20. So 6 2/3 = 20/3.",
+          "Write the whole number 2 as a fraction: 2/1.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 20/3 x 1/2.",
+          "Multiply the tops: 20 x 1 = 20.",
+          "Multiply the bottoms: 3 x 2 = 6.",
+          "That gives 20/6.",
+          "Simplify: divide the top and the bottom by 2. 20 ÷ 2 = 10 and 6 ÷ 2 = 3. That is 10/3.",
+          "Write it as a mixed number: 10 ÷ 3 = 3 with 1 left over, so 3 1/3."
+        ],
+        "check": "Check by multiplying back: 3 1/3 x 2 = 6 2/3.",
+        "mistakes": {
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q8",
@@ -3641,7 +4511,17 @@
         "correctAnswer": "B",
         "explanation": "15/4 / 5/4 = 15/4 x 4/5 = 60/20 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 3 3/4 to an improper fraction: 3 x 4 = 12, then 12 + 3 = 15. So 3 3/4 = 15/4.",
+          "Change 1 1/4 to an improper fraction: 1 x 4 = 4, then 4 + 1 = 5. So 1 1/4 = 5/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 15/4 x 4/5.",
+          "Multiply the tops: 15 x 4 = 60.",
+          "Multiply the bottoms: 4 x 5 = 20.",
+          "That gives 60/20.",
+          "60 ÷ 20 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 1 1/4 = 3 3/4."
       },
       {
         "id": "1-6-q9",
@@ -3656,7 +4536,17 @@
         "correctAnswer": "B",
         "explanation": "12/5 / 6/5 = 12/5 x 5/6 = 60/30 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 2 2/5 to an improper fraction: 2 x 5 = 10, then 10 + 2 = 12. So 2 2/5 = 12/5.",
+          "Change 1 1/5 to an improper fraction: 1 x 5 = 5, then 5 + 1 = 6. So 1 1/5 = 6/5.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 12/5 x 5/6.",
+          "Multiply the tops: 12 x 5 = 60.",
+          "Multiply the bottoms: 5 x 6 = 30.",
+          "That gives 60/30.",
+          "60 ÷ 30 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1 1/5 = 2 2/5."
       },
       {
         "id": "1-6-q10",
@@ -3671,7 +4561,20 @@
         "correctAnswer": "B",
         "explanation": "5/3 / 5/6 = 5/3 x 6/5 = 30/15 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 1 2/3 to an improper fraction: 1 x 3 = 3, then 3 + 2 = 5. So 1 2/3 = 5/3.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/3 x 6/5.",
+          "Multiply the tops: 5 x 6 = 30.",
+          "Multiply the bottoms: 3 x 5 = 15.",
+          "That gives 30/15.",
+          "30 ÷ 15 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 5/6 = 1 2/3.",
+        "mistakes": {
+          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "D": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q11",
@@ -3686,7 +4589,20 @@
         "correctAnswer": "D",
         "explanation": "3 / 3/2 = 3 x 2/3 = 6/3 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the whole number 3 as a fraction: 3/1.",
+          "Change 1 1/2 to an improper fraction: 1 x 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/1 x 2/3.",
+          "Multiply the tops: 3 x 2 = 6.",
+          "Multiply the bottoms: 1 x 3 = 3.",
+          "That gives 6/3.",
+          "6 ÷ 3 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1 1/2 = 3.",
+        "mistakes": {
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q12",
@@ -3701,7 +4617,19 @@
         "correctAnswer": "C",
         "explanation": "5/2 / 1/2 = 5/2 x 2/1 = 10/2 = 5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/2 x 2/1.",
+          "Multiply the tops: 5 x 2 = 10.",
+          "Multiply the bottoms: 2 x 1 = 2.",
+          "That gives 10/2.",
+          "10 ÷ 2 = 5, so the answer is 5."
+        ],
+        "check": "Check by multiplying back: 5 x 1/2 = 2 1/2.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q13",
@@ -3716,7 +4644,12 @@
         "correctAnswer": "A",
         "explanation": "Multiply 3 x 4 = 12, add 1 = 13, keep denominator 4: 13/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the whole number by the bottom number: 3 x 4 = 12.",
+          "Add the top number: 12 + 1 = 13.",
+          "Put that over the same bottom number: 13/4."
+        ]
       },
       {
         "id": "1-6-q14",
@@ -3731,7 +4664,21 @@
         "correctAnswer": "C",
         "explanation": "4 / 5/2 = 4 x 2/5 = 8/5 = 1 3/5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write the whole number 4 as a fraction: 4/1.",
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 4/1 x 2/5.",
+          "Multiply the tops: 4 x 2 = 8.",
+          "Multiply the bottoms: 1 x 5 = 5.",
+          "That gives 8/5.",
+          "8/5 is already in simplest form.",
+          "Write it as a mixed number: 8 ÷ 5 = 1 with 3 left over, so 1 3/5."
+        ],
+        "check": "Check by multiplying back: 1 3/5 x 2 1/2 = 4.",
+        "mistakes": {
+          "D": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q15",
@@ -3746,7 +4693,18 @@
         "correctAnswer": "C",
         "explanation": "5/2 / 3/2 = 5/2 x 2/3 = 10/6 = 5/3 = 1 2/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Change 1 1/2 to an improper fraction: 1 x 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/2 x 2/3.",
+          "Multiply the tops: 5 x 2 = 10.",
+          "Multiply the bottoms: 2 x 3 = 6.",
+          "That gives 10/6.",
+          "Simplify: divide the top and the bottom by 2. 10 ÷ 2 = 5 and 6 ÷ 2 = 3. That is 5/3.",
+          "Write it as a mixed number: 5 ÷ 3 = 1 with 2 left over, so 1 2/3."
+        ],
+        "check": "Check by multiplying back: 1 2/3 x 1 1/2 = 2 1/2."
       },
       {
         "id": "1-6-q16",
@@ -3761,7 +4719,17 @@
         "correctAnswer": "D",
         "explanation": "7/2 / 7/4 = 7/2 x 4/7 = 28/14 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 3 1/2 to an improper fraction: 3 x 2 = 6, then 6 + 1 = 7. So 3 1/2 = 7/2.",
+          "Change 1 3/4 to an improper fraction: 1 x 4 = 4, then 4 + 3 = 7. So 1 3/4 = 7/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 7/2 x 4/7.",
+          "Multiply the tops: 7 x 4 = 28.",
+          "Multiply the bottoms: 2 x 7 = 14.",
+          "That gives 28/14.",
+          "28 ÷ 14 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1 3/4 = 3 1/2."
       },
       {
         "id": "1-6-q17",
@@ -3776,7 +4744,20 @@
         "correctAnswer": "C",
         "explanation": "3/2 / 3/4 = 3/2 x 4/3 = 12/6 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 1 1/2 to an improper fraction: 1 x 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 3/2 x 4/3.",
+          "Multiply the tops: 3 x 4 = 12.",
+          "Multiply the bottoms: 2 x 3 = 6.",
+          "That gives 12/6.",
+          "12 ÷ 6 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 3/4 = 1 1/2.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "D": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-6-q18",
@@ -3791,7 +4772,20 @@
         "correctAnswer": "B",
         "explanation": "5 / 5/2 = 5 x 2/5 = 10/5 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the whole number 5 as a fraction: 5/1.",
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/1 x 2/5.",
+          "Multiply the tops: 5 x 2 = 10.",
+          "Multiply the bottoms: 1 x 5 = 5.",
+          "That gives 10/5.",
+          "10 ÷ 5 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 2 1/2 = 5.",
+        "mistakes": {
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q19",
@@ -3806,7 +4800,17 @@
         "correctAnswer": "C",
         "explanation": "9/2 / 9/4 = 9/2 x 4/9 = 36/18 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 4 1/2 to an improper fraction: 4 x 2 = 8, then 8 + 1 = 9. So 4 1/2 = 9/2.",
+          "Change 2 1/4 to an improper fraction: 2 x 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 9/2 x 4/9.",
+          "Multiply the tops: 9 x 4 = 36.",
+          "Multiply the bottoms: 2 x 9 = 18.",
+          "That gives 36/18.",
+          "36 ÷ 18 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 2 1/4 = 4 1/2."
       },
       {
         "id": "1-6-q20",
@@ -3821,7 +4825,17 @@
         "correctAnswer": "B",
         "explanation": "8/3 / 4/3 = 8/3 x 3/4 = 24/12 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 2 2/3 to an improper fraction: 2 x 3 = 6, then 6 + 2 = 8. So 2 2/3 = 8/3.",
+          "Change 1 1/3 to an improper fraction: 1 x 3 = 3, then 3 + 1 = 4. So 1 1/3 = 4/3.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 8/3 x 3/4.",
+          "Multiply the tops: 8 x 3 = 24.",
+          "Multiply the bottoms: 3 x 4 = 12.",
+          "That gives 24/12.",
+          "24 ÷ 12 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1 1/3 = 2 2/3."
       },
       {
         "id": "1-6-q21",
@@ -3836,7 +4850,12 @@
         "correctAnswer": "A",
         "explanation": "Multiply 4 x 5 = 20, add 2 = 22, keep denominator 5: 22/5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the whole number by the bottom number: 4 x 5 = 20.",
+          "Add the top number: 20 + 2 = 22.",
+          "Put that over the same bottom number: 22/5."
+        ]
       },
       {
         "id": "1-6-q22",
@@ -3851,7 +4870,17 @@
         "correctAnswer": "A",
         "explanation": "10/3 / 10/9 = 10/3 x 9/10 = 90/30 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 3 1/3 to an improper fraction: 3 x 3 = 9, then 9 + 1 = 10. So 3 1/3 = 10/3.",
+          "Change 1 1/9 to an improper fraction: 1 x 9 = 9, then 9 + 1 = 10. So 1 1/9 = 10/9.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 10/3 x 9/10.",
+          "Multiply the tops: 10 x 9 = 90.",
+          "Multiply the bottoms: 3 x 10 = 30.",
+          "That gives 90/30.",
+          "90 ÷ 30 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 1 1/9 = 3 1/3."
       },
       {
         "id": "1-6-q23",
@@ -3866,7 +4895,19 @@
         "correctAnswer": "D",
         "explanation": "5/4 / 5/8 = 5/4 x 8/5 = 40/20 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 1 1/4 to an improper fraction: 1 x 4 = 4, then 4 + 1 = 5. So 1 1/4 = 5/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/4 x 8/5.",
+          "Multiply the tops: 5 x 8 = 40.",
+          "Multiply the bottoms: 4 x 5 = 20.",
+          "That gives 40/20.",
+          "40 ÷ 20 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 5/8 = 1 1/4.",
+        "mistakes": {
+          "C": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-6-q24",
@@ -3881,7 +4922,20 @@
         "correctAnswer": "A",
         "explanation": "6 / 3/2 = 6 x 2/3 = 12/3 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the whole number 6 as a fraction: 6/1.",
+          "Change 1 1/2 to an improper fraction: 1 x 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 6/1 x 2/3.",
+          "Multiply the tops: 6 x 2 = 12.",
+          "Multiply the bottoms: 1 x 3 = 3.",
+          "That gives 12/3.",
+          "12 ÷ 3 = 4, so the answer is 4."
+        ],
+        "check": "Check by multiplying back: 4 x 1 1/2 = 6.",
+        "mistakes": {
+          "C": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q25",
@@ -3896,7 +4950,21 @@
         "correctAnswer": "D",
         "explanation": "5/2 / 5 = 5/2 x 1/5 = 5/10 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Write the whole number 5 as a fraction: 5/1.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/2 x 1/5.",
+          "Multiply the tops: 5 x 1 = 5.",
+          "Multiply the bottoms: 2 x 5 = 10.",
+          "That gives 5/10.",
+          "Simplify: divide the top and the bottom by 5. 5 ÷ 5 = 1 and 10 ÷ 5 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 5 = 2 1/2.",
+        "mistakes": {
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "B": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-6-q26",
@@ -3911,7 +4979,17 @@
         "correctAnswer": "B",
         "explanation": "15/2 / 5/2 = 15/2 x 2/5 = 30/10 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 7 1/2 to an improper fraction: 7 x 2 = 14, then 14 + 1 = 15. So 7 1/2 = 15/2.",
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 15/2 x 2/5.",
+          "Multiply the tops: 15 x 2 = 30.",
+          "Multiply the bottoms: 2 x 5 = 10.",
+          "That gives 30/10.",
+          "30 ÷ 10 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 2 1/2 = 7 1/2."
       },
       {
         "id": "1-6-q27",
@@ -3926,7 +5004,18 @@
         "correctAnswer": "B",
         "explanation": "15/4 / 5/2 = 15/4 x 2/5 = 30/20 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 3 3/4 to an improper fraction: 3 x 4 = 12, then 12 + 3 = 15. So 3 3/4 = 15/4.",
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 15/4 x 2/5.",
+          "Multiply the tops: 15 x 2 = 30.",
+          "Multiply the bottoms: 4 x 5 = 20.",
+          "That gives 30/20.",
+          "Simplify: divide the top and the bottom by 10. 30 ÷ 10 = 3 and 20 ÷ 10 = 2. That is 3/2.",
+          "Write it as a mixed number: 3 ÷ 2 = 1 with 1 left over, so 1 1/2."
+        ],
+        "check": "Check by multiplying back: 1 1/2 x 2 1/2 = 3 3/4."
       },
       {
         "id": "1-6-q28",
@@ -3941,7 +5030,13 @@
         "correctAnswer": "B",
         "explanation": "First convert each mixed number to an improper fraction, then use Keep-Change-Flip.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "A mixed number has a whole part and a fraction part, such as 2 1/2.",
+          "You cannot flip a mixed number, so first change each one to an improper fraction.",
+          "Example: 2 1/2 becomes 5/2, because 2 x 2 = 4 and 4 + 1 = 5.",
+          "Then keep, change and flip as usual."
+        ]
       },
       {
         "id": "1-6-q29",
@@ -3956,7 +5051,17 @@
         "correctAnswer": "A",
         "explanation": "24/5 / 6/5 = 24/5 x 5/6 = 120/30 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 4 4/5 to an improper fraction: 4 x 5 = 20, then 20 + 4 = 24. So 4 4/5 = 24/5.",
+          "Change 1 1/5 to an improper fraction: 1 x 5 = 5, then 5 + 1 = 6. So 1 1/5 = 6/5.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 24/5 x 5/6.",
+          "Multiply the tops: 24 x 5 = 120.",
+          "Multiply the bottoms: 5 x 6 = 30.",
+          "That gives 120/30.",
+          "120 ÷ 30 = 4, so the answer is 4."
+        ],
+        "check": "Check by multiplying back: 4 x 1 1/5 = 4 4/5."
       },
       {
         "id": "1-6-q30",
@@ -3971,7 +5076,16 @@
         "correctAnswer": "C",
         "explanation": "9/4 / 3/4 = 9/4 x 4/3 = 36/12 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 2 1/4 to an improper fraction: 2 x 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 9/4 x 4/3.",
+          "Multiply the tops: 9 x 4 = 36.",
+          "Multiply the bottoms: 4 x 3 = 12.",
+          "That gives 36/12.",
+          "36 ÷ 12 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 3/4 = 2 1/4."
       },
       {
         "id": "1-6-q31",
@@ -3986,7 +5100,17 @@
         "correctAnswer": "A",
         "explanation": "21/4 / 7/4 = 21/4 x 4/7 = 84/28 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 5 1/4 to an improper fraction: 5 x 4 = 20, then 20 + 1 = 21. So 5 1/4 = 21/4.",
+          "Change 1 3/4 to an improper fraction: 1 x 4 = 4, then 4 + 3 = 7. So 1 3/4 = 7/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 21/4 x 4/7.",
+          "Multiply the tops: 21 x 4 = 84.",
+          "Multiply the bottoms: 4 x 7 = 28.",
+          "That gives 84/28.",
+          "84 ÷ 28 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 1 3/4 = 5 1/4."
       },
       {
         "id": "1-6-q32",
@@ -4001,7 +5125,19 @@
         "correctAnswer": "A",
         "explanation": "4/3 / 2/3 = 4/3 x 3/2 = 12/6 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 1 1/3 to an improper fraction: 1 x 3 = 3, then 3 + 1 = 4. So 1 1/3 = 4/3.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 4/3 x 3/2.",
+          "Multiply the tops: 4 x 3 = 12.",
+          "Multiply the bottoms: 3 x 2 = 6.",
+          "That gives 12/6.",
+          "12 ÷ 6 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 2/3 = 1 1/3.",
+        "mistakes": {
+          "C": "The wrong fraction was flipped. Flip only the second one."
+        }
       },
       {
         "id": "1-6-q33",
@@ -4016,7 +5152,12 @@
         "correctAnswer": "B",
         "explanation": "Multiply 2 x 6 = 12, add 5 = 17, keep denominator 6: 17/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Multiply the whole number by the bottom number: 2 x 6 = 12.",
+          "Add the top number: 12 + 5 = 17.",
+          "Put that over the same bottom number: 17/6."
+        ]
       },
       {
         "id": "1-6-q34",
@@ -4031,7 +5172,21 @@
         "correctAnswer": "C",
         "explanation": "7/2 / 7 = 7/2 x 1/7 = 7/14 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 3 1/2 to an improper fraction: 3 x 2 = 6, then 6 + 1 = 7. So 3 1/2 = 7/2.",
+          "Write the whole number 7 as a fraction: 7/1.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 7/2 x 1/7.",
+          "Multiply the tops: 7 x 1 = 7.",
+          "Multiply the bottoms: 2 x 7 = 14.",
+          "That gives 7/14.",
+          "Simplify: divide the top and the bottom by 7. 7 ÷ 7 = 1 and 14 ÷ 7 = 2. That is 1/2."
+        ],
+        "check": "Check by multiplying back: 1/2 x 7 = 3 1/2.",
+        "mistakes": {
+          "B": "The wrong fraction was flipped. Flip only the second one.",
+          "D": "This is what you get by multiplying without flipping the second fraction first."
+        }
       },
       {
         "id": "1-6-q35",
@@ -4046,7 +5201,18 @@
         "correctAnswer": "D",
         "explanation": "6 / 9/4 = 6 x 4/9 = 24/9 = 8/3 = 2 2/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Write the whole number 6 as a fraction: 6/1.",
+          "Change 2 1/4 to an improper fraction: 2 x 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 6/1 x 4/9.",
+          "Multiply the tops: 6 x 4 = 24.",
+          "Multiply the bottoms: 1 x 9 = 9.",
+          "That gives 24/9.",
+          "Simplify: divide the top and the bottom by 3. 24 ÷ 3 = 8 and 9 ÷ 3 = 3. That is 8/3.",
+          "Write it as a mixed number: 8 ÷ 3 = 2 with 2 left over, so 2 2/3."
+        ],
+        "check": "Check by multiplying back: 2 2/3 x 2 1/4 = 6."
       },
       {
         "id": "1-6-q36",
@@ -4061,7 +5227,17 @@
         "correctAnswer": "D",
         "explanation": "5/2 / 5/4 = 5/2 x 4/5 = 20/10 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Change 2 1/2 to an improper fraction: 2 x 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Change 1 1/4 to an improper fraction: 1 x 4 = 4, then 4 + 1 = 5. So 1 1/4 = 5/4.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 5/2 x 4/5.",
+          "Multiply the tops: 5 x 4 = 20.",
+          "Multiply the bottoms: 2 x 5 = 10.",
+          "That gives 20/10.",
+          "20 ÷ 10 = 2, so the answer is 2."
+        ],
+        "check": "Check by multiplying back: 2 x 1 1/4 = 2 1/2."
       },
       {
         "id": "1-6-q37",
@@ -4076,7 +5252,16 @@
         "correctAnswer": "B",
         "explanation": "9/2 / 3/4 = 9/2 x 4/3 = 36/6 = 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Change 4 1/2 to an improper fraction: 4 x 2 = 8, then 8 + 1 = 9. So 4 1/2 = 9/2.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 9/2 x 4/3.",
+          "Multiply the tops: 9 x 4 = 36.",
+          "Multiply the bottoms: 2 x 3 = 6.",
+          "That gives 36/6.",
+          "36 ÷ 6 = 6, so the answer is 6."
+        ],
+        "check": "Check by multiplying back: 6 x 3/4 = 4 1/2."
       },
       {
         "id": "1-6-q38",
@@ -4091,7 +5276,16 @@
         "correctAnswer": "A",
         "explanation": "15/8 / 5/8 = 15/8 x 8/5 = 120/40 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 1 7/8 to an improper fraction: 1 x 8 = 8, then 8 + 7 = 15. So 1 7/8 = 15/8.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 15/8 x 8/5.",
+          "Multiply the tops: 15 x 8 = 120.",
+          "Multiply the bottoms: 8 x 5 = 40.",
+          "That gives 120/40.",
+          "120 ÷ 40 = 3, so the answer is 3."
+        ],
+        "check": "Check by multiplying back: 3 x 5/8 = 1 7/8."
       },
       {
         "id": "1-6-q39",
@@ -4106,7 +5300,17 @@
         "correctAnswer": "D",
         "explanation": "8 / 4/3 = 8 x 3/4 = 24/4 = 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the whole number 8 as a fraction: 8/1.",
+          "Change 1 1/3 to an improper fraction: 1 x 3 = 3, then 3 + 1 = 4. So 1 1/3 = 4/3.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 8/1 x 3/4.",
+          "Multiply the tops: 8 x 3 = 24.",
+          "Multiply the bottoms: 1 x 4 = 4.",
+          "That gives 24/4.",
+          "24 ÷ 4 = 6, so the answer is 6."
+        ],
+        "check": "Check by multiplying back: 6 x 1 1/3 = 8."
       },
       {
         "id": "1-6-q40",
@@ -4121,7 +5325,16 @@
         "correctAnswer": "B",
         "explanation": "10/3 / 5/6 = 10/3 x 6/5 = 60/15 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Change 3 1/3 to an improper fraction: 3 x 3 = 9, then 9 + 1 = 10. So 3 1/3 = 10/3.",
+          "Keep the first fraction, change ÷ to x, and flip the second fraction: 10/3 x 6/5.",
+          "Multiply the tops: 10 x 6 = 60.",
+          "Multiply the bottoms: 3 x 5 = 15.",
+          "That gives 60/15.",
+          "60 ÷ 15 = 4, so the answer is 4."
+        ],
+        "check": "Check by multiplying back: 4 x 5/6 = 3 1/3."
       }
     ]
   },

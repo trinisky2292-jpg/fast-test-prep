@@ -131,3 +131,5 @@ ol.steps{margin:0 0 0 1.3em;padding:0} ol.steps li{margin-bottom:.45em;padding-l
 .check{margin-top:8px;padding:9px 12px;background:var(--green-bg);border-radius:8px;font-size:.92em;color:#1f5a41}
 .wrongwhy{margin-top:10px;padding:10px 14px;background:var(--red-bg);border:1px solid #f1c6c0;border-radius:10px;line-height:1.5}
 .wrongwhy b{color:var(--red)}
+
+.missnote{margin-top:10px;padding:9px 12px;background:var(--amber-bg);border:1px solid #f0dfae;border-radius:8px;font-size:.92em;color:#7a5a00}
