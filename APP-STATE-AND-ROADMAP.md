@@ -37,7 +37,7 @@ Florida FAST / B.E.S.T. test-prep web app for a Grade 6 student in Florida. Pers
 1. ✅ **DONE 2026-06-03 — Science + Social deepened to 40 Q/lesson** (was 10). All 5 question-bank subjects (Math/Grammar/Vocab/Science/Social) now 40/lesson with random-10 replay. validate.py targets updated to 40 for all five.
 2. **(Optional) More reading + vocab** — reading is the heaviest FAST category; keep adding original passage sets and vocab depth (still the biggest remaining content lift).
 3. **Writing:** more prompts; the Coach is rule-based (free). An AI essay scorer was deliberately skipped (needs an OpenRouter key = against the no-bring-your-own-key rule) — revisit only if a shared key is ever configured.
-4. **Payments (DEFERRED by Anthony):** free 1-month trial → $10/mo, gate practice tests. Not now — app stays free + open for Aleena. No backend yet.
+4. **Payments (DEFERRED by Anthony):** free 1-month trial → $10/mo, gate practice tests. Not now — app stays free + open for the student. No backend yet.
 5. **Next grade (e.g. Grade 7):** invoke the **`fast-grade-builder`** skill and follow its 5-step pipeline; add `data/grade7/…`.
 6. Nice-to-haves: progress-tracking polish, more videos, mobile QA pass.
 
