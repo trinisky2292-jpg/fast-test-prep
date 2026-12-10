@@ -100,7 +100,7 @@
   }
 
   function renderBar() {
-    $('count').textContent = finished ? 'Review' : `${set.title} · Question ${idx + 1} of ${qs.length}`;
+    $('count').innerHTML = finished ? 'Review' : `<span class="ttl">${esc(set.title)} · </span>Question ${idx + 1} of ${qs.length}`;
     $('t-back').disabled = finished || idx === 0;
     $('t-next').disabled = finished;
     $('t-flag').classList.toggle('on', !finished && st[idx].flag);

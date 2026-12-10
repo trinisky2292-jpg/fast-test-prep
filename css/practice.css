@@ -93,7 +93,17 @@ details.how .tip{margin-top:8px;padding:9px 12px;background:#f3f6fa;border-radiu
 .rev .tag.ok{background:var(--green-bg);color:var(--green)} .rev .tag.no{background:var(--red-bg);color:var(--red)}
 .rev .yours{color:var(--muted);font-size:.92em;margin:4px 0 8px}
 .hidden{display:none!important}
-@media (max-width:640px){.tool{min-width:42px;font-size:10px}.tool .ic{width:32px;height:32px}.card{padding:16px}.panel{right:8px}}
+@media (max-width:640px){
+  .bar{flex-wrap:wrap;gap:2px;padding:6px 4px}
+  .bar .mid{order:-1;flex:0 0 100%;margin-bottom:4px}
+  .tool{min-width:0;flex:1 1 0;font-size:9.5px;padding:2px 0;line-height:1.15}
+  .tool .ic{width:30px;height:30px;font-size:14px}
+  .count .ttl{display:none}
+  .modebar{margin-top:10px} .modebar #modehelp{display:none}
+  .card{padding:16px} .passage{padding:14px} .para{grid-template-columns:18px 1fr;gap:6px}
+  .panel{right:8px;top:120px}
+  .qtext{font-size:1.15em}
+}
 
 /* reading layout: passage on the left, questions on the right, like the state test */
 main.split{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
