@@ -165,7 +165,7 @@
         <div class="yours">Your answer: ${yours}</div>${helpHtml(q, false, s)}</div>`;
     }).join('');
     const msg = right === qs.length ? 'Perfect score!' : right >= qs.length * 0.7 ? 'Strong work. Look over the ones you missed.' : 'Good effort. Open "How to do it" on the ones you missed, then try a new test.';
-    $('main').innerHTML = `<div class="card"><div class="score"><div class="big">${right} of ${qs.length}</div><p>${msg}</p><p style="font-size:.85em">${savedNote}</p></div>
+    $('main').innerHTML = `<div class="card"><div class="score"><div class="big">${Math.round(right / qs.length * 100)}%</div><p class="outof">${right} of ${qs.length} correct</p><p>${msg}</p><p style="font-size:.85em">${savedNote}</p></div>
       <div class="actions" style="justify-content:center"><button class="btn green" id="newtest">New test</button>${MODE === 'test' && right < qs.length ? `<a class="btn" href="practice.html?lesson=${encodeURIComponent(lessonCode)}" style="text-decoration:none">Practice this skill</a>` : ''}<a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">Back to lessons</a></div>
       <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
     renderBar(); window.scrollTo(0, 0);

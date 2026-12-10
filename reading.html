@@ -153,7 +153,7 @@
     }).join('');
     const msg = right === qs.length ? 'Perfect score!' : right >= qs.length * 0.7 ? 'Strong work. Look over the ones you missed.' : 'Good effort. Open "How to find it" on the ones you missed and look back at the passage.';
     $('main').className = 'split';
-    $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score"><div class="big">${right} of ${qs.length}</div><p>${msg}</p><p style="font-size:.85em">${savedNote}</p></div>
+    $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score"><div class="big">${Math.round(right / qs.length * 100)}%</div><p class="outof">${right} of ${qs.length} correct</p><p>${msg}</p><p style="font-size:.85em">${savedNote}</p></div>
       <div class="actions" style="justify-content:center"><button class="btn green" id="again">Try this passage again</button><a class="btn ghost" href="ela.html" style="text-decoration:none">Pick a new passage</a></div>
       <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
     renderBar();
