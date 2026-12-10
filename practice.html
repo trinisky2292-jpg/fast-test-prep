@@ -13,6 +13,7 @@
   <button class="tool" id="t-next"><span class="ic">→</span>Next</button>
   <div class="mid"><div class="count" id="count"></div><div class="dots" id="dots"></div></div>
   <button class="tool" id="t-calc"><span class="ic">▦</span>Calculator</button>
+  <button class="tool" id="t-voice"><span class="ic">🔊</span>Voice</button>
   <button class="tool flag" id="t-flag"><span class="ic">⚑</span>Flag</button>
   <button class="tool" id="t-strike"><span class="ic">S̶</span>Cross out</button>
   <button class="tool" id="t-notes"><span class="ic">✎</span>Notes</button>
@@ -27,6 +28,7 @@
 <div class="modal hidden" id="modal"><div class="in"><p id="modaltext"></p><button class="btn" id="modalok">OK</button></div></div>
 
 <script src="js/savescore.js"></script>
+<script src="js/speak.js"></script>
 <script>
 (() => {
   const P = new URLSearchParams(location.search);
@@ -34,6 +36,8 @@
   const MODE = P.get('mode') === 'test' ? 'test' : 'learn';
   const COUNT = Math.min(40, Math.max(3, parseInt(P.get('n') || '10', 10) || 10));
   const $ = id => document.getElementById(id);
+  // The same words are shown on the screen and spoken, so they can never disagree.
+  const OK_LINE = 'Correct. Nice work!', NO_LINE = 'Not quite. Here is the right answer.';
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const isNum = s => /^-?\d+(\.\d+)?$/.test(String(s).replace(/,/g, '').trim());
   const norm = s => { const n = parseFloat(String(s).replace(/,/g, '').trim()); return isNaN(n) ? null : n; };
@@ -99,7 +103,7 @@
     const tip = lesson.teach ? `<div class="tip"><b>Remember:</b> ${esc(lesson.teach)}</div>` : '';
     const vid = lesson.videoId ? `<button class="vidbtn" data-video="1"><span class="play">▶</span>Watch a short lesson: ${esc(lesson.videoTitle || lesson.title)}</button><div class="vidslot"></div>` : '';
     return `<div class="ansbox"><b>Answer</b><span>${ansText(q)}</span></div>${why}
-      <details class="how"${open ? ' open' : ''}><summary>How to do it</summary><div class="body">${steps}${tip}</div></details>${vid}`;
+      <details class="how"${open ? ' open' : ''}><summary>How to do it</summary><div class="body">${MODE === 'learn' && FastSpeak.supported && FastSpeak.on() ? `<button class="saybtn" data-say="${qs.indexOf(q)}">🔊 Read the steps to me</button>` : ''}${steps}${tip}</div></details>${vid}`;
   }
 
   function render() {
@@ -121,7 +125,7 @@
       }).join('');
     }
     let fb = '';
-    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? 'Correct. Nice work!' : 'Not quite. Here is the right answer.'}</h3>${helpHtml(q, !s.correct, s)}${missNote(q, s)}</div>`;
+    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? OK_LINE : NO_LINE}</h3>${helpHtml(q, !s.correct, s)}${missNote(q, s)}</div>`;
     const last = idx === qs.length - 1;
     const another = locked && !s.correct && spare(q).length ? '<button class="btn ghost" id="another">Try another one like this</button>' : '';
     const primary = MODE === 'learn' && !s.checked
@@ -142,6 +146,15 @@
     return n >= 2 ? `<div class="missnote">You have missed this skill ${n} times. The short lesson above can help.</div>` : '';
   }
 
+  function speakResult() {
+    if (MODE !== 'learn') return;
+    const q = qs[idx], s = st[idx];
+    const ans = q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer + ', ' + q.choices[q.correctAnswer];
+    const why = !s.correct && q._type !== 'type' && q.mistakes && q.mistakes[s.pick] ? ' ' + q.mistakes[s.pick] : '';
+    FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' The answer is ' + ans + '.' + why);
+  }
+  function speakSteps(q) { FastSpeak.say((q.steps && q.steps.length ? q.steps.map((x, i) => 'Step ' + (i + 1) + '. ' + x).join(' ') : q.explanation || '') + (q.check ? ' ' + q.check : '')); }
+
   function renderResults() {
     const right = st.filter(s => s.correct).length;
     const rows = qs.map((q, i) => {
@@ -160,6 +173,7 @@
 
   function ask(text) { $('modaltext').textContent = text; $('modal').classList.remove('hidden'); }
   function next() {
+    FastSpeak.stop();
     if (finished) return;
     if (MODE === 'test' && !answered(idx)) return ask('You must answer this question before moving to the next one.');
     if (MODE === 'learn' && !st[idx].checked) return ask(qs[idx]._type === 'type' ? 'Type your answer, then tap "Check answer".' : 'Choose an answer first.');
@@ -182,9 +196,10 @@
     if (finished) return;
     const s = st[idx], q = qs[idx];
     if (t.dataset.go !== undefined) { const g = +t.dataset.go; if (MODE === 'test' ? (g <= idx || answered(idx)) : (g <= idx || s.checked)) { idx = g; render(); } return; }
-    if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); if (MODE === 'learn') grade(idx); } return render(); }
+    if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); if (MODE === 'learn') { grade(idx); render(); return speakResult(); } } return render(); }
     if (t.dataset.k) { const k = t.dataset.k; if (k === 'del') s.typed = s.typed.slice(0, -1); else if (k === '−') s.typed = s.typed.startsWith('-') ? s.typed.slice(1) : '-' + s.typed; else if (!(k === '.' && s.typed.includes('.')) && s.typed.length < 12) s.typed += k; return render(); }
-    if (t.id === 'check') { grade(idx); return render(); }
+    if (t.id === 'check') { grade(idx); render(); return speakResult(); }
+    if (t.dataset.say !== undefined) { const i = +t.dataset.say; return speakSteps(qs[i]); }
     if (t.id === 'another') {
       const c = spare(q); if (!c.length) return;
       const nq = c[Math.floor(Math.random() * c.length)]; nq._type = 'mc';
@@ -199,6 +214,10 @@
   });
   $('t-calc').onclick = () => $('calc').classList.toggle('hidden');
   $('t-notes').onclick = () => $('notes').classList.toggle('hidden');
+  const voiceBtn = $('t-voice');
+  function paintVoice() { const v = FastSpeak.on(); voiceBtn.classList.toggle('on', v); voiceBtn.querySelector('.ic').textContent = v ? '🔊' : '🔇'; voiceBtn.lastChild.textContent = v ? 'Voice on' : 'Voice off'; }
+  if (MODE === 'test' || !FastSpeak.supported) voiceBtn.classList.add('hidden'); else paintVoice();
+  voiceBtn.onclick = () => { FastSpeak.setOn(!FastSpeak.on()); paintVoice(); if (FastSpeak.on()) FastSpeak.say('Voice on.'); };
   const setZoom = z => { zoom = Math.min(1.4, Math.max(0.85, z)); document.documentElement.style.setProperty('--zoom', zoom); };
   $('t-zi').onclick = () => setZoom(zoom + 0.1); $('t-zo').onclick = () => setZoom(zoom - 0.1);
 
