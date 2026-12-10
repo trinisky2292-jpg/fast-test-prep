@@ -1,6 +1,6 @@
 # Broward County (BCPS) Grade 6 Adopted Textbooks — Research Findings
 
-**Student context:** Apollo Middle School, Hollywood, FL — Broward County Public Schools (BCPS).
+**Student context:** A Broward County Public Schools (BCPS) middle school.
 **Research date:** 2026-06-02.
 **Purpose:** Mirror the chapter/unit structure of Broward's adopted Grade 6 textbooks in a kids' study app.
 

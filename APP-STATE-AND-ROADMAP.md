@@ -3,9 +3,9 @@
 The one place that captures WHAT this app is, HOW it was built, and WHAT to continue. Read this first when returning to the app. (Build mechanics for a new grade/subject live in the `fast-grade-builder` skill; the dated session details live in `BUILD-LOG-2026-06-02.md`.)
 
 ## What it is
-Florida FAST / B.E.S.T. test-prep web app for Aleena (Grade 6, Apollo Middle, Hollywood, Broward). Personal side project — separate from the Air Duct Cleaning business (the main business). Static HTML/CSS/JS, no backend, DB-first so it costs $0 in AI tokens to use.
+Florida FAST / B.E.S.T. test-prep web app for a Grade 6 student in Florida. Personal side project — separate from the Air Duct Cleaning business (the main business). Static HTML/CSS/JS, no backend, DB-first so it costs $0 in AI tokens to use.
 - Repo: `github.com/trinisky2292-jpg/fast-test-prep` · Host: **GitHub Pages** (auto-deploy ~1–2 min on push to main).
-- Live: https://trinisky2292-jpg.github.io/fast-test-prep/ · Login: `aleena` / `1234`.
+- Live: https://trinisky2292-jpg.github.io/fast-test-prep/.
 
 ## How it's built (architecture)
 - **Generic-by-subject engine:** `book.html`, `lesson.html`, `quiz.html`, `worksheet.html` all read `?subject=<x>` and fetch `data/books/<x>*.json`. A new book "just works" once its JSON + a home button exist.
@@ -44,5 +44,5 @@ Florida FAST / B.E.S.T. test-prep web app for Aleena (Grade 6, Apollo Middle, Ho
 ## Pointers
 - Skill: `~/.claude/skills/fast-grade-builder/` (SKILL.md + validate.py) — invoke for any build/expansion.
 - Playbook: `BUILD-PLAYBOOK.md` · Session detail: `BUILD-LOG-2026-06-02.md` · Textbooks: `BROWARD-GRADE6-TEXTBOOKS.md` · Reading research: `ELA-GRADE6-RESEARCH.md`.
-- Obsidian mirror: `~/Desktop/AirDuctMiami-Brain/Personal/Aleena-FAST-App/`.
-- Memory: `project_aleena_6th_grade_gem.md`, `reference_aleena_broward_g6_textbooks.md`, `reference_fast_grade_builder_skill.md`.
+- Obsidian mirror: `~/Desktop/AirDuctMiami-Brain/Personal/FAST-App/`.
+- Memory: `project_6th_grade_gem.md`, `reference_g6_textbooks.md`, `reference_fast_grade_builder_skill.md`.
