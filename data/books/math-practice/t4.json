@@ -67,17 +67,17 @@
           "D": "x = 4"
         },
         "correctAnswer": "D",
-        "explanation": "A solution makes the equation true. Test x = 4: 6 x 4 = 24, which is true. So x = 4.",
+        "explanation": "A solution makes the equation true. Test x = 4: 6 × 4 = 24, which is true. So x = 4.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 4: 6 x 4 = 24.",
+          "Test x = 4: 6 × 4 = 24.",
           "24 = 24, so x = 4 works.",
-          "Test another choice, x = 3: 6 x 3 = 18. That is not 24, so it fails.",
+          "Test another choice, x = 3: 6 × 3 = 18. That is not 24, so it fails.",
           "So the answer is x = 4."
         ],
-        "check": "Check: put 4 in for x once more: 6 x 4 = 24.",
+        "check": "Check: put 4 in for x once more: 6 × 4 = 24.",
         "mistakes": {
           "C": "18 comes from subtracting 24 - 6. The equation multiplies x by 6, so undo it by dividing."
         }
@@ -107,7 +107,7 @@
         "mistakes": {
           "A": "5 comes from subtracting 10 - 5. The equation subtracts 5 from n, so undo it by adding.",
           "C": "10 is the number on the right side. Add 5 to it to find n.",
-          "D": "50 comes from multiplying 10 x 5. Add 5 instead."
+          "D": "50 comes from multiplying 10 × 5. Add 5 instead."
         }
       },
       {
@@ -115,26 +115,26 @@
         "section": "math",
         "question": "Is y = 7 a solution to 2y = 16?",
         "choices": {
-          "A": "Yes, because 2 x 7 = 16",
+          "A": "Yes, because 2 × 7 = 16",
           "B": "Yes, because 7 + 2 = 9",
-          "C": "No, because 2 x 7 = 14",
+          "C": "No, because 2 × 7 = 14",
           "D": "No, because 16 - 7 = 9"
         },
         "correctAnswer": "C",
-        "explanation": "Substitute y = 7: 2 x 7 = 14, not 16. Since 14 is not equal to 16, y = 7 is NOT a solution.",
+        "explanation": "Substitute y = 7: 2 × 7 = 14, not 16. Since 14 is not equal to 16, y = 7 is NOT a solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "Put 7 in place of y in 2y = 16.",
-          "2 x 7 = 14.",
+          "2 × 7 = 14.",
           "The left side is 14 but the right side is 16. They are not equal.",
-          "So the answer is \"No, because 2 x 7 = 14\"."
+          "So the answer is \"No, because 2 × 7 = 14\"."
         ],
-        "check": "Check: 2 x 7 = 14, but the right side is 16, so the two sides do not match.",
+        "check": "Check: 2 × 7 = 14, but the right side is 16, so the two sides do not match.",
         "mistakes": {
-          "A": "2 x 7 is 14, not 16. Work that out again.",
-          "B": "7 + 2 is not the left side of the equation. Put 7 where y is: 2 x 7.",
-          "D": "16 - 7 is not the left side of the equation. Put 7 where y is: 2 x 7."
+          "A": "2 × 7 is 14, not 16. Work that out again.",
+          "B": "7 + 2 is not the left side of the equation. Put 7 where y is: 2 × 7.",
+          "D": "16 - 7 is not the left side of the equation. Put 7 where y is: 2 × 7."
         }
       },
       {
@@ -156,7 +156,7 @@
           "x + 5 = 5: 0 + 5 = 5. True.",
           "x + 5 = 10: 0 + 5 = 5. Not 10, so false.",
           "x - 5 = 5: 0 - 5 = -5. Not 5, so false.",
-          "2x = 4: 2 x 0 = 0. Not 4, so false.",
+          "2x = 4: 2 × 0 = 0. Not 4, so false.",
           "So the answer is \"x + 5 = 5\"."
         ],
         "check": "Check: put 0 into x + 5 = 5 again and see that both sides match.",
@@ -198,17 +198,17 @@
           "D": "x = 9"
         },
         "correctAnswer": "A",
-        "explanation": "Test x = 3: 3 x 3 + 1 = 9 + 1 = 10, which is true. So x = 3 is the solution.",
+        "explanation": "Test x = 3: 3 × 3 + 1 = 9 + 1 = 10, which is true. So x = 3 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 3: 3 x 3 + 1 = 9 + 1 = 10.",
+          "Test x = 3: 3 × 3 + 1 = 9 + 1 = 10.",
           "10 = 10, so x = 3 works.",
-          "Test another choice, x = 2: 3 x 2 + 1 = 6 + 1 = 7. That is not 10, so it fails.",
+          "Test another choice, x = 2: 3 × 2 + 1 = 6 + 1 = 7. That is not 10, so it fails.",
           "So the answer is x = 3."
         ],
-        "check": "Check: put 3 in for x once more: 3 x 3 + 1 = 9 + 1 = 10.",
+        "check": "Check: put 3 in for x once more: 3 × 3 + 1 = 9 + 1 = 10.",
         "mistakes": {
           "D": "9 stops after subtracting 1. x is still multiplied by 3, so divide 9 by 3 as well."
         }
@@ -216,53 +216,56 @@
       {
         "id": "4-1-q9",
         "section": "math",
-        "question": "Marcus says w = 12 is a solution to w / 2 = 6. Is he correct?",
+        "question": "Marcus says w = 12 is a solution to w ÷ 2 = 6. Is he correct?",
         "choices": {
-          "A": "No, because 12 / 2 = 4",
-          "B": "No, because 12 x 2 = 24",
+          "A": "No, because 12 ÷ 2 = 4",
+          "B": "No, because 12 × 2 = 24",
           "C": "Yes, because 6 + 2 = 12",
-          "D": "Yes, because 12 / 2 = 6"
+          "D": "Yes, because 12 ÷ 2 = 6"
         },
         "correctAnswer": "D",
-        "explanation": "Substitute w = 12: 12 / 2 = 6, and 6 = 6 is true. Marcus is correct.",
+        "explanation": "Substitute w = 12: 12 ÷ 2 = 6, and 6 = 6 is true. Marcus is correct.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
-          "Put 12 in place of w in w / 2 = 6.",
-          "12 / 2 = 6.",
+          "Put 12 in place of w in w ÷ 2 = 6.",
+          "12 ÷ 2 = 6.",
           "The left side is 6 and the right side is 6. They are equal.",
-          "So the answer is \"Yes, because 12 / 2 = 6\"."
+          "So the answer is \"Yes, because 12 ÷ 2 = 6\"."
         ],
-        "check": "Check: 12 / 2 = 6, and the right side is 6, so the two sides match.",
+        "check": "Check: 12 ÷ 2 = 6, and the right side is 6, so the two sides match.",
         "mistakes": {
-          "A": "12 / 2 is 6, not 4. Work that out again.",
-          "B": "12 x 2 is not the left side of the equation. Put 12 where w is: 12 / 2.",
+          "A": "12 ÷ 2 is 6, not 4. Work that out again.",
+          "B": "12 × 2 is not the left side of the equation. Put 12 where w is: 12 ÷ 2.",
           "C": "6 + 2 is 8, not 12. Work that out again."
         }
       },
       {
         "id": "4-1-q10",
         "section": "math",
-        "question": "Which value of x is NOT a solution to x + 8 = 12?",
+        "question": "Which value of x is NOT a solution to any of these: x + 8 = 12, x + 8 = 14, x + 8 = 15?",
         "choices": {
           "A": "x = 4",
           "B": "x = 3",
-          "C": "x = 4 is the only solution, so 3 is not",
-          "D": "Both 3 and 5"
+          "C": "x = 6",
+          "D": "x = 7"
         },
         "correctAnswer": "B",
-        "explanation": "The only solution is x = 4 because 4 + 8 = 12. x = 3 gives 3 + 8 = 11, which is false, so 3 is NOT a solution.",
+        "explanation": "x + 8 = 12 gives x = 4, x + 8 = 14 gives x = 6 and x + 8 = 15 gives x = 7. x = 3 gives 3 + 8 = 11, which is not 12, 14 or 15, so 3 is NOT a solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
-          "Find the value that works: 12 - 8 = 4, so x = 4 is the only solution.",
+          "Find the value that works for each equation: 12 - 8 = 4, 14 - 8 = 6 and 15 - 8 = 7.",
+          "So x = 4, x = 6 and x = 7 are solutions.",
           "Test x = 3: 3 + 8 = 11.",
-          "11 is not 12, so x = 3 is NOT a solution.",
+          "11 is not 12, 14 or 15, so x = 3 is NOT a solution.",
           "So the answer is x = 3."
         ],
-        "check": "Check: 4 + 8 = 12, so x = 4 is the only solution.",
+        "check": "Check: 4 + 8 = 12, 6 + 8 = 14 and 7 + 8 = 15, but 3 + 8 = 11.",
         "mistakes": {
-          "A": "x = 4 makes the equation true, so it IS a solution. The question asks for the value that is NOT a solution."
+          "A": "x = 4 makes x + 8 = 12 true, so it IS a solution. The question asks for the value that is NOT a solution.",
+          "C": "x = 6 makes x + 8 = 14 true, so it IS a solution. The question asks for the value that is NOT a solution.",
+          "D": "x = 7 makes x + 8 = 15 true, so it IS a solution. The question asks for the value that is NOT a solution."
         }
       },
       {
@@ -330,21 +333,21 @@
           "D": "x = 80"
         },
         "correctAnswer": "A",
-        "explanation": "Test x = 5: 4 x 5 = 20, which is true. So x = 5 is the solution.",
+        "explanation": "Test x = 5: 4 × 5 = 20, which is true. So x = 5 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 5: 4 x 5 = 20.",
+          "Test x = 5: 4 × 5 = 20.",
           "20 = 20, so x = 5 works.",
-          "Test another choice, x = 16: 4 x 16 = 64. That is not 20, so it fails.",
+          "Test another choice, x = 16: 4 × 16 = 64. That is not 20, so it fails.",
           "So the answer is x = 5."
         ],
-        "check": "Check: put 5 in for x once more: 4 x 5 = 20.",
+        "check": "Check: put 5 in for x once more: 4 × 5 = 20.",
         "mistakes": {
           "B": "16 comes from subtracting 20 - 4. The equation multiplies x by 4, so undo it by dividing.",
           "C": "24 comes from adding 20 + 4. The equation multiplies x by 4, so undo it by dividing.",
-          "D": "80 comes from multiplying 20 x 4. Undo multiplying by dividing instead."
+          "D": "80 comes from multiplying 20 × 4. Undo multiplying by dividing instead."
         }
       },
       {
@@ -371,7 +374,7 @@
         "check": "Check: put 10 in for n once more: 10 - 7 = 3.",
         "mistakes": {
           "B": "4 comes from subtracting the numbers 7 and 3 instead of adding them. Undo the subtraction by adding 7.",
-          "C": "21 comes from multiplying 3 x 7. Add 7 instead."
+          "C": "21 comes from multiplying 3 × 7. Add 7 instead."
         }
       },
       {
@@ -405,26 +408,26 @@
         "section": "math",
         "question": "Is y = 3 a solution to 2y = 6?",
         "choices": {
-          "A": "No, because 2 x 3 = 5",
+          "A": "No, because 2 × 3 = 5",
           "B": "No, because 3 + 2 = 5",
           "C": "Yes, because 6 - 3 = 3",
-          "D": "Yes, because 2 x 3 = 6"
+          "D": "Yes, because 2 × 3 = 6"
         },
         "correctAnswer": "D",
-        "explanation": "Substitute y = 3: 2 x 3 = 6, and 6 = 6 is true. So y = 3 is a solution.",
+        "explanation": "Substitute y = 3: 2 × 3 = 6, and 6 = 6 is true. So y = 3 is a solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
           "Put 3 in place of y in 2y = 6.",
-          "2 x 3 = 6.",
+          "2 × 3 = 6.",
           "The left side is 6 and the right side is 6. They are equal.",
-          "So the answer is \"Yes, because 2 x 3 = 6\"."
+          "So the answer is \"Yes, because 2 × 3 = 6\"."
         ],
-        "check": "Check: 2 x 3 = 6, and the right side is 6, so the two sides match.",
+        "check": "Check: 2 × 3 = 6, and the right side is 6, so the two sides match.",
         "mistakes": {
-          "A": "2 x 3 is 6, not 5. Work that out again.",
-          "B": "3 + 2 is not the left side of the equation. Put 3 where y is: 2 x 3.",
-          "C": "6 - 3 is not the left side of the equation. Put 3 where y is: 2 x 3."
+          "A": "2 × 3 is 6, not 5. Work that out again.",
+          "B": "3 + 2 is not the left side of the equation. Put 3 where y is: 2 × 3.",
+          "C": "6 - 3 is not the left side of the equation. Put 3 where y is: 2 × 3."
         }
       },
       {
@@ -519,17 +522,17 @@
           "D": "x = 4"
         },
         "correctAnswer": "D",
-        "explanation": "Test x = 4: 2 x 4 + 3 = 8 + 3 = 11, which is true. So x = 4 is the solution.",
+        "explanation": "Test x = 4: 2 × 4 + 3 = 8 + 3 = 11, which is true. So x = 4 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 4: 2 x 4 + 3 = 8 + 3 = 11.",
+          "Test x = 4: 2 × 4 + 3 = 8 + 3 = 11.",
           "11 = 11, so x = 4 works.",
-          "Test another choice, x = 3: 2 x 3 + 3 = 6 + 3 = 9. That is not 11, so it fails.",
+          "Test another choice, x = 3: 2 × 3 + 3 = 6 + 3 = 9. That is not 11, so it fails.",
           "So the answer is x = 4."
         ],
-        "check": "Check: put 4 in for x once more: 2 x 4 + 3 = 8 + 3 = 11.",
+        "check": "Check: put 4 in for x once more: 2 × 4 + 3 = 8 + 3 = 11.",
         "mistakes": {
           "B": "7 comes from adding 3 instead of subtracting it, then dividing by 2. Undo the + 3 first."
         }
@@ -553,7 +556,7 @@
           "x - 4 = 6: 10 - 4 = 6. True.",
           "x + 4 = 6: 10 + 4 = 14. Not 6, so false.",
           "x - 4 = 14: 10 - 4 = 6. Not 14, so false.",
-          "2x = 10: 2 x 10 = 20. Not 10, so false.",
+          "2x = 10: 2 × 10 = 20. Not 10, so false.",
           "So the answer is \"x - 4 = 6\"."
         ],
         "check": "Check: put 10 into x - 4 = 6 again and see that both sides match.",
@@ -565,31 +568,31 @@
         "question": "Sara says n = 8 is a solution to 3n = 24. Is she correct?",
         "choices": {
           "A": "No, because 8 + 3 = 11",
-          "B": "Yes, because 3 x 8 = 24",
-          "C": "No, because 3 x 8 = 21",
+          "B": "Yes, because 3 × 8 = 24",
+          "C": "No, because 3 × 8 = 21",
           "D": "Yes, because 24 - 8 = 16"
         },
         "correctAnswer": "B",
-        "explanation": "Substitute n = 8: 3 x 8 = 24, and 24 = 24 is true. Sara is correct.",
+        "explanation": "Substitute n = 8: 3 × 8 = 24, and 24 = 24 is true. Sara is correct.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "Put 8 in place of n in 3n = 24.",
-          "3 x 8 = 24.",
+          "3 × 8 = 24.",
           "The left side is 24 and the right side is 24. They are equal.",
-          "So the answer is \"Yes, because 3 x 8 = 24\"."
+          "So the answer is \"Yes, because 3 × 8 = 24\"."
         ],
-        "check": "Check: 3 x 8 = 24, and the right side is 24, so the two sides match.",
+        "check": "Check: 3 × 8 = 24, and the right side is 24, so the two sides match.",
         "mistakes": {
-          "A": "8 + 3 is not the left side of the equation. Put 8 where n is: 3 x 8.",
-          "C": "3 x 8 is 24, not 21. Work that out again.",
-          "D": "24 - 8 is not the left side of the equation. Put 8 where n is: 3 x 8."
+          "A": "8 + 3 is not the left side of the equation. Put 8 where n is: 3 × 8.",
+          "C": "3 × 8 is 24, not 21. Work that out again.",
+          "D": "24 - 8 is not the left side of the equation. Put 8 where n is: 3 × 8."
         }
       },
       {
         "id": "4-1-q23",
         "section": "math",
-        "question": "Which value of w makes w / 3 = 4 true?",
+        "question": "Which value of w makes w ÷ 3 = 4 true?",
         "choices": {
           "A": "w = 7",
           "B": "w = 1",
@@ -597,17 +600,17 @@
           "D": "w = 43"
         },
         "correctAnswer": "C",
-        "explanation": "Test w = 12: 12 / 3 = 4, which is true. So w = 12 is the solution.",
+        "explanation": "Test w = 12: 12 ÷ 3 = 4, which is true. So w = 12 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "A solution makes both sides equal. Put a value in for w and check.",
-          "Test w = 12: 12 / 3 = 4.",
+          "Test w = 12: 12 ÷ 3 = 4.",
           "4 = 4, so w = 12 works.",
-          "Test another choice, w = 7: 7 / 3 = about 2.33. That is not 4, so it fails.",
+          "Test another choice, w = 7: 7 ÷ 3 = about 2.33. That is not 4, so it fails.",
           "So the answer is w = 12."
         ],
-        "check": "Check: put 12 in for w once more: 12 / 3 = 4.",
+        "check": "Check: put 12 in for w once more: 12 ÷ 3 = 4.",
         "mistakes": {
           "A": "7 comes from adding 4 + 3. The equation divides w by 3, so undo it by multiplying.",
           "B": "1 comes from subtracting 4 - 3. The equation divides w by 3, so undo it by multiplying."
@@ -621,7 +624,7 @@
           "A": "Yes, because 9 - 2 = 7",
           "B": "No, because 9 - 2 = 6",
           "C": "No, because 9 + 2 = 11",
-          "D": "Yes, because 2 + 7 = 9 only"
+          "D": "No, because 7 - 2 = 5"
         },
         "correctAnswer": "A",
         "explanation": "Substitute x = 2: 9 - 2 = 7, and 7 = 7 is true. So x = 2 is a solution.",
@@ -636,7 +639,8 @@
         "check": "Check: 9 - 2 = 7, and the right side is 7, so the two sides match.",
         "mistakes": {
           "B": "9 - 2 is 7, not 6. Work that out again.",
-          "C": "9 + 2 is not the left side of the equation. Put 2 where x is: 9 - 2."
+          "C": "9 + 2 is not the left side of the equation. Put 2 where x is: 9 - 2.",
+          "D": "7 - 2 = 5 uses the 7 from the right side. Put 2 where x is on the left side: 9 - 2."
         }
       },
       {
@@ -650,17 +654,17 @@
           "D": "x = 40"
         },
         "correctAnswer": "A",
-        "explanation": "Test x = 9: 5 x 9 = 45, which is true. So x = 9 is the solution.",
+        "explanation": "Test x = 9: 5 × 9 = 45, which is true. So x = 9 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 9: 5 x 9 = 45.",
+          "Test x = 9: 5 × 9 = 45.",
           "45 = 45, so x = 9 works.",
-          "Test another choice, x = 8: 5 x 8 = 40. That is not 45, so it fails.",
+          "Test another choice, x = 8: 5 × 8 = 40. That is not 45, so it fails.",
           "So the answer is x = 9."
         ],
-        "check": "Check: put 9 in for x once more: 5 x 9 = 45.",
+        "check": "Check: put 9 in for x once more: 5 × 9 = 45.",
         "mistakes": {
           "C": "50 comes from adding 45 + 5. The equation multiplies x by 5, so undo it by dividing.",
           "D": "40 comes from subtracting 45 - 5. The equation multiplies x by 5, so undo it by dividing."
@@ -698,32 +702,32 @@
         "section": "math",
         "question": "Is y = 5 a solution to 4y = 20?",
         "choices": {
-          "A": "No, because 4 x 5 = 25",
-          "B": "Yes, because 4 x 5 = 20",
+          "A": "No, because 4 × 5 = 25",
+          "B": "Yes, because 4 × 5 = 20",
           "C": "No, because 5 + 4 = 9",
           "D": "Yes, because 20 - 5 = 15"
         },
         "correctAnswer": "B",
-        "explanation": "Substitute y = 5: 4 x 5 = 20, and 20 = 20 is true. So y = 5 is a solution.",
+        "explanation": "Substitute y = 5: 4 × 5 = 20, and 20 = 20 is true. So y = 5 is a solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "Put 5 in place of y in 4y = 20.",
-          "4 x 5 = 20.",
+          "4 × 5 = 20.",
           "The left side is 20 and the right side is 20. They are equal.",
-          "So the answer is \"Yes, because 4 x 5 = 20\"."
+          "So the answer is \"Yes, because 4 × 5 = 20\"."
         ],
-        "check": "Check: 4 x 5 = 20, and the right side is 20, so the two sides match.",
+        "check": "Check: 4 × 5 = 20, and the right side is 20, so the two sides match.",
         "mistakes": {
-          "A": "4 x 5 is 20, not 25. Work that out again.",
-          "C": "5 + 4 is not the left side of the equation. Put 5 where y is: 4 x 5.",
-          "D": "20 - 5 is not the left side of the equation. Put 5 where y is: 4 x 5."
+          "A": "4 × 5 is 20, not 25. Work that out again.",
+          "C": "5 + 4 is not the left side of the equation. Put 5 where y is: 4 × 5.",
+          "D": "20 - 5 is not the left side of the equation. Put 5 where y is: 4 × 5."
         }
       },
       {
         "id": "4-1-q28",
         "section": "math",
-        "question": "Which value of x makes x / 5 = 3 true?",
+        "question": "Which value of x makes x ÷ 5 = 3 true?",
         "choices": {
           "A": "x = 8",
           "B": "x = 2",
@@ -731,17 +735,17 @@
           "D": "x = 53"
         },
         "correctAnswer": "C",
-        "explanation": "Test x = 15: 15 / 5 = 3, which is true. So x = 15 is the solution.",
+        "explanation": "Test x = 15: 15 ÷ 5 = 3, which is true. So x = 15 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 15: 15 / 5 = 3.",
+          "Test x = 15: 15 ÷ 5 = 3.",
           "3 = 3, so x = 15 works.",
-          "Test another choice, x = 8: 8 / 5 = 1.6. That is not 3, so it fails.",
+          "Test another choice, x = 8: 8 ÷ 5 = 1.6. That is not 3, so it fails.",
           "So the answer is x = 15."
         ],
-        "check": "Check: put 15 in for x once more: 15 / 5 = 3.",
+        "check": "Check: put 15 in for x once more: 15 ÷ 5 = 3.",
         "mistakes": {
           "A": "8 comes from adding 3 + 5. The equation divides x by 5, so undo it by multiplying."
         }
@@ -771,7 +775,7 @@
         "mistakes": {
           "A": "14 comes from adding 10 + 4. The equation adds 4 to x, so undo it by subtracting.",
           "B": "4 is just the 4 from the equation. Subtract 4 from 10 to find x.",
-          "C": "40 comes from multiplying 10 x 4. Subtract 4 instead."
+          "C": "40 comes from multiplying 10 × 4. Subtract 4 instead."
         }
       },
       {
@@ -811,44 +815,47 @@
           "D": "x = 6"
         },
         "correctAnswer": "C",
-        "explanation": "Test x = 5: 3 x 5 - 2 = 15 - 2 = 13, which is true. So x = 5 is the solution.",
+        "explanation": "Test x = 5: 3 × 5 - 2 = 15 - 2 = 13, which is true. So x = 5 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 5: 3 x 5 - 2 = 15 - 2 = 13.",
+          "Test x = 5: 3 × 5 - 2 = 15 - 2 = 13.",
           "13 = 13, so x = 5 works.",
-          "Test another choice, x = 4: 3 x 4 - 2 = 12 - 2 = 10. That is not 13, so it fails.",
+          "Test another choice, x = 4: 3 × 4 - 2 = 12 - 2 = 10. That is not 13, so it fails.",
           "So the answer is x = 5."
         ],
-        "check": "Check: put 5 in for x once more: 3 x 5 - 2 = 15 - 2 = 13.",
+        "check": "Check: put 5 in for x once more: 3 × 5 - 2 = 15 - 2 = 13.",
         "mistakes": {
-          "B": "11 comes from subtracting 2 instead of adding it. Undo the - 2, then divide by 3."
+          "B": "11 comes from subtracting 2 instead of adding it (13 - 2 = 11) and then never dividing by 3. Add 2 to get 3x = 15, then divide by 3."
         }
       },
       {
         "id": "4-1-q32",
         "section": "math",
-        "question": "Which value of x is NOT a solution to x - 3 = 7?",
+        "question": "Which value of x is NOT a solution to any of these: x - 3 = 7, x - 3 = 5, x - 3 = 4?",
         "choices": {
           "A": "x = 9",
           "B": "x = 10",
-          "C": "x = 10 is the only solution",
-          "D": "none of these"
+          "C": "x = 8",
+          "D": "x = 7"
         },
         "correctAnswer": "A",
-        "explanation": "The only solution is x = 10 because 10 - 3 = 7. x = 9 gives 9 - 3 = 6, which is false, so 9 is NOT a solution.",
+        "explanation": "x - 3 = 7 gives x = 10, x - 3 = 5 gives x = 8 and x - 3 = 4 gives x = 7. x = 9 gives 9 - 3 = 6, which is not 7, 5 or 4, so 9 is NOT a solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
-          "Find the value that works: 7 + 3 = 10, so x = 10 is the only solution.",
+          "Find the value that works for each equation: 7 + 3 = 10, 5 + 3 = 8 and 4 + 3 = 7.",
+          "So x = 10, x = 8 and x = 7 are solutions.",
           "Test x = 9: 9 - 3 = 6.",
-          "6 is not 7, so x = 9 is NOT a solution.",
+          "6 is not 7, 5 or 4, so x = 9 is NOT a solution.",
           "So the answer is x = 9."
         ],
-        "check": "Check: 10 - 3 = 7, so x = 10 is the only solution.",
+        "check": "Check: 10 - 3 = 7, 8 - 3 = 5 and 7 - 3 = 4, but 9 - 3 = 6.",
         "mistakes": {
-          "B": "x = 10 makes the equation true, so it IS a solution. The question asks for the value that is NOT a solution."
+          "B": "x = 10 makes x - 3 = 7 true, so it IS a solution. The question asks for the value that is NOT a solution.",
+          "C": "x = 8 makes x - 3 = 5 true, so it IS a solution. The question asks for the value that is NOT a solution.",
+          "D": "x = 7 makes x - 3 = 4 true, so it IS a solution. The question asks for the value that is NOT a solution."
         }
       },
       {
@@ -856,26 +863,26 @@
         "section": "math",
         "question": "Is x = 7 a solution to 2x + 1 = 15?",
         "choices": {
-          "A": "Yes, because 2 x 7 + 1 = 15",
-          "B": "No, because 2 x 7 + 1 = 16",
+          "A": "Yes, because 2 × 7 + 1 = 15",
+          "B": "No, because 2 × 7 + 1 = 16",
           "C": "No, because 7 + 1 = 8",
           "D": "Yes, because 15 - 7 = 8"
         },
         "correctAnswer": "A",
-        "explanation": "Substitute x = 7: 2 x 7 + 1 = 14 + 1 = 15, and 15 = 15 is true. So x = 7 is a solution.",
+        "explanation": "Substitute x = 7: 2 × 7 + 1 = 14 + 1 = 15, and 15 = 15 is true. So x = 7 is a solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
           "Put 7 in place of x in 2x + 1 = 15.",
-          "2 x 7 + 1 = 14 + 1 = 15.",
+          "2 × 7 + 1 = 14 + 1 = 15.",
           "The left side is 15 and the right side is 15. They are equal.",
-          "So the answer is \"Yes, because 2 x 7 + 1 = 15\"."
+          "So the answer is \"Yes, because 2 × 7 + 1 = 15\"."
         ],
-        "check": "Check: 2 x 7 + 1 = 14 + 1 = 15, and the right side is 15, so the two sides match.",
+        "check": "Check: 2 × 7 + 1 = 14 + 1 = 15, and the right side is 15, so the two sides match.",
         "mistakes": {
-          "B": "2 x 7 + 1 is 15, not 16. Work that out again.",
-          "C": "7 + 1 is not the left side of the equation. Put 7 where x is: 2 x 7 + 1.",
-          "D": "15 - 7 is not the left side of the equation. Put 7 where x is: 2 x 7 + 1."
+          "B": "2 × 7 + 1 is 15, not 16. Work that out again.",
+          "C": "7 + 1 is not the left side of the equation. Put 7 where x is: 2 × 7 + 1.",
+          "D": "15 - 7 is not the left side of the equation. Put 7 where x is: 2 × 7 + 1."
         }
       },
       {
@@ -896,7 +903,7 @@
           "Put 0 in place of x in each equation and see which is true.",
           "x + 7 = 7: 0 + 7 = 7. True.",
           "x - 2 = 5: 0 - 2 = -2. Not 5, so false.",
-          "3x = 9: 3 x 0 = 0. Not 9, so false.",
+          "3x = 9: 3 × 0 = 0. Not 9, so false.",
           "x + 1 = 4: 0 + 1 = 1. Not 4, so false.",
           "So the answer is \"x + 7 = 7\"."
         ],
@@ -914,17 +921,17 @@
           "D": "x = 24"
         },
         "correctAnswer": "C",
-        "explanation": "Test x = 6: 4 x 6 - 5 = 24 - 5 = 19, which is true. So x = 6 is the solution.",
+        "explanation": "Test x = 6: 4 × 6 - 5 = 24 - 5 = 19, which is true. So x = 6 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 6: 4 x 6 - 5 = 24 - 5 = 19.",
+          "Test x = 6: 4 × 6 - 5 = 24 - 5 = 19.",
           "19 = 19, so x = 6 works.",
-          "Test another choice, x = 5: 4 x 5 - 5 = 20 - 5 = 15. That is not 19, so it fails.",
+          "Test another choice, x = 5: 4 × 5 - 5 = 20 - 5 = 15. That is not 19, so it fails.",
           "So the answer is x = 6."
         ],
-        "check": "Check: put 6 in for x once more: 4 x 6 - 5 = 24 - 5 = 19.",
+        "check": "Check: put 6 in for x once more: 4 × 6 - 5 = 24 - 5 = 19.",
         "mistakes": {
           "D": "24 stops after adding 5. x is still multiplied by 4, so divide 24 by 4 as well."
         }
@@ -944,8 +951,8 @@
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
-          "x + x means 2 x x, so the equation is 2x = 12.",
-          "Divide both sides by 2: 12 / 2 = 6.",
+          "x + x means 2 × x, so the equation is 2x = 12.",
+          "Divide both sides by 2: 12 ÷ 2 = 6.",
           "Test x = 6: 6 + 6 = 12, which is true.",
           "So the answer is x = 6."
         ],
@@ -960,26 +967,26 @@
         "section": "math",
         "question": "Is x = 4 a solution to 5x = 20?",
         "choices": {
-          "A": "No, because 5 x 4 = 25",
+          "A": "No, because 5 × 4 = 25",
           "B": "No, because 4 + 5 = 9",
-          "C": "Yes, because 5 x 4 = 20",
+          "C": "Yes, because 5 × 4 = 20",
           "D": "Yes, because 20 + 4 = 24"
         },
         "correctAnswer": "C",
-        "explanation": "Substitute x = 4: 5 x 4 = 20, and 20 = 20 is true. So x = 4 is a solution.",
+        "explanation": "Substitute x = 4: 5 × 4 = 20, and 20 = 20 is true. So x = 4 is a solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
           "Put 4 in place of x in 5x = 20.",
-          "5 x 4 = 20.",
+          "5 × 4 = 20.",
           "The left side is 20 and the right side is 20. They are equal.",
-          "So the answer is \"Yes, because 5 x 4 = 20\"."
+          "So the answer is \"Yes, because 5 × 4 = 20\"."
         ],
-        "check": "Check: 5 x 4 = 20, and the right side is 20, so the two sides match.",
+        "check": "Check: 5 × 4 = 20, and the right side is 20, so the two sides match.",
         "mistakes": {
-          "A": "5 x 4 is 20, not 25. Work that out again.",
-          "B": "4 + 5 is not the left side of the equation. Put 4 where x is: 5 x 4.",
-          "D": "20 + 4 is not the left side of the equation. Put 4 where x is: 5 x 4."
+          "A": "5 × 4 is 20, not 25. Work that out again.",
+          "B": "4 + 5 is not the left side of the equation. Put 4 where x is: 5 × 4.",
+          "D": "20 + 4 is not the left side of the equation. Put 4 where x is: 5 × 4."
         }
       },
       {
@@ -993,20 +1000,20 @@
           "D": "n = 7"
         },
         "correctAnswer": "D",
-        "explanation": "Test n = 7: 2 x 7 = 14, which is true. So n = 7 is the solution.",
+        "explanation": "Test n = 7: 2 × 7 = 14, which is true. So n = 7 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
           "A solution makes both sides equal. Put a value in for n and check.",
-          "Test n = 7: 2 x 7 = 14.",
+          "Test n = 7: 2 × 7 = 14.",
           "14 = 14, so n = 7 works.",
-          "Test another choice, n = 6: 2 x 6 = 12. That is not 14, so it fails.",
+          "Test another choice, n = 6: 2 × 6 = 12. That is not 14, so it fails.",
           "So the answer is n = 7."
         ],
-        "check": "Check: put 7 in for n once more: 2 x 7 = 14.",
+        "check": "Check: put 7 in for n once more: 2 × 7 = 14.",
         "mistakes": {
           "B": "12 comes from subtracting 14 - 2. The equation multiplies n by 2, so undo it by dividing.",
-          "C": "28 comes from multiplying 14 x 2. Undo multiplying by dividing instead."
+          "C": "28 comes from multiplying 14 × 2. Undo multiplying by dividing instead."
         }
       },
       {
@@ -1047,17 +1054,17 @@
           "D": "x = 18"
         },
         "correctAnswer": "A",
-        "explanation": "Test x = 3: 6 x 3 + 2 = 18 + 2 = 20, which is true. So x = 3 is the solution.",
+        "explanation": "Test x = 3: 6 × 3 + 2 = 18 + 2 = 20, which is true. So x = 3 is the solution.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
           "A solution makes both sides equal. Put a value in for x and check.",
-          "Test x = 3: 6 x 3 + 2 = 18 + 2 = 20.",
+          "Test x = 3: 6 × 3 + 2 = 18 + 2 = 20.",
           "20 = 20, so x = 3 works.",
-          "Test another choice, x = 2: 6 x 2 + 2 = 12 + 2 = 14. That is not 20, so it fails.",
+          "Test another choice, x = 2: 6 × 2 + 2 = 12 + 2 = 14. That is not 20, so it fails.",
           "So the answer is x = 3."
         ],
-        "check": "Check: put 3 in for x once more: 6 x 3 + 2 = 18 + 2 = 20.",
+        "check": "Check: put 3 in for x once more: 6 × 3 + 2 = 18 + 2 = 20.",
         "mistakes": {
           "D": "18 stops after subtracting 2. x is still multiplied by 6, so divide 18 by 6 as well."
         }
@@ -1159,16 +1166,16 @@
           "D": "Subtract 35"
         },
         "correctAnswer": "B",
-        "explanation": "Multiplying by 5 is undone by dividing both sides by 5: 5x / 5 = 35 / 5, so x = 7.",
+        "explanation": "Multiplying by 5 is undone by dividing both sides by 5: 5x ÷ 5 = 35 ÷ 5, so x = 7.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
           "In 5x = 35, x is multiplied by 5.",
           "The opposite of multiplying is dividing. So divide both sides by 5.",
-          "Right side: 35 / 5 = 7, so x = 7.",
+          "Right side: 35 ÷ 5 = 7, so x = 7.",
           "So the answer is \"Divide by 5\"."
         ],
-        "check": "Check: divide both sides by 5 gives x = 7. Put it back: 5 x 7 = 35.",
+        "check": "Check: divide both sides by 5 gives x = 7. Put it back: 5 × 7 = 35.",
         "mistakes": {
           "A": "Multiply by 5 again does not undo it. The opposite of multiplying is dividing.",
           "C": "Add 5 does not undo multiplying by 5. The opposite of multiplying is dividing.",
@@ -1197,7 +1204,7 @@
         "check": "Check: put 16 back in. 16 - 6 = 10, which matches the equation.",
         "mistakes": {
           "A": "4 comes from subtracting 10 - 6. The equation subtracts 6 from x, so undo it by adding.",
-          "B": "60 comes from multiplying 10 x 6. Add 6 instead.",
+          "B": "60 comes from multiplying 10 × 6. Add 6 instead.",
           "D": "6 is just the 6 from the equation. Add 6 to 10 to find x."
         }
       },
@@ -1223,7 +1230,7 @@
         "check": "Check: put 12 back in. 12 + 8 = 20, which matches the equation.",
         "mistakes": {
           "A": "28 comes from adding 20 + 8. The equation adds 8 to x, so undo it by subtracting.",
-          "C": "160 comes from multiplying 20 x 8. Subtract 8 instead.",
+          "C": "160 comes from multiplying 20 × 8. Subtract 8 instead.",
           "D": "8 is just the 8 from the equation. Subtract 8 from 20 to find x."
         }
       },
@@ -1265,19 +1272,19 @@
           "D": "x = 180"
         },
         "correctAnswer": "A",
-        "explanation": "Divide both sides by 6: x = 30 / 6 = 5. Check: 6 x 5 = 30. True.",
+        "explanation": "Divide both sides by 6: x = 30 ÷ 6 = 5. Check: 6 × 5 = 30. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 6. To undo it, divide both sides by 6.",
-          "30 / 6 = 5.",
+          "30 ÷ 6 = 5.",
           "So x = 5."
         ],
-        "check": "Check: put 5 back in. 6 x 5 = 30, which matches the equation.",
+        "check": "Check: put 5 back in. 6 × 5 = 30, which matches the equation.",
         "mistakes": {
           "B": "24 comes from subtracting 30 - 6. The equation multiplies x by 6, so undo it by dividing.",
           "C": "36 comes from adding 30 + 6. The equation multiplies x by 6, so undo it by dividing.",
-          "D": "180 comes from multiplying 30 x 6. Undo multiplying by dividing instead."
+          "D": "180 comes from multiplying 30 × 6. Undo multiplying by dividing instead."
         }
       },
       {
@@ -1311,7 +1318,7 @@
       {
         "id": "4-2-q10",
         "section": "math",
-        "question": "Solve x / 4 = 5 using a property of equality.",
+        "question": "Solve x ÷ 4 = 5 using a property of equality.",
         "choices": {
           "A": "x = 1",
           "B": "x = 9",
@@ -1319,15 +1326,15 @@
           "D": "x = 20"
         },
         "correctAnswer": "D",
-        "explanation": "To undo dividing by 4, multiply both sides by 4: x = 5 x 4 = 20. Check: 20 / 4 = 5. True.",
+        "explanation": "To undo dividing by 4, multiply both sides by 4: x = 5 × 4 = 20. Check: 20 ÷ 4 = 5. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
           "x is divided by 4. To undo it, multiply both sides by 4.",
-          "5 x 4 = 20.",
+          "5 × 4 = 20.",
           "So x = 20."
         ],
-        "check": "Check: put 20 back in. 20 / 4 = 5, which matches the equation.",
+        "check": "Check: put 20 back in. 20 ÷ 4 = 5, which matches the equation.",
         "mistakes": {
           "A": "1 comes from subtracting 5 - 4. The equation divides x by 4, so undo it by multiplying.",
           "B": "9 comes from adding 5 + 4. The equation divides x by 4, so undo it by multiplying."
@@ -1398,16 +1405,16 @@
           "D": "Subtract 28"
         },
         "correctAnswer": "C",
-        "explanation": "Multiplying by 4 is undone by dividing both sides by 4: 4x / 4 = 28 / 4, so x = 7.",
+        "explanation": "Multiplying by 4 is undone by dividing both sides by 4: 4x ÷ 4 = 28 ÷ 4, so x = 7.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
           "In 4x = 28, x is multiplied by 4.",
           "The opposite of multiplying is dividing. So divide both sides by 4.",
-          "Right side: 28 / 4 = 7, so x = 7.",
+          "Right side: 28 ÷ 4 = 7, so x = 7.",
           "So the answer is \"Divide by 4\"."
         ],
-        "check": "Check: divide both sides by 4 gives x = 7. Put it back: 4 x 7 = 28.",
+        "check": "Check: divide both sides by 4 gives x = 7. Put it back: 4 × 7 = 28.",
         "mistakes": {
           "A": "Add 4 does not undo multiplying by 4. The opposite of multiplying is dividing.",
           "B": "Multiply by 4 again does not undo it. The opposite of multiplying is dividing.",
@@ -1417,7 +1424,7 @@
       {
         "id": "4-2-q14",
         "section": "math",
-        "question": "To solve x / 6 = 2, what should you do to both sides?",
+        "question": "To solve x ÷ 6 = 2, what should you do to both sides?",
         "choices": {
           "A": "Divide by 6",
           "B": "Subtract 6",
@@ -1425,16 +1432,16 @@
           "D": "Add 2"
         },
         "correctAnswer": "C",
-        "explanation": "Dividing by 6 is undone by multiplying both sides by 6: (x / 6) x 6 = 2 x 6, so x = 12.",
+        "explanation": "Dividing by 6 is undone by multiplying both sides by 6: (x ÷ 6) × 6 = 2 × 6, so x = 12.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
-          "In x / 6 = 2, x is divided by 6.",
+          "In x ÷ 6 = 2, x is divided by 6.",
           "The opposite of dividing is multiplying. So multiply both sides by 6.",
-          "Right side: 2 x 6 = 12, so x = 12.",
+          "Right side: 2 × 6 = 12, so x = 12.",
           "So the answer is \"Multiply by 6\"."
         ],
-        "check": "Check: multiply both sides by 6 gives x = 12. Put it back: 12 / 6 = 2.",
+        "check": "Check: multiply both sides by 6 gives x = 12. Put it back: 12 ÷ 6 = 2.",
         "mistakes": {
           "A": "Divide by 6 again does not undo it. The opposite of dividing is multiplying.",
           "B": "Subtract 6 does not undo dividing by 6. The opposite of dividing is multiplying.",
@@ -1463,9 +1470,9 @@
         ],
         "check": "Check: x + 2 = 5. Take 2 from both sides: x = 3. Now 3 + 2 = 5 is still true.",
         "mistakes": {
-          "A": "Changing only one part of the equation tips the balance. The same change must go on the other side too.",
+          "A": "Changing only the side with the variable tips the balance. The same change must go on the other side too.",
           "C": "The equals sign is only the symbol that says the sides are equal. You do not do anything to it.",
-          "D": "Changing only one part of the equation tips the balance. The same change must go on the other side too."
+          "D": "Changing only the number side tips the balance. The same change must go on the variable side too."
         }
       },
       {
@@ -1490,7 +1497,7 @@
         "check": "Check: put 16 back in. 16 - 7 = 9, which matches the equation.",
         "mistakes": {
           "B": "2 comes from subtracting 9 - 7. The equation subtracts 7 from x, so undo it by adding.",
-          "C": "63 comes from multiplying 9 x 7. Add 7 instead.",
+          "C": "63 comes from multiplying 9 × 7. Add 7 instead.",
           "D": "7 is just the 7 from the equation. Add 7 to 9 to find x."
         }
       },
@@ -1517,7 +1524,7 @@
         "mistakes": {
           "A": "22 comes from adding 17 + 5. The equation adds 5 to x, so undo it by subtracting.",
           "B": "5 is just the 5 from the equation. Subtract 5 from 17 to find x.",
-          "C": "85 comes from multiplying 17 x 5. Subtract 5 instead."
+          "C": "85 comes from multiplying 17 × 5. Subtract 5 instead."
         }
       },
       {
@@ -1531,17 +1538,17 @@
           "D": "x = 63"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 7: x = 56 / 7 = 8. Check: 7 x 8 = 56. True.",
+        "explanation": "Divide both sides by 7: x = 56 ÷ 7 = 8. Check: 7 × 8 = 56. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 7. To undo it, divide both sides by 7.",
-          "56 / 7 = 8.",
+          "56 ÷ 7 = 8.",
           "So x = 8."
         ],
-        "check": "Check: put 8 back in. 7 x 8 = 56, which matches the equation.",
+        "check": "Check: put 8 back in. 7 × 8 = 56, which matches the equation.",
         "mistakes": {
-          "A": "392 comes from multiplying 56 x 7. Undo multiplying by dividing instead.",
+          "A": "392 comes from multiplying 56 × 7. Undo multiplying by dividing instead.",
           "B": "49 comes from subtracting 56 - 7. The equation multiplies x by 7, so undo it by dividing.",
           "D": "63 comes from adding 56 + 7. The equation multiplies x by 7, so undo it by dividing."
         }
@@ -1549,7 +1556,7 @@
       {
         "id": "4-2-q19",
         "section": "math",
-        "question": "Solve x / 3 = 6.",
+        "question": "Solve x ÷ 3 = 6.",
         "choices": {
           "A": "x = 18",
           "B": "x = 9",
@@ -1557,18 +1564,18 @@
           "D": "x = 63"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 3: x = 6 x 3 = 18. Check: 18 / 3 = 6. True.",
+        "explanation": "Multiply both sides by 3: x = 6 × 3 = 18. Check: 18 ÷ 3 = 6. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is divided by 3. To undo it, multiply both sides by 3.",
-          "6 x 3 = 18.",
+          "6 × 3 = 18.",
           "So x = 18."
         ],
-        "check": "Check: put 18 back in. 18 / 3 = 6, which matches the equation.",
+        "check": "Check: put 18 back in. 18 ÷ 3 = 6, which matches the equation.",
         "mistakes": {
           "B": "9 comes from adding 6 + 3. The equation divides x by 3, so undo it by multiplying.",
-          "C": "2 comes from dividing 6 / 3. Undo dividing by multiplying instead."
+          "C": "2 comes from dividing 6 ÷ 3. Undo dividing by multiplying instead."
         }
       },
       {
@@ -1621,7 +1628,7 @@
         "mistakes": {
           "A": "4 comes from subtracting the numbers 12 and 8 instead of adding them. Undo the subtraction by adding 12.",
           "B": "12 is just the 12 from the equation. Add 12 to 8 to find x.",
-          "C": "96 comes from multiplying 8 x 12. Add 12 instead."
+          "C": "96 comes from multiplying 8 × 12. Add 12 instead."
         }
       },
       {
@@ -1646,7 +1653,7 @@
         "check": "Check: put 15 back in. 15 + 10 = 25, which matches the equation.",
         "mistakes": {
           "A": "35 comes from adding 25 + 10. The equation adds 10 to x, so undo it by subtracting.",
-          "C": "250 comes from multiplying 25 x 10. Subtract 10 instead.",
+          "C": "250 comes from multiplying 25 × 10. Subtract 10 instead.",
           "D": "10 is just the 10 from the equation. Subtract 10 from 25 to find x."
         }
       },
@@ -1661,24 +1668,24 @@
           "D": "x = 5"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 8: x = 40 / 8 = 5. Check: 8 x 5 = 40. True.",
+        "explanation": "Divide both sides by 8: x = 40 ÷ 8 = 5. Check: 8 × 5 = 40. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 8. To undo it, divide both sides by 8.",
-          "40 / 8 = 5.",
+          "40 ÷ 8 = 5.",
           "So x = 5."
         ],
-        "check": "Check: put 5 back in. 8 x 5 = 40, which matches the equation.",
+        "check": "Check: put 5 back in. 8 × 5 = 40, which matches the equation.",
         "mistakes": {
-          "B": "320 comes from multiplying 40 x 8. Undo multiplying by dividing instead.",
+          "B": "320 comes from multiplying 40 × 8. Undo multiplying by dividing instead.",
           "C": "32 comes from subtracting 40 - 8. The equation multiplies x by 8, so undo it by dividing."
         }
       },
       {
         "id": "4-2-q24",
         "section": "math",
-        "question": "Solve x / 5 = 7.",
+        "question": "Solve x ÷ 5 = 7.",
         "choices": {
           "A": "x = 35",
           "B": "x = 2",
@@ -1686,19 +1693,19 @@
           "D": "x = 1.4"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 5: x = 7 x 5 = 35. Check: 35 / 5 = 7. True.",
+        "explanation": "Multiply both sides by 5: x = 7 × 5 = 35. Check: 35 ÷ 5 = 7. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is divided by 5. To undo it, multiply both sides by 5.",
-          "7 x 5 = 35.",
+          "7 × 5 = 35.",
           "So x = 35."
         ],
-        "check": "Check: put 35 back in. 35 / 5 = 7, which matches the equation.",
+        "check": "Check: put 35 back in. 35 ÷ 5 = 7, which matches the equation.",
         "mistakes": {
           "B": "2 comes from subtracting 7 - 5. The equation divides x by 5, so undo it by multiplying.",
           "C": "12 comes from adding 7 + 5. The equation divides x by 5, so undo it by multiplying.",
-          "D": "1.4 comes from dividing 7 / 5. Undo dividing by multiplying instead."
+          "D": "1.4 comes from dividing 7 ÷ 5. Undo dividing by multiplying instead."
         }
       },
       {
@@ -1739,16 +1746,16 @@
           "D": "multiplying by 9"
         },
         "correctAnswer": "B",
-        "explanation": "Division undoes multiplication. Divide both sides by 9: x = 36 / 9 = 4.",
+        "explanation": "Division undoes multiplication. Divide both sides by 9: x = 36 ÷ 9 = 4.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "easy",
         "steps": [
           "In 9x = 36, x is multiplied by 9.",
           "The opposite of multiplying is dividing. So divide both sides by 9.",
-          "Right side: 36 / 9 = 4, so x = 4.",
+          "Right side: 36 ÷ 9 = 4, so x = 4.",
           "So the answer is \"dividing by 9\"."
         ],
-        "check": "Check: divide both sides by 9 gives x = 4. Put it back: 9 x 4 = 36.",
+        "check": "Check: divide both sides by 9 gives x = 4. Put it back: 9 × 4 = 36.",
         "mistakes": {
           "A": "Adding 9 does not undo multiplying by 9. The opposite of multiplying is dividing.",
           "C": "Subtracting 9 does not undo multiplying by 9. The opposite of multiplying is dividing.",
@@ -1777,7 +1784,7 @@
         "check": "Check: put 6 back in. 6 - 3 = 3, which matches the equation.",
         "mistakes": {
           "A": "0 comes from subtracting 3 - 3. The equation subtracts 3 from x, so undo it by adding.",
-          "B": "9 comes from multiplying 3 x 3. Add 3 instead."
+          "B": "9 comes from multiplying 3 × 3. Add 3 instead."
         }
       },
       {
@@ -1816,17 +1823,17 @@
           "D": "x = 80"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 10: x = 90 / 10 = 9. Check: 10 x 9 = 90. True.",
+        "explanation": "Divide both sides by 10: x = 90 ÷ 10 = 9. Check: 10 × 9 = 90. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 10. To undo it, divide both sides by 10.",
-          "90 / 10 = 9.",
+          "90 ÷ 10 = 9.",
           "So x = 9."
         ],
-        "check": "Check: put 9 back in. 10 x 9 = 90, which matches the equation.",
+        "check": "Check: put 9 back in. 10 × 9 = 90, which matches the equation.",
         "mistakes": {
-          "B": "900 comes from multiplying 90 x 10. Undo multiplying by dividing instead.",
+          "B": "900 comes from multiplying 90 × 10. Undo multiplying by dividing instead.",
           "D": "80 comes from subtracting 90 - 10. The equation multiplies x by 10, so undo it by dividing."
         }
       },
@@ -1888,7 +1895,7 @@
       {
         "id": "4-2-q32",
         "section": "math",
-        "question": "Solve x / 7 = 4.",
+        "question": "Solve x ÷ 7 = 4.",
         "choices": {
           "A": "x = 28",
           "B": "x = 11",
@@ -1896,18 +1903,18 @@
           "D": "x = 1.75"
         },
         "correctAnswer": "A",
-        "explanation": "To undo dividing by 7, multiply both sides by 7: x = 4 x 7 = 28. Check: 28 / 7 = 4. True.",
+        "explanation": "To undo dividing by 7, multiply both sides by 7: x = 4 × 7 = 28. Check: 28 ÷ 7 = 4. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
           "x is divided by 7. To undo it, multiply both sides by 7.",
-          "4 x 7 = 28.",
+          "4 × 7 = 28.",
           "So x = 28."
         ],
-        "check": "Check: put 28 back in. 28 / 7 = 4, which matches the equation.",
+        "check": "Check: put 28 back in. 28 ÷ 7 = 4, which matches the equation.",
         "mistakes": {
           "B": "11 comes from adding 4 + 7. The equation divides x by 7, so undo it by multiplying.",
-          "D": "1.75 comes from dividing 7 / 4. To undo dividing by 7, multiply 4 x 7."
+          "D": "1.75 comes from dividing 7 ÷ 4. To undo dividing by 7, multiply 4 × 7."
         }
       },
       {
@@ -1921,18 +1928,18 @@
           "D": "x = 4"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 12: x = 48 / 12 = 4. Check: 12 x 4 = 48. True.",
+        "explanation": "Divide both sides by 12: x = 48 ÷ 12 = 4. Check: 12 × 4 = 48. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 12. To undo it, divide both sides by 12.",
-          "48 / 12 = 4.",
+          "48 ÷ 12 = 4.",
           "So x = 4."
         ],
-        "check": "Check: put 4 back in. 12 x 4 = 48, which matches the equation.",
+        "check": "Check: put 4 back in. 12 × 4 = 48, which matches the equation.",
         "mistakes": {
           "B": "36 comes from subtracting 48 - 12. The equation multiplies x by 12, so undo it by dividing.",
-          "C": "576 comes from multiplying 48 x 12. Undo multiplying by dividing instead."
+          "C": "576 comes from multiplying 48 × 12. Undo multiplying by dividing instead."
         }
       },
       {
@@ -1946,17 +1953,17 @@
           "D": "They should multiply by 25"
         },
         "correctAnswer": "B",
-        "explanation": "To undo multiplying by 5, you DIVIDE both sides by 5: x = 25 / 5 = 5. Subtracting 5 would not isolate x.",
+        "explanation": "To undo multiplying by 5, you DIVIDE both sides by 5: x = 25 ÷ 5 = 5. Subtracting 5 would not isolate x.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "hard",
         "steps": [
           "In 5x = 25, x is multiplied by 5.",
           "To undo multiplying by 5, divide both sides by 5.",
           "The student subtracted 5 on both sides, which is not the opposite move.",
-          "The right move gives x = 25 / 5 = 5.",
+          "The right move gives x = 25 ÷ 5 = 5.",
           "So the answer is \"They should DIVIDE both sides by 5 to undo the multiplication\"."
         ],
-        "check": "Check: 5 x 5 = 25, so x = 5 is right.",
+        "check": "Check: 5 × 5 = 25, so x = 5 is right.",
         "mistakes": {
           "A": "It is not correct. Subtracting 5 from 5x leaves 5x - 5, so x is not alone.",
           "C": "Adding 5 does not undo multiplying by 5. The opposite of multiplying is dividing.",
@@ -1985,7 +1992,7 @@
         "check": "Check: put 30 back in. 30 - 15 = 15, which matches the equation.",
         "mistakes": {
           "A": "0 comes from subtracting 15 - 15. The equation subtracts 15 from x, so undo it by adding.",
-          "C": "225 comes from multiplying 15 x 15. Add 15 instead."
+          "C": "225 comes from multiplying 15 × 15. Add 15 instead."
         }
       },
       {
@@ -2024,15 +2031,15 @@
           "D": "x = 72"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 9: x = 81 / 9 = 9. Check: 9 x 9 = 81. True.",
+        "explanation": "Divide both sides by 9: x = 81 ÷ 9 = 9. Check: 9 × 9 = 81. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 9. To undo it, divide both sides by 9.",
-          "81 / 9 = 9.",
+          "81 ÷ 9 = 9.",
           "So x = 9."
         ],
-        "check": "Check: put 9 back in. 9 x 9 = 81, which matches the equation.",
+        "check": "Check: put 9 back in. 9 × 9 = 81, which matches the equation.",
         "mistakes": {
           "B": "90 comes from adding 81 + 9. The equation multiplies x by 9, so undo it by dividing.",
           "D": "72 comes from subtracting 81 - 9. The equation multiplies x by 9, so undo it by dividing."
@@ -2068,7 +2075,7 @@
       {
         "id": "4-2-q39",
         "section": "math",
-        "question": "Solve x / 2 = 11.",
+        "question": "Solve x ÷ 2 = 11.",
         "choices": {
           "A": "x = 5.5",
           "B": "x = 13",
@@ -2076,17 +2083,17 @@
           "D": "x = 22"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply both sides by 2: x = 11 x 2 = 22. Check: 22 / 2 = 11. True.",
+        "explanation": "Multiply both sides by 2: x = 11 × 2 = 22. Check: 22 ÷ 2 = 11. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is divided by 2. To undo it, multiply both sides by 2.",
-          "11 x 2 = 22.",
+          "11 × 2 = 22.",
           "So x = 22."
         ],
-        "check": "Check: put 22 back in. 22 / 2 = 11, which matches the equation.",
+        "check": "Check: put 22 back in. 22 ÷ 2 = 11, which matches the equation.",
         "mistakes": {
-          "A": "5.5 comes from dividing 11 / 2. Undo dividing by multiplying instead.",
+          "A": "5.5 comes from dividing 11 ÷ 2. Undo dividing by multiplying instead.",
           "B": "13 comes from adding 11 + 2. The equation divides x by 2, so undo it by multiplying.",
           "C": "9 comes from subtracting 11 - 2. The equation divides x by 2, so undo it by multiplying."
         }
@@ -2102,15 +2109,15 @@
           "D": "x = 60"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 6: x = 54 / 6 = 9. Check: 6 x 9 = 54. True.",
+        "explanation": "Divide both sides by 6: x = 54 ÷ 6 = 9. Check: 6 × 9 = 54. True.",
         "standard": "MA.6.AR.2.1",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 6. To undo it, divide both sides by 6.",
-          "54 / 6 = 9.",
+          "54 ÷ 6 = 9.",
           "So x = 9."
         ],
-        "check": "Check: put 9 back in. 6 x 9 = 54, which matches the equation.",
+        "check": "Check: put 9 back in. 6 × 9 = 54, which matches the equation.",
         "mistakes": {
           "B": "48 comes from subtracting 54 - 6. The equation multiplies x by 6, so undo it by dividing.",
           "D": "60 comes from adding 54 + 6. The equation multiplies x by 6, so undo it by dividing."
@@ -2144,7 +2151,7 @@
         "mistakes": {
           "A": "16 comes from adding 11 + 5. The equation adds 5 to x, so undo it by subtracting.",
           "C": "5 is just the 5 from the equation. Subtract 5 from 11 to find x.",
-          "D": "55 comes from multiplying 11 x 5. Subtract 5 instead."
+          "D": "55 comes from multiplying 11 × 5. Subtract 5 instead."
         }
       },
       {
@@ -2169,7 +2176,7 @@
         "check": "Check: put 11 back in. 11 - 3 = 8, which matches the equation.",
         "mistakes": {
           "B": "5 comes from subtracting 8 - 3. The equation subtracts 3 from x, so undo it by adding.",
-          "C": "24 comes from multiplying 8 x 3. Add 3 instead.",
+          "C": "24 comes from multiplying 8 × 3. Add 3 instead.",
           "D": "3 is just the 3 from the equation. Add 3 to 8 to find x."
         }
       },
@@ -2220,7 +2227,7 @@
         "check": "Check: put 15 back in. 15 - 10 = 5, which matches the equation.",
         "mistakes": {
           "A": "5 comes from subtracting the numbers 10 and 5 instead of adding them. Undo the subtraction by adding 10.",
-          "B": "50 comes from multiplying 5 x 10. Add 10 instead."
+          "B": "50 comes from multiplying 5 × 10. Add 10 instead."
         }
       },
       {
@@ -2246,7 +2253,7 @@
         "mistakes": {
           "A": "20 comes from adding 14 + 6. The equation adds 6 to x, so undo it by subtracting.",
           "C": "6 is just the 6 from the equation. Subtract 6 from 14 to find x.",
-          "D": "84 comes from multiplying 14 x 6. Subtract 6 instead."
+          "D": "84 comes from multiplying 14 × 6. Subtract 6 instead."
         }
       },
       {
@@ -2279,7 +2286,7 @@
       {
         "id": "4-3-q7",
         "section": "math",
-        "question": "Tom spent $7 and had $15 left. Which equation finds how much he started with?",
+        "question": "Tom spent $7 and had $15 left. Which equation matches the story?",
         "choices": {
           "A": "x + 7 = 15",
           "B": "7x = 15",
@@ -2300,7 +2307,7 @@
         "mistakes": {
           "A": "x + 7 = 15 adds 7, but 'spent' means subtract.",
           "B": "7x = 15 multiplies by 7, but 'spent' means subtract.",
-          "D": "x - 15 = 7 has 7 and 15 in the wrong places. 15 is the total, so it goes after the equals sign."
+          "D": "x - 15 = 7 says he spent $15 and had $7 left. That swaps the 7 and the 15 from the story."
         }
       },
       {
@@ -2325,7 +2332,7 @@
         "check": "Check: put 18 back in. 18 + 12 = 30, which matches the equation.",
         "mistakes": {
           "A": "42 comes from adding 30 + 12. The equation adds 12 to x, so undo it by subtracting.",
-          "C": "360 comes from multiplying 30 x 12. Subtract 12 instead."
+          "C": "360 comes from multiplying 30 × 12. Subtract 12 instead."
         }
       },
       {
@@ -2350,7 +2357,7 @@
         "check": "Check: put 80 back in. 80 - 24 = 56, which matches the equation.",
         "mistakes": {
           "A": "32 comes from subtracting 56 - 24. The equation subtracts 24 from p, so undo it by adding.",
-          "C": "1344 comes from multiplying 56 x 24. Add 24 instead.",
+          "C": "1344 comes from multiplying 56 × 24. Add 24 instead.",
           "D": "56 is the number on the right side. Add 24 to it to find p."
         }
       },
@@ -2376,7 +2383,7 @@
         "check": "Check: put 33 back in. 33 - 8 = 25, which matches the equation.",
         "mistakes": {
           "A": "17 comes from subtracting 25 - 8. The equation subtracts 8 from x, so undo it by adding.",
-          "B": "200 comes from multiplying 25 x 8. Add 8 instead.",
+          "B": "200 comes from multiplying 25 × 8. Add 8 instead.",
           "D": "8 is just the 8 from the equation. Add 8 to 25 to find x."
         }
       },
@@ -2403,7 +2410,7 @@
         "mistakes": {
           "B": "6 is just the 6 from the equation. Subtract 6 from 13 to find x.",
           "C": "19 comes from adding 13 + 6. The equation adds 6 to x, so undo it by subtracting.",
-          "D": "78 comes from multiplying 13 x 6. Subtract 6 instead."
+          "D": "78 comes from multiplying 13 × 6. Subtract 6 instead."
         }
       },
       {
@@ -2429,7 +2436,7 @@
         "mistakes": {
           "A": "4 comes from subtracting 9 - 5. The equation subtracts 5 from x, so undo it by adding.",
           "B": "5 is just the 5 from the equation. Add 5 to 9 to find x.",
-          "C": "45 comes from multiplying 9 x 5. Add 5 instead."
+          "C": "45 comes from multiplying 9 × 5. Add 5 instead."
         }
       },
       {
@@ -2454,7 +2461,7 @@
         "check": "Check: put 8 back in. 8 + 2 = 10, which matches the equation.",
         "mistakes": {
           "A": "12 comes from adding 10 + 2. The equation adds 2 to x, so undo it by subtracting.",
-          "C": "20 comes from multiplying 10 x 2. Subtract 2 instead."
+          "C": "20 comes from multiplying 10 × 2. Subtract 2 instead."
         }
       },
       {
@@ -2479,7 +2486,7 @@
         "check": "Check: put 14 back in. 14 - 7 = 7, which matches the equation.",
         "mistakes": {
           "A": "0 comes from subtracting 7 - 7. The equation subtracts 7 from x, so undo it by adding.",
-          "B": "49 comes from multiplying 7 x 7. Add 7 instead."
+          "B": "49 comes from multiplying 7 × 7. Add 7 instead."
         }
       },
       {
@@ -2505,7 +2512,7 @@
         "mistakes": {
           "B": "31 comes from adding 20 + 11. The equation adds 11 to x, so undo it by subtracting.",
           "C": "11 is just the 11 from the equation. Subtract 11 from 20 to find x.",
-          "D": "220 comes from multiplying 20 x 11. Subtract 11 instead."
+          "D": "220 comes from multiplying 20 × 11. Subtract 11 instead."
         }
       },
       {
@@ -2529,7 +2536,7 @@
         ],
         "check": "Check: put 13 back in. 13 + 5 = 18, which matches the equation.",
         "mistakes": {
-          "A": "90 comes from multiplying 18 x 5. Subtract 5 instead.",
+          "A": "90 comes from multiplying 18 × 5. Subtract 5 instead.",
           "B": "23 comes from adding 18 + 5. The equation adds 5 to x, so undo it by subtracting.",
           "D": "5 is just the 5 from the equation. Subtract 5 from 18 to find x."
         }
@@ -2610,7 +2617,7 @@
         "check": "Check: put 25 back in. 25 + 15 = 40, which matches the equation.",
         "mistakes": {
           "B": "55 comes from adding 40 + 15. The equation adds 15 to x, so undo it by subtracting.",
-          "C": "600 comes from multiplying 40 x 15. Subtract 15 instead.",
+          "C": "600 comes from multiplying 40 × 15. Subtract 15 instead.",
           "D": "15 is just the 15 from the equation. Subtract 15 from 40 to find x."
         }
       },
@@ -2637,7 +2644,7 @@
         "mistakes": {
           "A": "8 comes from subtracting the numbers 14 and 6 instead of adding them. Undo the subtraction by adding 14.",
           "B": "14 is just the 14 from the equation. Add 14 to 6 to find x.",
-          "D": "84 comes from multiplying 6 x 14. Add 14 instead."
+          "D": "84 comes from multiplying 6 × 14. Add 14 instead."
         }
       },
       {
@@ -2663,7 +2670,7 @@
         "mistakes": {
           "B": "42 comes from adding 30 + 12. The equation adds 12 to x, so undo it by subtracting.",
           "C": "12 is just the 12 from the equation. Subtract 12 from 30 to find x.",
-          "D": "360 comes from multiplying 30 x 12. Subtract 12 instead."
+          "D": "360 comes from multiplying 30 × 12. Subtract 12 instead."
         }
       },
       {
@@ -2740,7 +2747,7 @@
         "check": "Check: put 25 back in. 25 - 20 = 5, which matches the equation.",
         "mistakes": {
           "A": "15 comes from subtracting the numbers 20 and 5 instead of adding them. Undo the subtraction by adding 20.",
-          "D": "100 comes from multiplying 5 x 20. Add 20 instead."
+          "D": "100 comes from multiplying 5 × 20. Add 20 instead."
         }
       },
       {
@@ -2766,13 +2773,13 @@
         "mistakes": {
           "B": "23 comes from adding 16 + 7. The equation adds 7 to x, so undo it by subtracting.",
           "C": "7 is just the 7 from the equation. Subtract 7 from 16 to find x.",
-          "D": "112 comes from multiplying 16 x 7. Subtract 7 instead."
+          "D": "112 comes from multiplying 16 × 7. Subtract 7 instead."
         }
       },
       {
         "id": "4-3-q26",
         "section": "math",
-        "question": "A jar lost 13 marbles and now has 27. Which equation finds the starting amount?",
+        "question": "A jar lost 13 marbles and now has 27. Which equation matches the story?",
         "choices": {
           "A": "x + 13 = 27",
           "B": "13x = 27",
@@ -2793,7 +2800,7 @@
         "mistakes": {
           "A": "x + 13 = 27 adds 13, but 'lost' means subtract.",
           "B": "13x = 27 multiplies by 13, but 'lost' means subtract.",
-          "C": "x - 27 = 13 has 13 and 27 in the wrong places. 27 is the total, so it goes after the equals sign."
+          "C": "x - 27 = 13 says the jar lost 27 marbles and has 13 left. That swaps the 13 and the 27 from the story."
         }
       },
       {
@@ -2818,7 +2825,7 @@
         "check": "Check: put 60 back in. 60 - 10 = 50, which matches the equation.",
         "mistakes": {
           "A": "40 comes from subtracting 50 - 10. The equation subtracts 10 from x, so undo it by adding.",
-          "B": "500 comes from multiplying 50 x 10. Add 10 instead.",
+          "B": "500 comes from multiplying 50 × 10. Add 10 instead.",
           "D": "10 is just the 10 from the equation. Add 10 to 50 to find x."
         }
       },
@@ -2845,7 +2852,7 @@
         "mistakes": {
           "A": "31 comes from adding 22 + 9. The equation adds 9 to x, so undo it by subtracting.",
           "C": "9 is just the 9 from the equation. Subtract 9 from 22 to find x.",
-          "D": "198 comes from multiplying 22 x 9. Subtract 9 instead."
+          "D": "198 comes from multiplying 22 × 9. Subtract 9 instead."
         }
       },
       {
@@ -2870,7 +2877,7 @@
         "check": "Check: put 24 back in. 24 - 6 = 18, which matches the equation.",
         "mistakes": {
           "A": "12 comes from subtracting 18 - 6. The equation subtracts 6 from x, so undo it by adding.",
-          "B": "108 comes from multiplying 18 x 6. Add 6 instead.",
+          "B": "108 comes from multiplying 18 × 6. Add 6 instead.",
           "C": "6 is just the 6 from the equation. Add 6 to 18 to find x."
         }
       },
@@ -2897,7 +2904,7 @@
         "mistakes": {
           "A": "43 comes from adding 35 + 8. The equation adds 8 to x, so undo it by subtracting.",
           "B": "8 is just the 8 from the equation. Subtract 8 from 35 to find x.",
-          "D": "280 comes from multiplying 35 x 8. Subtract 8 instead."
+          "D": "280 comes from multiplying 35 × 8. Subtract 8 instead."
         }
       },
       {
@@ -2973,7 +2980,7 @@
         "mistakes": {
           "A": "7 comes from subtracting 35 - 28. The equation subtracts 28 from x, so undo it by adding.",
           "C": "28 is just the 28 from the equation. Add 28 to 35 to find x.",
-          "D": "980 comes from multiplying 35 x 28. Add 28 instead."
+          "D": "980 comes from multiplying 35 × 28. Add 28 instead."
         }
       },
       {
@@ -3075,7 +3082,7 @@
         "check": "Check: put 25 back in. 25 + 6 = 31, which matches the equation.",
         "mistakes": {
           "A": "37 comes from adding 31 + 6. The equation adds 6 to x, so undo it by subtracting.",
-          "B": "186 comes from multiplying 31 x 6. Subtract 6 instead.",
+          "B": "186 comes from multiplying 31 × 6. Subtract 6 instead.",
           "C": "6 is just the 6 from the equation. Subtract 6 from 31 to find x."
         }
       },
@@ -3101,7 +3108,7 @@
         "check": "Check: put 22 back in. 22 - 11 = 11, which matches the equation.",
         "mistakes": {
           "B": "0 comes from subtracting 11 - 11. The equation subtracts 11 from x, so undo it by adding.",
-          "C": "121 comes from multiplying 11 x 11. Add 11 instead.",
+          "C": "121 comes from multiplying 11 × 11. Add 11 instead.",
           "D": "11 is just the 11 from the equation. Add 11 to 11 to find x."
         }
       },
@@ -3128,7 +3135,7 @@
         "mistakes": {
           "A": "20 comes from adding 14 + 6. The equation adds 6 to x, so undo it by subtracting.",
           "B": "6 is just the 6 from the equation. Subtract 6 from 14 to find x.",
-          "D": "84 comes from multiplying 14 x 6. Subtract 6 instead."
+          "D": "84 comes from multiplying 14 × 6. Subtract 6 instead."
         }
       },
       {
@@ -3172,19 +3179,19 @@
           "D": "x = 54"
         },
         "correctAnswer": "A",
-        "explanation": "Divide both sides by 3: x = 18 / 3 = 6. Check: 3 x 6 = 18. True.",
+        "explanation": "Divide both sides by 3: x = 18 ÷ 3 = 6. Check: 3 × 6 = 18. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 3. To undo it, divide both sides by 3.",
-          "18 / 3 = 6.",
+          "18 ÷ 3 = 6.",
           "So x = 6."
         ],
-        "check": "Check: put 6 back in. 3 x 6 = 18, which matches the equation.",
+        "check": "Check: put 6 back in. 3 × 6 = 18, which matches the equation.",
         "mistakes": {
           "B": "15 comes from subtracting 18 - 3. The equation multiplies x by 3, so undo it by dividing.",
           "C": "21 comes from adding 18 + 3. The equation multiplies x by 3, so undo it by dividing.",
-          "D": "54 comes from multiplying 18 x 3. Undo multiplying by dividing instead."
+          "D": "54 comes from multiplying 18 × 3. Undo multiplying by dividing instead."
         }
       },
       {
@@ -3198,15 +3205,15 @@
           "D": "x = 7"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 7: x = 49 / 7 = 7. Check: 7 x 7 = 49. True.",
+        "explanation": "Divide both sides by 7: x = 49 ÷ 7 = 7. Check: 7 × 7 = 49. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 7. To undo it, divide both sides by 7.",
-          "49 / 7 = 7.",
+          "49 ÷ 7 = 7.",
           "So x = 7."
         ],
-        "check": "Check: put 7 back in. 7 x 7 = 49, which matches the equation.",
+        "check": "Check: put 7 back in. 7 × 7 = 49, which matches the equation.",
         "mistakes": {
           "C": "42 comes from subtracting 49 - 7. The equation multiplies x by 7, so undo it by dividing."
         }
@@ -3214,7 +3221,7 @@
       {
         "id": "4-4-q3",
         "section": "math",
-        "question": "Solve x / 2 = 9.",
+        "question": "Solve x ÷ 2 = 9.",
         "choices": {
           "A": "x = 4.5",
           "B": "x = 7",
@@ -3222,17 +3229,17 @@
           "D": "x = 11"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply both sides by 2: x = 9 x 2 = 18. Check: 18 / 2 = 9. True.",
+        "explanation": "Multiply both sides by 2: x = 9 × 2 = 18. Check: 18 ÷ 2 = 9. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is divided by 2. To undo it, multiply both sides by 2.",
-          "9 x 2 = 18.",
+          "9 × 2 = 18.",
           "So x = 18."
         ],
-        "check": "Check: put 18 back in. 18 / 2 = 9, which matches the equation.",
+        "check": "Check: put 18 back in. 18 ÷ 2 = 9, which matches the equation.",
         "mistakes": {
-          "A": "4.5 comes from dividing 9 / 2. Undo dividing by multiplying instead.",
+          "A": "4.5 comes from dividing 9 ÷ 2. Undo dividing by multiplying instead.",
           "B": "7 comes from subtracting 9 - 2. The equation divides x by 2, so undo it by multiplying.",
           "D": "11 comes from adding 9 + 2. The equation divides x by 2, so undo it by multiplying."
         }
@@ -3240,7 +3247,7 @@
       {
         "id": "4-4-q4",
         "section": "math",
-        "question": "Solve x / 5 = 4.",
+        "question": "Solve x ÷ 5 = 4.",
         "choices": {
           "A": "x = 9",
           "B": "x = 20",
@@ -3248,18 +3255,18 @@
           "D": "x = 45"
         },
         "correctAnswer": "B",
-        "explanation": "Multiply both sides by 5: x = 4 x 5 = 20. Check: 20 / 5 = 4. True.",
+        "explanation": "Multiply both sides by 5: x = 4 × 5 = 20. Check: 20 ÷ 5 = 4. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is divided by 5. To undo it, multiply both sides by 5.",
-          "4 x 5 = 20.",
+          "4 × 5 = 20.",
           "So x = 20."
         ],
-        "check": "Check: put 20 back in. 20 / 5 = 4, which matches the equation.",
+        "check": "Check: put 20 back in. 20 ÷ 5 = 4, which matches the equation.",
         "mistakes": {
           "A": "9 comes from adding 4 + 5. The equation divides x by 5, so undo it by multiplying.",
-          "C": "1.25 comes from dividing 5 / 4. To undo dividing by 5, multiply 4 x 5."
+          "C": "1.25 comes from dividing 5 ÷ 4. To undo dividing by 5, multiply 4 × 5."
         }
       },
       {
@@ -3273,16 +3280,16 @@
           "D": "Subtract 42"
         },
         "correctAnswer": "B",
-        "explanation": "Division undoes multiplication: divide both sides by 6 to get x = 42 / 6 = 7.",
+        "explanation": "Division undoes multiplication: divide both sides by 6 to get x = 42 ÷ 6 = 7.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "In 6x = 42, x is multiplied by 6.",
           "The opposite of multiplying is dividing. So divide both sides by 6.",
-          "Right side: 42 / 6 = 7, so x = 7.",
+          "Right side: 42 ÷ 6 = 7, so x = 7.",
           "So the answer is \"Divide by 6\"."
         ],
-        "check": "Check: divide both sides by 6 gives x = 7. Put it back: 6 x 7 = 42.",
+        "check": "Check: divide both sides by 6 gives x = 7. Put it back: 6 × 7 = 42.",
         "mistakes": {
           "A": "Multiply by 6 again does not undo it. The opposite of multiplying is dividing.",
           "C": "Add 6 does not undo multiplying by 6. The opposite of multiplying is dividing.",
@@ -3300,15 +3307,15 @@
           "D": "x = 63"
         },
         "correctAnswer": "A",
-        "explanation": "Divide both sides by 9: x = 72 / 9 = 8. Check: 9 x 8 = 72. True.",
+        "explanation": "Divide both sides by 9: x = 72 ÷ 9 = 8. Check: 9 × 8 = 72. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 9. To undo it, divide both sides by 9.",
-          "72 / 9 = 8.",
+          "72 ÷ 9 = 8.",
           "So x = 8."
         ],
-        "check": "Check: put 8 back in. 9 x 8 = 72, which matches the equation.",
+        "check": "Check: put 8 back in. 9 × 8 = 72, which matches the equation.",
         "mistakes": {
           "D": "63 comes from subtracting 72 - 9. The equation multiplies x by 9, so undo it by dividing."
         }
@@ -3319,7 +3326,7 @@
         "question": "Which equation matches: '8 times a number is 56'?",
         "choices": {
           "A": "x + 8 = 56",
-          "B": "x / 8 = 56",
+          "B": "x ÷ 8 = 56",
           "C": "8x = 56",
           "D": "x - 8 = 56"
         },
@@ -3333,17 +3340,17 @@
           "'Is 56' means = 56.",
           "So the equation is 8x = 56."
         ],
-        "check": "Check: solving gives x = 7. 8 x 7 = 56, so it fits the words.",
+        "check": "Check: solving gives x = 7. 8 × 7 = 56, so it fits the words.",
         "mistakes": {
           "A": "x + 8 = 56 adds 8, but 'times' means multiply.",
-          "B": "x / 8 = 56 divides by 8, but 'times' means multiply.",
+          "B": "x ÷ 8 = 56 divides by 8, but 'times' means multiply.",
           "D": "x - 8 = 56 subtracts 8, but 'times' means multiply."
         }
       },
       {
         "id": "4-4-q8",
         "section": "math",
-        "question": "6 students shared pencils equally and each got 4. Solve p / 6 = 4 for the total pencils.",
+        "question": "6 students shared pencils equally and each got 4. Solve p ÷ 6 = 4 for the total pencils.",
         "choices": {
           "A": "p = 10",
           "B": "p = 2",
@@ -3351,18 +3358,18 @@
           "D": "p = 24"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply both sides by 6: p = 4 x 6 = 24. Check: 24 / 6 = 4. True.",
+        "explanation": "Multiply both sides by 6: p = 4 × 6 = 24. Check: 24 ÷ 6 = 4. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "p is divided by 6. To undo it, multiply both sides by 6.",
-          "4 x 6 = 24.",
+          "4 × 6 = 24.",
           "So p = 24. There were 24 pencils in all."
         ],
-        "check": "Check: put 24 back in. 24 / 6 = 4, which matches the equation.",
+        "check": "Check: put 24 back in. 24 ÷ 6 = 4, which matches the equation.",
         "mistakes": {
           "A": "10 comes from adding 4 + 6. The equation divides p by 6, so undo it by multiplying.",
-          "C": "1.5 comes from dividing 6 / 4. To undo dividing by 6, multiply 4 x 6."
+          "C": "1.5 comes from dividing 6 ÷ 4. To undo dividing by 6, multiply 4 × 6."
         }
       },
       {
@@ -3376,15 +3383,15 @@
           "D": "x = 5"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 12: x = 60 / 12 = 5. Check: 12 x 5 = 60. True.",
+        "explanation": "Divide both sides by 12: x = 60 ÷ 12 = 5. Check: 12 × 5 = 60. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 12. To undo it, divide both sides by 12.",
-          "60 / 12 = 5.",
+          "60 ÷ 12 = 5.",
           "So x = 5."
         ],
-        "check": "Check: put 5 back in. 12 x 5 = 60, which matches the equation.",
+        "check": "Check: put 5 back in. 12 × 5 = 60, which matches the equation.",
         "mistakes": {
           "C": "48 comes from subtracting 60 - 12. The equation multiplies x by 12, so undo it by dividing."
         }
@@ -3392,7 +3399,7 @@
       {
         "id": "4-4-q10",
         "section": "math",
-        "question": "A pizza was cut into equal slices. Each of 8 people got 3 slices. Solve s / 8 = 3 for total slices.",
+        "question": "A pizza was cut into equal slices. Each of 8 people got 3 slices. Solve s ÷ 8 = 3 for total slices.",
         "choices": {
           "A": "s = 24",
           "B": "s = 11",
@@ -3400,18 +3407,18 @@
           "D": "s = 2.67"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 8: s = 3 x 8 = 24. The pizza had 24 slices. Check: 24 / 8 = 3. True.",
+        "explanation": "Multiply both sides by 8: s = 3 × 8 = 24. The pizza had 24 slices. Check: 24 ÷ 8 = 3. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "hard",
         "steps": [
           "s is divided by 8. To undo it, multiply both sides by 8.",
-          "3 x 8 = 24.",
+          "3 × 8 = 24.",
           "So s = 24. The pizza had 24 slices."
         ],
-        "check": "Check: put 24 back in. 24 / 8 = 3, which matches the equation.",
+        "check": "Check: put 24 back in. 24 ÷ 8 = 3, which matches the equation.",
         "mistakes": {
           "B": "11 comes from adding 3 + 8. The equation divides s by 8, so undo it by multiplying.",
-          "D": "2.67 comes from dividing 8 / 3. To undo dividing by 8, multiply 3 x 8."
+          "D": "2.67 comes from dividing 8 ÷ 3. To undo dividing by 8, multiply 3 × 8."
         }
       },
       {
@@ -3425,17 +3432,17 @@
           "D": "x = 30"
         },
         "correctAnswer": "B",
-        "explanation": "Divide both sides by 5: x = 25 / 5 = 5. Check: 5 x 5 = 25. True.",
+        "explanation": "Divide both sides by 5: x = 25 ÷ 5 = 5. Check: 5 × 5 = 25. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 5. To undo it, divide both sides by 5.",
-          "25 / 5 = 5.",
+          "25 ÷ 5 = 5.",
           "So x = 5."
         ],
-        "check": "Check: put 5 back in. 5 x 5 = 25, which matches the equation.",
+        "check": "Check: put 5 back in. 5 × 5 = 25, which matches the equation.",
         "mistakes": {
-          "A": "125 comes from multiplying 25 x 5. Undo multiplying by dividing instead.",
+          "A": "125 comes from multiplying 25 × 5. Undo multiplying by dividing instead.",
           "C": "20 comes from subtracting 25 - 5. The equation multiplies x by 5, so undo it by dividing.",
           "D": "30 comes from adding 25 + 5. The equation multiplies x by 5, so undo it by dividing."
         }
@@ -3451,15 +3458,15 @@
           "D": "x = 9"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 4: x = 32 / 4 = 8. Check: 4 x 8 = 32. True.",
+        "explanation": "Divide both sides by 4: x = 32 ÷ 4 = 8. Check: 4 × 8 = 32. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 4. To undo it, divide both sides by 4.",
-          "32 / 4 = 8.",
+          "32 ÷ 4 = 8.",
           "So x = 8."
         ],
-        "check": "Check: put 8 back in. 4 x 8 = 32, which matches the equation.",
+        "check": "Check: put 8 back in. 4 × 8 = 32, which matches the equation.",
         "mistakes": {
           "B": "28 comes from subtracting 32 - 4. The equation multiplies x by 4, so undo it by dividing."
         }
@@ -3467,7 +3474,7 @@
       {
         "id": "4-4-q13",
         "section": "math",
-        "question": "Solve x / 3 = 7.",
+        "question": "Solve x ÷ 3 = 7.",
         "choices": {
           "A": "x = 4",
           "B": "x = 10",
@@ -3475,25 +3482,25 @@
           "D": "x = 21"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply both sides by 3: x = 7 x 3 = 21. Check: 21 / 3 = 7. True.",
+        "explanation": "Multiply both sides by 3: x = 7 × 3 = 21. Check: 21 ÷ 3 = 7. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is divided by 3. To undo it, multiply both sides by 3.",
-          "7 x 3 = 21.",
+          "7 × 3 = 21.",
           "So x = 21."
         ],
-        "check": "Check: put 21 back in. 21 / 3 = 7, which matches the equation.",
+        "check": "Check: put 21 back in. 21 ÷ 3 = 7, which matches the equation.",
         "mistakes": {
           "A": "4 comes from subtracting 7 - 3. The equation divides x by 3, so undo it by multiplying.",
           "B": "10 comes from adding 7 + 3. The equation divides x by 3, so undo it by multiplying.",
-          "C": "2.33 comes from dividing 7 / 3. Undo dividing by multiplying instead."
+          "C": "2.33 comes from dividing 7 ÷ 3. Undo dividing by multiplying instead."
         }
       },
       {
         "id": "4-4-q14",
         "section": "math",
-        "question": "Solve x / 4 = 6.",
+        "question": "Solve x ÷ 4 = 6.",
         "choices": {
           "A": "x = 24",
           "B": "x = 10",
@@ -3501,18 +3508,18 @@
           "D": "x = 2"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 4: x = 6 x 4 = 24. Check: 24 / 4 = 6. True.",
+        "explanation": "Multiply both sides by 4: x = 6 × 4 = 24. Check: 24 ÷ 4 = 6. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is divided by 4. To undo it, multiply both sides by 4.",
-          "6 x 4 = 24.",
+          "6 × 4 = 24.",
           "So x = 24."
         ],
-        "check": "Check: put 24 back in. 24 / 4 = 6, which matches the equation.",
+        "check": "Check: put 24 back in. 24 ÷ 4 = 6, which matches the equation.",
         "mistakes": {
           "B": "10 comes from adding 6 + 4. The equation divides x by 4, so undo it by multiplying.",
-          "C": "1.5 comes from dividing 6 / 4. Undo dividing by multiplying instead.",
+          "C": "1.5 comes from dividing 6 ÷ 4. Undo dividing by multiplying instead.",
           "D": "2 comes from subtracting 6 - 4. The equation divides x by 4, so undo it by multiplying."
         }
       },
@@ -3527,15 +3534,15 @@
           "D": "x = 56"
         },
         "correctAnswer": "B",
-        "explanation": "Divide both sides by 8: x = 64 / 8 = 8. Check: 8 x 8 = 64. True.",
+        "explanation": "Divide both sides by 8: x = 64 ÷ 8 = 8. Check: 8 × 8 = 64. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 8. To undo it, divide both sides by 8.",
-          "64 / 8 = 8.",
+          "64 ÷ 8 = 8.",
           "So x = 8."
         ],
-        "check": "Check: put 8 back in. 8 x 8 = 64, which matches the equation.",
+        "check": "Check: put 8 back in. 8 × 8 = 64, which matches the equation.",
         "mistakes": {
           "D": "56 comes from subtracting 64 - 8. The equation multiplies x by 8, so undo it by dividing."
         }
@@ -3551,16 +3558,16 @@
           "D": "Subtract 35"
         },
         "correctAnswer": "C",
-        "explanation": "Division undoes multiplication: divide both sides by 7 to get x = 35 / 7 = 5.",
+        "explanation": "Division undoes multiplication: divide both sides by 7 to get x = 35 ÷ 7 = 5.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "In 7x = 35, x is multiplied by 7.",
           "The opposite of multiplying is dividing. So divide both sides by 7.",
-          "Right side: 35 / 7 = 5, so x = 5.",
+          "Right side: 35 ÷ 7 = 5, so x = 5.",
           "So the answer is \"Divide by 7\"."
         ],
-        "check": "Check: divide both sides by 7 gives x = 5. Put it back: 7 x 5 = 35.",
+        "check": "Check: divide both sides by 7 gives x = 5. Put it back: 7 × 5 = 35.",
         "mistakes": {
           "A": "Multiply by 7 again does not undo it. The opposite of multiplying is dividing.",
           "B": "Add 7 does not undo multiplying by 7. The opposite of multiplying is dividing.",
@@ -3570,7 +3577,7 @@
       {
         "id": "4-4-q17",
         "section": "math",
-        "question": "To solve x / 9 = 2, what operation do you use on both sides?",
+        "question": "To solve x ÷ 9 = 2, what operation do you use on both sides?",
         "choices": {
           "A": "Multiply by 9",
           "B": "Divide by 9",
@@ -3578,16 +3585,16 @@
           "D": "Add 2"
         },
         "correctAnswer": "A",
-        "explanation": "Multiplication undoes division: multiply both sides by 9 to get x = 2 x 9 = 18.",
+        "explanation": "Multiplication undoes division: multiply both sides by 9 to get x = 2 × 9 = 18.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
-          "In x / 9 = 2, x is divided by 9.",
+          "In x ÷ 9 = 2, x is divided by 9.",
           "The opposite of dividing is multiplying. So multiply both sides by 9.",
-          "Right side: 2 x 9 = 18, so x = 18.",
+          "Right side: 2 × 9 = 18, so x = 18.",
           "So the answer is \"Multiply by 9\"."
         ],
-        "check": "Check: multiply both sides by 9 gives x = 18. Put it back: 18 / 9 = 2.",
+        "check": "Check: multiply both sides by 9 gives x = 18. Put it back: 18 ÷ 9 = 2.",
         "mistakes": {
           "B": "Divide by 9 again does not undo it. The opposite of dividing is multiplying.",
           "C": "Subtract 9 does not undo dividing by 9. The opposite of dividing is multiplying.",
@@ -3605,15 +3612,15 @@
           "D": "x = 8"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 11: x = 88 / 11 = 8. Check: 11 x 8 = 88. True.",
+        "explanation": "Divide both sides by 11: x = 88 ÷ 11 = 8. Check: 11 × 8 = 88. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 11. To undo it, divide both sides by 11.",
-          "88 / 11 = 8.",
+          "88 ÷ 11 = 8.",
           "So x = 8."
         ],
-        "check": "Check: put 8 back in. 11 x 8 = 88, which matches the equation.",
+        "check": "Check: put 8 back in. 11 × 8 = 88, which matches the equation.",
         "mistakes": {
           "B": "77 comes from subtracting 88 - 11. The equation multiplies x by 11, so undo it by dividing."
         }
@@ -3625,7 +3632,7 @@
         "choices": {
           "A": "x + 6 = 54",
           "B": "6x = 54",
-          "C": "x / 6 = 54",
+          "C": "x ÷ 6 = 54",
           "D": "x - 6 = 54"
         },
         "correctAnswer": "B",
@@ -3638,17 +3645,17 @@
           "'Is 54' means = 54.",
           "So the equation is 6x = 54."
         ],
-        "check": "Check: solving gives x = 9. 6 x 9 = 54, so it fits the words.",
+        "check": "Check: solving gives x = 9. 6 × 9 = 54, so it fits the words.",
         "mistakes": {
           "A": "x + 6 = 54 adds 6, but 'times' means multiply.",
-          "C": "x / 6 = 54 divides by 6, but 'times' means multiply.",
+          "C": "x ÷ 6 = 54 divides by 6, but 'times' means multiply.",
           "D": "x - 6 = 54 subtracts 6, but 'times' means multiply."
         }
       },
       {
         "id": "4-4-q20",
         "section": "math",
-        "question": "7 friends shared cards equally and each got 5. Solve c / 7 = 5 for the total cards.",
+        "question": "7 friends shared cards equally and each got 5. Solve c ÷ 7 = 5 for the total cards.",
         "choices": {
           "A": "c = 12",
           "B": "c = 2",
@@ -3656,18 +3663,18 @@
           "D": "c = 1.4"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply both sides by 7: c = 5 x 7 = 35. Check: 35 / 7 = 5. True.",
+        "explanation": "Multiply both sides by 7: c = 5 × 7 = 35. Check: 35 ÷ 7 = 5. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "c is divided by 7. To undo it, multiply both sides by 7.",
-          "5 x 7 = 35.",
+          "5 × 7 = 35.",
           "So c = 35. There were 35 cards in all."
         ],
-        "check": "Check: put 35 back in. 35 / 7 = 5, which matches the equation.",
+        "check": "Check: put 35 back in. 35 ÷ 7 = 5, which matches the equation.",
         "mistakes": {
           "A": "12 comes from adding 5 + 7. The equation divides c by 7, so undo it by multiplying.",
-          "D": "1.4 comes from dividing 7 / 5. To undo dividing by 7, multiply 5 x 7."
+          "D": "1.4 comes from dividing 7 ÷ 5. To undo dividing by 7, multiply 5 × 7."
         }
       },
       {
@@ -3681,15 +3688,15 @@
           "D": "x = 7"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 9: x = 54 / 9 = 6. Check: 9 x 6 = 54. True.",
+        "explanation": "Divide both sides by 9: x = 54 ÷ 9 = 6. Check: 9 × 6 = 54. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 9. To undo it, divide both sides by 9.",
-          "54 / 9 = 6.",
+          "54 ÷ 9 = 6.",
           "So x = 6."
         ],
-        "check": "Check: put 6 back in. 9 x 6 = 54, which matches the equation.",
+        "check": "Check: put 6 back in. 9 × 6 = 54, which matches the equation.",
         "mistakes": {
           "B": "45 comes from subtracting 54 - 9. The equation multiplies x by 9, so undo it by dividing."
         }
@@ -3697,7 +3704,7 @@
       {
         "id": "4-4-q22",
         "section": "math",
-        "question": "Solve x / 6 = 5.",
+        "question": "Solve x ÷ 6 = 5.",
         "choices": {
           "A": "x = 30",
           "B": "x = 11",
@@ -3705,18 +3712,18 @@
           "D": "x = 1"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 6: x = 5 x 6 = 30. Check: 30 / 6 = 5. True.",
+        "explanation": "Multiply both sides by 6: x = 5 × 6 = 30. Check: 30 ÷ 6 = 5. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is divided by 6. To undo it, multiply both sides by 6.",
-          "5 x 6 = 30.",
+          "5 × 6 = 30.",
           "So x = 30."
         ],
-        "check": "Check: put 30 back in. 30 / 6 = 5, which matches the equation.",
+        "check": "Check: put 30 back in. 30 ÷ 6 = 5, which matches the equation.",
         "mistakes": {
           "B": "11 comes from adding 5 + 6. The equation divides x by 6, so undo it by multiplying.",
-          "C": "1.2 comes from dividing 6 / 5. To undo dividing by 6, multiply 5 x 6."
+          "C": "1.2 comes from dividing 6 ÷ 5. To undo dividing by 6, multiply 5 × 6."
         }
       },
       {
@@ -3730,24 +3737,24 @@
           "D": "x = 9"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 3: x = 27 / 3 = 9. Check: 3 x 9 = 27. True.",
+        "explanation": "Divide both sides by 3: x = 27 ÷ 3 = 9. Check: 3 × 9 = 27. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 3. To undo it, divide both sides by 3.",
-          "27 / 3 = 9.",
+          "27 ÷ 3 = 9.",
           "So x = 9."
         ],
-        "check": "Check: put 9 back in. 3 x 9 = 27, which matches the equation.",
+        "check": "Check: put 9 back in. 3 × 9 = 27, which matches the equation.",
         "mistakes": {
           "B": "24 comes from subtracting 27 - 3. The equation multiplies x by 3, so undo it by dividing.",
-          "C": "81 comes from multiplying 27 x 3. Undo multiplying by dividing instead."
+          "C": "81 comes from multiplying 27 × 3. Undo multiplying by dividing instead."
         }
       },
       {
         "id": "4-4-q24",
         "section": "math",
-        "question": "Solve x / 7 = 3.",
+        "question": "Solve x ÷ 7 = 3.",
         "choices": {
           "A": "x = 10",
           "B": "x = 21",
@@ -3755,24 +3762,24 @@
           "D": "x = 4"
         },
         "correctAnswer": "B",
-        "explanation": "Multiply both sides by 7: x = 3 x 7 = 21. Check: 21 / 7 = 3. True.",
+        "explanation": "Multiply both sides by 7: x = 3 × 7 = 21. Check: 21 ÷ 7 = 3. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is divided by 7. To undo it, multiply both sides by 7.",
-          "3 x 7 = 21.",
+          "3 × 7 = 21.",
           "So x = 21."
         ],
-        "check": "Check: put 21 back in. 21 / 7 = 3, which matches the equation.",
+        "check": "Check: put 21 back in. 21 ÷ 7 = 3, which matches the equation.",
         "mistakes": {
           "A": "10 comes from adding 3 + 7. The equation divides x by 7, so undo it by multiplying.",
-          "C": "2.33 comes from dividing 7 / 3. To undo dividing by 7, multiply 3 x 7."
+          "C": "2.33 comes from dividing 7 ÷ 3. To undo dividing by 7, multiply 3 × 7."
         }
       },
       {
         "id": "4-4-q25",
         "section": "math",
-        "question": "Which operation undoes dividing by 5 in x / 5 = 8?",
+        "question": "Which operation undoes dividing by 5 in x ÷ 5 = 8?",
         "choices": {
           "A": "multiplying by 5",
           "B": "dividing by 5",
@@ -3780,16 +3787,16 @@
           "D": "subtracting 8"
         },
         "correctAnswer": "A",
-        "explanation": "Multiplication undoes division. Multiply both sides by 5: x = 8 x 5 = 40.",
+        "explanation": "Multiplication undoes division. Multiply both sides by 5: x = 8 × 5 = 40.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
-          "In x / 5 = 8, x is divided by 5.",
+          "In x ÷ 5 = 8, x is divided by 5.",
           "The opposite of dividing is multiplying. So multiply both sides by 5.",
-          "Right side: 8 x 5 = 40, so x = 40.",
+          "Right side: 8 × 5 = 40, so x = 40.",
           "So the answer is \"multiplying by 5\"."
         ],
-        "check": "Check: multiply both sides by 5 gives x = 40. Put it back: 40 / 5 = 8.",
+        "check": "Check: multiply both sides by 5 gives x = 40. Put it back: 40 ÷ 5 = 8.",
         "mistakes": {
           "B": "Dividing by 5 again does not undo it. The opposite of dividing is multiplying.",
           "C": "Adding 5 does not undo dividing by 5. The opposite of dividing is multiplying.",
@@ -3807,18 +3814,18 @@
           "D": "x = 8"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 2: x = 16 / 2 = 8. Check: 2 x 8 = 16. True.",
+        "explanation": "Divide both sides by 2: x = 16 ÷ 2 = 8. Check: 2 × 8 = 16. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 2. To undo it, divide both sides by 2.",
-          "16 / 2 = 8.",
+          "16 ÷ 2 = 8.",
           "So x = 8."
         ],
-        "check": "Check: put 8 back in. 2 x 8 = 16, which matches the equation.",
+        "check": "Check: put 8 back in. 2 × 8 = 16, which matches the equation.",
         "mistakes": {
           "B": "14 comes from subtracting 16 - 2. The equation multiplies x by 2, so undo it by dividing.",
-          "C": "32 comes from multiplying 16 x 2. Undo multiplying by dividing instead."
+          "C": "32 comes from multiplying 16 × 2. Undo multiplying by dividing instead."
         }
       },
       {
@@ -3828,20 +3835,20 @@
         "choices": {
           "A": "4x = 9",
           "B": "x - 4 = 9",
-          "C": "x / 4 = 9",
+          "C": "x ÷ 4 = 9",
           "D": "x + 4 = 9"
         },
         "correctAnswer": "C",
-        "explanation": "'A number divided by 4' means x / 4, so x / 4 = 9. Solving gives x = 36.",
+        "explanation": "'A number divided by 4' means x ÷ 4, so x ÷ 4 = 9. Solving gives x = 36.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "Let x stand for the unknown number.",
-          "'A number divided by 4' means x / 4.",
+          "'A number divided by 4' means x ÷ 4.",
           "'Is 9' means = 9.",
-          "So the equation is x / 4 = 9."
+          "So the equation is x ÷ 4 = 9."
         ],
-        "check": "Check: solving gives x = 36. 36 / 4 = 9, so it fits the words.",
+        "check": "Check: solving gives x = 36. 36 ÷ 4 = 9, so it fits the words.",
         "mistakes": {
           "A": "4x = 9 multiplies by 4, but 'divided by' means divide.",
           "B": "x - 4 = 9 subtracts 4, but 'divided by' means divide.",
@@ -3859,24 +3866,24 @@
           "D": "x = 60"
         },
         "correctAnswer": "B",
-        "explanation": "Divide both sides by 10: x = 70 / 10 = 7. Check: 10 x 7 = 70. True.",
+        "explanation": "Divide both sides by 10: x = 70 ÷ 10 = 7. Check: 10 × 7 = 70. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 10. To undo it, divide both sides by 10.",
-          "70 / 10 = 7.",
+          "70 ÷ 10 = 7.",
           "So x = 7."
         ],
-        "check": "Check: put 7 back in. 10 x 7 = 70, which matches the equation.",
+        "check": "Check: put 7 back in. 10 × 7 = 70, which matches the equation.",
         "mistakes": {
-          "C": "700 comes from multiplying 70 x 10. Undo multiplying by dividing instead.",
+          "C": "700 comes from multiplying 70 × 10. Undo multiplying by dividing instead.",
           "D": "60 comes from subtracting 70 - 10. The equation multiplies x by 10, so undo it by dividing."
         }
       },
       {
         "id": "4-4-q29",
         "section": "math",
-        "question": "Solve x / 8 = 4.",
+        "question": "Solve x ÷ 8 = 4.",
         "choices": {
           "A": "x = 32",
           "B": "x = 12",
@@ -3884,25 +3891,25 @@
           "D": "x = 2"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 8: x = 4 x 8 = 32. Check: 32 / 8 = 4. True.",
+        "explanation": "Multiply both sides by 8: x = 4 × 8 = 32. Check: 32 ÷ 8 = 4. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is divided by 8. To undo it, multiply both sides by 8.",
-          "4 x 8 = 32.",
+          "4 × 8 = 32.",
           "So x = 32."
         ],
-        "check": "Check: put 32 back in. 32 / 8 = 4, which matches the equation.",
+        "check": "Check: put 32 back in. 32 ÷ 8 = 4, which matches the equation.",
         "mistakes": {
           "B": "12 comes from adding 4 + 8. The equation divides x by 8, so undo it by multiplying.",
-          "C": "0.5 comes from dividing 4 / 8. Undo dividing by multiplying instead.",
-          "D": "2 comes from dividing 8 / 4. To undo dividing by 8, multiply 4 x 8."
+          "C": "0.5 comes from dividing 4 ÷ 8. Undo dividing by multiplying instead.",
+          "D": "2 comes from dividing 8 ÷ 4. To undo dividing by 8, multiply 4 × 8."
         }
       },
       {
         "id": "4-4-q30",
         "section": "math",
-        "question": "5 vans carried students equally, 9 per van. Solve s / 5 = 9 for the total students.",
+        "question": "5 vans carried students equally, 9 per van. Solve s ÷ 5 = 9 for the total students.",
         "choices": {
           "A": "s = 14",
           "B": "s = 4",
@@ -3910,19 +3917,19 @@
           "D": "s = 45"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply both sides by 5: s = 9 x 5 = 45. There were 45 students. Check: 45 / 5 = 9. True.",
+        "explanation": "Multiply both sides by 5: s = 9 × 5 = 45. There were 45 students. Check: 45 ÷ 5 = 9. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "s is divided by 5. To undo it, multiply both sides by 5.",
-          "9 x 5 = 45.",
+          "9 × 5 = 45.",
           "So s = 45. There were 45 students."
         ],
-        "check": "Check: put 45 back in. 45 / 5 = 9, which matches the equation.",
+        "check": "Check: put 45 back in. 45 ÷ 5 = 9, which matches the equation.",
         "mistakes": {
           "A": "14 comes from adding 9 + 5. The equation divides s by 5, so undo it by multiplying.",
           "B": "4 comes from subtracting 9 - 5. The equation divides s by 5, so undo it by multiplying.",
-          "C": "1.8 comes from dividing 9 / 5. Undo dividing by multiplying instead."
+          "C": "1.8 comes from dividing 9 ÷ 5. Undo dividing by multiplying instead."
         }
       },
       {
@@ -3936,15 +3943,15 @@
           "D": "x = 72"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 12: x = 84 / 12 = 7. Check: 12 x 7 = 84. True.",
+        "explanation": "Divide both sides by 12: x = 84 ÷ 12 = 7. Check: 12 × 7 = 84. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 12. To undo it, divide both sides by 12.",
-          "84 / 12 = 7.",
+          "84 ÷ 12 = 7.",
           "So x = 7."
         ],
-        "check": "Check: put 7 back in. 12 x 7 = 84, which matches the equation.",
+        "check": "Check: put 7 back in. 12 × 7 = 84, which matches the equation.",
         "mistakes": {
           "D": "72 comes from subtracting 84 - 12. The equation multiplies x by 12, so undo it by dividing."
         }
@@ -3952,7 +3959,7 @@
       {
         "id": "4-4-q32",
         "section": "math",
-        "question": "A rope was cut into equal pieces. Each of 9 people got 6 ft. Solve r / 9 = 6 for the total length.",
+        "question": "A rope was cut into equal pieces. Each of 9 people got 6 ft. Solve r ÷ 9 = 6 for the total length.",
         "choices": {
           "A": "r = 15",
           "B": "r = 54",
@@ -3960,18 +3967,18 @@
           "D": "r = 3"
         },
         "correctAnswer": "B",
-        "explanation": "Multiply both sides by 9: r = 6 x 9 = 54. The rope was 54 ft. Check: 54 / 9 = 6. True.",
+        "explanation": "Multiply both sides by 9: r = 6 × 9 = 54. The rope was 54 ft. Check: 54 ÷ 9 = 6. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "hard",
         "steps": [
           "r is divided by 9. To undo it, multiply both sides by 9.",
-          "6 x 9 = 54.",
+          "6 × 9 = 54.",
           "So r = 54. The rope was 54 ft long."
         ],
-        "check": "Check: put 54 back in. 54 / 9 = 6, which matches the equation.",
+        "check": "Check: put 54 back in. 54 ÷ 9 = 6, which matches the equation.",
         "mistakes": {
           "A": "15 comes from adding 6 + 9. The equation divides r by 9, so undo it by multiplying.",
-          "C": "1.5 comes from dividing 9 / 6. To undo dividing by 9, multiply 6 x 9."
+          "C": "1.5 comes from dividing 9 ÷ 6. To undo dividing by 9, multiply 6 × 9."
         }
       },
       {
@@ -3985,15 +3992,15 @@
           "D": "x = 75"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 15: x = 90 / 15 = 6. Check: 15 x 6 = 90. True.",
+        "explanation": "Divide both sides by 15: x = 90 ÷ 15 = 6. Check: 15 × 6 = 90. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 15. To undo it, divide both sides by 15.",
-          "90 / 15 = 6.",
+          "90 ÷ 15 = 6.",
           "So x = 6."
         ],
-        "check": "Check: put 6 back in. 15 x 6 = 90, which matches the equation.",
+        "check": "Check: put 6 back in. 15 × 6 = 90, which matches the equation.",
         "mistakes": {
           "D": "75 comes from subtracting 90 - 15. The equation multiplies x by 15, so undo it by dividing."
         }
@@ -4001,7 +4008,7 @@
       {
         "id": "4-4-q34",
         "section": "math",
-        "question": "Solve x / 10 = 7.",
+        "question": "Solve x ÷ 10 = 7.",
         "choices": {
           "A": "x = 17",
           "B": "x = 70",
@@ -4009,18 +4016,18 @@
           "D": "x = 3"
         },
         "correctAnswer": "B",
-        "explanation": "Multiply both sides by 10: x = 7 x 10 = 70. Check: 70 / 10 = 7. True.",
+        "explanation": "Multiply both sides by 10: x = 7 × 10 = 70. Check: 70 ÷ 10 = 7. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is divided by 10. To undo it, multiply both sides by 10.",
-          "7 x 10 = 70.",
+          "7 × 10 = 70.",
           "So x = 70."
         ],
-        "check": "Check: put 70 back in. 70 / 10 = 7, which matches the equation.",
+        "check": "Check: put 70 back in. 70 ÷ 10 = 7, which matches the equation.",
         "mistakes": {
           "A": "17 comes from adding 7 + 10. The equation divides x by 10, so undo it by multiplying.",
-          "C": "0.7 comes from dividing 7 / 10. Undo dividing by multiplying instead."
+          "C": "0.7 comes from dividing 7 ÷ 10. Undo dividing by multiplying instead."
         }
       },
       {
@@ -4034,15 +4041,15 @@
           "D": "x = 9"
         },
         "correctAnswer": "A",
-        "explanation": "Divide both sides by 6: x = 48 / 6 = 8. Check: 6 x 8 = 48. True.",
+        "explanation": "Divide both sides by 6: x = 48 ÷ 6 = 8. Check: 6 × 8 = 48. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 6. To undo it, divide both sides by 6.",
-          "48 / 6 = 8.",
+          "48 ÷ 6 = 8.",
           "So x = 8."
         ],
-        "check": "Check: put 8 back in. 6 x 8 = 48, which matches the equation.",
+        "check": "Check: put 8 back in. 6 × 8 = 48, which matches the equation.",
         "mistakes": {
           "C": "42 comes from subtracting 48 - 6. The equation multiplies x by 6, so undo it by dividing."
         }
@@ -4058,17 +4065,17 @@
           "D": "Multiply both sides by 4"
         },
         "correctAnswer": "B",
-        "explanation": "To undo multiplying by 4, divide both sides by 4: x = 24 / 4 = 6.",
+        "explanation": "To undo multiplying by 4, divide both sides by 4: x = 24 ÷ 4 = 6.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "hard",
         "steps": [
           "In 4x = 24, x is multiplied by 4.",
           "To undo multiplying by 4, divide both sides by 4.",
-          "24 / 4 = 6, so x = 6.",
+          "24 ÷ 4 = 6, so x = 6.",
           "Subtracting 4 does not undo multiplying, so the student's step was not the opposite move.",
           "So the answer is \"Divide both sides by 4 to undo the multiplication\"."
         ],
-        "check": "Check: 4 x 6 = 24, so x = 6 is right.",
+        "check": "Check: 4 × 6 = 24, so x = 6 is right.",
         "mistakes": {
           "A": "It is not correct. Subtracting 4 from 4x leaves 4x - 4, so x is not alone.",
           "C": "Adding 4 does not undo multiplying by 4. The opposite of multiplying is dividing.",
@@ -4078,7 +4085,7 @@
       {
         "id": "4-4-q37",
         "section": "math",
-        "question": "Solve x / 2 = 15.",
+        "question": "Solve x ÷ 2 = 15.",
         "choices": {
           "A": "x = 13",
           "B": "x = 7.5",
@@ -4086,18 +4093,18 @@
           "D": "x = 30"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply both sides by 2: x = 15 x 2 = 30. Check: 30 / 2 = 15. True.",
+        "explanation": "Multiply both sides by 2: x = 15 × 2 = 30. Check: 30 ÷ 2 = 15. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "easy",
         "steps": [
           "x is divided by 2. To undo it, multiply both sides by 2.",
-          "15 x 2 = 30.",
+          "15 × 2 = 30.",
           "So x = 30."
         ],
-        "check": "Check: put 30 back in. 30 / 2 = 15, which matches the equation.",
+        "check": "Check: put 30 back in. 30 ÷ 2 = 15, which matches the equation.",
         "mistakes": {
           "A": "13 comes from subtracting 15 - 2. The equation divides x by 2, so undo it by multiplying.",
-          "B": "7.5 comes from dividing 15 / 2. Undo dividing by multiplying instead.",
+          "B": "7.5 comes from dividing 15 ÷ 2. Undo dividing by multiplying instead.",
           "C": "17 comes from adding 15 + 2. The equation divides x by 2, so undo it by multiplying."
         }
       },
@@ -4112,15 +4119,15 @@
           "D": "x = 9"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 7: x = 63 / 7 = 9. Check: 7 x 9 = 63. True.",
+        "explanation": "Divide both sides by 7: x = 63 ÷ 7 = 9. Check: 7 × 9 = 63. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 7. To undo it, divide both sides by 7.",
-          "63 / 7 = 9.",
+          "63 ÷ 7 = 9.",
           "So x = 9."
         ],
-        "check": "Check: put 9 back in. 7 x 9 = 63, which matches the equation.",
+        "check": "Check: put 9 back in. 7 × 9 = 63, which matches the equation.",
         "mistakes": {
           "C": "56 comes from subtracting 63 - 7. The equation multiplies x by 7, so undo it by dividing."
         }
@@ -4131,7 +4138,7 @@
         "question": "Which equation matches: '9 times a number equals 36'?",
         "choices": {
           "A": "9x = 36",
-          "B": "x / 9 = 36",
+          "B": "x ÷ 9 = 36",
           "C": "x + 9 = 36",
           "D": "x - 9 = 36"
         },
@@ -4145,9 +4152,9 @@
           "'Is 36' means = 36.",
           "So the equation is 9x = 36."
         ],
-        "check": "Check: solving gives x = 4. 9 x 4 = 36, so it fits the words.",
+        "check": "Check: solving gives x = 4. 9 × 4 = 36, so it fits the words.",
         "mistakes": {
-          "B": "x / 9 = 36 divides by 9, but 'times' means multiply.",
+          "B": "x ÷ 9 = 36 divides by 9, but 'times' means multiply.",
           "C": "x + 9 = 36 adds 9, but 'times' means multiply.",
           "D": "x - 9 = 36 subtracts 9, but 'times' means multiply."
         }
@@ -4155,7 +4162,7 @@
       {
         "id": "4-4-q40",
         "section": "math",
-        "question": "Solve x / 12 = 3.",
+        "question": "Solve x ÷ 12 = 3.",
         "choices": {
           "A": "x = 15",
           "B": "x = 0.25",
@@ -4163,19 +4170,19 @@
           "D": "x = 4"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply both sides by 12: x = 3 x 12 = 36. Check: 36 / 12 = 3. True.",
+        "explanation": "Multiply both sides by 12: x = 3 × 12 = 36. Check: 36 ÷ 12 = 3. True.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "medium",
         "steps": [
           "x is divided by 12. To undo it, multiply both sides by 12.",
-          "3 x 12 = 36.",
+          "3 × 12 = 36.",
           "So x = 36."
         ],
-        "check": "Check: put 36 back in. 36 / 12 = 3, which matches the equation.",
+        "check": "Check: put 36 back in. 36 ÷ 12 = 3, which matches the equation.",
         "mistakes": {
           "A": "15 comes from adding 3 + 12. The equation divides x by 12, so undo it by multiplying.",
-          "B": "0.25 comes from dividing 3 / 12. Undo dividing by multiplying instead.",
-          "D": "4 comes from dividing 12 / 3. To undo dividing by 12, multiply 3 x 12."
+          "B": "0.25 comes from dividing 3 ÷ 12. Undo dividing by multiplying instead.",
+          "D": "4 comes from dividing 12 ÷ 3. To undo dividing by 12, multiply 3 × 12."
         }
       }
     ]
@@ -4206,7 +4213,7 @@
         "check": "Check: put 2.5 back in. 2.5 + 1.5 = 4, which matches the equation.",
         "mistakes": {
           "A": "5.5 comes from adding 4 + 1.5. The equation adds 1.5 to x, so undo it by subtracting.",
-          "D": "6 comes from multiplying 4 x 1.5. Subtract 1.5 instead."
+          "D": "6 comes from multiplying 4 × 1.5. Subtract 1.5 instead."
         }
       },
       {
@@ -4242,7 +4249,7 @@
           "A": "x = 1",
           "B": "x = 1/2",
           "C": "x = 1/4",
-          "D": "x = 4/8"
+          "D": "x = 3/4"
         },
         "correctAnswer": "B",
         "explanation": "Subtract 1/4 from both sides: x = 3/4 - 1/4 = 2/4 = 1/2. Check: 1/2 + 1/4 = 3/4. True.",
@@ -4256,7 +4263,8 @@
         "check": "Check: put 1/2 back in. 1/2 + 1/4 = 3/4, which matches the equation.",
         "mistakes": {
           "A": "1 comes from adding 3/4 + 1/4. The equation adds 1/4 to x, so undo it by subtracting.",
-          "C": "1/4 is just the 1/4 from the equation. Subtract 1/4 from 3/4 to find x."
+          "C": "1/4 is just the 1/4 from the equation. Subtract 1/4 from 3/4 to find x.",
+          "D": "3/4 is just the right side of the equation. Subtract 1/4 from it to find x."
         }
       },
       {
@@ -4270,18 +4278,18 @@
           "D": "x = 2.5"
         },
         "correctAnswer": "D",
-        "explanation": "Divide both sides by 2: x = 5 / 2 = 2.5. Check: 2 x 2.5 = 5. True.",
+        "explanation": "Divide both sides by 2: x = 5 ÷ 2 = 2.5. Check: 2 × 2.5 = 5. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 2. To undo it, divide both sides by 2.",
-          "5 / 2 = 2.5.",
+          "5 ÷ 2 = 2.5.",
           "So x = 2.5."
         ],
-        "check": "Check: put 2.5 back in. 2 x 2.5 = 5, which matches the equation.",
+        "check": "Check: put 2.5 back in. 2 × 2.5 = 5, which matches the equation.",
         "mistakes": {
           "A": "3 comes from subtracting 5 - 2. The equation multiplies x by 2, so undo it by dividing.",
-          "B": "10 comes from multiplying 5 x 2. Undo multiplying by dividing instead.",
+          "B": "10 comes from multiplying 5 × 2. Undo multiplying by dividing instead.",
           "C": "7 comes from adding 5 + 2. The equation multiplies x by 2, so undo it by dividing."
         }
       },
@@ -4296,19 +4304,19 @@
           "D": "x = 12"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply both sides by 3: x = 4 x 3 = 12. Check: (1/3) x 12 = 4. True.",
+        "explanation": "Multiply both sides by 3: x = 4 × 3 = 12. Check: (1/3) × 12 = 4. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 1/3, which is the same as dividing by 3. To undo it, multiply both sides by 3.",
-          "4 x 3 = 12.",
+          "4 × 3 = 12.",
           "So x = 12."
         ],
         "check": "Check: put 12 back in. 1/3 of 12 is 4, which matches the equation.",
         "mistakes": {
-          "A": "4/3 comes from multiplying 4 x 1/3. To undo multiplying by 1/3, multiply by 3.",
+          "A": "4/3 comes from multiplying 4 × 1/3. To undo multiplying by 1/3, multiply by 3.",
           "B": "7 comes from adding 4 + 3. Undo multiplying by 1/3 by multiplying by 3, not by adding.",
-          "C": "1.33 comes from multiplying 4 x 1/3. To undo multiplying by 1/3, multiply by 3."
+          "C": "1.33 comes from multiplying 4 × 1/3. To undo multiplying by 1/3, multiply by 3."
         }
       },
       {
@@ -4346,17 +4354,17 @@
           "D": "x = 2.4"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 0.4: x = 2 / 0.4 = 5. Check: 0.4 x 5 = 2. True.",
+        "explanation": "Divide both sides by 0.4: x = 2 ÷ 0.4 = 5. Check: 0.4 × 5 = 2. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 0.4. To undo it, divide both sides by 0.4.",
-          "Think of 2 / 0.4 as 20 / 4, which is easier. 20 / 4 = 5.",
+          "Think of 2 ÷ 0.4 as 20 ÷ 4, which is easier. 20 ÷ 4 = 5.",
           "So x = 5."
         ],
-        "check": "Check: put 5 back in. 0.4 x 5 = 2, which matches the equation.",
+        "check": "Check: put 5 back in. 0.4 × 5 = 2, which matches the equation.",
         "mistakes": {
-          "A": "0.8 comes from multiplying 2 x 0.4. Undo multiplying by dividing instead.",
+          "A": "0.8 comes from multiplying 2 × 0.4. Undo multiplying by dividing instead.",
           "B": "1.6 comes from subtracting 2 - 0.4. The equation multiplies x by 0.4, so undo it by dividing.",
           "D": "2.4 comes from adding 2 + 0.4. The equation multiplies x by 0.4, so undo it by dividing."
         }
@@ -4422,19 +4430,19 @@
           "D": "x = 27"
         },
         "correctAnswer": "B",
-        "explanation": "Multiply both sides by 4/3: x = 9 x 4/3 = 36/3 = 12. Check: (3/4) x 12 = 9. True.",
+        "explanation": "Multiply both sides by 4/3: x = 9 × 4/3 = 36/3 = 12. Check: (3/4) × 12 = 9. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 3/4. To undo it, multiply both sides by the flip of 3/4, which is 4/3.",
-          "9 x 4/3 = 36/3 = 12.",
+          "9 × 4/3 = 36/3 = 12.",
           "So x = 12."
         ],
         "check": "Check: put 12 back in. 3/4 of 12 is 9, which matches the equation.",
         "mistakes": {
-          "A": "6.75 comes from multiplying 9 x 3/4. To undo multiplying by 3/4, multiply by 4/3.",
+          "A": "6.75 comes from multiplying 9 × 3/4. To undo multiplying by 3/4, multiply by 4/3.",
           "C": "9.75 comes from adding 9 + 3/4. Undo multiplying by 3/4 by multiplying by 4/3.",
-          "D": "27 comes from multiplying 9 x 3, the top number only. Multiply by 4/3."
+          "D": "27 comes from multiplying 9 × 3, the top number only. Multiply by 4/3."
         }
       },
       {
@@ -4486,7 +4494,7 @@
         "mistakes": {
           "A": "2.2 comes from subtracting 3.4 - 1.2. The equation subtracts 1.2 from x, so undo it by adding.",
           "B": "1.2 is just the 1.2 from the equation. Add 1.2 to 3.4 to find x.",
-          "D": "4.08 comes from multiplying 3.4 x 1.2. Add 1.2 instead."
+          "D": "4.08 comes from multiplying 3.4 × 1.2. Add 1.2 instead."
         }
       },
       {
@@ -4551,18 +4559,18 @@
           "D": "x = 11"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both sides by 2: x = 9 / 2 = 4.5. Check: 2 x 4.5 = 9. True.",
+        "explanation": "Divide both sides by 2: x = 9 ÷ 2 = 4.5. Check: 2 × 4.5 = 9. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "easy",
         "steps": [
           "x is multiplied by 2. To undo it, divide both sides by 2.",
-          "9 / 2 = 4.5.",
+          "9 ÷ 2 = 4.5.",
           "So x = 4.5."
         ],
-        "check": "Check: put 4.5 back in. 2 x 4.5 = 9, which matches the equation.",
+        "check": "Check: put 4.5 back in. 2 × 4.5 = 9, which matches the equation.",
         "mistakes": {
           "A": "7 comes from subtracting 9 - 2. The equation multiplies x by 2, so undo it by dividing.",
-          "B": "18 comes from multiplying 9 x 2. Undo multiplying by dividing instead.",
+          "B": "18 comes from multiplying 9 × 2. Undo multiplying by dividing instead.",
           "D": "11 comes from adding 9 + 2. The equation multiplies x by 2, so undo it by dividing."
         }
       },
@@ -4577,18 +4585,18 @@
           "D": "x = 5.5"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 2: x = 5 x 2 = 10. Check: (1/2) x 10 = 5. True.",
+        "explanation": "Multiply both sides by 2: x = 5 × 2 = 10. Check: (1/2) × 10 = 5. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 1/2, which is the same as dividing by 2. To undo it, multiply both sides by 2.",
-          "5 x 2 = 10.",
+          "5 × 2 = 10.",
           "So x = 10."
         ],
         "check": "Check: put 10 back in. 1/2 of 10 is 5, which matches the equation.",
         "mistakes": {
           "B": "7 comes from adding 5 + 2. Undo multiplying by 1/2 by multiplying by 2, not by adding.",
-          "C": "2.5 comes from multiplying 5 x 1/2. To undo multiplying by 1/2, multiply by 2.",
+          "C": "2.5 comes from multiplying 5 × 1/2. To undo multiplying by 1/2, multiply by 2.",
           "D": "5.5 comes from adding 5 + 1/2. Undo multiplying by 1/2 by multiplying by 2."
         }
       },
@@ -4598,24 +4606,25 @@
         "question": "Solve x - 3/8 = 1/8.",
         "choices": {
           "A": "x = 2/8",
-          "B": "x = 4/8",
-          "C": "x = 1/2",
-          "D": "both B and C are equal and correct"
+          "B": "x = 3/8",
+          "C": "x = 1/8",
+          "D": "x = 1/2"
         },
         "correctAnswer": "D",
-        "explanation": "Add 3/8 to both sides: x = 1/8 + 3/8 = 4/8, which simplifies to 1/2. Because 4/8 and 1/2 are the same value, both answers are correct.",
+        "explanation": "Add 3/8 to both sides: x = 1/8 + 3/8 = 4/8, which simplifies to 1/2.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
           "3/8 is taken away from x. To undo it, add 3/8 to both sides.",
-          "1/8 + 3/8 = 4/8, so x = 4/8.",
+          "1/8 + 3/8 = 4/8.",
           "Simplify: 4/8 = 1/2 (divide the top and bottom by 4).",
-          "4/8 and 1/2 are the same value, so both answers are right.",
-          "So the answer is \"both B and C are equal and correct\"."
+          "So x = 1/2."
         ],
         "check": "Check: 1/2 - 3/8 = 4/8 - 3/8 = 1/8, which matches.",
         "mistakes": {
-          "A": "2/8 comes from subtracting 3/8 - 1/8. To undo subtracting 3/8, add it to 1/8 instead."
+          "A": "2/8 comes from subtracting 3/8 - 1/8. To undo subtracting 3/8, add it to 1/8 instead.",
+          "B": "3/8 is just the 3/8 in the equation. Add it to 1/8 to find x.",
+          "C": "1/8 is just the right side of the equation. Undo the subtraction by adding 3/8 to it."
         }
       },
       {
@@ -4654,19 +4663,19 @@
           "D": "x = 0.125"
         },
         "correctAnswer": "A",
-        "explanation": "Divide both sides by 0.5: x = 4 / 0.5 = 8. Check: 0.5 x 8 = 4. True.",
+        "explanation": "Divide both sides by 0.5: x = 4 ÷ 0.5 = 8. Check: 0.5 × 8 = 4. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 0.5. To undo it, divide both sides by 0.5.",
-          "Think of 4 / 0.5 as 40 / 5, which is easier. 40 / 5 = 8.",
+          "Think of 4 ÷ 0.5 as 40 ÷ 5, which is easier. 40 ÷ 5 = 8.",
           "So x = 8."
         ],
-        "check": "Check: put 8 back in. 0.5 x 8 = 4, which matches the equation.",
+        "check": "Check: put 8 back in. 0.5 × 8 = 4, which matches the equation.",
         "mistakes": {
-          "B": "2 comes from multiplying 4 x 0.5. Undo multiplying by dividing instead.",
+          "B": "2 comes from multiplying 4 × 0.5. Undo multiplying by dividing instead.",
           "C": "4.5 comes from adding 4 + 0.5. The equation multiplies x by 0.5, so undo it by dividing.",
-          "D": "0.125 comes from dividing 0.5 / 4, the wrong way round. Divide 4 by 0.5."
+          "D": "0.125 comes from dividing 0.5 ÷ 4, the wrong way round. Divide 4 by 0.5."
         }
       },
       {
@@ -4727,22 +4736,22 @@
           "A": "x = 12",
           "B": "x = 7",
           "C": "x = 3/4",
-          "D": "x = 0.75"
+          "D": "x = 3.25"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 4: x = 3 x 4 = 12. Check: (1/4) x 12 = 3. True.",
+        "explanation": "Multiply both sides by 4: x = 3 × 4 = 12. Check: (1/4) × 12 = 3. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 1/4, which is the same as dividing by 4. To undo it, multiply both sides by 4.",
-          "3 x 4 = 12.",
+          "3 × 4 = 12.",
           "So x = 12."
         ],
         "check": "Check: put 12 back in. 1/4 of 12 is 3, which matches the equation.",
         "mistakes": {
           "B": "7 comes from adding 3 + 4. Undo multiplying by 1/4 by multiplying by 4, not by adding.",
-          "C": "3/4 comes from multiplying 3 x 1/4. To undo multiplying by 1/4, multiply by 4.",
-          "D": "0.75 comes from multiplying 3 x 1/4. To undo multiplying by 1/4, multiply by 4."
+          "C": "3/4 comes from multiplying 3 × 1/4. To undo multiplying by 1/4, multiply by 4.",
+          "D": "3.25 comes from adding 3 + 1/4. Undo multiplying by 1/4 by multiplying by 4, not by adding."
         }
       },
       {
@@ -4781,19 +4790,19 @@
           "D": "x = 40"
         },
         "correctAnswer": "B",
-        "explanation": "Divide both sides by 4: x = 10 / 4 = 2.5. Check: 4 x 2.5 = 10. True.",
+        "explanation": "Divide both sides by 4: x = 10 ÷ 4 = 2.5. Check: 4 × 2.5 = 10. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 4. To undo it, divide both sides by 4.",
-          "10 / 4 = 2.5.",
+          "10 ÷ 4 = 2.5.",
           "So x = 2.5."
         ],
-        "check": "Check: put 2.5 back in. 4 x 2.5 = 10, which matches the equation.",
+        "check": "Check: put 2.5 back in. 4 × 2.5 = 10, which matches the equation.",
         "mistakes": {
           "A": "14 comes from adding 10 + 4. The equation multiplies x by 4, so undo it by dividing.",
           "C": "6 comes from subtracting 10 - 4. The equation multiplies x by 4, so undo it by dividing.",
-          "D": "40 comes from multiplying 10 x 4. Undo multiplying by dividing instead."
+          "D": "40 comes from multiplying 10 × 4. Undo multiplying by dividing instead."
         }
       },
       {
@@ -4857,19 +4866,19 @@
           "D": "x = 16/3"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply both sides by 3/2: x = 8 x 3/2 = 24/2 = 12. Check: (2/3) x 12 = 8. True.",
+        "explanation": "Multiply both sides by 3/2: x = 8 × 3/2 = 24/2 = 12. Check: (2/3) × 12 = 8. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 2/3. To undo it, multiply both sides by the flip of 2/3, which is 3/2.",
-          "8 x 3/2 = 24/2 = 12.",
+          "8 × 3/2 = 24/2 = 12.",
           "So x = 12."
         ],
         "check": "Check: put 12 back in. 2/3 of 12 is 8, which matches the equation.",
         "mistakes": {
-          "A": "5.33 comes from multiplying 8 x 2/3. To undo multiplying by 2/3, multiply by 3/2.",
-          "B": "24 comes from multiplying 8 x 3 but forgetting to divide by 2. Multiply by 3/2.",
-          "D": "16/3 comes from multiplying 8 x 2/3. To undo multiplying by 2/3, multiply by 3/2."
+          "A": "5.33 comes from multiplying 8 × 2/3. To undo multiplying by 2/3, multiply by 3/2.",
+          "B": "24 comes from multiplying 8 × 3 but forgetting to divide by 2. Multiply by 3/2.",
+          "D": "16/3 comes from multiplying 8 × 2/3. To undo multiplying by 2/3, multiply by 3/2."
         }
       },
       {
@@ -4894,7 +4903,7 @@
         "check": "Check: put 1.0 back in. 1.0 - 0.9 = 0.1, which matches the equation.",
         "mistakes": {
           "A": "0.8 comes from subtracting the numbers 0.9 and 0.1 instead of adding them. Undo the subtraction by adding 0.9.",
-          "B": "0.09 comes from multiplying 0.1 x 0.9. Add 0.9 instead."
+          "B": "0.09 comes from multiplying 0.1 × 0.9. Add 0.9 instead."
         }
       },
       {
@@ -4927,7 +4936,7 @@
         "question": "Solve x + 3/10 = 7/10.",
         "choices": {
           "A": "x = 10/10",
-          "B": "x = 1",
+          "B": "x = 3/10",
           "C": "x = 4/20",
           "D": "x = 4/10"
         },
@@ -4943,7 +4952,8 @@
         "check": "Check: put 4/10 back in. 4/10 + 3/10 = 7/10, which matches the equation.",
         "mistakes": {
           "A": "10/10 comes from adding 7/10 + 3/10. The equation adds 3/10 to x, so undo it by subtracting.",
-          "B": "1 comes from adding 7/10 + 3/10. The equation adds 3/10 to x, so undo it by subtracting."
+          "B": "3/10 is just the fraction in the equation. Subtract it from 7/10 to find x.",
+          "C": "4/20 comes from subtracting the tops (7 - 3 = 4) but adding the bottoms (10 + 10 = 20). When the bottoms match, keep the bottom 10."
         }
       },
       {
@@ -4957,17 +4967,17 @@
           "D": "x = 6"
         },
         "correctAnswer": "A",
-        "explanation": "Divide both sides by 0.2: x = 3 / 0.2 = 15. Check: 0.2 x 15 = 3. True.",
+        "explanation": "Divide both sides by 0.2: x = 3 ÷ 0.2 = 15. Check: 0.2 × 15 = 3. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 0.2. To undo it, divide both sides by 0.2.",
-          "Think of 3 / 0.2 as 30 / 2, which is easier. 30 / 2 = 15.",
+          "Think of 3 ÷ 0.2 as 30 ÷ 2, which is easier. 30 ÷ 2 = 15.",
           "So x = 15."
         ],
-        "check": "Check: put 15 back in. 0.2 x 15 = 3, which matches the equation.",
+        "check": "Check: put 15 back in. 0.2 × 15 = 3, which matches the equation.",
         "mistakes": {
-          "B": "0.6 comes from multiplying 3 x 0.2. Undo multiplying by dividing instead.",
+          "B": "0.6 comes from multiplying 3 × 0.2. Undo multiplying by dividing instead.",
           "C": "2.8 comes from subtracting 3 - 0.2. The equation multiplies x by 0.2, so undo it by dividing."
         }
       },
@@ -5004,22 +5014,22 @@
           "A": "x = 12",
           "B": "x = 1.4",
           "C": "x = 35",
-          "D": "x = 7/5"
+          "D": "x = 2"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply both sides by 5: x = 7 x 5 = 35. Check: (1/5) x 35 = 7. True.",
+        "explanation": "Multiply both sides by 5: x = 7 × 5 = 35. Check: (1/5) × 35 = 7. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 1/5, which is the same as dividing by 5. To undo it, multiply both sides by 5.",
-          "7 x 5 = 35.",
+          "7 × 5 = 35.",
           "So x = 35."
         ],
         "check": "Check: put 35 back in. 1/5 of 35 is 7, which matches the equation.",
         "mistakes": {
           "A": "12 comes from adding 7 + 5. Undo multiplying by 1/5 by multiplying by 5, not by adding.",
-          "B": "1.4 comes from multiplying 7 x 1/5. To undo multiplying by 1/5, multiply by 5.",
-          "D": "7/5 comes from multiplying 7 x 1/5. To undo multiplying by 1/5, multiply by 5."
+          "B": "1.4 comes from multiplying 7 × 1/5. To undo multiplying by 1/5, multiply by 5.",
+          "D": "2 comes from subtracting 7 - 5. Undo multiplying by 1/5 by multiplying by 5, not by subtracting."
         }
       },
       {
@@ -5029,7 +5039,7 @@
         "choices": {
           "A": "x = 0",
           "B": "x = 9",
-          "C": "x = 9.0 only as a fraction",
+          "C": "x = 4.5",
           "D": "x = 2.25"
         },
         "correctAnswer": "B",
@@ -5043,7 +5053,9 @@
         ],
         "check": "Check: put 9 back in. 9 - 4.5 = 4.5, which matches the equation.",
         "mistakes": {
-          "A": "0 comes from subtracting 4.5 - 4.5. The equation subtracts 4.5 from x, so undo it by adding."
+          "A": "0 comes from subtracting 4.5 - 4.5. The equation subtracts 4.5 from x, so undo it by adding.",
+          "C": "4.5 is just the number in the equation. Add 4.5 to 4.5 to find x.",
+          "D": "2.25 comes from dividing 4.5 ÷ 2. The equation subtracts 4.5 from x, so undo it by adding."
         }
       },
       {
@@ -5081,18 +5093,18 @@
           "D": "x = 2.6"
         },
         "correctAnswer": "A",
-        "explanation": "Divide both sides by 5: x = 12 / 5 = 2.4. Check: 5 x 2.4 = 12. True.",
+        "explanation": "Divide both sides by 5: x = 12 ÷ 5 = 2.4. Check: 5 × 2.4 = 12. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
           "x is multiplied by 5. To undo it, divide both sides by 5.",
-          "12 / 5 = 2.4.",
+          "12 ÷ 5 = 2.4.",
           "So x = 2.4."
         ],
-        "check": "Check: put 2.4 back in. 5 x 2.4 = 12, which matches the equation.",
+        "check": "Check: put 2.4 back in. 5 × 2.4 = 12, which matches the equation.",
         "mistakes": {
           "B": "7 comes from subtracting 12 - 5. The equation multiplies x by 5, so undo it by dividing.",
-          "C": "60 comes from multiplying 12 x 5. Undo multiplying by dividing instead."
+          "C": "60 comes from multiplying 12 × 5. Undo multiplying by dividing instead."
         }
       },
       {
@@ -5102,7 +5114,7 @@
         "choices": {
           "A": "x = 0.5",
           "B": "x = 1.0",
-          "C": "x = 0.50 plus 0.25",
+          "C": "x = 0.75",
           "D": "x = 1.25"
         },
         "correctAnswer": "B",
@@ -5116,7 +5128,8 @@
         ],
         "check": "Check: put 1.0 back in. 1.0 - 0.25 = 0.75, which matches the equation.",
         "mistakes": {
-          "A": "0.5 comes from subtracting 0.75 - 0.25. The equation subtracts 0.25 from x, so undo it by adding."
+          "A": "0.5 comes from subtracting 0.75 - 0.25. The equation subtracts 0.25 from x, so undo it by adding.",
+          "C": "0.75 is just the right side of the equation. Add 0.25 to it to find x."
         }
       },
       {
@@ -5126,23 +5139,23 @@
         "choices": {
           "A": "x = 10",
           "B": "x = 3.6",
-          "C": "x = 18/5",
+          "C": "x = 2",
           "D": "x = 30"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 5/3: x = 6 x 5/3 = 30/3 = 10. Check: (3/5) x 10 = 6. True.",
+        "explanation": "Multiply both sides by 5/3: x = 6 × 5/3 = 30/3 = 10. Check: (3/5) × 10 = 6. True.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
           "x is multiplied by 3/5. To undo it, multiply both sides by the flip of 3/5, which is 5/3.",
-          "6 x 5/3 = 30/3 = 10.",
+          "6 × 5/3 = 30/3 = 10.",
           "So x = 10."
         ],
         "check": "Check: put 10 back in. 3/5 of 10 is 6, which matches the equation.",
         "mistakes": {
-          "B": "3.6 comes from multiplying 6 x 3/5. To undo multiplying by 3/5, multiply by 5/3.",
-          "C": "18/5 comes from multiplying 6 x 3/5. To undo multiplying by 3/5, multiply by 5/3.",
-          "D": "30 comes from multiplying 6 x 5 but forgetting to divide by 3. Multiply by 5/3."
+          "B": "3.6 comes from multiplying 6 × 3/5. To undo multiplying by 3/5, multiply by 5/3.",
+          "C": "2 comes from dividing 6 ÷ 3 and ignoring the 5. Multiply by 5/3 instead.",
+          "D": "30 comes from multiplying 6 × 5 but forgetting to divide by 3. Multiply by 5/3."
         }
       },
       {
@@ -5329,9 +5342,9 @@
         ],
         "check": "Check: replace x with 8 in x > 5. 8 > 5 is true, so the answer is Yes.",
         "mistakes": {
-          "A": "8 is not less than 5. 8 is greater than 5.",
+          "A": "8 is not less than 5. It is greater than 5, so the answer is Yes.",
           "C": "8 does not equal 5.",
-          "D": "8 is not less than 5. 8 is greater than 5."
+          "D": "Yes is right, but the reason is not: 8 is not less than 5. It is greater than 5."
         }
       },
       {
@@ -5870,8 +5883,8 @@
         ],
         "check": "Check: replace x with 7 in x <= 7. 7 <= 7 is true, so the answer is Yes.",
         "mistakes": {
-          "A": "7 is not greater than 7. 7 is equal to 7.",
-          "D": "7 is not greater than 7. 7 is equal to 7."
+          "A": "7 is not greater than 7. It is equal to 7, and <= includes 7, so the answer is Yes.",
+          "D": "Yes is right, but the reason is not: 7 is not greater than 7. It is equal to 7."
         }
       },
       {

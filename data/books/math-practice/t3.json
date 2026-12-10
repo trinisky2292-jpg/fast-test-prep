@@ -17,13 +17,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "easy",
         "steps": [
-          "2^4 means 2 is used as a factor 4 times: 2 x 2 x 2 x 2.",
-          "Multiply two at a time: 2 x 2 = 4, 4 x 2 = 8, 8 x 2 = 16.",
+          "2^4 means 2 is used as a factor 4 times: 2 × 2 × 2 × 2.",
+          "Multiply two at a time: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16.",
           "So 2^4 = 16."
         ],
         "check": "Check by dividing back by 2: 16 ÷ 2 = 8, 8 ÷ 2 = 4, 4 ÷ 2 = 2.",
         "mistakes": {
-          "A": "8 comes from treating 2^4 as 2 x 4: 2 x 4 = 8.",
+          "A": "8 comes from treating 2^4 as 2 × 4: 2 × 4 = 8.",
           "C": "6 comes from adding 2 and 4 instead of using the exponent: 2 + 4 = 6.",
           "D": "24 comes from writing the base and exponent side by side as 24."
         }
@@ -47,7 +47,7 @@
           "The base is the number that gets multiplied. The exponent says how many times.",
           "So the base is 7."
         ],
-        "check": "Check: 7^3 means 7 x 7 x 7, so 7 is the number being multiplied and 3 counts the 7s.",
+        "check": "Check: 7^3 means 7 × 7 × 7, so 7 is the number being multiplied and 3 counts the 7s.",
         "mistakes": {
           "A": "3 is the exponent, not the base: the base is the number being multiplied and the exponent says how many times."
         }
@@ -67,13 +67,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "easy",
         "steps": [
-          "3^3 means 3 is used as a factor 3 times: 3 x 3 x 3.",
-          "Multiply two at a time: 3 x 3 = 9, 9 x 3 = 27.",
+          "3^3 means 3 is used as a factor 3 times: 3 × 3 × 3.",
+          "Multiply two at a time: 3 × 3 = 9, 9 × 3 = 27.",
           "So 3^3 = 27."
         ],
         "check": "Check by dividing back by 3: 27 ÷ 3 = 9, 9 ÷ 3 = 3.",
         "mistakes": {
-          "A": "9 comes from treating 3^3 as 3 x 3: 3 x 3 = 9.",
+          "A": "9 comes from treating 3^3 as 3 × 3: 3 × 3 = 9.",
           "B": "6 comes from adding 3 and 3 instead of using the exponent: 3 + 3 = 6."
         }
       },
@@ -97,11 +97,11 @@
           "The number of times is the exponent: 3.",
           "So the expression is 5^3."
         ],
-        "check": "Check: 5^3 = 5 x 5 x 5 = 125.",
+        "check": "Check: 5^3 = 5 × 5 × 5 = 125.",
         "mistakes": {
           "B": "5^2 counts the 2 multiplication signs instead of the 3 numbers.",
           "C": "3^5 has the base and exponent the wrong way round: the base is 5 and the exponent is 3.",
-          "D": "15 is 5 x 3: it multiplies 5 by the count instead of writing an exponent."
+          "D": "15 is 5 × 3: it multiplies 5 by the count instead of writing an exponent."
         }
       },
       {
@@ -119,13 +119,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "easy",
         "steps": [
-          "4^2 means 4 is used as a factor 2 times: 4 x 4.",
-          "Multiply two at a time: 4 x 4 = 16.",
+          "4^2 means 4 is used as a factor 2 times: 4 × 4.",
+          "Multiply two at a time: 4 × 4 = 16.",
           "So 4^2 = 16."
         ],
         "check": "Check by dividing back by 4: 16 ÷ 4 = 4.",
         "mistakes": {
-          "A": "8 comes from treating 4^2 as 4 x 2: 4 x 2 = 8.",
+          "A": "8 comes from treating 4^2 as 4 × 2: 4 × 2 = 8.",
           "C": "6 comes from adding 4 and 2 instead of using the exponent: 4 + 2 = 6."
         }
       },
@@ -144,13 +144,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "10^3 means 10 is used as a factor 3 times: 10 x 10 x 10.",
-          "Multiply two at a time: 10 x 10 = 100, 100 x 10 = 1000.",
+          "10^3 means 10 is used as a factor 3 times: 10 × 10 × 10.",
+          "Multiply two at a time: 10 × 10 = 100, 100 × 10 = 1000.",
           "So 10^3 = 1000."
         ],
         "check": "Check by dividing back by 10: 1000 ÷ 10 = 100, 100 ÷ 10 = 10.",
         "mistakes": {
-          "A": "30 comes from treating 10^3 as 10 x 3: 10 x 3 = 30."
+          "A": "30 comes from treating 10^3 as 10 × 3: 10 × 3 = 30."
         }
       },
       {
@@ -168,14 +168,14 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "2^5 means 2 is used as a factor 5 times: 2 x 2 x 2 x 2 x 2.",
-          "Multiply two at a time: 2 x 2 = 4, 4 x 2 = 8, 8 x 2 = 16, 16 x 2 = 32.",
+          "2^5 means 2 is used as a factor 5 times: 2 × 2 × 2 × 2 × 2.",
+          "Multiply two at a time: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16, 16 × 2 = 32.",
           "So 2^5 = 32."
         ],
         "check": "Check by dividing back by 2: 32 ÷ 2 = 16, 16 ÷ 2 = 8, 8 ÷ 2 = 4, 4 ÷ 2 = 2.",
         "mistakes": {
-          "B": "10 comes from treating 2^5 as 2 x 5: 2 x 5 = 10.",
-          "C": "25 comes from swapping the base and the exponent: 5^2 = 5 x 5 = 25."
+          "B": "10 comes from treating 2^5 as 2 × 5: 2 × 5 = 10.",
+          "C": "25 comes from swapping the base and the exponent: 5^2 = 5 × 5 = 25."
         }
       },
       {
@@ -194,11 +194,11 @@
         "difficulty": "medium",
         "steps": [
           "Work out both powers. Do not guess from the small exponents.",
-          "3^2 = 3 x 3 = 9.",
-          "2^3 = 2 x 2 x 2 = 8.",
+          "3^2 = 3 × 3 = 9.",
+          "2^3 = 2 × 2 × 2 = 8.",
           "9 is bigger than 8, so 3^2 is greater."
         ],
-        "check": "Check by dividing back: 9 ÷ 3 = 3 and 8 ÷ 2 = 4; each answer now has one factor less.",
+        "check": "Check by dividing back to 1: 9 ÷ 3 = 3 and 3 ÷ 3 = 1, so 9 is 3 × 3. 8 ÷ 2 = 4, 4 ÷ 2 = 2 and 2 ÷ 2 = 1, so 8 is 2 × 2 × 2.",
         "mistakes": {
           "A": "2^3 has the bigger exponent, but a bigger exponent does not always mean a bigger value: 3^2 = 9 and 2^3 = 8."
         }
@@ -219,14 +219,14 @@
         "difficulty": "hard",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
-          "Do the exponent: 6^2 = 6 x 6 = 36. Now: 36 + 4.",
+          "Do the exponent: 6^2 = 6 × 6 = 36. Now: 36 + 4.",
           "Add: 36 + 4 = 40.",
           "So the value is 40."
         ],
         "check": "Check the last step backwards: 40 - 4 = 36.",
         "mistakes": {
-          "A": "16 comes from treating 6^2 as 6 x 2 (6 x 2 + 4): 6 x 2 = 12, then 12 + 4 = 16.",
-          "C": "36 comes from forgetting the last step of adding 4: 6^2 = 6 x 6 = 36."
+          "A": "16 comes from treating 6^2 as 6 × 2 (6 × 2 + 4): 6 × 2 = 12, then 12 + 4 = 16.",
+          "C": "36 comes from forgetting the last step of adding 4: 6^2 = 6 × 6 = 36."
         }
       },
       {
@@ -244,11 +244,11 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "hard",
         "steps": [
-          "We need a number n so that n x n = 49.",
-          "Try whole numbers: 5 x 5 = 25 (too small), 6 x 6 = 36 (too small), 7 x 7 = 49.",
+          "We need a number n so that n × n = 49.",
+          "Try whole numbers: 5 × 5 = 25 (too small), 6 × 6 = 36 (too small), 7 × 7 = 49.",
           "7 works, so the number is 7."
         ],
-        "check": "Check: 7^2 = 7 x 7 = 49."
+        "check": "Check: 7^2 = 7 × 7 = 49."
       },
       {
         "id": "3-1-q11",
@@ -265,13 +265,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "easy",
         "steps": [
-          "5^2 means 5 is used as a factor 2 times: 5 x 5.",
-          "Multiply two at a time: 5 x 5 = 25.",
+          "5^2 means 5 is used as a factor 2 times: 5 × 5.",
+          "Multiply two at a time: 5 × 5 = 25.",
           "So 5^2 = 25."
         ],
         "check": "Check by dividing back by 5: 25 ÷ 5 = 5.",
         "mistakes": {
-          "A": "10 comes from treating 5^2 as 5 x 2: 5 x 2 = 10.",
+          "A": "10 comes from treating 5^2 as 5 × 2: 5 × 2 = 10.",
           "B": "7 comes from adding 5 and 2 instead of using the exponent: 5 + 2 = 7.",
           "C": "52 comes from writing the base and exponent side by side as 52."
         }
@@ -295,7 +295,7 @@
           "The base is the number that gets multiplied. The exponent says how many times.",
           "So the exponent is 6."
         ],
-        "check": "Check: 4^6 means 4 x 4 x 4 x 4 x 4 x 4, so 4 is the number being multiplied and 6 counts the 4s.",
+        "check": "Check: 4^6 means 4 × 4 × 4 × 4 × 4 × 4, so 4 is the number being multiplied and 6 counts the 4s.",
         "mistakes": {
           "A": "4 is the base, not the exponent: the base is the number being multiplied and the exponent says how many times."
         }
@@ -315,8 +315,8 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "easy",
         "steps": [
-          "1^9 means 1 is used as a factor 9 times: 1 x 1 x 1 x 1 x 1 x 1 x 1 x 1 x 1.",
-          "1 x 1 = 1, and multiplying by 1 again and again never changes the answer.",
+          "1^9 means 1 is used as a factor 9 times: 1 × 1 × 1 × 1 × 1 × 1 × 1 × 1 × 1.",
+          "1 × 1 = 1, and multiplying by 1 again and again never changes the answer.",
           "So 1^9 = 1."
         ],
         "check": "Check: 1 times itself any number of times is still 1.",
@@ -345,11 +345,11 @@
           "The number of times is the exponent: 4.",
           "So the expression is 6^4."
         ],
-        "check": "Check: 6^4 = 6 x 6 x 6 x 6 = 1296.",
+        "check": "Check: 6^4 = 6 × 6 × 6 × 6 = 1296.",
         "mistakes": {
           "A": "6^3 counts the 3 multiplication signs instead of the 4 numbers.",
           "B": "4^6 has the base and exponent the wrong way round: the base is 6 and the exponent is 4.",
-          "D": "24 is 6 x 4: it multiplies 6 by the count instead of writing an exponent."
+          "D": "24 is 6 × 4: it multiplies 6 by the count instead of writing an exponent."
         }
       },
       {
@@ -367,13 +367,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "easy",
         "steps": [
-          "7^2 means 7 is used as a factor 2 times: 7 x 7.",
-          "Multiply two at a time: 7 x 7 = 49.",
+          "7^2 means 7 is used as a factor 2 times: 7 × 7.",
+          "Multiply two at a time: 7 × 7 = 49.",
           "So 7^2 = 49."
         ],
         "check": "Check by dividing back by 7: 49 ÷ 7 = 7.",
         "mistakes": {
-          "A": "14 comes from treating 7^2 as 7 x 2: 7 x 2 = 14.",
+          "A": "14 comes from treating 7^2 as 7 × 2: 7 × 2 = 14.",
           "B": "9 comes from adding 7 and 2 instead of using the exponent: 7 + 2 = 9.",
           "C": "72 comes from writing the base and exponent side by side as 72."
         }
@@ -395,12 +395,12 @@
         "steps": [
           "In 2^3, the base is 2 and the exponent is 3.",
           "The exponent tells how many 2s to multiply: 3.",
-          "So 2^3 = 2 x 2 x 2."
+          "So 2^3 = 2 × 2 × 2."
         ],
-        "check": "Check: 2 x 2 x 2 = 8, and 2^3 = 8.",
+        "check": "Check: 2 × 2 × 2 = 8, and 2^3 = 8.",
         "mistakes": {
-          "A": "2 x 3 multiplies the base by the exponent just once; the base must be written 3 times.",
-          "C": "3 x 3 uses the exponent 3 as the base; the base is 2."
+          "A": "2 × 3 multiplies the base by the exponent just once; the base must be written 3 times.",
+          "C": "3 × 3 uses the exponent 3 as the base; the base is 2."
         }
       },
       {
@@ -418,13 +418,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "easy",
         "steps": [
-          "9^2 means 9 is used as a factor 2 times: 9 x 9.",
-          "Multiply two at a time: 9 x 9 = 81.",
+          "9^2 means 9 is used as a factor 2 times: 9 × 9.",
+          "Multiply two at a time: 9 × 9 = 81.",
           "So 9^2 = 81."
         ],
         "check": "Check by dividing back by 9: 81 ÷ 9 = 9.",
         "mistakes": {
-          "A": "18 comes from treating 9^2 as 9 x 2: 9 x 2 = 18.",
+          "A": "18 comes from treating 9^2 as 9 × 2: 9 × 2 = 18.",
           "B": "11 comes from adding 9 and 2 instead of using the exponent: 9 + 2 = 11.",
           "C": "92 comes from writing the base and exponent side by side as 92."
         }
@@ -437,7 +437,7 @@
           "A": "8 × 3",
           "B": "8 × 8",
           "C": "8 × 8 × 8",
-          "D": "8 + 8 + 8"
+          "D": "8 + 3"
         },
         "correctAnswer": "C",
         "explanation": "“Cubed” means an exponent of 3, so 8 cubed is 8 × 8 × 8.",
@@ -446,13 +446,13 @@
         "steps": [
           "Cubed means the exponent is 3.",
           "So 8 cubed is 8^3.",
-          "8^3 means 8 is used as a factor 3 times: 8 x 8 x 8."
+          "8^3 means 8 is used as a factor 3 times: 8 × 8 × 8."
         ],
-        "check": "Check: 8 x 8 x 8 = 512, and 8^3 = 512.",
+        "check": "Check: 8 × 8 × 8 = 512, and 8^3 = 512.",
         "mistakes": {
-          "A": "8 x 3 multiplies by 3 once; cubed means three 8s multiplied together.",
-          "B": "8 x 8 has only two 8s; that is 8 squared, not cubed.",
-          "D": "8 + 8 + 8 adds the 8s; an exponent means multiply."
+          "A": "8 × 3 multiplies by 3 once; cubed means three 8s multiplied together.",
+          "B": "8 × 8 has only two 8s; that is 8 squared, not cubed.",
+          "D": "8 + 3 adds the base and the exponent; an exponent tells how many 8s to multiply."
         }
       },
       {
@@ -470,13 +470,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "4^3 means 4 is used as a factor 3 times: 4 x 4 x 4.",
-          "Multiply two at a time: 4 x 4 = 16, 16 x 4 = 64.",
+          "4^3 means 4 is used as a factor 3 times: 4 × 4 × 4.",
+          "Multiply two at a time: 4 × 4 = 16, 16 × 4 = 64.",
           "So 4^3 = 64."
         ],
         "check": "Check by dividing back by 4: 64 ÷ 4 = 16, 16 ÷ 4 = 4.",
         "mistakes": {
-          "B": "12 comes from treating 4^3 as 4 x 3: 4 x 3 = 12.",
+          "B": "12 comes from treating 4^3 as 4 × 3: 4 × 3 = 12.",
           "D": "43 comes from writing the base and exponent side by side as 43."
         }
       },
@@ -495,14 +495,14 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "2^6 means 2 is used as a factor 6 times: 2 x 2 x 2 x 2 x 2 x 2.",
-          "Multiply two at a time: 2 x 2 = 4, 4 x 2 = 8, 8 x 2 = 16, 16 x 2 = 32, 32 x 2 = 64.",
+          "2^6 means 2 is used as a factor 6 times: 2 × 2 × 2 × 2 × 2 × 2.",
+          "Multiply two at a time: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16, 16 × 2 = 32, 32 × 2 = 64.",
           "So 2^6 = 64."
         ],
         "check": "Check by dividing back by 2: 64 ÷ 2 = 32, 32 ÷ 2 = 16, 16 ÷ 2 = 8, 8 ÷ 2 = 4, 4 ÷ 2 = 2.",
         "mistakes": {
-          "A": "12 comes from treating 2^6 as 2 x 6: 2 x 6 = 12.",
-          "C": "36 comes from swapping the base and the exponent: 6^2 = 6 x 6 = 36."
+          "A": "12 comes from treating 2^6 as 2 × 6: 2 × 6 = 12.",
+          "C": "36 comes from swapping the base and the exponent: 6^2 = 6 × 6 = 36."
         }
       },
       {
@@ -521,11 +521,11 @@
         "difficulty": "medium",
         "steps": [
           "Work out both powers. Do not guess from the small exponents.",
-          "4^2 = 4 x 4 = 16.",
-          "2^4 = 2 x 2 x 2 x 2 = 16.",
+          "4^2 = 4 × 4 = 16.",
+          "2^4 = 2 × 2 × 2 × 2 = 16.",
           "16 and 16 are the same, so they are equal."
         ],
-        "check": "Check by dividing back: 16 ÷ 4 = 4 and 16 ÷ 2 = 8; each answer now has one factor less.",
+        "check": "Check by dividing back to 1: 16 ÷ 4 = 4 and 4 ÷ 4 = 1, so 16 is 4 × 4. 16 ÷ 2 = 8, 8 ÷ 2 = 4, 4 ÷ 2 = 2 and 2 ÷ 2 = 1, so 16 is 2 × 2 × 2 × 2.",
         "mistakes": {
           "B": "4^2 has the bigger base, but the base alone does not decide it: 4^2 = 16 and 2^4 = 16.",
           "C": "2^4 has the bigger exponent, but a bigger exponent does not always mean a bigger value: 4^2 = 16 and 2^4 = 16."
@@ -546,13 +546,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "10^4 means 10 is used as a factor 4 times: 10 x 10 x 10 x 10.",
-          "Multiply two at a time: 10 x 10 = 100, 100 x 10 = 1000, 1000 x 10 = 10000.",
+          "10^4 means 10 is used as a factor 4 times: 10 × 10 × 10 × 10.",
+          "Multiply two at a time: 10 × 10 = 100, 100 × 10 = 1000, 1000 × 10 = 10000.",
           "So 10^4 = 10000."
         ],
         "check": "Check by dividing back by 10: 10000 ÷ 10 = 1000, 1000 ÷ 10 = 100, 100 ÷ 10 = 10.",
         "mistakes": {
-          "D": "40 comes from treating 10^4 as 10 x 4: 10 x 4 = 40."
+          "D": "40 comes from treating 10^4 as 10 × 4: 10 × 4 = 40."
         }
       },
       {
@@ -570,14 +570,14 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "3^4 means 3 is used as a factor 4 times: 3 x 3 x 3 x 3.",
-          "Multiply two at a time: 3 x 3 = 9, 9 x 3 = 27, 27 x 3 = 81.",
+          "3^4 means 3 is used as a factor 4 times: 3 × 3 × 3 × 3.",
+          "Multiply two at a time: 3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81.",
           "So 3^4 = 81."
         ],
         "check": "Check by dividing back by 3: 81 ÷ 3 = 27, 27 ÷ 3 = 9, 9 ÷ 3 = 3.",
         "mistakes": {
-          "A": "12 comes from treating 3^4 as 3 x 4: 3 x 4 = 12.",
-          "D": "64 comes from swapping the base and the exponent: 4^3 = 4 x 4 x 4 = 64."
+          "A": "12 comes from treating 3^4 as 3 × 4: 3 × 4 = 12.",
+          "D": "64 comes from swapping the base and the exponent: 4^3 = 4 × 4 × 4 = 64."
         }
       },
       {
@@ -596,11 +596,11 @@
         "difficulty": "medium",
         "steps": [
           "Work out each choice and see which one equals 100.",
-          "10^2 = 10 x 10 = 100. 2^10 = 1024.",
-          "5^2 = 5 x 5 = 25. 10^3 = 10 x 10 x 10 = 1000.",
+          "10^2 = 10 × 10 = 100. 2^10 = 1024.",
+          "5^2 = 5 × 5 = 25. 10^3 = 10 × 10 × 10 = 1000.",
           "Only 10^2 equals 100."
         ],
-        "check": "Check: 10^2 = 10 x 10 = 100.",
+        "check": "Check: 10^2 = 10 × 10 = 100.",
         "mistakes": {
           "A": "2^10 has the base and exponent swapped: it equals 1024, not 100."
         }
@@ -620,13 +620,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "5^3 means 5 is used as a factor 3 times: 5 x 5 x 5.",
-          "Multiply two at a time: 5 x 5 = 25, 25 x 5 = 125.",
+          "5^3 means 5 is used as a factor 3 times: 5 × 5 × 5.",
+          "Multiply two at a time: 5 × 5 = 25, 25 × 5 = 125.",
           "So 5^3 = 125."
         ],
         "check": "Check by dividing back by 5: 125 ÷ 5 = 25, 25 ÷ 5 = 5.",
         "mistakes": {
-          "B": "15 comes from treating 5^3 as 5 x 3: 5 x 3 = 15.",
+          "B": "15 comes from treating 5^3 as 5 × 3: 5 × 3 = 15.",
           "D": "53 comes from writing the base and exponent side by side as 53."
         }
       },
@@ -645,11 +645,11 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "We need a number n so that n x n x n = 8.",
-          "Try whole numbers: 1 x 1 x 1 = 1 (too small), 2 x 2 x 2 = 8.",
+          "We need a number n so that n × n × n = 8.",
+          "Try whole numbers: 1 × 1 × 1 = 1 (too small), 2 × 2 × 2 = 8.",
           "2 works, so the number is 2."
         ],
-        "check": "Check: 2^3 = 2 x 2 x 2 = 8."
+        "check": "Check: 2^3 = 2 × 2 × 2 = 8."
       },
       {
         "id": "3-1-q27",
@@ -666,13 +666,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "6^2 means 6 is used as a factor 2 times: 6 x 6.",
-          "Multiply two at a time: 6 x 6 = 36.",
+          "6^2 means 6 is used as a factor 2 times: 6 × 6.",
+          "Multiply two at a time: 6 × 6 = 36.",
           "So 6^2 = 36."
         ],
         "check": "Check by dividing back by 6: 36 ÷ 6 = 6.",
         "mistakes": {
-          "A": "12 comes from treating 6^2 as 6 x 2: 6 x 2 = 12.",
+          "A": "12 comes from treating 6^2 as 6 × 2: 6 × 2 = 12.",
           "D": "62 comes from writing the base and exponent side by side as 62."
         }
       },
@@ -692,11 +692,11 @@
         "difficulty": "medium",
         "steps": [
           "Work out each choice and see which one equals 27.",
-          "9^3 = 9 x 9 x 9 = 729. 3^3 = 3 x 3 x 3 = 27.",
-          "3^9 = 19683. 27^1 x 2 = 54.",
+          "9^3 = 9 × 9 × 9 = 729. 3^3 = 3 × 3 × 3 = 27.",
+          "3^9 = 19683. 27^1 × 2 = 54.",
           "Only 3^3 equals 27."
         ],
-        "check": "Check: 3^3 = 3 x 3 x 3 = 27."
+        "check": "Check: 3^3 = 3 × 3 × 3 = 27."
       },
       {
         "id": "3-1-q29",
@@ -713,13 +713,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "8^2 means 8 is used as a factor 2 times: 8 x 8.",
-          "Multiply two at a time: 8 x 8 = 64.",
+          "8^2 means 8 is used as a factor 2 times: 8 × 8.",
+          "Multiply two at a time: 8 × 8 = 64.",
           "So 8^2 = 64."
         ],
         "check": "Check by dividing back by 8: 64 ÷ 8 = 8.",
         "mistakes": {
-          "A": "16 comes from treating 8^2 as 8 x 2: 8 x 2 = 16.",
+          "A": "16 comes from treating 8^2 as 8 × 2: 8 × 2 = 16.",
           "B": "10 comes from adding 8 and 2 instead of using the exponent: 8 + 2 = 10.",
           "D": "82 comes from writing the base and exponent side by side as 82."
         }
@@ -740,14 +740,14 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
-          "Do the exponent: 2^4 = 2 x 2 x 2 x 2 = 16. Now: 16 + 3.",
+          "Do the exponent: 2^4 = 2 × 2 × 2 × 2 = 16. Now: 16 + 3.",
           "Add: 16 + 3 = 19.",
           "So the value is 19."
         ],
         "check": "Check the last step backwards: 19 - 3 = 16.",
         "mistakes": {
-          "A": "11 comes from treating 2^4 as 2 x 4 (2 x 4 + 3): 2 x 4 = 8, then 8 + 3 = 11.",
-          "C": "16 comes from forgetting the last step of adding 3: 2^4 = 2 x 2 x 2 x 2 = 16."
+          "A": "11 comes from treating 2^4 as 2 × 4 (2 × 4 + 3): 2 × 4 = 8, then 8 + 3 = 11.",
+          "C": "16 comes from forgetting the last step of adding 3: 2^4 = 2 × 2 × 2 × 2 = 16."
         }
       },
       {
@@ -766,13 +766,13 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
-          "Do the exponent: 5^2 = 5 x 5 = 25. Now: 25 - 10.",
+          "Do the exponent: 5^2 = 5 × 5 = 25. Now: 25 - 10.",
           "Subtract: 25 - 10 = 15.",
           "So the value is 15."
         ],
         "check": "Check the last step backwards: 15 + 10 = 25.",
         "mistakes": {
-          "B": "0 comes from treating 5^2 as 5 x 2 (5 x 2 - 10): 5 x 2 = 10, then 10 - 10 = 0."
+          "B": "0 comes from treating 5^2 as 5 × 2 (5 × 2 - 10): 5 × 2 = 10, then 10 - 10 = 0."
         }
       },
       {
@@ -791,13 +791,13 @@
         "difficulty": "hard",
         "steps": [
           "The area is 9^2 square feet.",
-          "9^2 means 9 x 9.",
-          "9 x 9 = 81.",
+          "9^2 means 9 × 9.",
+          "9 × 9 = 81.",
           "So the area is 81 sq ft."
         ],
         "check": "Check by dividing back by 9: 81 ÷ 9 = 9.",
         "mistakes": {
-          "A": "18 comes from treating 9^2 as 9 x 2: 9 x 2 = 18."
+          "A": "18 comes from treating 9^2 as 9 × 2: 9 × 2 = 18."
         }
       },
       {
@@ -816,14 +816,14 @@
         "difficulty": "hard",
         "steps": [
           "Work in this order: exponents, then multiplying and dividing from left to right.",
-          "Do the exponent: 3^2 = 3 x 3 = 9. Now: 9 x 2.",
-          "Multiply: 9 x 2 = 18.",
+          "Do the exponent: 3^2 = 3 × 3 = 9. Now: 9 × 2.",
+          "Multiply: 9 × 2 = 18.",
           "So the value is 18."
         ],
         "check": "Check the last step backwards: 18 ÷ 2 = 9.",
         "mistakes": {
-          "A": "12 comes from treating 3^2 as 3 x 2 (3 x 2 x 2): 3 x 2 = 6, then 6 x 2 = 12.",
-          "D": "6 comes from forgetting the exponent on 3: 3 x 2 = 6."
+          "A": "12 comes from treating 3^2 as 3 × 2 (3 × 2 × 2): 3 × 2 = 6, then 6 × 2 = 12.",
+          "D": "6 comes from forgetting the exponent on 3: 3 × 2 = 6."
         }
       },
       {
@@ -842,14 +842,14 @@
         "difficulty": "hard",
         "steps": [
           "The count doubles every hour, so after 5 hours there are 2^5 bacteria.",
-          "2^5 means 2 is used as a factor 5 times: 2 x 2 x 2 x 2 x 2.",
-          "Multiply two at a time: 2 x 2 = 4, 4 x 2 = 8, 8 x 2 = 16, 16 x 2 = 32.",
+          "2^5 means 2 is used as a factor 5 times: 2 × 2 × 2 × 2 × 2.",
+          "Multiply two at a time: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16, 16 × 2 = 32.",
           "So there are 32 bacteria."
         ],
-        "check": "Check by dividing back by 2: 32 ÷ 2 = 16, 16 ÷ 2 = 8, 8 ÷ 2 = 4, 4 ÷ 2 = 2.",
+        "check": "Check by dividing back to 1: 32 ÷ 2 = 16, 16 ÷ 2 = 8, 8 ÷ 2 = 4, 4 ÷ 2 = 2, 2 ÷ 2 = 1. That is five 2s, so 32 = 2^5.",
         "mistakes": {
-          "A": "10 comes from treating 2^5 as 2 x 5: 2 x 5 = 10.",
-          "B": "25 comes from swapping the base and the exponent: 5^2 = 5 x 5 = 25."
+          "A": "10 comes from treating 2^5 as 2 × 5: 2 × 5 = 10.",
+          "B": "25 comes from swapping the base and the exponent: 5^2 = 5 × 5 = 25."
         }
       },
       {
@@ -868,13 +868,13 @@
         "difficulty": "hard",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
-          "Do the exponents: 4^2 = 4 x 4 = 16, 3^2 = 3 x 3 = 9. Now: 16 + 9.",
+          "Do the exponents: 4^2 = 4 × 4 = 16, 3^2 = 3 × 3 = 9. Now: 16 + 9.",
           "Add: 16 + 9 = 25.",
           "So the value is 25."
         ],
         "check": "Check the last step backwards: 25 - 9 = 16.",
         "mistakes": {
-          "B": "14 comes from treating each exponent as multiplication (4 x 2 + 3 x 2): 4 x 2 = 8, then 3 x 2 = 6, then 8 + 6 = 14."
+          "B": "14 comes from treating each exponent as multiplication (4 × 2 + 3 × 2): 4 × 2 = 8, then 3 × 2 = 6, then 8 + 6 = 14."
         }
       },
       {
@@ -892,11 +892,11 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "hard",
         "steps": [
-          "We need a number n so that n x n = 144.",
-          "Try whole numbers: 10 x 10 = 100 (too small), 11 x 11 = 121 (too small), 12 x 12 = 144.",
+          "We need a number n so that n × n = 144.",
+          "Try whole numbers: 10 × 10 = 100 (too small), 11 × 11 = 121 (too small), 12 × 12 = 144.",
           "12 works, so the number is 12."
         ],
-        "check": "Check: 12^2 = 12 x 12 = 144."
+        "check": "Check: 12^2 = 12 × 12 = 144."
       },
       {
         "id": "3-1-q37",
@@ -914,14 +914,14 @@
         "difficulty": "hard",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
-          "Do the exponents: 10^2 = 10 x 10 = 100, 4^2 = 4 x 4 = 16. Now: 100 - 16.",
+          "Do the exponents: 10^2 = 10 × 10 = 100, 4^2 = 4 × 4 = 16. Now: 100 - 16.",
           "Subtract: 100 - 16 = 84.",
           "So the value is 84."
         ],
         "check": "Check the last step backwards: 84 + 16 = 100.",
         "mistakes": {
-          "A": "96 comes from forgetting the exponent on 4 (10^2 - 4): 10^2 = 10 x 10 = 100, then 100 - 4 = 96.",
-          "C": "12 comes from treating each exponent as multiplication (10 x 2 - 4 x 2): 10 x 2 = 20, then 4 x 2 = 8, then 20 - 8 = 12."
+          "A": "96 comes from forgetting the exponent on 4 (10^2 - 4): 10^2 = 10 × 10 = 100, then 100 - 4 = 96.",
+          "C": "12 comes from treating each exponent as multiplication (10 × 2 - 4 × 2): 10 × 2 = 20, then 4 × 2 = 8, then 20 - 8 = 12."
         }
       },
       {
@@ -940,11 +940,11 @@
         "difficulty": "hard",
         "steps": [
           "Work out every choice. Do not guess from the exponents.",
-          "3^3 = 3 x 3 x 3 = 27. 5^2 = 5 x 5 = 25.",
-          "2^4 = 2 x 2 x 2 x 2 = 16. 6^2 = 6 x 6 = 36.",
+          "3^3 = 3 × 3 × 3 = 27. 5^2 = 5 × 5 = 25.",
+          "2^4 = 2 × 2 × 2 × 2 = 16. 6^2 = 6 × 6 = 36.",
           "The values are 27, 25, 16 and 36. The largest is 36, which is 6^2."
         ],
-        "check": "Check: 27 ÷ 3 = 9; 25 ÷ 5 = 5; 16 ÷ 2 = 8; 36 ÷ 6 = 6.",
+        "check": "Check by dividing back to 1: 27 ÷ 3 = 9, 9 ÷ 3 = 3, 3 ÷ 3 = 1. 25 ÷ 5 = 5, 5 ÷ 5 = 1. 16 ÷ 2 = 8, 8 ÷ 2 = 4, 4 ÷ 2 = 2, 2 ÷ 2 = 1. 36 ÷ 6 = 6, 6 ÷ 6 = 1.",
         "mistakes": {
           "D": "2^4 has the biggest exponent (4), but it equals only 16; the exponent alone does not decide."
         }
@@ -965,15 +965,15 @@
         "difficulty": "hard",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
-          "Do the exponents: 2^3 = 2 x 2 x 2 = 8, 5^2 = 5 x 5 = 25. Now: 8 + 25.",
+          "Do the exponents: 2^3 = 2 × 2 × 2 = 8, 5^2 = 5 × 5 = 25. Now: 8 + 25.",
           "Add: 8 + 25 = 33.",
           "So the value is 33."
         ],
         "check": "Check the last step backwards: 33 - 25 = 8.",
         "mistakes": {
-          "A": "16 comes from treating each exponent as multiplication (2 x 3 + 5 x 2): 2 x 3 = 6, then 5 x 2 = 10, then 6 + 10 = 16.",
-          "B": "31 comes from treating 2^3 as 2 x 3 (2 x 3 + 5^2): 5^2 = 5 x 5 = 25, then 2 x 3 = 6, then 6 + 25 = 31.",
-          "D": "30 comes from adding 2 and 3 instead of using the exponent (2 + 3 + 5^2): 5^2 = 5 x 5 = 25, then 2 + 3 = 5, then 5 + 25 = 30."
+          "A": "16 comes from treating each exponent as multiplication (2 × 3 + 5 × 2): 2 × 3 = 6, then 5 × 2 = 10, then 6 + 10 = 16.",
+          "B": "31 comes from treating 2^3 as 2 × 3 (2 × 3 + 5^2): 5^2 = 5 × 5 = 25, then 2 × 3 = 6, then 6 + 25 = 31.",
+          "D": "30 comes from adding 2 and 3 instead of using the exponent (2 + 3 + 5^2): 5^2 = 5 × 5 = 25, then 2 + 3 = 5, then 5 + 25 = 30."
         }
       },
       {
@@ -991,13 +991,13 @@
         "standard": "MA.6.NSO.3.3",
         "difficulty": "hard",
         "steps": [
-          "We need a number n so that n x n x n = 64.",
-          "Try whole numbers: 2 x 2 x 2 = 8 (too small), 3 x 3 x 3 = 27 (too small), 4 x 4 x 4 = 64.",
+          "We need a number n so that n × n × n = 64.",
+          "Try whole numbers: 2 × 2 × 2 = 8 (too small), 3 × 3 × 3 = 27 (too small), 4 × 4 × 4 = 64.",
           "4 works, so the number is 4."
         ],
-        "check": "Check: 4^3 = 4 x 4 x 4 = 64.",
+        "check": "Check: 4^3 = 4 × 4 × 4 = 64.",
         "mistakes": {
-          "B": "8 x 8 = 64 uses only two factors; cubed needs three."
+          "B": "8 × 8 = 64 uses only two factors; cubed needs three."
         }
       }
     ]
@@ -1557,9 +1557,9 @@
         "standard": "MA.6.NSO.3.1",
         "difficulty": "medium",
         "steps": [
-          "Break each number into prime factors: 18 = 2 x 3 x 3 and 24 = 2 x 2 x 2 x 3.",
+          "Break each number into prime factors: 18 = 2 × 3 × 3 and 24 = 2 × 2 × 2 × 3.",
           "Find the primes both numbers share: 2 and 3.",
-          "Multiply the shared primes: 2 x 3 = 6.",
+          "Multiply the shared primes: 2 × 3 = 6.",
           "So the GCF of 18 and 24 is 6."
         ],
         "check": "Check: 18 ÷ 6 = 3 and 24 ÷ 6 = 4; 3 and 4 have no common factor except 1, so no bigger number divides all of them.",
@@ -2047,14 +2047,14 @@
         "difficulty": "easy",
         "steps": [
           "Work in this order: multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Multiply: 3 x 4 = 12. Now: 2 + 12.",
+          "Multiply: 3 × 4 = 12. Now: 2 + 12.",
           "Add: 2 + 12 = 14.",
           "So the value is 14."
         ],
         "check": "Check the last step backwards: 14 - 12 = 2.",
         "mistakes": {
-          "A": "20 comes from working strictly left to right instead of doing multiplication and division first: 2 + 3 = 5, then 5 x 4 = 20.",
-          "C": "24 comes from multiplying instead of adding (2 x 3 x 4): 2 x 3 = 6, then 6 x 4 = 24.",
+          "A": "20 comes from working strictly left to right instead of doing multiplication and division first: 2 + 3 = 5, then 5 × 4 = 20.",
+          "C": "24 comes from multiplying instead of adding (2 × 3 × 4): 2 × 3 = 6, then 6 × 4 = 24.",
           "D": "9 comes from adding instead of multiplying (2 + 3 + 4): 2 + 3 = 5, then 5 + 4 = 9."
         }
       },
@@ -2073,15 +2073,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 5 + 1 = 6. Now: 6 x 2.",
-          "Multiply: 6 x 2 = 12.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 5 + 1 = 6. Now: 6 × 2.",
+          "Multiply: 6 × 2 = 12.",
           "So the value is 12."
         ],
         "check": "Check the last step backwards: 12 ÷ 2 = 6.",
         "mistakes": {
-          "A": "7 comes from ignoring the brackets and using the normal order (5 + 1 x 2): 1 x 2 = 2, then 5 + 2 = 7.",
-          "D": "10 comes from multiplying instead of adding ((5 x 1) x 2): 5 x 1 = 5, then 5 x 2 = 10."
+          "A": "7 comes from ignoring the parentheses and using the normal order (5 + 1 × 2): 1 × 2 = 2, then 5 + 2 = 7.",
+          "D": "10 comes from multiplying instead of adding ((5 × 1) × 2): 5 × 1 = 5, then 5 × 2 = 10."
         }
       },
       {
@@ -2124,15 +2124,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 4 + 2 = 6. Now: 3 x 6.",
-          "Multiply: 3 x 6 = 18.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 4 + 2 = 6. Now: 3 × 6.",
+          "Multiply: 3 × 6 = 18.",
           "So the value is 18."
         ],
         "check": "Check the last step backwards: 18 ÷ 6 = 3.",
         "mistakes": {
-          "B": "14 comes from ignoring the brackets and using the normal order (3 x 4 + 2): 3 x 4 = 12, then 12 + 2 = 14.",
-          "D": "24 comes from multiplying instead of adding (3 x (4 x 2)): 4 x 2 = 8, then 3 x 8 = 24."
+          "B": "14 comes from ignoring the parentheses and using the normal order (3 × 4 + 2): 3 × 4 = 12, then 12 + 2 = 14.",
+          "D": "24 comes from multiplying instead of adding (3 × (4 × 2)): 4 × 2 = 8, then 3 × 8 = 24."
         }
       },
       {
@@ -2151,13 +2151,13 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
-          "Do the exponent: 2^3 = 2 x 2 x 2 = 8. Now: 8 + 5.",
+          "Do the exponent: 2^3 = 2 × 2 × 2 = 8. Now: 8 + 5.",
           "Add: 8 + 5 = 13.",
           "So the value is 13."
         ],
         "check": "Check the last step backwards: 13 - 5 = 8.",
         "mistakes": {
-          "A": "11 comes from treating 2^3 as 2 x 3 (2 x 3 + 5): 2 x 3 = 6, then 6 + 5 = 11."
+          "A": "11 comes from treating 2^3 as 2 × 3 (2 × 3 + 5): 2 × 3 = 6, then 6 + 5 = 11."
         }
       },
       {
@@ -2176,13 +2176,13 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Multiply and divide from left to right: 12 ÷ 4 = 3, 2 x 3 = 6. Now: 3 + 6.",
+          "Multiply and divide from left to right: 12 ÷ 4 = 3, 2 × 3 = 6. Now: 3 + 6.",
           "Add: 3 + 6 = 9.",
           "So the value is 9."
         ],
         "check": "Check the last step backwards: 9 - 6 = 3.",
         "mistakes": {
-          "A": "15 comes from working strictly left to right instead of doing multiplication and division first: 12 ÷ 4 = 3, then 3 + 2 = 5, then 5 x 3 = 15."
+          "A": "15 comes from working strictly left to right instead of doing multiplication and division first: 12 ÷ 4 = 3, then 3 + 2 = 5, then 5 × 3 = 15."
         }
       },
       {
@@ -2201,14 +2201,14 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Do the exponent: 3^2 = 3 x 3 = 9. Now: 20 - 2 x 9.",
-          "Multiply: 2 x 9 = 18. Now: 20 - 18.",
+          "Do the exponent: 3^2 = 3 × 3 = 9. Now: 20 - 2 × 9.",
+          "Multiply: 2 × 9 = 18. Now: 20 - 18.",
           "Subtract: 20 - 18 = 2.",
           "So the value is 2."
         ],
         "check": "Check the last step backwards: 2 + 18 = 20.",
         "mistakes": {
-          "B": "162 comes from working strictly left to right instead of doing multiplication and division first: 3^2 = 3 x 3 = 9, then 20 - 2 = 18, then 18 x 9 = 162."
+          "B": "162 comes from working strictly left to right instead of doing multiplication and division first: 3^2 = 3 × 3 = 9, then 20 - 2 = 18, then 18 × 9 = 162."
         }
       },
       {
@@ -2226,14 +2226,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 6 + 4 = 10. Now: 10 ÷ 5.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 6 + 4 = 10. Now: 10 ÷ 5.",
           "Divide: 10 ÷ 5 = 2.",
           "So the value is 2."
         ],
-        "check": "Check the last step backwards: 2 x 5 = 10.",
+        "check": "Check the last step backwards: 2 × 5 = 10.",
         "mistakes": {
-          "A": "6.8 comes from ignoring the brackets and using the normal order (6 + 4 ÷ 5): 4 ÷ 5 = 0.8, then 6 + 0.8 = 6.8.",
+          "A": "6.8 comes from ignoring the parentheses and using the normal order (6 + 4 ÷ 5): 4 ÷ 5 = 0.8, then 6 + 0.8 = 6.8.",
           "D": "5 comes from subtracting instead of dividing ((6 + 4) - 5): 6 + 4 = 10, then 10 - 5 = 5."
         }
       },
@@ -2252,16 +2252,16 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Work in this order: brackets, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Work inside the brackets first: 3 + 1 = 4. Now: 4 + 2 x 4^2.",
-          "Do the exponent: 4^2 = 4 x 4 = 16. Now: 4 + 2 x 16.",
-          "Multiply: 2 x 16 = 32. Now: 4 + 32.",
+          "Work in this order: parentheses, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
+          "Work inside the parentheses first: 3 + 1 = 4. Now: 4 + 2 × 4^2.",
+          "Do the exponent: 4^2 = 4 × 4 = 16. Now: 4 + 2 × 16.",
+          "Multiply: 2 × 16 = 32. Now: 4 + 32.",
           "Add: 4 + 32 = 36.",
           "So the value is 36."
         ],
         "check": "Check the last step backwards: 36 - 32 = 4.",
         "mistakes": {
-          "C": "68 comes from multiplying or dividing before the exponent instead of doing the exponent first: 3 + 1 = 4, then 2 x 4 = 8, then 8^2 = 8 x 8 = 64, then 4 + 64 = 68."
+          "C": "68 comes from multiplying or dividing before the exponent instead of doing the exponent first: 3 + 1 = 4, then 2 × 4 = 8, then 8^2 = 8 × 8 = 64, then 4 + 64 = 68."
         }
       },
       {
@@ -2279,15 +2279,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Work inside the brackets first: 3^2 = 3 x 3 = 9. Now: 5 x 2 + 18 ÷ 9.",
-          "Multiply and divide from left to right: 5 x 2 = 10, 18 ÷ 9 = 2. Now: 10 + 2.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
+          "Work inside the parentheses first: 3^2 = 3 × 3 = 9. Now: 5 × 2 + 18 ÷ 9.",
+          "Multiply and divide from left to right: 5 × 2 = 10, 18 ÷ 9 = 2. Now: 10 + 2.",
           "Add: 10 + 2 = 12.",
           "So the value is 12."
         ],
         "check": "Check the last step backwards: 12 - 2 = 10.",
         "mistakes": {
-          "B": "9 comes from adding instead of multiplying (5 + 2 + 18 ÷ (3^2)): 3^2 = 3 x 3 = 9, then 18 ÷ 9 = 2, then 5 + 2 = 7, then 7 + 2 = 9."
+          "B": "9 comes from adding instead of multiplying (5 + 2 + 18 ÷ (3^2)): 3^2 = 3 × 3 = 9, then 18 ÷ 9 = 2, then 5 + 2 = 7, then 7 + 2 = 9."
         }
       },
       {
@@ -2306,14 +2306,14 @@
         "difficulty": "easy",
         "steps": [
           "Work in this order: multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Multiply: 2 x 3 = 6. Now: 5 + 6.",
+          "Multiply: 2 × 3 = 6. Now: 5 + 6.",
           "Add: 5 + 6 = 11.",
           "So the value is 11."
         ],
         "check": "Check the last step backwards: 11 - 6 = 5.",
         "mistakes": {
-          "B": "21 comes from working strictly left to right instead of doing multiplication and division first: 5 + 2 = 7, then 7 x 3 = 21.",
-          "D": "30 comes from multiplying instead of adding (5 x 2 x 3): 5 x 2 = 10, then 10 x 3 = 30."
+          "B": "21 comes from working strictly left to right instead of doing multiplication and division first: 5 + 2 = 7, then 7 × 3 = 21.",
+          "D": "30 comes from multiplying instead of adding (5 × 2 × 3): 5 × 2 = 10, then 10 × 3 = 30."
         }
       },
       {
@@ -2331,14 +2331,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 7 + 3 = 10. Now: 10 x 4.",
-          "Multiply: 10 x 4 = 40.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 7 + 3 = 10. Now: 10 × 4.",
+          "Multiply: 10 × 4 = 40.",
           "So the value is 40."
         ],
         "check": "Check the last step backwards: 40 ÷ 4 = 10.",
         "mistakes": {
-          "A": "19 comes from ignoring the brackets and using the normal order (7 + 3 x 4): 3 x 4 = 12, then 7 + 12 = 19.",
+          "A": "19 comes from ignoring the parentheses and using the normal order (7 + 3 × 4): 3 × 4 = 12, then 7 + 12 = 19.",
           "D": "14 comes from adding instead of multiplying ((7 + 3) + 4): 7 + 3 = 10, then 10 + 4 = 14."
         }
       },
@@ -2358,13 +2358,13 @@
         "difficulty": "easy",
         "steps": [
           "Work in this order: multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Multiply: 4 x 2 = 8. Now: 15 - 8.",
+          "Multiply: 4 × 2 = 8. Now: 15 - 8.",
           "Subtract: 15 - 8 = 7.",
           "So the value is 7."
         ],
         "check": "Check the last step backwards: 7 + 8 = 15.",
         "mistakes": {
-          "A": "22 comes from working strictly left to right instead of doing multiplication and division first: 15 - 4 = 11, then 11 x 2 = 22."
+          "A": "22 comes from working strictly left to right instead of doing multiplication and division first: 15 - 4 = 11, then 11 × 2 = 22."
         }
       },
       {
@@ -2407,14 +2407,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 9 - 5 = 4. Now: 6 x 4.",
-          "Multiply: 6 x 4 = 24.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 9 - 5 = 4. Now: 6 × 4.",
+          "Multiply: 6 × 4 = 24.",
           "So the value is 24."
         ],
         "check": "Check the last step backwards: 24 ÷ 4 = 6.",
         "mistakes": {
-          "B": "49 comes from ignoring the brackets and using the normal order (6 x 9 - 5): 6 x 9 = 54, then 54 - 5 = 49.",
+          "B": "49 comes from ignoring the parentheses and using the normal order (6 × 9 - 5): 6 × 9 = 54, then 54 - 5 = 49.",
           "D": "10 comes from adding instead of multiplying (6 + (9 - 5)): 9 - 5 = 4, then 6 + 4 = 10."
         }
       },
@@ -2433,15 +2433,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 1 + 2 = 3. Now: 18 ÷ 3.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 1 + 2 = 3. Now: 18 ÷ 3.",
           "Divide: 18 ÷ 3 = 6.",
           "So the value is 6."
         ],
-        "check": "Check the last step backwards: 6 x 3 = 18.",
+        "check": "Check the last step backwards: 6 × 3 = 18.",
         "mistakes": {
-          "A": "20 comes from ignoring the brackets and using the normal order (18 ÷ 1 + 2): 18 ÷ 1 = 18, then 18 + 2 = 20.",
-          "B": "9 comes from multiplying instead of adding (18 ÷ (1 x 2)): 1 x 2 = 2, then 18 ÷ 2 = 9."
+          "A": "20 comes from ignoring the parentheses and using the normal order (18 ÷ 1 + 2): 18 ÷ 1 = 18, then 18 + 2 = 20.",
+          "B": "9 comes from multiplying instead of adding (18 ÷ (1 × 2)): 1 × 2 = 2, then 18 ÷ 2 = 9."
         }
       },
       {
@@ -2484,14 +2484,14 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Multiply: 4 x 3 = 12. Now: 12 - 5.",
+          "Multiply: 4 × 3 = 12. Now: 12 - 5.",
           "Subtract: 12 - 5 = 7.",
           "So the value is 7."
         ],
         "check": "Check the last step backwards: 7 + 5 = 12.",
         "mistakes": {
-          "A": "-8 comes from adding or subtracting before multiplying or dividing: 3 - 5 = -2, then 4 x (-2) = -8.",
-          "B": "12 comes from forgetting the last step of subtracting 5: 4 x 3 = 12.",
+          "A": "-8 comes from adding or subtracting before multiplying or dividing: 3 - 5 = -2, then 4 × (-2) = -8.",
+          "B": "12 comes from forgetting the last step of subtracting 5: 4 × 3 = 12.",
           "C": "2 comes from adding instead of multiplying (4 + 3 - 5): 4 + 3 = 7, then 7 - 5 = 2."
         }
       },
@@ -2538,14 +2538,14 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then multiplying and dividing from left to right.",
-          "Do the exponent: 4^2 = 4 x 4 = 16. Now: 2 x 16.",
-          "Multiply: 2 x 16 = 32.",
+          "Do the exponent: 4^2 = 4 × 4 = 16. Now: 2 × 16.",
+          "Multiply: 2 × 16 = 32.",
           "So the value is 32."
         ],
         "check": "Check the last step backwards: 32 ÷ 16 = 2.",
         "mistakes": {
-          "B": "64 comes from working strictly left to right, so the exponent is done too late: 2 x 4 = 8, then 8^2 = 8 x 8 = 64.",
-          "C": "16 comes from treating 4^2 as 4 x 2 (2 x 4 x 2): 2 x 4 = 8, then 8 x 2 = 16."
+          "B": "64 comes from working strictly left to right, so the exponent is done too late: 2 × 4 = 8, then 8^2 = 8 × 8 = 64.",
+          "C": "16 comes from treating 4^2 as 4 × 2 (2 × 4 × 2): 2 × 4 = 8, then 8 × 2 = 16."
         }
       },
       {
@@ -2564,13 +2564,13 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Multiply and divide from left to right: 10 ÷ 2 = 5, 5 x 4 = 20. Now: 3 + 20.",
+          "Multiply and divide from left to right: 10 ÷ 2 = 5, 5 × 4 = 20. Now: 3 + 20.",
           "Add: 3 + 20 = 23.",
           "So the value is 23."
         ],
         "check": "Check the last step backwards: 23 - 20 = 3.",
         "mistakes": {
-          "B": "26 comes from working strictly left to right instead of doing multiplication and division first: 3 + 10 = 13, then 13 ÷ 2 = 6.5, then 6.5 x 4 = 26."
+          "B": "26 comes from working strictly left to right instead of doing multiplication and division first: 3 + 10 = 13, then 13 ÷ 2 = 6.5, then 6.5 × 4 = 26."
         }
       },
       {
@@ -2588,15 +2588,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Work in this order: brackets, then exponents.",
-          "Work inside the brackets first: 2 + 3 = 5. Now: 5^2.",
-          "Do the exponent: 5^2 = 5 x 5 = 25.",
+          "Work in this order: parentheses, then exponents.",
+          "Work inside the parentheses first: 2 + 3 = 5. Now: 5^2.",
+          "Do the exponent: 5^2 = 5 × 5 = 25.",
           "So the value is 25."
         ],
-        "check": "Check by multiplying again: 5 x 5 = 25.",
+        "check": "Check by multiplying again: 5 × 5 = 25.",
         "mistakes": {
-          "B": "13 comes from squaring each number inside the brackets separately: 2^2 + 3^2 = 4 + 9 = 13.",
-          "C": "11 comes from ignoring the brackets and using the normal order (2 + 3^2): 3^2 = 3 x 3 = 9, then 2 + 9 = 11."
+          "B": "13 comes from squaring each number inside the parentheses separately: 2^2 + 3^2 = 4 + 9 = 13.",
+          "C": "11 comes from ignoring the parentheses and using the normal order (2 + 3^2): 3^2 = 3 × 3 = 9, then 2 + 9 = 11."
         }
       },
       {
@@ -2615,13 +2615,13 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Multiply: 5 x 4 = 20. Now: 40 - 20 + 3.",
+          "Multiply: 5 × 4 = 20. Now: 40 - 20 + 3.",
           "Add and subtract from left to right: 40 - 20 = 20, 20 + 3 = 23.",
           "So the value is 23."
         ],
         "check": "Check the last step backwards: 23 - 3 = 20.",
         "mistakes": {
-          "A": "143 comes from working strictly left to right instead of doing multiplication and division first: 40 - 5 = 35, then 35 x 4 = 140, then 140 + 3 = 143."
+          "A": "143 comes from working strictly left to right instead of doing multiplication and division first: 40 - 5 = 35, then 35 × 4 = 140, then 140 + 3 = 143."
         }
       },
       {
@@ -2640,14 +2640,14 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
-          "Do the exponent: 2^3 = 2 x 2 x 2 = 8. Now: 6 + 8 - 1.",
+          "Do the exponent: 2^3 = 2 × 2 × 2 = 8. Now: 6 + 8 - 1.",
           "Add and subtract from left to right: 6 + 8 = 14, 14 - 1 = 13.",
           "So the value is 13."
         ],
         "check": "Check the last step backwards: 13 + 1 = 14.",
         "mistakes": {
           "A": "7 comes from forgetting the exponent on 2 (6 + 2 - 1): 6 + 2 = 8, then 8 - 1 = 7.",
-          "B": "15 comes from adding instead of subtracting (6 + 2^3 + 1): 2^3 = 2 x 2 x 2 = 8, then 6 + 8 = 14, then 14 + 1 = 15."
+          "B": "15 comes from adding instead of subtracting (6 + 2^3 + 1): 2^3 = 2 × 2 × 2 = 8, then 6 + 8 = 14, then 14 + 1 = 15."
         }
       },
       {
@@ -2665,14 +2665,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 8 - 2 = 6. Now: 24 ÷ 6.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 8 - 2 = 6. Now: 24 ÷ 6.",
           "Divide: 24 ÷ 6 = 4.",
           "So the value is 4."
         ],
-        "check": "Check the last step backwards: 4 x 6 = 24.",
+        "check": "Check the last step backwards: 4 × 6 = 24.",
         "mistakes": {
-          "A": "1 comes from ignoring the brackets and using the normal order (24 ÷ 8 - 2): 24 ÷ 8 = 3, then 3 - 2 = 1."
+          "A": "1 comes from ignoring the parentheses and using the normal order (24 ÷ 8 - 2): 24 ÷ 8 = 3, then 3 - 2 = 1."
         }
       },
       {
@@ -2691,13 +2691,13 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Multiply: 7 x 2 = 14, 3 x 2 = 6. Now: 14 - 6.",
+          "Multiply: 7 × 2 = 14, 3 × 2 = 6. Now: 14 - 6.",
           "Subtract: 14 - 6 = 8.",
           "So the value is 8."
         ],
         "check": "Check the last step backwards: 8 + 6 = 14.",
         "mistakes": {
-          "A": "22 comes from working strictly left to right instead of doing multiplication and division first: 7 x 2 = 14, then 14 - 3 = 11, then 11 x 2 = 22."
+          "A": "22 comes from working strictly left to right instead of doing multiplication and division first: 7 × 2 = 14, then 14 - 3 = 11, then 11 × 2 = 22."
         }
       },
       {
@@ -2715,15 +2715,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Work inside the brackets first: 4 + 6 = 10. Now: 50 - 10 x 3.",
-          "Multiply: 10 x 3 = 30. Now: 50 - 30.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
+          "Work inside the parentheses first: 4 + 6 = 10. Now: 50 - 10 × 3.",
+          "Multiply: 10 × 3 = 30. Now: 50 - 30.",
           "Subtract: 50 - 30 = 20.",
           "So the value is 20."
         ],
         "check": "Check the last step backwards: 20 + 30 = 50.",
         "mistakes": {
-          "A": "120 comes from working strictly left to right instead of doing multiplication and division first: 4 + 6 = 10, then 50 - 10 = 40, then 40 x 3 = 120."
+          "A": "120 comes from working strictly left to right instead of doing multiplication and division first: 4 + 6 = 10, then 50 - 10 = 40, then 40 × 3 = 120."
         }
       },
       {
@@ -2745,9 +2745,9 @@
           "Divide: 100 ÷ 10 = 10, 10 ÷ 2 = 5.",
           "So the value is 5."
         ],
-        "check": "Check the last step backwards: 5 x 2 = 10.",
+        "check": "Check the last step backwards: 5 × 2 = 10.",
         "mistakes": {
-          "B": "20 comes from multiplying instead of dividing (100 ÷ 10 x 2): 100 ÷ 10 = 10, then 10 x 2 = 20."
+          "B": "20 comes from multiplying instead of dividing (100 ÷ 10 × 2): 100 ÷ 10 = 10, then 10 × 2 = 20."
         }
       },
       {
@@ -2766,15 +2766,15 @@
         "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Do the exponent: 3^2 = 3 x 3 = 9. Now: 9 + 4 x 2.",
-          "Multiply: 4 x 2 = 8. Now: 9 + 8.",
+          "Do the exponent: 3^2 = 3 × 3 = 9. Now: 9 + 4 × 2.",
+          "Multiply: 4 × 2 = 8. Now: 9 + 8.",
           "Add: 9 + 8 = 17.",
           "So the value is 17."
         ],
         "check": "Check the last step backwards: 17 - 8 = 9.",
         "mistakes": {
-          "B": "26 comes from working strictly left to right instead of doing multiplication and division first: 3^2 = 3 x 3 = 9, then 9 + 4 = 13, then 13 x 2 = 26.",
-          "C": "13 comes from adding 3 and 2 instead of using the exponent (3 + 2 + 4 x 2): 4 x 2 = 8, then 3 + 2 = 5, then 5 + 8 = 13."
+          "B": "26 comes from working strictly left to right instead of doing multiplication and division first: 3^2 = 3 × 3 = 9, then 9 + 4 = 13, then 13 × 2 = 26.",
+          "C": "13 comes from adding 3 and 2 instead of using the exponent (3 + 2 + 4 × 2): 4 × 2 = 8, then 3 + 2 = 5, then 5 + 8 = 13."
         }
       },
       {
@@ -2792,15 +2792,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Work inside the brackets first: 5 + 3 = 8. Now: 2 x 8 - 4.",
-          "Multiply: 2 x 8 = 16. Now: 16 - 4.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
+          "Work inside the parentheses first: 5 + 3 = 8. Now: 2 × 8 - 4.",
+          "Multiply: 2 × 8 = 16. Now: 16 - 4.",
           "Subtract: 16 - 4 = 12.",
           "So the value is 12."
         ],
         "check": "Check the last step backwards: 12 + 4 = 16.",
         "mistakes": {
-          "C": "9 comes from ignoring the brackets and using the normal order (2 x 5 + 3 - 4): 2 x 5 = 10, then 10 + 3 = 13, then 13 - 4 = 9."
+          "C": "9 comes from ignoring the parentheses and using the normal order (2 × 5 + 3 - 4): 2 × 5 = 10, then 10 + 3 = 13, then 13 - 4 = 9."
         }
       },
       {
@@ -2818,17 +2818,17 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Work in this order: brackets, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Work inside the brackets first: 3 + 2 = 5. Now: 4^2 - 2 x 5.",
-          "Do the exponent: 4^2 = 4 x 4 = 16. Now: 16 - 2 x 5.",
-          "Multiply: 2 x 5 = 10. Now: 16 - 10.",
+          "Work in this order: parentheses, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
+          "Work inside the parentheses first: 3 + 2 = 5. Now: 4^2 - 2 × 5.",
+          "Do the exponent: 4^2 = 4 × 4 = 16. Now: 16 - 2 × 5.",
+          "Multiply: 2 × 5 = 10. Now: 16 - 10.",
           "Subtract: 16 - 10 = 6.",
           "So the value is 6."
         ],
         "check": "Check the last step backwards: 6 + 10 = 16.",
         "mistakes": {
-          "A": "70 comes from working strictly left to right instead of doing multiplication and division first: 3 + 2 = 5, then 4^2 = 4 x 4 = 16, then 16 - 2 = 14, then 14 x 5 = 70.",
-          "B": "26 comes from adding instead of subtracting (4^2 + 2 x (3 + 2)): 3 + 2 = 5, then 4^2 = 4 x 4 = 16, then 2 x 5 = 10, then 16 + 10 = 26."
+          "A": "70 comes from working strictly left to right instead of doing multiplication and division first: 3 + 2 = 5, then 4^2 = 4 × 4 = 16, then 16 - 2 = 14, then 14 × 5 = 70.",
+          "B": "26 comes from adding instead of subtracting (4^2 + 2 × (3 + 2)): 3 + 2 = 5, then 4^2 = 4 × 4 = 16, then 2 × 5 = 10, then 16 + 10 = 26."
         }
       },
       {
@@ -2846,9 +2846,9 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Work in this order: brackets, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Work inside the brackets first: 12 - 4 = 8. Now: 8 ÷ 2 + 3^2.",
-          "Do the exponent: 3^2 = 3 x 3 = 9. Now: 8 ÷ 2 + 9.",
+          "Work in this order: parentheses, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
+          "Work inside the parentheses first: 12 - 4 = 8. Now: 8 ÷ 2 + 3^2.",
+          "Do the exponent: 3^2 = 3 × 3 = 9. Now: 8 ÷ 2 + 9.",
           "Divide: 8 ÷ 2 = 4. Now: 4 + 9.",
           "Add: 4 + 9 = 13.",
           "So the value is 13."
@@ -2856,7 +2856,7 @@
         "check": "Check the last step backwards: 13 - 9 = 4.",
         "mistakes": {
           "A": "7 comes from forgetting the exponent on 3 ((12 - 4) ÷ 2 + 3): 12 - 4 = 8, then 8 ÷ 2 = 4, then 4 + 3 = 7.",
-          "B": "10 comes from treating 3^2 as 3 x 2 ((12 - 4) ÷ 2 + 3 x 2): 12 - 4 = 8, then 8 ÷ 2 = 4, then 3 x 2 = 6, then 4 + 6 = 10."
+          "B": "10 comes from treating 3^2 as 3 × 2 ((12 - 4) ÷ 2 + 3 × 2): 12 - 4 = 8, then 8 ÷ 2 = 4, then 3 × 2 = 6, then 4 + 6 = 10."
         }
       },
       {
@@ -2874,16 +2874,16 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Work inside the brackets first: 2^2 = 2 x 2 = 4, 8 - 4 = 4. Now: 6 + 3 x 4.",
-          "Multiply: 3 x 4 = 12. Now: 6 + 12.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
+          "Work inside the parentheses first: 2^2 = 2 × 2 = 4, 8 - 4 = 4. Now: 6 + 3 × 4.",
+          "Multiply: 3 × 4 = 12. Now: 6 + 12.",
           "Add: 6 + 12 = 18.",
           "So the value is 18."
         ],
         "check": "Check the last step backwards: 18 - 12 = 6.",
         "mistakes": {
-          "A": "24 comes from forgetting the exponent on 2 (6 + 3 x (8 - 2)): 8 - 2 = 6, then 3 x 6 = 18, then 6 + 18 = 24.",
-          "B": "30 comes from adding 2 and 2 instead of using the exponent (6 + 3 x (8 - 2 + 2)): 8 - 2 = 6, then 6 + 2 = 8, then 3 x 8 = 24, then 6 + 24 = 30."
+          "A": "24 comes from forgetting the exponent on 2 (6 + 3 × (8 - 2)): 8 - 2 = 6, then 3 × 6 = 18, then 6 + 18 = 24.",
+          "B": "30 comes from adding 2 and 2 instead of using the exponent (6 + 3 × (8 - 2 + 2)): 8 - 2 = 6, then 6 + 2 = 8, then 3 × 8 = 24, then 6 + 24 = 30."
         }
       },
       {
@@ -2902,14 +2902,14 @@
         "difficulty": "hard",
         "steps": [
           "Work in this order: exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Do the exponent: 2^4 = 2 x 2 x 2 x 2 = 16. Now: 16 ÷ 4 + 5 x 2.",
-          "Multiply and divide from left to right: 16 ÷ 4 = 4, 5 x 2 = 10. Now: 4 + 10.",
+          "Do the exponent: 2^4 = 2 × 2 × 2 × 2 = 16. Now: 16 ÷ 4 + 5 × 2.",
+          "Multiply and divide from left to right: 16 ÷ 4 = 4, 5 × 2 = 10. Now: 4 + 10.",
           "Add: 4 + 10 = 14.",
           "So the value is 14."
         ],
         "check": "Check the last step backwards: 14 - 10 = 4.",
         "mistakes": {
-          "A": "18 comes from working strictly left to right instead of doing multiplication and division first: 2^4 = 2 x 2 x 2 x 2 = 16, then 16 ÷ 4 = 4, then 4 + 5 = 9, then 9 x 2 = 18."
+          "A": "18 comes from working strictly left to right instead of doing multiplication and division first: 2^4 = 2 × 2 × 2 × 2 = 16, then 16 ÷ 4 = 4, then 4 + 5 = 9, then 9 × 2 = 18."
         }
       },
       {
@@ -2927,12 +2927,12 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Work in this order: brackets, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 5 - 2 = 3, 9 + 3 = 12. Now: 12 ÷ 3.",
+          "Work in this order: parentheses, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 5 - 2 = 3, 9 + 3 = 12. Now: 12 ÷ 3.",
           "Divide: 12 ÷ 3 = 4.",
           "So the value is 4."
         ],
-        "check": "Check the last step backwards: 4 x 3 = 12."
+        "check": "Check the last step backwards: 4 × 3 = 12."
       },
       {
         "id": "3-3-q36",
@@ -2950,14 +2950,14 @@
         "difficulty": "hard",
         "steps": [
           "Work in this order: exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Do the exponent: 5^2 = 5 x 5 = 25. Now: 25 - 3 x 4 + 1.",
-          "Multiply: 3 x 4 = 12. Now: 25 - 12 + 1.",
+          "Do the exponent: 5^2 = 5 × 5 = 25. Now: 25 - 3 × 4 + 1.",
+          "Multiply: 3 × 4 = 12. Now: 25 - 12 + 1.",
           "Add and subtract from left to right: 25 - 12 = 13, 13 + 1 = 14.",
           "So the value is 14."
         ],
         "check": "Check the last step backwards: 14 - 1 = 13.",
         "mistakes": {
-          "A": "13 comes from forgetting the last step of adding 1 (5^2 - 3 x 4): 5^2 = 5 x 5 = 25, then 3 x 4 = 12, then 25 - 12 = 13."
+          "A": "13 comes from forgetting the last step of adding 1 (5^2 - 3 × 4): 5^2 = 5 × 5 = 25, then 3 × 4 = 12, then 25 - 12 = 13."
         }
       },
       {
@@ -2975,14 +2975,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "The pizzas cost 3 x 8 dollars and the sodas cost 2 x 2 dollars, so the total is 3 x 8 + 2 x 2.",
-          "Multiply: 3 x 8 = 24, 2 x 2 = 4. Now: 24 + 4.",
+          "The pizzas cost 3 × 8 dollars and the sodas cost 2 × 2 dollars, so the total is 3 × 8 + 2 × 2.",
+          "Multiply: 3 × 8 = 24, 2 × 2 = 4. Now: 24 + 4.",
           "Add: 24 + 4 = 28.",
           "So the total is $28."
         ],
         "check": "Check the last step backwards: 28 - 4 = 24.",
         "mistakes": {
-          "C": "52 comes from working strictly left to right instead of doing multiplication and division first: 3 x 8 = 24, then 24 + 2 = 26, then 26 x 2 = 52."
+          "C": "52 comes from working strictly left to right instead of doing multiplication and division first: 3 × 8 = 24, then 24 + 2 = 26, then 26 × 2 = 52."
         }
       },
       {
@@ -3001,15 +3001,15 @@
         "difficulty": "hard",
         "steps": [
           "Work in this order: exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Do the exponent: 5^2 = 5 x 5 = 25. Now: 100 - 2 x 25.",
-          "Multiply: 2 x 25 = 50. Now: 100 - 50.",
+          "Do the exponent: 5^2 = 5 × 5 = 25. Now: 100 - 2 × 25.",
+          "Multiply: 2 × 25 = 50. Now: 100 - 50.",
           "Subtract: 100 - 50 = 50.",
           "So the value is 50."
         ],
         "check": "Check the last step backwards: 50 + 50 = 100.",
         "mistakes": {
-          "B": "2450 comes from working strictly left to right instead of doing multiplication and division first: 5^2 = 5 x 5 = 25, then 100 - 2 = 98, then 98 x 25 = 2450.",
-          "C": "90 comes from forgetting the exponent on 5 (100 - 2 x 5): 2 x 5 = 10, then 100 - 10 = 90."
+          "B": "2450 comes from working strictly left to right instead of doing multiplication and division first: 5^2 = 5 × 5 = 25, then 100 - 2 = 98, then 98 × 25 = 2450.",
+          "C": "90 comes from forgetting the exponent on 5 (100 - 2 × 5): 2 × 5 = 10, then 100 - 10 = 90."
         }
       },
       {
@@ -3027,13 +3027,13 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Work in this order: brackets, then exponents, then multiplying and dividing from left to right.",
-          "Work inside the brackets first: 4 + 4 = 8. Now: 8^2 ÷ 8.",
-          "Do the exponent: 8^2 = 8 x 8 = 64. Now: 64 ÷ 8.",
+          "Work in this order: parentheses, then exponents, then multiplying and dividing from left to right.",
+          "Work inside the parentheses first: 4 + 4 = 8. Now: 8^2 ÷ 8.",
+          "Do the exponent: 8^2 = 8 × 8 = 64. Now: 64 ÷ 8.",
           "Divide: 64 ÷ 8 = 8.",
           "So the value is 8."
         ],
-        "check": "Check the last step backwards: 8 x 8 = 64."
+        "check": "Check the last step backwards: 8 × 8 = 64."
       },
       {
         "id": "3-3-q40",
@@ -3050,17 +3050,17 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Work in this order: brackets, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
-          "Work inside the brackets first: 10 - 4 = 6. Now: 3 x 2^3 - 6.",
-          "Do the exponent: 2^3 = 2 x 2 x 2 = 8. Now: 3 x 8 - 6.",
-          "Multiply: 3 x 8 = 24. Now: 24 - 6.",
+          "Work in this order: parentheses, then exponents, then multiplying and dividing from left to right, then adding and subtracting from left to right.",
+          "Work inside the parentheses first: 10 - 4 = 6. Now: 3 × 2^3 - 6.",
+          "Do the exponent: 2^3 = 2 × 2 × 2 = 8. Now: 3 × 8 - 6.",
+          "Multiply: 3 × 8 = 24. Now: 24 - 6.",
           "Subtract: 24 - 6 = 18.",
           "So the value is 18."
         ],
         "check": "Check the last step backwards: 18 + 6 = 24.",
         "mistakes": {
-          "A": "30 comes from adding instead of subtracting (3 x 2^3 + (10 - 4)): 10 - 4 = 6, then 2^3 = 2 x 2 x 2 = 8, then 3 x 8 = 24, then 24 + 6 = 30.",
-          "B": "12 comes from treating 2^3 as 2 x 3 (3 x 2 x 3 - (10 - 4)): 10 - 4 = 6, then 3 x 2 = 6, then 6 x 3 = 18, then 18 - 6 = 12."
+          "A": "30 comes from adding instead of subtracting (3 × 2^3 + (10 - 4)): 10 - 4 = 6, then 2^3 = 2 × 2 × 2 = 8, then 3 × 8 = 24, then 24 + 6 = 30.",
+          "B": "12 comes from treating 2^3 as 2 × 3 (3 × 2 × 3 - (10 - 4)): 10 - 4 = 6, then 3 × 2 = 6, then 6 × 3 = 18, then 18 - 6 = 12."
         }
       }
     ]
@@ -3113,7 +3113,7 @@
           "The letter x stands for the number, and the other number is 6.",
           "So the expression is 6x."
         ],
-        "check": "Check: try x = 4: 6x = 6 x 4 = 24, and 24 is the product of 6 and 4.",
+        "check": "Check: try x = 4: 6x = 6 × 4 = 24, and 24 is the product of 6 and 4.",
         "mistakes": {
           "A": "x + 6 adds, but 'the product of' means multiply.",
           "C": "x - 6 subtracts, but 'the product of' means multiply.",
@@ -3217,7 +3217,7 @@
           "The letter x stands for the number, and the other number is 2.",
           "So the expression is 2x."
         ],
-        "check": "Check: try x = 4: 2x = 2 x 4 = 8, and 8 is twice 4.",
+        "check": "Check: try x = 4: 2x = 2 × 4 = 8, and 8 is twice 4.",
         "mistakes": {
           "A": "x + 2 adds, but 'twice' means multiply by 2.",
           "B": "x - 2 subtracts, but 'twice' means multiply by 2.",
@@ -3243,7 +3243,7 @@
           "'3 more than' that means add 3 to it: 5n + 3.",
           "So the expression is 5n + 3."
         ],
-        "check": "Check: try n = 4: 5n + 3 = 5 x 4 + 3 = 23, and 5 x 4 = 20, and 3 more than that is 23.",
+        "check": "Check: try n = 4: 5n + 3 = 5 × 4 + 3 = 23, and 5 × 4 = 20, and 3 more than that is 23.",
         "mistakes": {
           "B": "5 + 3n multiplies n by 3, but the product is 5 times n.",
           "C": "5n - 3 subtracts 3, but 'more than' means add.",
@@ -3269,7 +3269,7 @@
           "'7 less than' that means take 7 away from it: 2k - 7.",
           "So the expression is 2k - 7."
         ],
-        "check": "Check: try k = 4: 2k - 7 = 2 x 4 - 7 = 1, and twice 4 is 8, and 7 less than that is 1.",
+        "check": "Check: try k = 4: 2k - 7 = 2 × 4 - 7 = 1, and twice 4 is 8, and 7 less than that is 1.",
         "mistakes": {
           "A": "7 - 2k takes 2k away from 7; '7 less than 2k' means take 7 away from 2k.",
           "C": "2(k - 7) takes 7 from k before doubling; the 7 is taken from the doubled number.",
@@ -3321,7 +3321,7 @@
           "The $4 is charged once, so add 4.",
           "So the total cost is 2m + 4."
         ],
-        "check": "Check: try m = 4: 2m + 4 = 2 x 4 + 4 = 12, and 4 miles cost 2 x 4 = 8 dollars, plus 4 is 12.",
+        "check": "Check: try m = 4: 2m + 4 = 2 × 4 + 4 = 12, and 4 miles cost 2 × 4 = 8 dollars, plus 4 is 12.",
         "mistakes": {
           "A": "4m + 2 swaps the numbers: it charges $4 per mile and $2 once.",
           "B": "6m adds 4 and 2 and charges that for every mile, but the $4 is charged only once.",
@@ -3425,7 +3425,7 @@
           "The letter t stands for the number, and the other number is 9.",
           "So the expression is 9t."
         ],
-        "check": "Check: try t = 4: 9t = 9 x 4 = 36, and 36 is the product of 9 and 4.",
+        "check": "Check: try t = 4: 9t = 9 × 4 = 36, and 36 is the product of 9 and 4.",
         "mistakes": {
           "A": "t + 9 adds, but 'the product of' means multiply.",
           "B": "9 - t subtracts, but 'the product of' means multiply.",
@@ -3529,7 +3529,7 @@
           "'The sum of' 2x and 6 means add: 2x + 6.",
           "So the expression is 2x + 6."
         ],
-        "check": "Check: try x = 4: 2x + 6 = 2 x 4 + 6 = 14, and twice 4 is 8, and the sum of that and 6 is 14.",
+        "check": "Check: try x = 4: 2x + 6 = 2 × 4 + 6 = 14, and twice 4 is 8, and the sum of that and 6 is 14.",
         "mistakes": {
           "B": "2x - 6 subtracts, but 'sum' means add.",
           "C": "2(x + 6) doubles the 6 as well; only the x is doubled.",
@@ -3581,7 +3581,7 @@
           "'8 minus' that means start at 8 and take away 3m: 8 - 3m.",
           "So the expression is 8 - 3m."
         ],
-        "check": "Check: try m = 2: 8 - 3m = 8 - 3 x 2 = 2, and 3 x 2 = 6, and 8 minus that is 2.",
+        "check": "Check: try m = 2: 8 - 3m = 8 - 3 × 2 = 2, and 3 × 2 = 6, and 8 minus that is 2.",
         "mistakes": {
           "A": "3m - 8 has the order backwards: it takes 8 away from 3m.",
           "B": "8 + 3m adds, but 'minus' means subtract.",
@@ -3655,11 +3655,11 @@
         "standard": "MA.6.AR.1.1",
         "difficulty": "medium",
         "steps": [
-          "'The sum of y and 2' is y + 2. It needs brackets because the adding happens first.",
+          "'The sum of y and 2' is y + 2. It needs parentheses because the adding happens first.",
           "'Three times' that sum means multiply the whole sum by 3: 3(y + 2).",
           "So the expression is 3(y + 2)."
         ],
-        "check": "Check: try y = 4: 3(y + 2) = 3 x (4 + 2) = 18, and 4 + 2 = 6, and 3 times that is 18.",
+        "check": "Check: try y = 4: 3(y + 2) = 3 × (4 + 2) = 18, and 4 + 2 = 6, and 3 times that is 18.",
         "mistakes": {
           "A": "3y + 2 multiplies only y by 3; the 2 is inside the sum that is tripled.",
           "B": "y + 2 + 3 adds 3 instead of multiplying by 3.",
@@ -3737,7 +3737,7 @@
           "'1 less than' that means take 1 away: 4k - 1.",
           "So the expression is 4k - 1."
         ],
-        "check": "Check: try k = 4: 4k - 1 = 4 x 4 - 1 = 15, and 4 x 4 = 16, and 1 less than that is 15.",
+        "check": "Check: try k = 4: 4k - 1 = 4 × 4 - 1 = 15, and 4 × 4 = 16, and 1 less than that is 15.",
         "mistakes": {
           "A": "4k + 1 adds, but 'less than' means subtract.",
           "C": "1 - 4k takes 4k away from 1; '1 less than 4k' means take 1 away from 4k.",
@@ -3786,12 +3786,12 @@
         "difficulty": "medium",
         "steps": [
           "'The sum of a and 3' is a + 3.",
-          "'All divided by 2' means the whole sum is divided by 2, so the sum goes in brackets: (a + 3) ÷ 2.",
+          "'All divided by 2' means the whole sum is divided by 2, so the sum goes in parentheses: (a + 3) ÷ 2.",
           "So the expression is (a + 3) ÷ 2."
         ],
         "check": "Check: try a = 5: (a + 3) ÷ 2 = (5 + 3) ÷ 2 = 4, and 5 + 3 = 8, and 8 ÷ 2 = 4.",
         "mistakes": {
-          "A": "a + 3 ÷ 2 has no brackets, so only the 3 is divided by 2.",
+          "A": "a + 3 ÷ 2 has no parentheses, so only the 3 is divided by 2.",
           "B": "a ÷ 2 + 3 divides only a by 2 and adds 3 afterwards.",
           "C": "2(a + 3) multiplies by 2, but the sum is divided by 2."
         }
@@ -3815,7 +3815,7 @@
           "'Then add 9' means add 9 to that: 2n + 9.",
           "So the expression is 2n + 9."
         ],
-        "check": "Check: try n = 4: 2n + 9 = 2 x 4 + 9 = 17, and double 4 is 8, and adding 9 gives 17.",
+        "check": "Check: try n = 4: 2n + 9 = 2 × 4 + 9 = 17, and double 4 is 8, and adding 9 gives 17.",
         "mistakes": {
           "A": "n + 9 + 2 adds 2 instead of doubling n.",
           "C": "2(n + 9) adds 9 first and then doubles; we double first and then add 9.",
@@ -3841,7 +3841,7 @@
           "'15 decreased by' that means start at 15 and take away 2p: 15 - 2p.",
           "So the expression is 15 - 2p."
         ],
-        "check": "Check: try p = 4: 15 - 2p = 15 - 2 x 4 = 7, and twice 4 is 8, and 15 decreased by that is 7.",
+        "check": "Check: try p = 4: 15 - 2p = 15 - 2 × 4 = 7, and twice 4 is 8, and 15 decreased by that is 7.",
         "mistakes": {
           "A": "2p - 15 has the order backwards: it takes 15 away from 2p.",
           "B": "15 + 2p adds, but 'decreased by' means subtract.",
@@ -3867,7 +3867,7 @@
           "The $20 bonus is added once: 12h + 20.",
           "So his pay is 12h + 20."
         ],
-        "check": "Check: try h = 4: 12h + 20 = 12 x 4 + 20 = 68, and 4 hours pay 12 x 4 = 48 dollars, plus the 20 bonus is 68.",
+        "check": "Check: try h = 4: 12h + 20 = 12 × 4 + 20 = 68, and 4 hours pay 12 × 4 = 48 dollars, plus the 20 bonus is 68.",
         "mistakes": {
           "B": "20h + 12 swaps the numbers: it pays $20 per hour and a $12 bonus.",
           "C": "12 + 20 + h adds h instead of multiplying the hours by 12.",
@@ -3893,7 +3893,7 @@
           "The $5 coupon is taken off once: 15b - 5.",
           "So her total cost is 15b - 5."
         ],
-        "check": "Check: try b = 4: 15b - 5 = 15 x 4 - 5 = 55, and 4 books cost 15 x 4 = 60 dollars, and the coupon takes off 5 to leave 55.",
+        "check": "Check: try b = 4: 15b - 5 = 15 × 4 - 5 = 55, and 4 books cost 15 × 4 = 60 dollars, and the coupon takes off 5 to leave 55.",
         "mistakes": {
           "A": "15 - 5b puts the b on the coupon, but b is the number of books at $15.",
           "B": "5b - 15 puts the b on the 5 and takes 15 away from it.",
@@ -3945,7 +3945,7 @@
           "'3 years younger than' that means take 3 away: 2t - 3.",
           "So her age is 2t - 3."
         ],
-        "check": "Check: try t = 4: 2t - 3 = 2 x 4 - 3 = 5, and twice 4 is 8, and 3 years younger is 5.",
+        "check": "Check: try t = 4: 2t - 3 = 2 × 4 - 3 = 5, and twice 4 is 8, and 3 years younger is 5.",
         "mistakes": {
           "A": "2t + 3 adds 3, but 'younger' means take away.",
           "C": "3t - 2 swaps the 2 and the 3.",
@@ -3971,7 +3971,7 @@
           "The $25 sign-up fee is paid once: 30m + 25.",
           "So the total cost is 30m + 25."
         ],
-        "check": "Check: try m = 4: 30m + 25 = 30 x 4 + 25 = 145, and 4 months cost 30 x 4 = 120 dollars, plus the 25 fee is 145.",
+        "check": "Check: try m = 4: 30m + 25 = 30 × 4 + 25 = 145, and 4 months cost 30 × 4 = 120 dollars, plus the 25 fee is 145.",
         "mistakes": {
           "A": "25m + 30 swaps the numbers: it charges $25 a month and $30 once.",
           "B": "55m adds 25 and 30 and multiplies by m, but the sign-up fee is paid once.",
@@ -4033,7 +4033,7 @@
       {
         "id": "3-4-q38",
         "section": "math",
-        "question": "A rectangle has length w + 4 and you take 3 of them. Which expression gives the total length?",
+        "question": "Three boards are each w + 4 long. Which expression gives their total length?",
         "choices": {
           "A": "3w + 4",
           "B": "3(w + 4)",
@@ -4045,11 +4045,12 @@
         "standard": "MA.6.AR.1.1",
         "difficulty": "hard",
         "steps": [
-          "Each length is w + 4, and we take 3 of them.",
-          "Three of (w + 4) is 3(w + 4). The brackets keep the 4 together with the w.",
+          "There are 3 boards, and each one is w + 4 long.",
+          "Adding them gives (w + 4) + (w + 4) + (w + 4), which is 3 of the same length.",
+          "Three of (w + 4) is 3(w + 4). The parentheses keep the 4 together with the w.",
           "So the total length is 3(w + 4)."
         ],
-        "check": "Check: try w = 4: 3(w + 4) = 3 x (4 + 4) = 24, and each length is 4 + 4 = 8, and 3 of them make 24.",
+        "check": "Check: try w = 4. Each board is 4 + 4 = 8 long, and 3 boards make 3 × 8 = 24. And 3(w + 4) = 3 × (4 + 4) = 24.",
         "mistakes": {
           "A": "3w + 4 multiplies only w by 3; the 4 must be tripled too.",
           "C": "w + 12 multiplies only the 4 by 3; the w must be tripled too.",
@@ -4101,7 +4102,7 @@
           "The 10 pages already done are added once: 5m + 10.",
           "So the pages printed is 5m + 10."
         ],
-        "check": "Check: try m = 4: 5m + 10 = 5 x 4 + 10 = 30, and 4 minutes print 5 x 4 = 20 pages, plus 10 is 30.",
+        "check": "Check: try m = 4: 5m + 10 = 5 × 4 + 10 = 30, and 4 minutes print 5 × 4 = 20 pages, plus 10 is 30.",
         "mistakes": {
           "A": "10m + 5 swaps the numbers: it prints 10 pages a minute and 5 already done.",
           "B": "15m adds 5 and 10 and multiplies by m, but the 10 pages are done only once.",
@@ -4134,7 +4135,7 @@
         ],
         "check": "Check the last step backwards: 10 - 6 = 4.",
         "mistakes": {
-          "C": "24 comes from multiplying instead of adding: 4 x 6 = 24."
+          "C": "24 comes from multiplying instead of adding: 4 × 6 = 24."
         }
       },
       {
@@ -4152,8 +4153,8 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Replace x with 7: 2 x 7.",
-          "Multiply: 2 x 7 = 14.",
+          "Replace x with 7: 2 × 7.",
+          "Multiply: 2 × 7 = 14.",
           "So the value is 14."
         ],
         "check": "Check the last step backwards: 14 ÷ 7 = 2.",
@@ -4184,7 +4185,7 @@
         "check": "Check the last step backwards: 7 + 3 = 10.",
         "mistakes": {
           "A": "13 comes from adding instead of subtracting: 10 + 3 = 13.",
-          "C": "30 comes from multiplying instead of subtracting: 10 x 3 = 30."
+          "C": "30 comes from multiplying instead of subtracting: 10 × 3 = 30."
         }
       },
       {
@@ -4202,8 +4203,8 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Replace y with 3: 5 x 3.",
-          "Multiply: 5 x 3 = 15.",
+          "Replace y with 3: 5 × 3.",
+          "Multiply: 5 × 3 = 15.",
           "So the value is 15."
         ],
         "check": "Check the last step backwards: 15 ÷ 3 = 5.",
@@ -4227,16 +4228,16 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace x with 4: 3 x 4 + 2.",
-          "Multiply: 3 x 4 = 12. Now: 12 + 2.",
+          "Replace x with 4: 3 × 4 + 2.",
+          "Multiply: 3 × 4 = 12. Now: 12 + 2.",
           "Add: 12 + 2 = 14.",
           "So the value is 14."
         ],
         "check": "Check the last step backwards: 14 - 2 = 12.",
         "mistakes": {
           "A": "9 comes from adding instead of multiplying (3 + 4 + 2): 3 + 4 = 7, then 7 + 2 = 9.",
-          "B": "24 comes from multiplying instead of adding (3 x 4 x 2): 3 x 4 = 12, then 12 x 2 = 24.",
-          "D": "18 comes from adding or subtracting before multiplying or dividing: 4 + 2 = 6, then 3 x 6 = 18."
+          "B": "24 comes from multiplying instead of adding (3 × 4 × 2): 3 × 4 = 12, then 12 × 2 = 24.",
+          "D": "18 comes from adding or subtracting before multiplying or dividing: 4 + 2 = 6, then 3 × 6 = 18."
         }
       },
       {
@@ -4254,16 +4255,16 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace a with 3: 4 x 3 - 5.",
-          "Multiply: 4 x 3 = 12. Now: 12 - 5.",
+          "Replace a with 3: 4 × 3 - 5.",
+          "Multiply: 4 × 3 = 12. Now: 12 - 5.",
           "Subtract: 12 - 5 = 7.",
           "So the value is 7."
         ],
         "check": "Check the last step backwards: 7 + 5 = 12.",
         "mistakes": {
           "B": "2 comes from adding instead of multiplying (4 + 3 - 5): 4 + 3 = 7, then 7 - 5 = 2.",
-          "C": "12 comes from forgetting the last step of subtracting 5: 4 x 3 = 12.",
-          "D": "17 comes from adding instead of subtracting (4 x 3 + 5): 4 x 3 = 12, then 12 + 5 = 17."
+          "C": "12 comes from forgetting the last step of subtracting 5: 4 × 3 = 12.",
+          "D": "17 comes from adding instead of subtracting (4 × 3 + 5): 4 × 3 = 12, then 12 + 5 = 17."
         }
       },
       {
@@ -4282,14 +4283,14 @@
         "difficulty": "medium",
         "steps": [
           "Replace x with 5: 5^2 + 1.",
-          "Do the exponent: 5^2 = 5 x 5 = 25. Now: 25 + 1.",
+          "Do the exponent: 5^2 = 5 × 5 = 25. Now: 25 + 1.",
           "Add: 25 + 1 = 26.",
           "So the value is 26."
         ],
         "check": "Check the last step backwards: 26 - 1 = 25.",
         "mistakes": {
-          "A": "11 comes from treating 5^2 as 5 x 2 (5 x 2 + 1): 5 x 2 = 10, then 10 + 1 = 11.",
-          "C": "25 comes from forgetting the last step of adding 1: 5^2 = 5 x 5 = 25."
+          "A": "11 comes from treating 5^2 as 5 × 2 (5 × 2 + 1): 5 × 2 = 10, then 10 + 1 = 11.",
+          "C": "25 comes from forgetting the last step of adding 1: 5^2 = 5 × 5 = 25."
         }
       },
       {
@@ -4307,8 +4308,8 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Replace x with 2 and y with 4: 2 x 2 + 3 x 4.",
-          "Multiply: 2 x 2 = 4, 3 x 4 = 12. Now: 4 + 12.",
+          "Replace x with 2 and y with 4: 2 × 2 + 3 × 4.",
+          "Multiply: 2 × 2 = 4, 3 × 4 = 12. Now: 4 + 12.",
           "Add: 4 + 12 = 16.",
           "So the value is 16."
         ],
@@ -4329,15 +4330,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Replace x with 4: 4^2 - 2 x 4.",
-          "Do the exponent: 4^2 = 4 x 4 = 16. Now: 16 - 2 x 4.",
-          "Multiply: 2 x 4 = 8. Now: 16 - 8.",
+          "Replace x with 4: 4^2 - 2 × 4.",
+          "Do the exponent: 4^2 = 4 × 4 = 16. Now: 16 - 2 × 4.",
+          "Multiply: 2 × 4 = 8. Now: 16 - 8.",
           "Subtract: 16 - 8 = 8.",
           "So the value is 8."
         ],
         "check": "Check the last step backwards: 8 + 8 = 16.",
         "mistakes": {
-          "D": "0 comes from treating 4^2 as 4 x 2 (4 x 2 - 2 x 4): 4 x 2 = 8, then 2 x 4 = 8, then 8 - 8 = 0."
+          "D": "0 comes from treating 4^2 as 4 × 2 (4 × 2 - 2 × 4): 4 × 2 = 8, then 2 × 4 = 8, then 8 - 8 = 0."
         }
       },
       {
@@ -4356,8 +4357,8 @@
         "difficulty": "hard",
         "steps": [
           "The car goes 60m miles in m hours, so for 3 hours use m = 3.",
-          "Replace m with 3: 60 x 3.",
-          "Multiply: 60 x 3 = 180.",
+          "Replace m with 3: 60 × 3.",
+          "Multiply: 60 × 3 = 180.",
           "So in 3 hours it goes 180 miles."
         ],
         "check": "Check the last step backwards: 180 ÷ 3 = 60.",
@@ -4387,7 +4388,7 @@
         ],
         "check": "Check the last step backwards: 15 - 9 = 6.",
         "mistakes": {
-          "C": "54 comes from multiplying instead of adding: 6 x 9 = 54."
+          "C": "54 comes from multiplying instead of adding: 6 × 9 = 54."
         }
       },
       {
@@ -4405,8 +4406,8 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Replace n with 5: 4 x 5.",
-          "Multiply: 4 x 5 = 20.",
+          "Replace n with 5: 4 × 5.",
+          "Multiply: 4 × 5 = 20.",
           "So the value is 20."
         ],
         "check": "Check the last step backwards: 20 ÷ 5 = 4.",
@@ -4437,7 +4438,7 @@
         "check": "Check the last step backwards: 12 + 8 = 20.",
         "mistakes": {
           "A": "28 comes from adding instead of subtracting: 20 + 8 = 28.",
-          "B": "160 comes from multiplying instead of subtracting: 20 x 8 = 160."
+          "B": "160 comes from multiplying instead of subtracting: 20 × 8 = 160."
         }
       },
       {
@@ -4459,9 +4460,9 @@
           "Divide: 14 ÷ 2 = 7.",
           "So the value is 7."
         ],
-        "check": "Check the last step backwards: 7 x 2 = 14.",
+        "check": "Check the last step backwards: 7 × 2 = 14.",
         "mistakes": {
-          "B": "28 comes from multiplying instead of dividing: 14 x 2 = 28.",
+          "B": "28 comes from multiplying instead of dividing: 14 × 2 = 28.",
           "C": "16 comes from adding instead of dividing: 14 + 2 = 16.",
           "D": "12 comes from subtracting instead of dividing: 14 - 2 = 12."
         }
@@ -4488,7 +4489,7 @@
         "check": "Check the last step backwards: 4 + 6 = 10.",
         "mistakes": {
           "A": "16 comes from adding instead of subtracting: 10 + 6 = 16.",
-          "B": "60 comes from multiplying instead of subtracting: 10 x 6 = 60."
+          "B": "60 comes from multiplying instead of subtracting: 10 × 6 = 60."
         }
       },
       {
@@ -4506,8 +4507,8 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "easy",
         "steps": [
-          "Replace m with 0: 6 x 0.",
-          "Multiply: 6 x 0 = 0.",
+          "Replace m with 0: 6 × 0.",
+          "Multiply: 6 × 0 = 0.",
           "So the value is 0."
         ],
         "check": "Check: any number times 0 is 0.",
@@ -4538,7 +4539,7 @@
         "check": "Check the last step backwards: 16 - 8 = 8.",
         "mistakes": {
           "A": "8 comes from forgetting the last step of adding 8.",
-          "B": "64 comes from multiplying instead of adding: 8 x 8 = 64."
+          "B": "64 comes from multiplying instead of adding: 8 × 8 = 64."
         }
       },
       {
@@ -4556,15 +4557,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace x with 6: 2 x 6 + 5.",
-          "Multiply: 2 x 6 = 12. Now: 12 + 5.",
+          "Replace x with 6: 2 × 6 + 5.",
+          "Multiply: 2 × 6 = 12. Now: 12 + 5.",
           "Add: 12 + 5 = 17.",
           "So the value is 17."
         ],
         "check": "Check the last step backwards: 17 - 5 = 12.",
         "mistakes": {
           "A": "13 comes from adding instead of multiplying (2 + 6 + 5): 2 + 6 = 8, then 8 + 5 = 13.",
-          "B": "22 comes from adding or subtracting before multiplying or dividing: 6 + 5 = 11, then 2 x 11 = 22."
+          "B": "22 comes from adding or subtracting before multiplying or dividing: 6 + 5 = 11, then 2 × 11 = 22."
         }
       },
       {
@@ -4582,15 +4583,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace a with 2: 5 x 2 - 4.",
-          "Multiply: 5 x 2 = 10. Now: 10 - 4.",
+          "Replace a with 2: 5 × 2 - 4.",
+          "Multiply: 5 × 2 = 10. Now: 10 - 4.",
           "Subtract: 10 - 4 = 6.",
           "So the value is 6."
         ],
         "check": "Check the last step backwards: 6 + 4 = 10.",
         "mistakes": {
-          "A": "14 comes from adding instead of subtracting (5 x 2 + 4): 5 x 2 = 10, then 10 + 4 = 14.",
-          "C": "10 comes from forgetting the last step of subtracting 4: 5 x 2 = 10.",
+          "A": "14 comes from adding instead of subtracting (5 × 2 + 4): 5 × 2 = 10, then 10 + 4 = 14.",
+          "C": "10 comes from forgetting the last step of subtracting 4: 5 × 2 = 10.",
           "D": "3 comes from adding instead of multiplying (5 + 2 - 4): 5 + 2 = 7, then 7 - 4 = 3."
         }
       },
@@ -4609,14 +4610,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace n with 5: 3 x 5 + 7.",
-          "Multiply: 3 x 5 = 15. Now: 15 + 7.",
+          "Replace n with 5: 3 × 5 + 7.",
+          "Multiply: 3 × 5 = 15. Now: 15 + 7.",
           "Add: 15 + 7 = 22.",
           "So the value is 22."
         ],
         "check": "Check the last step backwards: 22 - 7 = 15.",
         "mistakes": {
-          "B": "15 comes from forgetting the last step of adding 7: 3 x 5 = 15."
+          "B": "15 comes from forgetting the last step of adding 7: 3 × 5 = 15."
         }
       },
       {
@@ -4634,16 +4635,16 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace x with 5: 4 x 5 - 3.",
-          "Multiply: 4 x 5 = 20. Now: 20 - 3.",
+          "Replace x with 5: 4 × 5 - 3.",
+          "Multiply: 4 × 5 = 20. Now: 20 - 3.",
           "Subtract: 20 - 3 = 17.",
           "So the value is 17."
         ],
         "check": "Check the last step backwards: 17 + 3 = 20.",
         "mistakes": {
-          "A": "20 comes from forgetting the last step of subtracting 3: 4 x 5 = 20.",
-          "C": "23 comes from adding instead of subtracting (4 x 5 + 3): 4 x 5 = 20, then 20 + 3 = 23.",
-          "D": "8 comes from adding or subtracting before multiplying or dividing: 5 - 3 = 2, then 4 x 2 = 8."
+          "A": "20 comes from forgetting the last step of subtracting 3: 4 × 5 = 20.",
+          "C": "23 comes from adding instead of subtracting (4 × 5 + 3): 4 × 5 = 20, then 20 + 3 = 23.",
+          "D": "8 comes from adding or subtracting before multiplying or dividing: 5 - 3 = 2, then 4 × 2 = 8."
         }
       },
       {
@@ -4662,12 +4663,12 @@
         "difficulty": "medium",
         "steps": [
           "Replace x with 6: 6^2.",
-          "Do the exponent: 6^2 = 6 x 6 = 36.",
+          "Do the exponent: 6^2 = 6 × 6 = 36.",
           "So the value is 36."
         ],
-        "check": "Check by multiplying again: 6 x 6 = 36.",
+        "check": "Check by multiplying again: 6 × 6 = 36.",
         "mistakes": {
-          "A": "12 comes from treating 6^2 as 6 x 2: 6 x 2 = 12.",
+          "A": "12 comes from treating 6^2 as 6 × 2: 6 × 2 = 12.",
           "B": "8 comes from adding 6 and 2 instead of using the exponent: 6 + 2 = 8."
         }
       },
@@ -4686,14 +4687,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace a with 3 and b with 5: 2 x 3 + 2 x 5.",
-          "Multiply: 2 x 3 = 6, 2 x 5 = 10. Now: 6 + 10.",
+          "Replace a with 3 and b with 5: 2 × 3 + 2 × 5.",
+          "Multiply: 2 × 3 = 6, 2 × 5 = 10. Now: 6 + 10.",
           "Add: 6 + 10 = 16.",
           "So the value is 16."
         ],
         "check": "Check the last step backwards: 16 - 10 = 6.",
         "mistakes": {
-          "B": "13 comes from adding instead of multiplying (2 x 3 + 2 + 5): 2 x 3 = 6, then 6 + 2 = 8, then 8 + 5 = 13."
+          "B": "13 comes from adding instead of multiplying (2 × 3 + 2 + 5): 2 × 3 = 6, then 6 + 2 = 8, then 8 + 5 = 13."
         }
       },
       {
@@ -4711,14 +4712,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace x with 4: 7 + 3 x 4.",
-          "Multiply: 3 x 4 = 12. Now: 7 + 12.",
+          "Replace x with 4: 7 + 3 × 4.",
+          "Multiply: 3 × 4 = 12. Now: 7 + 12.",
           "Add: 7 + 12 = 19.",
           "So the value is 19."
         ],
         "check": "Check the last step backwards: 19 - 12 = 7.",
         "mistakes": {
-          "A": "40 comes from working strictly left to right instead of doing multiplication and division first: 7 + 3 = 10, then 10 x 4 = 40.",
+          "A": "40 comes from working strictly left to right instead of doing multiplication and division first: 7 + 3 = 10, then 10 × 4 = 40.",
           "B": "14 comes from adding instead of multiplying (7 + 3 + 4): 7 + 3 = 10, then 10 + 4 = 14."
         }
       },
@@ -4737,11 +4738,11 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace n with 4: 6 x 4 ÷ 2.",
-          "Multiply and divide from left to right: 6 x 4 = 24, 24 ÷ 2 = 12.",
+          "Replace n with 4: 6 × 4 ÷ 2.",
+          "Multiply and divide from left to right: 6 × 4 = 24, 24 ÷ 2 = 12.",
           "So the value is 12."
         ],
-        "check": "Check the last step backwards: 12 x 2 = 24.",
+        "check": "Check the last step backwards: 12 × 2 = 24.",
         "mistakes": {
           "B": "8 comes from adding instead of multiplying (6 + 4 ÷ 2): 4 ÷ 2 = 2, then 6 + 2 = 8."
         }
@@ -4761,16 +4762,16 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace x with 9: 2 x 9 - 9.",
-          "Multiply: 2 x 9 = 18. Now: 18 - 9.",
+          "Replace x with 9: 2 × 9 - 9.",
+          "Multiply: 2 × 9 = 18. Now: 18 - 9.",
           "Subtract: 18 - 9 = 9.",
           "So the value is 9."
         ],
         "check": "Check the last step backwards: 9 + 9 = 18.",
         "mistakes": {
-          "A": "0 comes from adding or subtracting before multiplying or dividing: 9 - 9 = 0, then 2 x 0 = 0.",
-          "C": "18 comes from forgetting the last step of subtracting 9: 2 x 9 = 18.",
-          "D": "27 comes from adding instead of subtracting (2 x 9 + 9): 2 x 9 = 18, then 18 + 9 = 27."
+          "A": "0 comes from adding or subtracting before multiplying or dividing: 9 - 9 = 0, then 2 × 0 = 0.",
+          "C": "18 comes from forgetting the last step of subtracting 9: 2 × 9 = 18.",
+          "D": "27 comes from adding instead of subtracting (2 × 9 + 9): 2 × 9 = 18, then 18 + 9 = 27."
         }
       },
       {
@@ -4788,14 +4789,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace y with 3: 10 + 2 x 3.",
-          "Multiply: 2 x 3 = 6. Now: 10 + 6.",
+          "Replace y with 3: 10 + 2 × 3.",
+          "Multiply: 2 × 3 = 6. Now: 10 + 6.",
           "Add: 10 + 6 = 16.",
           "So the value is 16."
         ],
         "check": "Check the last step backwards: 16 - 6 = 10.",
         "mistakes": {
-          "A": "36 comes from working strictly left to right instead of doing multiplication and division first: 10 + 2 = 12, then 12 x 3 = 36.",
+          "A": "36 comes from working strictly left to right instead of doing multiplication and division first: 10 + 2 = 12, then 12 × 3 = 36.",
           "B": "15 comes from adding instead of multiplying (10 + 2 + 3): 10 + 2 = 12, then 12 + 3 = 15."
         }
       },
@@ -4814,15 +4815,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace x with 3: 5 x (3 + 1).",
-          "Work inside the brackets first: 3 + 1 = 4. Now: 5 x 4.",
-          "Multiply: 5 x 4 = 20.",
+          "Replace x with 3: 5 × (3 + 1).",
+          "Work inside the parentheses first: 3 + 1 = 4. Now: 5 × 4.",
+          "Multiply: 5 × 4 = 20.",
           "So the value is 20."
         ],
         "check": "Check the last step backwards: 20 ÷ 4 = 5.",
         "mistakes": {
-          "B": "16 comes from ignoring the brackets and using the normal order (5 x 3 + 1): 5 x 3 = 15, then 15 + 1 = 16.",
-          "C": "15 comes from multiplying instead of adding (5 x (3 x 1)): 3 x 1 = 3, then 5 x 3 = 15.",
+          "B": "16 comes from ignoring the parentheses and using the normal order (5 × 3 + 1): 5 × 3 = 15, then 15 + 1 = 16.",
+          "C": "15 comes from multiplying instead of adding (5 × (3 × 1)): 3 × 1 = 3, then 5 × 3 = 15.",
           "D": "9 comes from adding instead of multiplying (5 + (3 + 1)): 3 + 1 = 4, then 5 + 4 = 9."
         }
       },
@@ -4841,8 +4842,8 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace x with 4 and y with 1: 3 x 4 + 2 x 1.",
-          "Multiply: 3 x 4 = 12, 2 x 1 = 2. Now: 12 + 2.",
+          "Replace x with 4 and y with 1: 3 × 4 + 2 × 1.",
+          "Multiply: 3 × 4 = 12, 2 × 1 = 2. Now: 12 + 2.",
           "Add: 12 + 2 = 14.",
           "So the value is 14."
         ],
@@ -4863,14 +4864,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "medium",
         "steps": [
-          "Replace x with 3: 8 - 2 x 3.",
-          "Multiply: 2 x 3 = 6. Now: 8 - 6.",
+          "Replace x with 3: 8 - 2 × 3.",
+          "Multiply: 2 × 3 = 6. Now: 8 - 6.",
           "Subtract: 8 - 6 = 2.",
           "So the value is 2."
         ],
         "check": "Check the last step backwards: 2 + 6 = 8.",
         "mistakes": {
-          "B": "14 comes from adding instead of subtracting (8 + 2 x 3): 2 x 3 = 6, then 8 + 6 = 14."
+          "B": "14 comes from adding instead of subtracting (8 + 2 × 3): 2 × 3 = 6, then 8 + 6 = 14."
         }
       },
       {
@@ -4888,9 +4889,9 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Replace x with 2: 2^2 + 3 x 2.",
-          "Do the exponent: 2^2 = 2 x 2 = 4. Now: 4 + 3 x 2.",
-          "Multiply: 3 x 2 = 6. Now: 4 + 6.",
+          "Replace x with 2: 2^2 + 3 × 2.",
+          "Do the exponent: 2^2 = 2 × 2 = 4. Now: 4 + 3 × 2.",
+          "Multiply: 3 × 2 = 6. Now: 4 + 6.",
           "Add: 4 + 6 = 10.",
           "So the value is 10."
         ],
@@ -4911,15 +4912,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Replace x with 3: 2 x 3^2.",
-          "Do the exponent: 3^2 = 3 x 3 = 9. Now: 2 x 9.",
-          "Multiply: 2 x 9 = 18.",
+          "Replace x with 3: 2 × 3^2.",
+          "Do the exponent: 3^2 = 3 × 3 = 9. Now: 2 × 9.",
+          "Multiply: 2 × 9 = 18.",
           "So the value is 18."
         ],
         "check": "Check the last step backwards: 18 ÷ 9 = 2.",
         "mistakes": {
-          "A": "36 comes from working strictly left to right, so the exponent is done too late: 2 x 3 = 6, then 6^2 = 6 x 6 = 36.",
-          "C": "12 comes from treating 3^2 as 3 x 2 (2 x 3 x 2): 2 x 3 = 6, then 6 x 2 = 12."
+          "A": "36 comes from working strictly left to right, so the exponent is done too late: 2 × 3 = 6, then 6^2 = 6 × 6 = 36.",
+          "C": "12 comes from treating 3^2 as 3 × 2 (2 × 3 × 2): 2 × 3 = 6, then 6 × 2 = 12."
         }
       },
       {
@@ -4937,14 +4938,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Replace a with 5 and b with 3: 4 x 5 - 2 x 3.",
-          "Multiply: 4 x 5 = 20, 2 x 3 = 6. Now: 20 - 6.",
+          "Replace a with 5 and b with 3: 4 × 5 - 2 × 3.",
+          "Multiply: 4 × 5 = 20, 2 × 3 = 6. Now: 20 - 6.",
           "Subtract: 20 - 6 = 14.",
           "So the value is 14."
         ],
         "check": "Check the last step backwards: 14 + 6 = 20.",
         "mistakes": {
-          "A": "26 comes from adding instead of subtracting (4 x 5 + 2 x 3): 4 x 5 = 20, then 2 x 3 = 6, then 20 + 6 = 26."
+          "A": "26 comes from adding instead of subtracting (4 × 5 + 2 × 3): 4 × 5 = 20, then 2 × 3 = 6, then 20 + 6 = 26."
         }
       },
       {
@@ -4963,13 +4964,13 @@
         "difficulty": "hard",
         "steps": [
           "Replace x with 1: (1 + 2)^2.",
-          "Work inside the brackets first: 1 + 2 = 3. Now: 3^2.",
-          "Do the exponent: 3^2 = 3 x 3 = 9.",
+          "Work inside the parentheses first: 1 + 2 = 3. Now: 3^2.",
+          "Do the exponent: 3^2 = 3 × 3 = 9.",
           "So the value is 9."
         ],
-        "check": "Check by multiplying again: 3 x 3 = 9.",
+        "check": "Check by multiplying again: 3 × 3 = 9.",
         "mistakes": {
-          "A": "5 comes from ignoring the brackets and using the normal order (1 + 2^2): 2^2 = 2 x 2 = 4, then 1 + 4 = 5."
+          "A": "5 comes from ignoring the parentheses and using the normal order (1 + 2^2): 2^2 = 2 × 2 = 4, then 1 + 4 = 5."
         }
       },
       {
@@ -4988,14 +4989,14 @@
         "difficulty": "hard",
         "steps": [
           "The cost is 5h + 8 dollars, so for 4 hours use h = 4.",
-          "Replace h with 4: 5 x 4 + 8.",
-          "Multiply: 5 x 4 = 20. Now: 20 + 8.",
+          "Replace h with 4: 5 × 4 + 8.",
+          "Multiply: 5 × 4 = 20. Now: 20 + 8.",
           "Add: 20 + 8 = 28.",
           "So 4 hours cost $28."
         ],
         "check": "Check the last step backwards: 28 - 8 = 20.",
         "mistakes": {
-          "A": "20 comes from forgetting the last step of adding 8: 5 x 4 = 20.",
+          "A": "20 comes from forgetting the last step of adding 8: 5 × 4 = 20.",
           "B": "17 comes from adding instead of multiplying (5 + 4 + 8): 5 + 4 = 9, then 9 + 8 = 17."
         }
       },
@@ -5015,13 +5016,13 @@
         "difficulty": "hard",
         "steps": [
           "Replace x with 5: 5^2 - 5.",
-          "Do the exponent: 5^2 = 5 x 5 = 25. Now: 25 - 5.",
+          "Do the exponent: 5^2 = 5 × 5 = 25. Now: 25 - 5.",
           "Subtract: 25 - 5 = 20.",
           "So the value is 20."
         ],
         "check": "Check the last step backwards: 20 + 5 = 25.",
         "mistakes": {
-          "B": "30 comes from adding instead of subtracting (5^2 + 5): 5^2 = 5 x 5 = 25, then 25 + 5 = 30.",
+          "B": "30 comes from adding instead of subtracting (5^2 + 5): 5^2 = 5 × 5 = 25, then 25 + 5 = 30.",
           "C": "0 comes from forgetting the exponent on 5: 5 - 5 = 0."
         }
       },
@@ -5040,14 +5041,14 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Replace x with 4: 3 x (2 x 4 - 1).",
-          "Work inside the brackets first: 2 x 4 = 8, 8 - 1 = 7. Now: 3 x 7.",
-          "Multiply: 3 x 7 = 21.",
+          "Replace x with 4: 3 × (2 × 4 - 1).",
+          "Work inside the parentheses first: 2 × 4 = 8, 8 - 1 = 7. Now: 3 × 7.",
+          "Multiply: 3 × 7 = 21.",
           "So the value is 21."
         ],
         "check": "Check the last step backwards: 21 ÷ 7 = 3.",
         "mistakes": {
-          "A": "23 comes from ignoring the brackets and using the normal order (3 x 2 x 4 - 1): 3 x 2 = 6, then 6 x 4 = 24, then 24 - 1 = 23."
+          "A": "23 comes from ignoring the parentheses and using the normal order (3 × 2 × 4 - 1): 3 × 2 = 6, then 6 × 4 = 24, then 24 - 1 = 23."
         }
       },
       {
@@ -5066,12 +5067,12 @@
         "difficulty": "hard",
         "steps": [
           "The area is (b x h) ÷ 2, so use b = 6 and h = 8.",
-          "Replace b with 6 and h with 8: (6 x 8) ÷ 2.",
-          "Work inside the brackets first: 6 x 8 = 48. Now: 48 ÷ 2.",
+          "Replace b with 6 and h with 8: (6 × 8) ÷ 2.",
+          "Work inside the parentheses first: 6 × 8 = 48. Now: 48 ÷ 2.",
           "Divide: 48 ÷ 2 = 24.",
           "So the area is 24."
         ],
-        "check": "Check the last step backwards: 24 x 2 = 48."
+        "check": "Check the last step backwards: 24 × 2 = 48."
       },
       {
         "id": "3-5-q39",
@@ -5088,15 +5089,15 @@
         "standard": "MA.6.AR.1.3",
         "difficulty": "hard",
         "steps": [
-          "Replace x with 3 and y with 7: 5 x 3 - 7.",
-          "Multiply: 5 x 3 = 15. Now: 15 - 7.",
+          "Replace x with 3 and y with 7: 5 × 3 - 7.",
+          "Multiply: 5 × 3 = 15. Now: 15 - 7.",
           "Subtract: 15 - 7 = 8.",
           "So the value is 8."
         ],
         "check": "Check the last step backwards: 8 + 7 = 15.",
         "mistakes": {
-          "A": "22 comes from adding instead of subtracting (5 x 3 + 7): 5 x 3 = 15, then 15 + 7 = 22.",
-          "B": "15 comes from forgetting the last step of subtracting 7: 5 x 3 = 15."
+          "A": "22 comes from adding instead of subtracting (5 × 3 + 7): 5 × 3 = 15, then 15 + 7 = 22.",
+          "B": "15 comes from forgetting the last step of subtracting 7: 5 × 3 = 15."
         }
       },
       {
@@ -5115,8 +5116,8 @@
         "difficulty": "hard",
         "steps": [
           "The cost is 15 + 0.10t dollars, so for 50 texts use t = 50.",
-          "Replace t with 50: 15 + 0.1 x 50.",
-          "Multiply: 0.1 x 50 = 5. Now: 15 + 5.",
+          "Replace t with 50: 15 + 0.1 × 50.",
+          "Multiply: 0.1 × 50 = 5. Now: 15 + 5.",
           "Add: 15 + 5 = 20.",
           "So 50 texts cost $20."
         ],
@@ -5142,9 +5143,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 2 by each term inside the brackets: x and 5.",
+          "Multiply 2 by each term inside the parentheses: x and 5.",
           "First term: 2 times x is 2x.",
-          "Second term: 2 x 5 = 10.",
+          "Second term: 2 × 5 = 10.",
           "So 2(x + 5) = 2x + 10."
         ],
         "check": "Check: with x = 2: 2(x + 5) = 14 and 2x + 10 = 14.",
@@ -5169,9 +5170,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 3 by each term inside the brackets: x and 2.",
+          "Multiply 3 by each term inside the parentheses: x and 2.",
           "First term: 3 times x is 3x.",
-          "Second term: 3 x 2 = 6.",
+          "Second term: 3 × 2 = 6.",
           "So 3(x + 2) = 3x + 6."
         ],
         "check": "Check: with x = 2: 3(x + 2) = 12 and 3x + 6 = 12.",
@@ -5196,9 +5197,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 5 by each term inside the brackets: a and 1.",
+          "Multiply 5 by each term inside the parentheses: a and 1.",
           "First term: 5 times a is 5a.",
-          "Second term: 5 x 1 = 5.",
+          "Second term: 5 × 1 = 5.",
           "So 5(a + 1) = 5a + 5."
         ],
         "check": "Check: with a = 2: 5(a + 1) = 15 and 5a + 5 = 15.",
@@ -5223,9 +5224,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 4 by each term inside the brackets: y and -2.",
+          "Multiply 4 by each term inside the parentheses: y and -2.",
           "First term: 4 times y is 4y.",
-          "Second term: 4 x 2 = 8. The minus sign stays.",
+          "Second term: 4 × 2 = 8. The minus sign stays.",
           "So 4(y - 2) = 4y - 8."
         ],
         "check": "Check: with y = 2: 4(y - 2) = 0 and 4y - 8 = 0.",
@@ -5250,9 +5251,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 6 by each term inside the brackets: 2x and 3.",
-          "First term: 6 x 2 = 12, so 6 times 2x is 12x.",
-          "Second term: 6 x 3 = 18.",
+          "Multiply 6 by each term inside the parentheses: 2x and 3.",
+          "First term: 6 × 2 = 12, so 6 times 2x is 12x.",
+          "Second term: 6 × 3 = 18.",
           "So 6(2x + 3) = 12x + 18."
         ],
         "check": "Check: with x = 2: 6(2x + 3) = 42 and 12x + 18 = 42.",
@@ -5277,9 +5278,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 2 by each term inside the brackets: 3x and 4.",
-          "First term: 2 x 3 = 6, so 2 times 3x is 6x.",
-          "Second term: 2 x 4 = 8.",
+          "Multiply 2 by each term inside the parentheses: 3x and 4.",
+          "First term: 2 × 3 = 6, so 2 times 3x is 6x.",
+          "Second term: 2 × 4 = 8.",
           "So 2(3x + 4) = 6x + 8."
         ],
         "check": "Check: with x = 2: 2(3x + 4) = 20 and 6x + 8 = 20.",
@@ -5304,9 +5305,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 7 by each term inside the brackets: x and -3.",
+          "Multiply 7 by each term inside the parentheses: x and -3.",
           "First term: 7 times x is 7x.",
-          "Second term: 7 x 3 = 21. The minus sign stays.",
+          "Second term: 7 × 3 = 21. The minus sign stays.",
           "So 7(x - 3) = 7x - 21."
         ],
         "check": "Check: with x = 2: 7(x - 3) = -7 and 7x - 21 = -7.",
@@ -5333,10 +5334,10 @@
         "steps": [
           "Find the greatest common factor of 3 and 12: it is 3.",
           "Divide each number by 3: 3 ÷ 3 = 1 and 12 ÷ 3 = 4.",
-          "Write 3 outside the brackets and the leftovers inside: 3(x + 4).",
+          "Write 3 outside the parentheses and the leftovers inside: 3(x + 4).",
           "So 3x + 12 = 3(x + 4)."
         ],
-        "check": "Check by multiplying back: 3 x 1 = 3 and 3 x 4 = 12, which gives 3x + 12.",
+        "check": "Check by multiplying back: 3 × 1 = 3 and 3 × 4 = 12, which gives 3x + 12.",
         "mistakes": {
           "A": "3(x + 12) takes 3 out of 3x only; the 12 is left as it was, so it does not equal 3x + 12.",
           "C": "x(3 + 12) takes out x, but 12 has no x, so x is not a common factor.",
@@ -5358,9 +5359,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "hard",
         "steps": [
-          "Multiply 4 by each term inside the brackets: 2x and 3y.",
-          "First term: 4 x 2 = 8, so 4 times 2x is 8x.",
-          "Second term: 4 x 3 = 12, so 4 times 3y is 12y.",
+          "Multiply 4 by each term inside the parentheses: 2x and 3y.",
+          "First term: 4 × 2 = 8, so 4 times 2x is 8x.",
+          "Second term: 4 × 3 = 12, so 4 times 3y is 12y.",
           "So 4(2x + 3y) = 8x + 12y."
         ],
         "check": "Check: with x = 2 and y = 3: 4(2x + 3y) = 52 and 8x + 12y = 52.",
@@ -5387,10 +5388,10 @@
         "steps": [
           "Find the greatest common factor of 6 and 9: it is 3.",
           "Divide each number by 3: 6 ÷ 3 = 2 and 9 ÷ 3 = 3.",
-          "Write 3 outside the brackets and the leftovers inside: 3(2x + 3).",
+          "Write 3 outside the parentheses and the leftovers inside: 3(2x + 3).",
           "So 6x + 9 = 3(2x + 3)."
         ],
-        "check": "Check by multiplying back: 3 x 2 = 6 and 3 x 3 = 9, which gives 6x + 9.",
+        "check": "Check by multiplying back: 3 × 2 = 6 and 3 × 3 = 9, which gives 6x + 9.",
         "mistakes": {
           "A": "6(x + 9) takes 6 out of 6x only; the 9 is left as it was, so it does not equal 6x + 9.",
           "C": "3(2x + 9) takes 3 out of 6x only; the 9 is left as it was, so it does not equal 6x + 9.",
@@ -5412,9 +5413,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 2 by each term inside the brackets: x and 4.",
+          "Multiply 2 by each term inside the parentheses: x and 4.",
           "First term: 2 times x is 2x.",
-          "Second term: 2 x 4 = 8.",
+          "Second term: 2 × 4 = 8.",
           "So 2(x + 4) = 2x + 8."
         ],
         "check": "Check: with x = 2: 2(x + 4) = 12 and 2x + 8 = 12.",
@@ -5439,9 +5440,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 6 by each term inside the brackets: y and 2.",
+          "Multiply 6 by each term inside the parentheses: y and 2.",
           "First term: 6 times y is 6y.",
-          "Second term: 6 x 2 = 12.",
+          "Second term: 6 × 2 = 12.",
           "So 6(y + 2) = 6y + 12."
         ],
         "check": "Check: with y = 2: 6(y + 2) = 24 and 6y + 12 = 24.",
@@ -5466,9 +5467,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 3 by each term inside the brackets: a and 5.",
+          "Multiply 3 by each term inside the parentheses: a and 5.",
           "First term: 3 times a is 3a.",
-          "Second term: 3 x 5 = 15.",
+          "Second term: 3 × 5 = 15.",
           "So 3(a + 5) = 3a + 15."
         ],
         "check": "Check: with a = 2: 3(a + 5) = 21 and 3a + 15 = 21.",
@@ -5493,9 +5494,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 5 by each term inside the brackets: x and -1.",
+          "Multiply 5 by each term inside the parentheses: x and -1.",
           "First term: 5 times x is 5x.",
-          "Second term: 5 x 1 = 5. The minus sign stays.",
+          "Second term: 5 × 1 = 5. The minus sign stays.",
           "So 5(x - 1) = 5x - 5."
         ],
         "check": "Check: with x = 2: 5(x - 1) = 5 and 5x - 5 = 5.",
@@ -5520,9 +5521,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 4 by each term inside the brackets: x and 6.",
+          "Multiply 4 by each term inside the parentheses: x and 6.",
           "First term: 4 times x is 4x.",
-          "Second term: 4 x 6 = 24.",
+          "Second term: 4 × 6 = 24.",
           "So 4(x + 6) = 4x + 24."
         ],
         "check": "Check: with x = 2: 4(x + 6) = 32 and 4x + 24 = 32.",
@@ -5547,9 +5548,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 8 by each term inside the brackets: m and 1.",
+          "Multiply 8 by each term inside the parentheses: m and 1.",
           "First term: 8 times m is 8m.",
-          "Second term: 8 x 1 = 8.",
+          "Second term: 8 × 1 = 8.",
           "So 8(m + 1) = 8m + 8."
         ],
         "check": "Check: with m = 2: 8(m + 1) = 24 and 8m + 8 = 24.",
@@ -5574,9 +5575,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "easy",
         "steps": [
-          "Multiply 2 by each term inside the brackets: y and -5.",
+          "Multiply 2 by each term inside the parentheses: y and -5.",
           "First term: 2 times y is 2y.",
-          "Second term: 2 x 5 = 10. The minus sign stays.",
+          "Second term: 2 × 5 = 10. The minus sign stays.",
           "So 2(y - 5) = 2y - 10."
         ],
         "check": "Check: with y = 2: 2(y - 5) = -6 and 2y - 10 = -6.",
@@ -5601,9 +5602,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 3 by each term inside the brackets: 4x and 2.",
-          "First term: 3 x 4 = 12, so 3 times 4x is 12x.",
-          "Second term: 3 x 2 = 6.",
+          "Multiply 3 by each term inside the parentheses: 4x and 2.",
+          "First term: 3 × 4 = 12, so 3 times 4x is 12x.",
+          "Second term: 3 × 2 = 6.",
           "So 3(4x + 2) = 12x + 6."
         ],
         "check": "Check: with x = 2: 3(4x + 2) = 30 and 12x + 6 = 30.",
@@ -5628,9 +5629,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 5 by each term inside the brackets: 2a and 4.",
-          "First term: 5 x 2 = 10, so 5 times 2a is 10a.",
-          "Second term: 5 x 4 = 20.",
+          "Multiply 5 by each term inside the parentheses: 2a and 4.",
+          "First term: 5 × 2 = 10, so 5 times 2a is 10a.",
+          "Second term: 5 × 4 = 20.",
           "So 5(2a + 4) = 10a + 20."
         ],
         "check": "Check: with a = 2: 5(2a + 4) = 40 and 10a + 20 = 40.",
@@ -5655,9 +5656,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 4 by each term inside the brackets: 3x and -2.",
-          "First term: 4 x 3 = 12, so 4 times 3x is 12x.",
-          "Second term: 4 x 2 = 8. The minus sign stays.",
+          "Multiply 4 by each term inside the parentheses: 3x and -2.",
+          "First term: 4 × 3 = 12, so 4 times 3x is 12x.",
+          "Second term: 4 × 2 = 8. The minus sign stays.",
           "So 4(3x - 2) = 12x - 8."
         ],
         "check": "Check: with x = 2: 4(3x - 2) = 16 and 12x - 8 = 16.",
@@ -5681,9 +5682,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 6 by each term inside the brackets: x and -4.",
+          "Multiply 6 by each term inside the parentheses: x and -4.",
           "First term: 6 times x is 6x.",
-          "Second term: 6 x 4 = 24. The minus sign stays.",
+          "Second term: 6 × 4 = 24. The minus sign stays.",
           "So 6(x - 4) = 6x - 24."
         ],
         "check": "Check: with x = 2: 6(x - 4) = -12 and 6x - 24 = -12.",
@@ -5708,9 +5709,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 2 by each term inside the brackets: 5x and 6.",
-          "First term: 2 x 5 = 10, so 2 times 5x is 10x.",
-          "Second term: 2 x 6 = 12.",
+          "Multiply 2 by each term inside the parentheses: 5x and 6.",
+          "First term: 2 × 5 = 10, so 2 times 5x is 10x.",
+          "Second term: 2 × 6 = 12.",
           "So 2(5x + 6) = 10x + 12."
         ],
         "check": "Check: with x = 2: 2(5x + 6) = 32 and 10x + 12 = 32.",
@@ -5735,9 +5736,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 7 by each term inside the brackets: 2y and 1.",
-          "First term: 7 x 2 = 14, so 7 times 2y is 14y.",
-          "Second term: 7 x 1 = 7.",
+          "Multiply 7 by each term inside the parentheses: 2y and 1.",
+          "First term: 7 × 2 = 14, so 7 times 2y is 14y.",
+          "Second term: 7 × 1 = 7.",
           "So 7(2y + 1) = 14y + 7."
         ],
         "check": "Check: with y = 2: 7(2y + 1) = 35 and 14y + 7 = 35.",
@@ -5762,9 +5763,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 3 by each term inside the brackets: 2x and 5.",
-          "First term: 3 x 2 = 6, so 3 times 2x is 6x.",
-          "Second term: 3 x 5 = 15.",
+          "Multiply 3 by each term inside the parentheses: 2x and 5.",
+          "First term: 3 × 2 = 6, so 3 times 2x is 6x.",
+          "Second term: 3 × 5 = 15.",
           "So 3(2x + 5) = 6x + 15."
         ],
         "check": "Check: with x = 2: 3(2x + 5) = 27 and 6x + 15 = 27.",
@@ -5789,9 +5790,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 8 by each term inside the brackets: x and -2.",
+          "Multiply 8 by each term inside the parentheses: x and -2.",
           "First term: 8 times x is 8x.",
-          "Second term: 8 x 2 = 16. The minus sign stays.",
+          "Second term: 8 × 2 = 16. The minus sign stays.",
           "So 8(x - 2) = 8x - 16."
         ],
         "check": "Check: with x = 2: 8(x - 2) = 0 and 8x - 16 = 0.",
@@ -5816,9 +5817,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 10 by each term inside the brackets: x and 3.",
+          "Multiply 10 by each term inside the parentheses: x and 3.",
           "First term: 10 times x is 10x.",
-          "Second term: 10 x 3 = 30.",
+          "Second term: 10 × 3 = 30.",
           "So 10(x + 3) = 10x + 30."
         ],
         "check": "Check: with x = 2: 10(x + 3) = 50 and 10x + 30 = 50.",
@@ -5843,9 +5844,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 9 by each term inside the brackets: x and 2.",
+          "Multiply 9 by each term inside the parentheses: x and 2.",
           "First term: 9 times x is 9x.",
-          "Second term: 9 x 2 = 18.",
+          "Second term: 9 × 2 = 18.",
           "So 9(x + 2) = 9x + 18."
         ],
         "check": "Check: with x = 2: 9(x + 2) = 36 and 9x + 18 = 36.",
@@ -5870,7 +5871,7 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 5 by each term inside the brackets: x and y.",
+          "Multiply 5 by each term inside the parentheses: x and y.",
           "First term: 5 times x is 5x.",
           "Second term: 5 times y is 5y.",
           "So 5(x + y) = 5x + 5y."
@@ -5897,10 +5898,10 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 3 by each term inside the brackets: a, b and 2.",
+          "Multiply 3 by each term inside the parentheses: a, b and 2.",
           "First term: 3 times a is 3a.",
           "Second term: 3 times b is 3b.",
-          "Third term: 3 x 2 = 6.",
+          "Third term: 3 × 2 = 6.",
           "So 3(a + b + 2) = 3a + 3b + 6."
         ],
         "check": "Check: with a = 2 and b = 3: 3(a + b + 2) = 21 and 3a + 3b + 6 = 21.",
@@ -5924,9 +5925,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "medium",
         "steps": [
-          "Multiply 6 by each term inside the brackets: 2x and -1.",
-          "First term: 6 x 2 = 12, so 6 times 2x is 12x.",
-          "Second term: 6 x 1 = 6. The minus sign stays.",
+          "Multiply 6 by each term inside the parentheses: 2x and -1.",
+          "First term: 6 × 2 = 12, so 6 times 2x is 12x.",
+          "Second term: 6 × 1 = 6. The minus sign stays.",
           "So 6(2x - 1) = 12x - 6."
         ],
         "check": "Check: with x = 2: 6(2x - 1) = 18 and 12x - 6 = 18.",
@@ -5952,14 +5953,14 @@
         "steps": [
           "Find the greatest common factor of 4 and 8: it is 4.",
           "Divide each number by 4: 4 ÷ 4 = 1 and 8 ÷ 4 = 2.",
-          "Write 4 outside the brackets and the leftovers inside: 4(x + 2).",
+          "Write 4 outside the parentheses and the leftovers inside: 4(x + 2).",
           "So 4x + 8 = 4(x + 2)."
         ],
-        "check": "Check by multiplying back: 4 x 1 = 4 and 4 x 2 = 8, which gives 4x + 8.",
+        "check": "Check by multiplying back: 4 × 1 = 4 and 4 × 2 = 8, which gives 4x + 8.",
         "mistakes": {
           "B": "4(x + 8) takes 4 out of 4x only; the 8 is left as it was, so it does not equal 4x + 8.",
           "C": "2(2x + 8) takes 2 out of 4x only; the 8 is left as it was, so it does not equal 4x + 8.",
-          "D": "2(2x + 8) takes 2 out of 4x only; the 8 is left as it was, so it does not equal 4x + 8."
+          "D": "4(x + 4) multiplies out to 4x + 16, not 4x + 8. The 8 was divided by 2 instead of by 4, so 4 was left inside instead of 2."
         }
       },
       {
@@ -5979,10 +5980,10 @@
         "steps": [
           "Find the greatest common factor of 10 and 15: it is 5.",
           "Divide each number by 5: 10 ÷ 5 = 2 and 15 ÷ 5 = 3.",
-          "Write 5 outside the brackets and the leftovers inside: 5(2x + 3).",
+          "Write 5 outside the parentheses and the leftovers inside: 5(2x + 3).",
           "So 10x + 15 = 5(2x + 3)."
         ],
-        "check": "Check by multiplying back: 5 x 2 = 10 and 5 x 3 = 15, which gives 10x + 15.",
+        "check": "Check by multiplying back: 5 × 2 = 10 and 5 × 3 = 15, which gives 10x + 15.",
         "mistakes": {
           "A": "5(2x + 15) takes 5 out of 10x only; the 15 is left as it was, so it does not equal 10x + 15.",
           "B": "5(x + 3) divides 10x by 10 instead of by 5, so the number in front of x is lost.",
@@ -6006,10 +6007,10 @@
         "steps": [
           "Find the greatest common factor of 8 and 12: it is 4.",
           "Divide each number by 4: 8 ÷ 4 = 2 and 12 ÷ 4 = 3.",
-          "Write 4 outside the brackets and the leftovers inside: 4(2x + 3).",
+          "Write 4 outside the parentheses and the leftovers inside: 4(2x + 3).",
           "So 8x + 12 = 4(2x + 3)."
         ],
-        "check": "Check by multiplying back: 4 x 2 = 8 and 4 x 3 = 12, which gives 8x + 12.",
+        "check": "Check by multiplying back: 4 × 2 = 8 and 4 × 3 = 12, which gives 8x + 12.",
         "mistakes": {
           "A": "2(4x + 12) takes 2 out of 8x only; the 12 is left as it was, so it does not equal 8x + 12.",
           "B": "4(2x + 12) takes 4 out of 8x only; the 12 is left as it was, so it does not equal 8x + 12.",
@@ -6031,9 +6032,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "hard",
         "steps": [
-          "Multiply 5 by each term inside the brackets: 2x and 3y.",
-          "First term: 5 x 2 = 10, so 5 times 2x is 10x.",
-          "Second term: 5 x 3 = 15, so 5 times 3y is 15y.",
+          "Multiply 5 by each term inside the parentheses: 2x and 3y.",
+          "First term: 5 × 2 = 10, so 5 times 2x is 10x.",
+          "Second term: 5 × 3 = 15, so 5 times 3y is 15y.",
           "So 5(2x + 3y) = 10x + 15y."
         ],
         "check": "Check: with x = 2 and y = 3: 5(2x + 3y) = 65 and 10x + 15y = 65.",
@@ -6060,10 +6061,10 @@
         "steps": [
           "Find the greatest common factor of 9 and 6: it is 3.",
           "Divide each number by 3: 9 ÷ 3 = 3 and 6 ÷ 3 = 2.",
-          "Write 3 outside the brackets and the leftovers inside: 3(3x + 2).",
+          "Write 3 outside the parentheses and the leftovers inside: 3(3x + 2).",
           "So 9x + 6 = 3(3x + 2)."
         ],
-        "check": "Check by multiplying back: 3 x 3 = 9 and 3 x 2 = 6, which gives 9x + 6.",
+        "check": "Check by multiplying back: 3 × 3 = 9 and 3 × 2 = 6, which gives 9x + 6.",
         "mistakes": {
           "A": "3(3x + 6) takes 3 out of 9x only; the 6 is left as it was, so it does not equal 9x + 6.",
           "C": "3(x + 2) divides 9x by 9 instead of by 3, so the number in front of x is lost.",
@@ -6085,10 +6086,10 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "hard",
         "steps": [
-          "Multiply 2 by each term inside the brackets: 4x, 3y and 1.",
-          "First term: 2 x 4 = 8, so 2 times 4x is 8x.",
-          "Second term: 2 x 3 = 6, so 2 times 3y is 6y.",
-          "Third term: 2 x 1 = 2.",
+          "Multiply 2 by each term inside the parentheses: 4x, 3y and 1.",
+          "First term: 2 × 4 = 8, so 2 times 4x is 8x.",
+          "Second term: 2 × 3 = 6, so 2 times 3y is 6y.",
+          "Third term: 2 × 1 = 2.",
           "So 2(4x + 3y + 1) = 8x + 6y + 2."
         ],
         "check": "Check: with x = 2 and y = 3: 2(4x + 3y + 1) = 36 and 8x + 6y + 2 = 36.",
@@ -6115,10 +6116,10 @@
         "steps": [
           "Find the greatest common factor of 14 and 21: it is 7.",
           "Divide each number by 7: 14 ÷ 7 = 2 and 21 ÷ 7 = 3.",
-          "Write 7 outside the brackets and the leftovers inside: 7(2x + 3).",
+          "Write 7 outside the parentheses and the leftovers inside: 7(2x + 3).",
           "So 14x + 21 = 7(2x + 3)."
         ],
-        "check": "Check by multiplying back: 7 x 2 = 14 and 7 x 3 = 21, which gives 14x + 21.",
+        "check": "Check by multiplying back: 7 × 2 = 14 and 7 × 3 = 21, which gives 14x + 21.",
         "mistakes": {
           "A": "7(2x + 21) takes 7 out of 14x only; the 21 is left as it was, so it does not equal 14x + 21.",
           "C": "7(x + 3) divides 14x by 14 instead of by 7, so the number in front of x is lost.",
@@ -6141,9 +6142,9 @@
         "difficulty": "hard",
         "steps": [
           "There are 4 rows with (x + 5) plants in each, so the total is 4(x + 5).",
-          "Multiply 4 by each term inside the brackets: x and 5.",
+          "Multiply 4 by each term inside the parentheses: x and 5.",
           "First term: 4 times x is 4x.",
-          "Second term: 4 x 5 = 20.",
+          "Second term: 4 × 5 = 20.",
           "So the expanded total is 4x + 20."
         ],
         "check": "Check: with x = 2: 4(x + 5) = 28 and 4x + 20 = 28.",
@@ -6168,9 +6169,9 @@
         "standard": "MA.6.AR.1.4",
         "difficulty": "hard",
         "steps": [
-          "Multiply 3 by each term inside the brackets: 3x and -4.",
-          "First term: 3 x 3 = 9, so 3 times 3x is 9x.",
-          "Second term: 3 x 4 = 12. The minus sign stays.",
+          "Multiply 3 by each term inside the parentheses: 3x and -4.",
+          "First term: 3 × 3 = 9, so 3 times 3x is 9x.",
+          "Second term: 3 × 4 = 12. The minus sign stays.",
           "So 3(3x - 4) = 9x - 12."
         ],
         "check": "Check: with x = 2: 3(3x - 4) = 6 and 9x - 12 = 6.",
@@ -6196,10 +6197,10 @@
         "steps": [
           "Find the greatest common factor of 12 and 18: it is 6.",
           "Divide each number by 6: 12 ÷ 6 = 2 and 18 ÷ 6 = 3.",
-          "Write 6 outside the brackets and the leftovers inside: 6(2x + 3).",
+          "Write 6 outside the parentheses and the leftovers inside: 6(2x + 3).",
           "So 12x + 18 = 6(2x + 3)."
         ],
-        "check": "Check by multiplying back: 6 x 2 = 12 and 6 x 3 = 18, which gives 12x + 18.",
+        "check": "Check by multiplying back: 6 × 2 = 12 and 6 × 3 = 18, which gives 12x + 18.",
         "mistakes": {
           "A": "6(2x + 18) takes 6 out of 12x only; the 18 is left as it was, so it does not equal 12x + 18.",
           "B": "3(4x + 18) takes 3 out of 12x only; the 18 is left as it was, so it does not equal 12x + 18.",
@@ -6232,7 +6233,7 @@
         ],
         "check": "Check: with x = 2: 4x + 2x = 12 and 6x = 12.",
         "mistakes": {
-          "B": "8x comes from multiplying the numbers in front of x (4 x 2 = 8) instead of adding them.",
+          "B": "8x comes from multiplying the numbers in front of x (4 × 2 = 8) instead of adding them.",
           "C": "6 adds the numbers in front of x but forgets to keep the letter x.",
           "D": "2x comes from subtracting 2x instead of adding it."
         }
@@ -6258,7 +6259,7 @@
         ],
         "check": "Check: with y = 2: 7y + y = 16 and 8y = 16.",
         "mistakes": {
-          "A": "7y comes from multiplying the numbers in front of y (7 x 1 = 7) instead of adding them.",
+          "A": "7y comes from multiplying the numbers in front of y (7 × 1 = 7) instead of adding them.",
           "C": "8 adds the numbers in front of y but forgets to keep the letter y."
         }
       },
@@ -6436,8 +6437,8 @@
         ],
         "check": "Check: with x = 2: 2(x + 3) + 4x = 18 and 6x + 6 = 18.",
         "mistakes": {
-          "A": "6x + 3 comes from multiplying only the first term inside the brackets and leaving the other term alone.",
-          "C": "8x + 6 comes from multiplying the numbers in front of x (2 x 4 = 8) instead of adding them."
+          "A": "6x + 3 comes from multiplying only the first term inside the parentheses and leaving the other term alone.",
+          "C": "8x + 6 comes from multiplying the numbers in front of x (2 × 4 = 8) instead of adding them."
         }
       },
       {
@@ -6488,7 +6489,7 @@
         ],
         "check": "Check: with x = 2: 5x + 3x = 16 and 8x = 16.",
         "mistakes": {
-          "A": "15x comes from multiplying the numbers in front of x (5 x 3 = 15) instead of adding them.",
+          "A": "15x comes from multiplying the numbers in front of x (5 × 3 = 15) instead of adding them.",
           "C": "8 adds the numbers in front of x but forgets to keep the letter x.",
           "D": "2x comes from subtracting 3x instead of adding it."
         }
@@ -6514,7 +6515,7 @@
         ],
         "check": "Check: with a = 2: 6a + 2a = 16 and 8a = 16.",
         "mistakes": {
-          "B": "12a comes from multiplying the numbers in front of a (6 x 2 = 12) instead of adding them.",
+          "B": "12a comes from multiplying the numbers in front of a (6 × 2 = 12) instead of adding them.",
           "C": "8 adds the numbers in front of a but forgets to keep the letter a.",
           "D": "4a comes from subtracting 2a instead of adding it."
         }
@@ -6566,7 +6567,7 @@
         "check": "Check: with x = 2: x + x + x = 6 and 3x = 6.",
         "mistakes": {
           "B": "x^3 multiplies the letters (x times x times x) instead of adding the terms.",
-          "C": "x comes from multiplying the numbers in front of x (1 x 1 x 1 = 1) instead of adding them.",
+          "C": "x comes from multiplying the numbers in front of x (1 × 1 × 1 = 1) instead of adding them.",
           "D": "3 adds the numbers in front of x but forgets to keep the letter x."
         }
       },
@@ -6670,7 +6671,7 @@
         "mistakes": {
           "A": "14x adds every number, including the number without a letter, and puts the x on the total.",
           "B": "6x + 6 comes from subtracting 1 instead of adding it.",
-          "D": "8x + 8 comes from multiplying the numbers in front of x (4 x 2 = 8) instead of adding them."
+          "D": "8x + 8 comes from multiplying the numbers in front of x (4 × 2 = 8) instead of adding them."
         }
       },
       {
@@ -6721,7 +6722,7 @@
         "check": "Check: with a = 2 and b = 3: 5a + 2b + 3a + b = 25 and 8a + 3b = 25.",
         "mistakes": {
           "A": "11ab adds all the numbers in front and joins the letters, but unlike terms cannot be combined.",
-          "B": "8a + 2b comes from multiplying the numbers in front of b (2 x 1 = 2) instead of adding them."
+          "B": "8a + 2b comes from multiplying the numbers in front of b (2 × 1 = 2) instead of adding them."
         }
       },
       {
@@ -6771,7 +6772,7 @@
         "check": "Check: with m = 2: 3m + 4m + 2m = 18 and 9m = 18.",
         "mistakes": {
           "A": "9 adds the numbers in front of m but forgets to keep the letter m.",
-          "B": "24m comes from multiplying the numbers in front of m (3 x 4 x 2 = 24) instead of adding them."
+          "B": "24m comes from multiplying the numbers in front of m (3 × 4 × 2 = 24) instead of adding them."
         }
       },
       {
@@ -6797,7 +6798,7 @@
         "check": "Check: with x = 2: 8 + 2x + 5 + 3x = 23 and 5x + 13 = 23.",
         "mistakes": {
           "A": "18x adds every number, including the number without a letter, and puts the x on the total.",
-          "D": "6x + 13 comes from multiplying the numbers in front of x (2 x 3 = 6) instead of adding them."
+          "D": "6x + 13 comes from multiplying the numbers in front of x (2 × 3 = 6) instead of adding them."
         }
       },
       {
@@ -6873,7 +6874,7 @@
         "mistakes": {
           "A": "16a adds every number, including the number without a letter, and puts the a on the total.",
           "C": "7a + 3 leaves out the last term, 6.",
-          "D": "10a + 9 comes from multiplying the numbers in front of a (2 x 5 = 10) instead of adding them."
+          "D": "10a + 9 comes from multiplying the numbers in front of a (2 × 5 = 10) instead of adding them."
         }
       },
       {
@@ -7026,7 +7027,7 @@
         ],
         "check": "Check: with x = 2: 3(x + 2) + 5 = 17 and 3x + 11 = 17.",
         "mistakes": {
-          "A": "3x + 7 comes from multiplying only the first term inside the brackets and leaving the other term alone.",
+          "A": "3x + 7 comes from multiplying only the first term inside the parentheses and leaving the other term alone.",
           "C": "3x + 6 leaves out the last term, 5."
         }
       },
@@ -7053,8 +7054,8 @@
         "check": "Check: with x = 2: 4(2x + 1) + 3x = 26 and 11x + 4 = 26.",
         "mistakes": {
           "A": "8x + 4 leaves out the last term, 3x.",
-          "C": "11x + 1 comes from multiplying only the first term inside the brackets and leaving the other term alone.",
-          "D": "5x + 4 comes from multiplying only the last term inside the brackets and leaving the other term alone."
+          "C": "11x + 1 comes from multiplying only the first term inside the parentheses and leaving the other term alone.",
+          "D": "5x + 4 comes from multiplying only the last term inside the parentheses and leaving the other term alone."
         }
       },
       {
@@ -7079,8 +7080,8 @@
         ],
         "check": "Check: with a = 2: 6a + 2(a + 3) = 22 and 8a + 6 = 22.",
         "mistakes": {
-          "A": "8a + 3 comes from multiplying only the first term inside the brackets and leaving the other term alone.",
-          "C": "12a + 6 comes from multiplying the numbers in front of a (6 x 2 = 12) instead of adding them."
+          "A": "8a + 3 comes from multiplying only the first term inside the parentheses and leaving the other term alone.",
+          "C": "12a + 6 comes from multiplying the numbers in front of a (6 × 2 = 12) instead of adding them."
         }
       },
       {
@@ -7132,7 +7133,7 @@
         ],
         "check": "Check: with x = 2: 2(3x + 4) + 2(x + 1) = 26 and 8x + 10 = 26.",
         "mistakes": {
-          "B": "8x + 5 comes from multiplying only the first term inside the brackets and leaving the other term alone."
+          "B": "8x + 5 comes from multiplying only the first term inside the parentheses and leaving the other term alone."
         }
       },
       {
@@ -7210,7 +7211,7 @@
         "check": "Check: with x = 2: 5(x + 2) - 3x = 14 and 2x + 10 = 14.",
         "mistakes": {
           "A": "8x + 10 comes from adding 3x instead of subtracting it.",
-          "B": "2x + 2 comes from multiplying only the first term inside the brackets and leaving the other term alone."
+          "B": "2x + 2 comes from multiplying only the first term inside the parentheses and leaving the other term alone."
         }
       },
       {
