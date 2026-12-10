@@ -5,155 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FAST Test Prep</title>
     <style>
-        :root {
-            --primary: #4CAF50;
-            --secondary: #2196F3;
-            --accent: #FFC107;
-            --background: #F5F5F5;
-            --text: #212121;
-            --light-text: #757575;
-            --white: #ffffff;
-        }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-            background-color: var(--background);
-            color: var(--text);
-            line-height: 1.6;
-            padding: 1rem;
-        }
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-            margin-bottom: 2rem;
-            padding: 1rem;
-            background: var(--white);
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-            flex-wrap: wrap;
-        }
-        .header-left h1 {
-            font-size: 1.8rem;
-            color: var(--primary);
-            margin-bottom: 0.5rem;
-        }
-        .header-left p {
-            font-size: 1.2rem;
-            color: var(--light-text);
-        }
-        .header-right {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-        .grade-switcher {
-            display: flex;
-            align-items: center;
-        }
-        .header-right a {
-            color: var(--secondary);
-            text-decoration: none;
-            font-weight: 500;
-            padding: 0.5rem 1rem;
-            border: 2px solid var(--secondary);
-            border-radius: 8px;
-        }
-        .header-right a:hover {
-            background: var(--secondary);
-            color: var(--white);
-        }
-        .sections {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-            margin-bottom: 2rem;
-        }
-        .section-card {
-            background: var(--white);
-            border-radius: 16px;
-            padding: 1.5rem;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            text-align: center;
-        }
-        .section-card h2 {
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
-            color: var(--text);
-        }
-        .section-card .count {
-            font-size: 1.1rem;
-            color: var(--light-text);
-            margin-bottom: 1.5rem;
-        }
-        .section-card .start-btn {
-            display: inline-block;
-            background: var(--primary);
-            color: var(--white);
-            border: none;
-            padding: 0.75rem 1.5rem;
-            font-size: 1.1rem;
-            border-radius: 50px;
-            cursor: pointer;
-            min-width: 180px;
-            min-height: 60px;
-            transition: background 0.2s;
-        }
-        .section-card .start-btn:hover {
-            background: #43a047;
-        }
-        .grammar-sub {
-            margin-top: 1rem;
-            padding-top: 1rem;
-            border-top: 1px dashed var(--light-text);
-        }
-        .grammar-sub h3 {
-            font-size: 1.2rem;
-            margin-bottom: 0.5rem;
-            color: var(--secondary);
-        }
-        .grammar-sub .start-btn {
-            background: var(--secondary);
-        }
-        .grammar-sub .start-btn:hover {
-            background: #1976d2;
-        }
-        .weak-areas {
-            display: block;
-            width: 100%;
-            max-width: 300px;
-            margin: 0 auto 2rem auto;
-            padding: 1rem;
-            background: var(--accent);
-            color: var(--text);
-            text-align: center;
-            border-radius: 50px;
-            font-size: 1.1rem;
-            font-weight: 600;
-            border: none;
-            cursor: pointer;
-            min-height: 60px;
-        }
-        .weak-areas:hover {
-            background: #ffb300;
-        }
-        @media (max-width: 480px) {
-            .header-left h1 {
-                font-size: 1.5rem;
-            }
-            .header-left p {
-                font-size: 1rem;
-            }
-            .sections {
-                grid-template-columns: 1fr;
-            }
-        }
+        :root{--navy:#1f3a5f;--navy-2:#2b4d7a;--green:#2e7d5b;--green-bg:#eaf6f0;--bg:#f3f5f8;--card:#fff;--line:#dfe4ea;--text:#1c2733;--muted:#5d6b7a}
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;font-size:17px}
+        header{background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px;flex-wrap:wrap}
+        header h1{font-size:1.1rem;font-weight:800}
+        .header-left p{display:none}
+        .header-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+        .header-right a{color:#fff;text-decoration:none;font-weight:700;border:2px solid rgba(255,255,255,.4);border-radius:10px;padding:6px 14px;font-size:.92rem}
+        .grade-switcher label{color:#fff !important;font-size:.92rem}
+        .grade-switcher select{border:0 !important;color:var(--navy) !important;border-radius:10px !important;padding:7px 10px !important;font-size:.92rem !important}
+        .wrap{max-width:980px;margin:0 auto;padding:22px 16px 56px}
+        .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:0 1px 3px rgba(20,40,70,.06)}
+        .hello{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+        .hello h2{font-size:1.6rem;color:var(--navy);line-height:1.2}
+        .hello p{color:var(--muted);margin-top:4px}
+        .btn{display:inline-block;background:var(--navy);color:#fff;border:2px solid var(--navy);border-radius:10px;padding:12px 22px;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer;text-align:center}
+        .btn.green{background:var(--green);border-color:var(--green)}
+        .btn.ghost{background:#fff;color:var(--navy)}
+        .btns{display:flex;gap:10px;flex-wrap:wrap}
+        h3.sec{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px 2px}
+        .grid{display:grid;gap:14px;margin-bottom:28px}
+        .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
+        .main{display:flex;flex-direction:column;gap:10px}
+        .main .tag{align-self:flex-start;font-size:12px;border-radius:999px;padding:3px 10px;background:var(--green-bg);color:var(--green);font-weight:700}
+        .main h4{font-size:1.25rem;color:var(--navy)}
+        .main p{color:var(--muted);font-size:.95rem;flex:1}
+        .main .btn{padding:10px 16px;font-size:.95rem}
+        a.tile{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:border-color .15s,box-shadow .15s}
+        a.tile:hover{border-color:var(--navy);box-shadow:0 3px 10px rgba(20,40,70,.1)}
+        a.tile b{display:block;color:var(--navy);font-size:1.05rem}
+        a.tile span{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
+        .rows{padding:6px 22px}
+        .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid var(--line)}
+        .row:first-child{border-top:0}
+        .row b{color:var(--navy)} .row small{display:block;color:var(--muted);font-size:.86rem}
+        .row a{flex:none;color:var(--navy);font-weight:700;text-decoration:none;border:2px solid var(--navy);border-radius:10px;padding:7px 16px;font-size:.92rem}
+        @media (max-width:820px){.g3{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}}
+        @media (max-width:480px){body{font-size:16px}.hello h2{font-size:1.35rem}.btns .btn{flex:1 1 100%}.card{padding:18px}.rows{padding:4px 16px}}
     </style>
 </head>
 <body>
@@ -200,96 +89,56 @@
     })();
     </script>
 
-    <div style="background:var(--white);border-radius:12px;padding:1rem 1.25rem;margin-bottom:1.5rem;box-shadow:0 2px 8px rgba(0,0,0,.08);">
-        <div style="font-weight:700;margin-bottom:.5rem;">📈 Your path to passing the FAST</div>
-        <div style="display:flex;flex-wrap:wrap;gap:.4rem .6rem;font-size:.92rem;color:var(--light-text);align-items:center;">
-            <span>1️⃣ Watch a lesson</span><span>→</span><span>2️⃣ Practice the skill</span><span>→</span><span>3️⃣ Take a full test</span><span>→</span><span>4️⃣ Track your progress</span>
-        </div>
-        <div style="margin-top:.6rem;"><a href="progress.html" style="color:var(--secondary);font-weight:700;text-decoration:none;">📊 See My Progress →</a></div>
-    </div>
-
-    <div style="background:var(--white);border-radius:12px;padding:1.1rem 1.25rem;margin-bottom:1.5rem;box-shadow:0 2px 8px rgba(0,0,0,.08);">
-        <div style="font-weight:700;margin-bottom:.7rem;font-size:1.12rem;">📚 Learn by the Book <span style="font-weight:400;color:var(--light-text);font-size:.88rem;">— follow your real books: lessons, videos &amp; worksheets</span></div>
-        <div style="display:flex;gap:.6rem;flex-wrap:wrap;">
-            <a href="book.html?subject=math" style="background:#4CAF50;color:#fff;padding:.7rem 1.3rem;border-radius:50px;text-decoration:none;font-weight:700;">📘 Math</a>
-            <a href="book.html?subject=science" style="background:#2196F3;color:#fff;padding:.7rem 1.3rem;border-radius:50px;text-decoration:none;font-weight:700;">🔬 Science</a>
-            <a href="book.html?subject=social" style="background:#FF9800;color:#fff;padding:.7rem 1.3rem;border-radius:50px;text-decoration:none;font-weight:700;">🌍 Social Studies</a>
-            <a href="book.html?subject=grammar" style="background:#7E57C2;color:#fff;padding:.7rem 1.3rem;border-radius:50px;text-decoration:none;font-weight:700;">✏️ Grammar</a>
-            <a href="book.html?subject=vocab" style="background:#E91E63;color:#fff;padding:.7rem 1.3rem;border-radius:50px;text-decoration:none;font-weight:700;">🔤 Vocabulary</a>
-        </div>
-    </div>
-
-    <div class="sections">
-        <!-- Reading -->
-        <div class="section-card">
-            <h2>Reading</h2>
-            <div class="count" data-count-section="reading">… questions</div>
-            <button class="start-btn" onclick="location.href='quiz.html?section=reading'">Start Practice</button>
-        </div>
-
-        <!-- Grammar -->
-        <div class="section-card">
-            <h2>Grammar</h2>
-            <div class="count" data-count-section="grammar">… questions</div>
-            <button class="start-btn" onclick="location.href='quiz.html?section=grammar'">Start Practice</button>
-            <div class="grammar-sub">
-                <h3>Figurative Language</h3>
-                <div class="count" data-count-section="figurative">… questions</div>
-                <button class="start-btn" onclick="location.href='quiz.html?section=figurative'">Start Practice</button>
+    <div class="wrap">
+        <div class="card hello">
+            <div>
+                <h2 id="hello-name">Welcome back</h2>
+                <p>Take a test to find what to work on, then do the lesson for it.</p>
+            </div>
+            <div class="btns">
+                <a class="btn green" href="practice.html?lesson=full">Take the math practice test</a>
+                <a class="btn ghost" href="progress.html">My progress</a>
             </div>
         </div>
 
-        <!-- Science -->
-        <div class="section-card">
-            <h2>Science</h2>
-            <div class="count" data-count-section="science">… questions</div>
-            <button class="start-btn" onclick="location.href='quiz.html?section=science'">Start Practice</button>
+        <h3 class="sec">Start here</h3>
+        <div class="grid g3">
+            <div class="card main"><span class="tag">Math</span><h4>Math</h4><p>58 lessons with examples, a short video and practice. Then the full practice test.</p>
+                <div class="btns"><a class="btn" href="book.html?subject=math">Lessons</a><a class="btn ghost" href="practice.html?lesson=full">Practice test</a></div></div>
+            <div class="card main"><span class="tag">Reading</span><h4>Reading</h4><p>Passages with questions, set out like the state test: passage on the left, question on the right.</p>
+                <div class="btns"><a class="btn" href="ela.html">Passages</a></div></div>
+            <div class="card main"><span class="tag">Progress</span><h4>My progress</h4><p>See your scores and the skills to work on next.</p>
+                <div class="btns"><a class="btn" href="progress.html">See my progress</a><a class="btn ghost" href="skills.html">Weak areas</a></div></div>
         </div>
 
-        <!-- Math — New FAST -->
-        <div class="section-card">
-            <h2>Math — Official FAST Test</h2>
-            <div class="count"><span data-count-section="math">…</span> questions (B.E.S.T. standards)</div>
-            <button class="start-btn" onclick="location.href='quiz.html?section=math'">Start Practice</button>
-            <div style="font-size:0.85rem;color:var(--light-text);margin-top:0.5rem;">Current state practice test</div>
+        <h3 class="sec">Lessons by subject</h3>
+        <div class="grid g4">
+            <a class="tile" href="book.html?subject=math"><b>Math</b><span>Lessons, videos, practice</span></a>
+            <a class="tile" href="book.html?subject=grammar"><b>Grammar</b><span>Lessons and practice</span></a>
+            <a class="tile" href="book.html?subject=vocab"><b>Vocabulary</b><span>Lessons and practice</span></a>
+            <a class="tile" href="writing.html"><b>Writing</b><span>Prompts and tips</span></a>
+            <a class="tile" href="book.html?subject=science"><b>Science</b><span>Lessons and practice</span></a>
+            <a class="tile" href="book.html?subject=social"><b>Social Studies</b><span>Lessons and practice</span></a>
+            <a class="tile" href="videos.html"><b>Study videos</b><span>Every lesson video</span></a>
+            <a class="tile" href="skills.html"><b>Math skills</b><span>Practice one skill</span></a>
         </div>
 
-        <!-- Math — Classic -->
-        <div class="section-card">
-            <h2>Math — Classic Practice</h2>
-            <div class="count"><span data-count-section="math-classic">…</span> questions</div>
-            <button class="start-btn" style="background:var(--secondary);" onclick="location.href='quiz.html?section=math-classic'">Start Practice</button>
-            <div style="font-size:0.85rem;color:var(--light-text);margin-top:0.5rem;">Extra practice set</div>
-        </div>
-
-        <!-- Full FAST Practice -->
-        <div class="section-card">
-            <h2>Full FAST Practice Test</h2>
-            <div class="count"><span data-count-section="math-ai-bank">…</span> questions — full bank</div>
-            <button class="start-btn" style="background:#F44336;" onclick="location.href='quiz.html?section=math-ai-bank'">Start Full Test</button>
-            <div style="font-size:0.85rem;color:var(--light-text);margin-top:0.5rem;">Covers every benchmark on the real FAST</div>
-        </div>
-
-        <!-- AI Practice -->
-        <div class="section-card">
-            <h2>AI Practice</h2>
-            <div class="count">Unlimited Questions</div>
-            <button class="start-btn" onclick="location.href='ai-practice.html'">Start Practice</button>
-            <div style="font-size: 0.9rem; color: var(--light-text); margin-top: 0.5rem;">
-                Bonus: AI generates fresh questions in FAST style
-            </div>
+        <h3 class="sec">More practice sets</h3>
+        <div class="card rows">
+            <div class="row"><div><b>Reading</b><small data-count-section="reading">…</small></div><a href="quiz.html?section=reading">Start</a></div>
+            <div class="row"><div><b>Grammar</b><small data-count-section="grammar">…</small></div><a href="quiz.html?section=grammar">Start</a></div>
+            <div class="row"><div><b>Figurative language</b><small data-count-section="figurative">…</small></div><a href="quiz.html?section=figurative">Start</a></div>
+            <div class="row"><div><b>Science</b><small data-count-section="science">…</small></div><a href="quiz.html?section=science">Start</a></div>
+            <div class="row"><div><b>Math: state-style set</b><small><span data-count-section="math">…</span> questions</small></div><a href="quiz.html?section=math">Start</a></div>
+            <div class="row"><div><b>Math: extra set</b><small><span data-count-section="math-classic">…</span> questions</small></div><a href="quiz.html?section=math-classic">Start</a></div>
+            <div class="row"><div><b>Math: long set</b><small><span data-count-section="math-ai-bank">…</span> questions, every skill</small></div><a href="quiz.html?section=math-ai-bank">Start</a></div>
+            <div class="row"><div><b>Unlimited practice</b><small>Fresh questions made for you</small></div><a href="ai-practice.html">Start</a></div>
         </div>
     </div>
 
-    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem;">
-        <button class="weak-areas" style="margin:0;" onclick="location.href='skills.html'">My Weak Areas</button>
-        <button class="weak-areas" style="margin:0;background:#2196F3;" onclick="location.href='skills.html'">Math Skills Practice</button>
-        <button class="weak-areas" style="margin:0;background:#F44336;" onclick="location.href='videos.html'">Study Videos</button>
-        <button class="weak-areas" style="margin:0;background:#7E57C2;color:#fff;" onclick="location.href='progress.html'">📊 My Progress</button>
-        <button class="weak-areas" style="margin:0;background:#26A69A;color:#fff;" onclick="location.href='ela.html'">📖 ELA Reading</button>
-        <button class="weak-areas" style="margin:0;background:#FF7043;color:#fff;" onclick="location.href='writing.html'">📝 Writing</button>
-    </div>
-
+    <script>
+    (function () { var u = localStorage.getItem('fast-current-user'); var h = document.getElementById('hello-name'); if (u && h) h.textContent = 'Welcome back, ' + u; })();
+    </script>
     <script>
     // Fill question counts dynamically for the selected grade.
     (function () {

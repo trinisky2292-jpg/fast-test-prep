@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FAST Test Prep — ELA Reading</title>
     <style>
-        :root { --primary:#4CAF50; --secondary:#2196F3; --accent:#FFC107; --background:#F5F5F5; --text:#212121; --light:#757575; --white:#fff; }
+        :root { --primary:#2e7d5b; --secondary:#1f3a5f; --accent:#FFC107; --background:#f3f5f8; --text:#212121; --light:#757575; --white:#fff; }
         * { box-sizing:border-box; margin:0; padding:0; }
         body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--background); color:var(--text); line-height:1.6; padding:1rem; }
         .container { max-width:900px; margin:0 auto; }
@@ -20,7 +20,7 @@
         .sets { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1rem; }
         .set-card { background:var(--white); border-radius:16px; padding:1.2rem; box-shadow:0 4px 12px rgba(0,0,0,.07); border-left:6px solid var(--secondary); display:flex; flex-direction:column; }
         .set-card .genre { display:inline-block; align-self:flex-start; font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.03em; color:#fff; padding:.15rem .55rem; border-radius:50px; margin-bottom:.5rem; }
-        .genre.literary { background:#7E57C2; } .genre.poetry { background:#EC407A; } .genre.informational { background:#26A69A; } .genre.paired { background:#FF9800; }
+        .genre.literary { background:#1f3a5f; } .genre.poetry { background:#EC407A; } .genre.informational { background:#1f3a5f; } .genre.paired { background:#1f3a5f; }
         .set-card h3 { font-size:1.05rem; margin-bottom:.3rem; }
         .set-card .meta { font-size:.85rem; color:var(--light); margin-bottom:1rem; flex:1; }
         .set-card a.start { background:var(--primary); color:#fff; text-align:center; padding:.65rem 1rem; border-radius:50px; text-decoration:none; font-weight:700; }
@@ -28,6 +28,7 @@
         @media (max-width:480px){ header{flex-direction:column;align-items:stretch;} }
     </style>
     <script src="js/grade.js"></script>
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
     <div class="container">
@@ -57,7 +58,7 @@
                     return '<div class="set-card"><span class="genre ' + g + '">' + g + '</span>' +
                         '<h3>' + esc(s.title) + '</h3>' +
                         '<div class="meta">' + (pn > 1 ? pn + ' passages · ' : '') + qn + ' questions</div>' +
-                        '<a class="start" href="reading.html?set=' + encodeURIComponent(s.id) + '">Start Reading →</a> <a class="start" style="background:#6b3fa0" href="reading.html?mode=test&set=' + encodeURIComponent(s.id) + '">Real test →</a></div>';
+                        '<a class="start" href="reading.html?set=' + encodeURIComponent(s.id) + '">Start Reading →</a> <a class="start" style="background:#fff;color:#1f3a5f;border:2px solid #1f3a5f" href="reading.html?mode=test&set=' + encodeURIComponent(s.id) + '">Real test →</a></div>';
                 }).join('');
                 return '<div class="cat"><div class="cat-head"><h2>' + esc(cat.name) + '</h2>' +
                     (cat.weight ? '<span class="wt">' + esc(cat.weight) + ' of the test</span>' : '') + '</div>' +

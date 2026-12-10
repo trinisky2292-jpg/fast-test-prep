@@ -6,14 +6,14 @@
     <title>FAST Test Prep — Results</title>
     <style>
         :root {
-            --primary: #4CAF50;
-            --secondary: #2196F3;
+            --primary: #2e7d5b;
+            --secondary: #1f3a5f;
             --accent: #FFC107;
-            --background: #F5F5F5;
+            --background: #f3f5f8;
             --text: #212121;
             --light-text: #757575;
             --white: #ffffff;
-            --correct: #4CAF50;
+            --correct: #2e7d5b;
             --incorrect: #F44336;
         }
         * {
@@ -94,7 +94,7 @@
             border: 1px solid var(--correct);
         }
         .encouragement.good {
-            background: #e3f2fd;
+            background: #eaf6f0;
             color: var(--secondary);
             border: 1px solid var(--secondary);
         }
@@ -209,7 +209,7 @@
             margin-top: 0.5rem;
         }
         .question-item {
-            background: #f5f5f5;
+            background: #f3f5f8;
             border-radius: 8px;
             padding: 0.75rem;
             margin-bottom: 0.5rem;
@@ -244,7 +244,7 @@
             color: var(--white);
         }
         .btn-back-home:hover {
-            background: #1976d2;
+            background: #1f3a5f;
         }
         .footer {
             text-align: center;
@@ -273,6 +273,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
     <div class="results-container">
@@ -482,7 +483,7 @@
             const container = document.createElement('div');
             container.className = 'confetti-container';
             document.body.appendChild(container);
-            const colors = ['#4CAF50', '#2196F3', '#FFC107', '#F44336', '#9C27B0', '#FF9800', '#E91E63'];
+            const colors = ['#2e7d5b', '#1f3a5f', '#FFC107', '#F44336', '#9C27B0', '#1f3a5f', '#1f3a5f'];
             for (let i = 0; i < 60; i++) {
                 const piece = document.createElement('div');
                 piece.className = 'confetti';

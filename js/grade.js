@@ -31,7 +31,7 @@
     el.innerHTML =
       '<label for="fast-grade-select" style="font-weight:600;margin-right:.4rem;color:#555;">Grade</label>' +
       '<select id="fast-grade-select" aria-label="Choose grade level" ' +
-      'style="padding:.45rem .7rem;border-radius:8px;border:2px solid #2196F3;font-size:1rem;background:#fff;cursor:pointer;font-weight:600;color:#2196F3;">' +
+      'style="padding:.45rem .7rem;border-radius:8px;border:2px solid #1f3a5f;font-size:1rem;background:#fff;cursor:pointer;font-weight:600;color:#1f3a5f;">' +
       '<option value="6"' + (g === '6' ? ' selected' : '') + '>Grade 6</option>' +
       '<option value="5"' + (g === '5' ? ' selected' : '') + '>Grade 5</option>' +
       '</select>';

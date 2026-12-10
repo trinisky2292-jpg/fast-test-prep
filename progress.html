@@ -6,9 +6,9 @@
     <title>FAST Test Prep — My Progress</title>
     <style>
         :root {
-            --primary:#4CAF50; --secondary:#2196F3; --accent:#FFC107;
-            --background:#F5F5F5; --text:#212121; --light-text:#757575; --white:#fff;
-            --gray:#cfd8dc; --practicing:#FFB300; --proficient:#2196F3; --mastered:#4CAF50;
+            --primary:#2e7d5b; --secondary:#1f3a5f; --accent:#FFC107;
+            --background:#f3f5f8; --text:#212121; --light-text:#757575; --white:#fff;
+            --gray:#cfd8dc; --practicing:#FFB300; --proficient:#1f3a5f; --mastered:#2e7d5b;
         }
         * { box-sizing:border-box; margin:0; padding:0; }
         body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--background); color:var(--text); line-height:1.6; padding:1rem; }
@@ -22,7 +22,7 @@
         .stat-card .big { font-size:2.2rem; font-weight:800; }
         .stat-card .lbl { font-size:.85rem; color:var(--light-text); }
         .ring-wrap { display:flex; justify-content:center; margin-bottom:.5rem; }
-        .next-up { background:linear-gradient(135deg,#e8f5e9,#e3f2fd); border:1px solid #c8e6c9; border-radius:16px; padding:1.25rem; margin-bottom:1.5rem; }
+        .next-up { background:linear-gradient(135deg,#e8f5e9,#eaf6f0); border:1px solid #c8e6c9; border-radius:16px; padding:1.25rem; margin-bottom:1.5rem; }
         .next-up h3 { color:#1b5e20; margin-bottom:.4rem; }
         .next-up a.cta { display:inline-block; margin-top:.6rem; background:var(--primary); color:#fff; padding:.6rem 1.4rem; border-radius:50px; text-decoration:none; font-weight:700; }
         .subject { background:var(--white); border-radius:16px; padding:1.25rem; margin-bottom:1.25rem; box-shadow:0 4px 12px rgba(0,0,0,.06); }
@@ -42,6 +42,7 @@
         @media (max-width:480px){ header{flex-direction:column;align-items:stretch;} }
     </style>
     <script src="js/grade.js"></script>
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
     <div class="container">
@@ -59,8 +60,8 @@
         <div class="legend">
             <span><i class="dot" style="background:#cfd8dc"></i> Not started</span>
             <span><i class="dot" style="background:#FFB300"></i> Practicing</span>
-            <span><i class="dot" style="background:#2196F3"></i> Proficient</span>
-            <span><i class="dot" style="background:#4CAF50"></i> Mastered</span>
+            <span><i class="dot" style="background:#1f3a5f"></i> Proficient</span>
+            <span><i class="dot" style="background:#2e7d5b"></i> Mastered</span>
         </div>
 
         <div id="subjects"></div>
@@ -133,7 +134,7 @@
             const readiness = Math.round(accuracy * coverage);
 
             // Ring
-            const ringColor = readiness >= 80 ? '#4CAF50' : readiness >= 50 ? '#2196F3' : '#FFB300';
+            const ringColor = readiness >= 80 ? '#2e7d5b' : readiness >= 50 ? '#1f3a5f' : '#FFB300';
             const ring = '<div class="ring-wrap"><svg width="120" height="120" viewBox="0 0 120 120">' +
                 '<circle cx="60" cy="60" r="52" fill="none" stroke="#eceff1" stroke-width="14"/>' +
                 '<circle cx="60" cy="60" r="52" fill="none" stroke="' + ringColor + '" stroke-width="14" stroke-linecap="round" ' +
@@ -146,7 +147,7 @@
                 '<div class="stat-card">' + ring + '<div class="lbl">FAST Readiness</div></div>' +
                 '<div class="stat-card"><div class="big" style="color:#f57f17">⭐ ' + points + '</div><div class="lbl">Points earned</div></div>' +
                 '<div class="stat-card"><div class="big" style="color:#e53935">🔥 ' + bestStreak + '</div><div class="lbl">Best streak</div></div>' +
-                '<div class="stat-card"><div class="big" style="color:#4CAF50">' + masteredStds + '<span style="font-size:1.1rem;color:#90a4ae">/' + totalStds + '</span></div><div class="lbl">Skills mastered</div></div>';
+                '<div class="stat-card"><div class="big" style="color:#2e7d5b">' + masteredStds + '<span style="font-size:1.1rem;color:#90a4ae">/' + totalStds + '</span></div><div class="lbl">Skills mastered</div></div>';
 
             // Next up: weakest attempted standard, else first subject with 0 attempts
             let weakest = null;
