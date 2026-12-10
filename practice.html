@@ -24,8 +24,8 @@ button{font:inherit;cursor:pointer}
 .tool:disabled{opacity:.35;cursor:default}
 .bar .mid{flex:1;text-align:center}
 .bar .mid .count{font-weight:700;color:var(--navy);font-size:15px}
-.dots{display:flex;gap:5px;justify-content:center;margin-top:5px;flex-wrap:wrap}
-.dot{width:22px;height:8px;border-radius:4px;background:var(--line);border:none;padding:0}
+.dots{display:flex;gap:4px;justify-content:center;margin-top:5px;flex-wrap:nowrap}
+.dot{flex:0 1 20px;min-width:6px;height:8px;border-radius:4px;background:var(--line);border:none;padding:0}
 .dot.cur{outline:2px solid var(--navy);outline-offset:1px}
 .dot.done{background:var(--navy-2)} .dot.ok{background:var(--green)} .dot.no{background:var(--red)}
 .dot.flagged{box-shadow:0 -4px 0 var(--amber)}
@@ -47,6 +47,10 @@ main{max-width:860px;margin:10px auto 60px;padding:0 16px;font-size:calc(17px * 
 .choice.right{border-color:var(--green);background:var(--green-bg)} .choice.right .let{background:var(--green);border-color:var(--green);color:#fff}
 .choice.wrong{border-color:var(--red);background:var(--red-bg)} .choice.wrong .let{background:var(--red);border-color:var(--red);color:#fff}
 .choice:disabled{cursor:default}
+.choice .txt{flex:1}
+.mark{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;flex:none}
+.mark.ok{background:var(--green)} .mark.no{background:var(--red)}
+.typein .row{display:flex;align-items:center;gap:10px}
 .typein{max-width:340px}
 .typein .box{width:100%;font-size:1.3em;padding:12px 14px;border:2px solid var(--navy);border-radius:10px;min-height:54px;background:#fff;letter-spacing:1px}
 .typein .box.right{border-color:var(--green);background:var(--green-bg)} .typein .box.wrong{border-color:var(--red);background:var(--red-bg)}
@@ -137,7 +141,7 @@ details.how .tip{margin-top:8px;padding:9px 12px;background:#f3f6fa;border-radiu
 
   $('modepill').textContent = MODE === 'test' ? 'Real test' : 'Learn as you go';
   $('modepill').classList.toggle('test', MODE === 'test');
-  $('modehelp').textContent = MODE === 'test' ? 'No help until the end, just like test day.' : 'Check each answer and see how to do it.';
+  $('modehelp').textContent = MODE === 'test' ? 'No help until the end, just like test day.' : 'Tap an answer to see right away if you got it.';
 
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -192,7 +196,7 @@ details.how .tip{margin-top:8px;padding:9px 12px;background:#f3f6fa;border-radiu
     let body;
     if (q._type === 'type') {
       const cls = locked ? (s.correct ? ' right' : ' wrong') : '';
-      body = `<div class="typein"><div class="hint">Type your answer.</div><div class="box${cls}" id="typebox">${esc(s.typed) || '&nbsp;'}</div>
+      body = `<div class="typein"><div class="hint">Type your answer.</div><div class="row"><div class="box${cls}" id="typebox">${esc(s.typed) || '&nbsp;'}</div>${locked ? `<span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>` : ''}</div>
         ${locked ? '' : `<div class="keys" id="keys">${['1','2','3','4','5','6','7','8','9','.','0','−'].map(k => `<button data-k="${k}">${k}</button>`).join('')}<button data-k="del" style="grid-column:span 3">⌫ Delete</button></div>`}</div>`;
     } else {
       body = Object.entries(q.choices).map(([L, t]) => {
@@ -200,14 +204,15 @@ details.how .tip{margin-top:8px;padding:9px 12px;background:#f3f6fa;border-radiu
         if (locked) { if (L === q.correctAnswer) c += ' right'; else if (L === s.pick) c += ' wrong'; }
         else if (s.pick === L) c += ' sel';
         if (s.struck.has(L) && !locked) c += ' struck';
-        return `<button class="${c}" data-pick="${L}"${locked ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span></button>`;
+        const mark = !locked ? '' : L === q.correctAnswer ? '<span class="mark ok">✓</span>' : L === s.pick ? '<span class="mark no">✕</span>' : '';
+        return `<button class="${c}" data-pick="${L}"${locked ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
       }).join('');
     }
     let fb = '';
-    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3>${s.correct ? 'Correct. Nice work!' : 'Not quite. Here is the answer.'}</h3>${helpHtml(q, !s.correct)}</div>`;
+    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? 'Correct. Nice work!' : 'Not quite. Here is the right answer.'}</h3>${helpHtml(q, !s.correct)}</div>`;
     const last = idx === qs.length - 1;
     const primary = MODE === 'learn' && !s.checked
-      ? `<button class="btn" id="check"${answered(idx) ? '' : ' disabled'}>Check answer</button>`
+      ? (q._type === 'type' ? `<button class="btn" id="check"${answered(idx) ? '' : ' disabled'}>Check answer</button>` : '<span class="hint">Tap an answer to see if you are right.</span>')
       : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
     $('main').innerHTML = `<div class="card">
       <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Math</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span><span class="chip">${esc(lesson.title)}</span></div>
@@ -236,7 +241,7 @@ details.how .tip{margin-top:8px;padding:9px 12px;background:#f3f6fa;border-radiu
   function next() {
     if (finished) return;
     if (MODE === 'test' && !answered(idx)) return ask('You must answer this question before moving to the next one.');
-    if (MODE === 'learn' && !st[idx].checked) return ask(answered(idx) ? 'Tap "Check answer" first.' : 'Choose an answer first.');
+    if (MODE === 'learn' && !st[idx].checked) return ask(qs[idx]._type === 'type' ? 'Type your answer, then tap "Check answer".' : 'Choose an answer first.');
     if (idx < qs.length - 1) { idx++; render(); window.scrollTo(0, 0); }
     else { if (MODE === 'test') qs.forEach((_, i) => grade(i)); finished = true; render(); }
   }
@@ -250,7 +255,7 @@ details.how .tip{margin-top:8px;padding:9px 12px;background:#f3f6fa;border-radiu
     if (finished) return;
     const s = st[idx], q = qs[idx];
     if (t.dataset.go !== undefined) { const g = +t.dataset.go; if (MODE === 'test' ? (g <= idx || answered(idx)) : (g <= idx || s.checked)) { idx = g; render(); } return; }
-    if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); } return render(); }
+    if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); if (MODE === 'learn') grade(idx); } return render(); }
     if (t.dataset.k) { const k = t.dataset.k; if (k === 'del') s.typed = s.typed.slice(0, -1); else if (k === '−') s.typed = s.typed.startsWith('-') ? s.typed.slice(1) : '-' + s.typed; else if (!(k === '.' && s.typed.includes('.')) && s.typed.length < 12) s.typed += k; return render(); }
     if (t.id === 'check') { grade(idx); return render(); }
     if (t.id === 'go' || t.id === 't-next') return next();
