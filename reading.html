@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>FAST Reading Practice</title>
+<link rel="stylesheet" href="css/practice.css">
+</head>
+<body>
+<div class="bar">
+  <button class="tool" id="t-back"><span class="ic">←</span>Back</button>
+  <button class="tool" id="t-next"><span class="ic">→</span>Next</button>
+  <div class="mid"><div class="count" id="count"></div></div>
+  <button class="tool flag" id="t-flag"><span class="ic">⚑</span>Flag</button>
+  <button class="tool" id="t-strike"><span class="ic">S̶</span>Cross out</button>
+  <button class="tool" id="t-notes"><span class="ic">✎</span>Notes</button>
+  <button class="tool" id="t-zo"><span class="ic">A−</span>Smaller</button>
+  <button class="tool" id="t-zi"><span class="ic">A+</span>Bigger</button>
+</div>
+<div class="modebar" style="max-width:1240px"><span class="pill" id="modepill"></span><span id="modehelp"></span></div>
+<main id="main" class="split"><div class="card">Loading…</div></main>
+
+<div class="panel notes hidden" id="notes"><h4>Notes <button data-close="notes">✕</button></h4><textarea id="notetext" placeholder="Jot down ideas here…"></textarea></div>
+<div class="modal hidden" id="modal"><div class="in"><p id="modaltext"></p><button class="btn" id="modalok">OK</button></div></div>
+
+<script>
+(() => {
+  const P = new URLSearchParams(location.search);
+  const setId = (P.get('set') || 'c1-s1').replace(/[^a-z0-9-]/g, '');
+  const MODE = P.get('mode') === 'test' ? 'test' : 'learn';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  let set = null, qs = [], st = [], idx = 0, strikeOn = false, zoom = 1, finished = false;
+  let curPassage = 0, proof = null; // proof = {passage, para, phrases[]}
+
+  $('modepill').textContent = MODE === 'test' ? 'Real test' : 'Learn as you go';
+  $('modepill').classList.toggle('test', MODE === 'test');
+  $('modehelp').textContent = MODE === 'test' ? 'No help until the end, just like test day.' : 'Tap an answer to see right away if you got it.';
+
+  // A passage is stored as "Paragraph 1: ... \n Paragraph 2: ..." or as plain lines (poems).
+  function paragraphs(text) {
+    return String(text).split(/\n+/).map(s => s.trim()).filter(Boolean).map((s, i) => {
+      const m = s.match(/^\(?Paragraph (\d+)\)?:?\s*/);
+      return m ? { n: +m[1], t: s.slice(m[0].length) } : { n: null, t: s };
+    });
+  }
+
+  // Find where the answer is proven: quoted words from the explanation, or a named paragraph.
+  function findProof(q) {
+    const pi = Math.max(0, set.passages.findIndex(p => p.id === q.passageId));
+    const paras = paragraphs(set.passages[pi].text);
+    const src = (q.explanation || '') + ' ' + (q.question || '');
+    const quoted = (q.explanation || '').match(/"[^"]{6,}"|“[^”]{6,}”/g) || [];
+    const phrases = [];
+    for (let ph of quoted) {
+      ph = ph.slice(1, -1).replace(/[.,;:!?]+$/, '').replace(/^\.\.\.|\.\.\.$/g, '').trim();
+      if (ph.length >= 6 && paras.some(p => p.t.includes(ph))) phrases.push(ph);
+    }
+    let para = null;
+    const pm = src.match(/paragraph (\d+)/i);
+    if (pm && paras.some(p => p.n === +pm[1])) para = +pm[1];
+    if (!phrases.length && para === null) return null;
+    return { passage: pi, para, phrases };
+  }
+
+  function passageHtml() {
+    const p = set.passages[curPassage];
+    const pr = proof && proof.passage === curPassage ? proof : null;
+    const tabs = set.passages.length > 1 ? `<div class="ptabs">${set.passages.map((x, i) => `<button class="${i === curPassage ? 'on' : ''}" data-ptab="${i}">Passage ${i + 1}</button>`).join('')}</div>` : '';
+    const body = paragraphs(p.text).map(par => {
+      let t = esc(par.t), hit = false;
+      if (pr) for (const ph of pr.phrases) { const e = esc(ph); if (t.includes(e)) { t = t.replace(e, `<mark>${e}</mark>`); hit = true; } }
+      const lit = pr && !pr.phrases.length && pr.para !== null && par.n === pr.para;
+      return `<div class="para${lit ? ' lit' : ''}"${hit || lit ? ' data-proof="1"' : ''}><span class="n">${par.n ?? ''}</span><span class="t">${t}</span></div>`;
+    }).join('');
+    return `<div class="passage" id="passage">${tabs}<h2>${esc(p.title || set.title)}</h2>${p.author ? `<div class="by">by ${esc(p.author)}</div>` : '<div class="by"></div>'}${body}</div>`;
+  }
+
+  function answered(i) { return st[i].pick !== null; }
+  function grade(i) { st[i].correct = st[i].pick === qs[i].correctAnswer; st[i].checked = true; }
+
+  function helpHtml(q, open, i) {
+    const steps = esc(q.explanation || '').replace(/([.!?])\s+(?=[A-Z0-9(])/g, '$1<br>');
+    const pb = findProof(q) ? `<button class="proofbtn" data-proof-q="${i}">Show me in the passage</button>` : '';
+    return `<div class="ansbox"><b>Answer</b><span>${q.correctAnswer} — ${esc(q.choices[q.correctAnswer])}</span></div>
+      <details class="how"${open ? ' open' : ''}><summary>How to find it</summary><div class="body">${steps}</div></details>${pb}`;
+  }
+
+  function qtabs() {
+    return `<div class="qtabs">${qs.map((q, i) => {
+      const s = st[i]; let c = '';
+      if (!finished && i === idx) c += ' cur';
+      if (s.checked && (MODE === 'learn' || finished)) c += s.correct ? ' ok' : ' no'; else if (answered(i)) c += ' done';
+      if (s.flag) c += ' flagged';
+      return `<button class="${c.trim()}" data-go="${i}">${i + 1}</button>`;
+    }).join('')}</div>`;
+  }
+
+  function renderBar() {
+    $('count').textContent = finished ? 'Review' : `${set.title} · Question ${idx + 1} of ${qs.length}`;
+    $('t-back').disabled = finished || idx === 0;
+    $('t-next').disabled = finished;
+    $('t-flag').classList.toggle('on', !finished && st[idx].flag);
+    $('t-strike').classList.toggle('on', strikeOn);
+    ['t-flag', 't-strike'].forEach(t => $(t).disabled = finished);
+  }
+
+  function showProof(i, scroll) {
+    proof = findProof(qs[i]);
+    if (!proof) return;
+    curPassage = proof.passage;
+    const old = $('passage'); if (old) old.outerHTML = passageHtml();
+    if (scroll) { const el = document.querySelector('#passage [data-proof]'); const box = $('passage'); if (el && box) box.scrollTo({ top: el.offsetTop - 80, behavior: 'smooth' }); }
+  }
+
+  function render() {
+    if (finished) return renderResults();
+    const q = qs[idx], s = st[idx], locked = s.checked && MODE === 'learn';
+    const choices = Object.entries(q.choices).map(([L, t]) => {
+      let c = 'choice';
+      if (locked) { if (L === q.correctAnswer) c += ' right'; else if (L === s.pick) c += ' wrong'; }
+      else if (s.pick === L) c += ' sel';
+      if (s.struck.has(L) && !locked) c += ' struck';
+      const mark = !locked ? '' : L === q.correctAnswer ? '<span class="mark ok">✓</span>' : L === s.pick ? '<span class="mark no">✕</span>' : '';
+      return `<button class="${c}" data-pick="${L}"${locked ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
+    }).join('');
+    let fb = '';
+    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? 'Correct. Nice work!' : 'Not quite. Here is the right answer.'}</h3>${helpHtml(q, !s.correct, idx)}</div>`;
+    const last = idx === qs.length - 1;
+    const primary = MODE === 'learn' && !s.checked ? '<span class="hint">Tap an answer to see if you are right.</span>' : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
+    $('main').className = 'split';
+    $('main').innerHTML = `${passageHtml()}<div class="card">${qtabs()}
+      <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Reading</span><span class="chip skill">${esc(q.standard || '')}</span></div>
+      <div class="qtext">${esc(q.question)}</div>${choices}${fb}
+      <div class="actions"><span class="hint">${strikeOn ? 'Cross out is on: tap a choice to rule it out.' : ''}</span>${primary}</div></div>`;
+    renderBar();
+  }
+
+  function renderResults() {
+    const right = st.filter(s => s.correct).length;
+    const rows = qs.map((q, i) => {
+      const s = st[i];
+      return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}</div>
+        <span class="tag ${s.correct ? 'ok' : 'no'}">${s.correct ? 'Correct' : 'Missed'}</span><span class="chip skill">${esc(q.standard || '')}</span>
+        <div class="yours">Your answer: ${s.pick ? `${s.pick} — ${esc(q.choices[s.pick])}` : '(blank)'}</div>${helpHtml(q, false, i)}</div>`;
+    }).join('');
+    const msg = right === qs.length ? 'Perfect score!' : right >= qs.length * 0.7 ? 'Strong work. Look over the ones you missed.' : 'Good effort. Open "How to find it" on the ones you missed and look back at the passage.';
+    $('main').className = 'split';
+    $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score"><div class="big">${right} of ${qs.length}</div><p>${msg}</p></div>
+      <div class="actions" style="justify-content:center"><button class="btn green" id="again">Try this passage again</button><a class="btn ghost" href="ela.html" style="text-decoration:none">Pick a new passage</a></div>
+      <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
+    renderBar();
+  }
+
+  function start() { st = qs.map(() => ({ pick: null, checked: false, correct: null, flag: false, struck: new Set() })); idx = 0; finished = false; proof = null; goPassage(); render(); }
+  function goPassage() { const pi = set.passages.findIndex(p => p.id === qs[idx].passageId); curPassage = pi < 0 ? 0 : pi; proof = null; }
+  function ask(text) { $('modaltext').textContent = text; $('modal').classList.remove('hidden'); }
+  function next() {
+    if (finished) return;
+    if (!answered(idx)) return ask(MODE === 'test' ? 'You must answer this question before moving to the next one.' : 'Choose an answer first.');
+    if (idx < qs.length - 1) { idx++; goPassage(); render(); }
+    else { if (MODE === 'test') qs.forEach((_, i) => grade(i)); finished = true; proof = null; render(); window.scrollTo(0, 0); }
+  }
+
+  document.addEventListener('click', e => {
+    const t = e.target.closest('button'); if (!t) return;
+    if (t.dataset.close) return $(t.dataset.close).classList.add('hidden');
+    if (t.id === 'modalok') return $('modal').classList.add('hidden');
+    if (t.id === 'again') return start();
+    if (t.dataset.ptab !== undefined) { curPassage = +t.dataset.ptab; $('passage').outerHTML = passageHtml(); return; }
+    if (t.dataset.proofQ !== undefined) return showProof(+t.dataset.proofQ, true);
+    if (finished) return;
+    const s = st[idx];
+    if (t.dataset.go !== undefined) { const g = +t.dataset.go; if (g <= idx || answered(idx)) { idx = g; goPassage(); render(); } return; }
+    if (t.dataset.pick) {
+      const L = t.dataset.pick;
+      if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; return render(); }
+      s.pick = L; s.struck.delete(L);
+      if (MODE === 'learn') { grade(idx); if (!s.correct) proof = findProof(qs[idx]); if (proof) curPassage = proof.passage; }
+      render();
+      if (MODE === 'learn' && !s.correct && proof) { const el = document.querySelector('#passage [data-proof]'); const box = $('passage'); if (el && box) box.scrollTo({ top: el.offsetTop - 80 }); }
+      return;
+    }
+    if (t.id === 'go' || t.id === 't-next') return next();
+    if (t.id === 't-back') { if (idx > 0) { idx--; goPassage(); render(); } return; }
+    if (t.id === 't-flag') { s.flag = !s.flag; return render(); }
+    if (t.id === 't-strike') { strikeOn = !strikeOn; return render(); }
+  });
+  $('t-notes').onclick = () => $('notes').classList.toggle('hidden');
+  const setZoom = z => { zoom = Math.min(1.4, Math.max(0.85, z)); document.documentElement.style.setProperty('--zoom', zoom); };
+  $('t-zi').onclick = () => setZoom(zoom + 0.1); $('t-zo').onclick = () => setZoom(zoom - 0.1);
+
+  fetch(`data/books/ela-reading/${setId.split('-')[0]}.json`).then(r => r.json()).then(d => {
+    set = (d.sets || []).find(s => s.id === setId);
+    if (!set || !set.questions || !set.questions.length) throw new Error('missing');
+    qs = set.questions; document.title = `${set.title} — FAST Reading Practice`;
+    start();
+  }).catch(() => { $('main').className = ''; $('main').innerHTML = '<div class="card">We could not load this passage. <a href="ela.html">Back to reading</a></div>'; });
+})();
+</script>
+</body>
+</html>
