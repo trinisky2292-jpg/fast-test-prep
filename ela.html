@@ -57,7 +57,7 @@
                     return '<div class="set-card"><span class="genre ' + g + '">' + g + '</span>' +
                         '<h3>' + esc(s.title) + '</h3>' +
                         '<div class="meta">' + (pn > 1 ? pn + ' passages · ' : '') + qn + ' questions</div>' +
-                        '<a class="start" href="quiz.html?elaset=' + encodeURIComponent(s.id) + '">Start Reading →</a></div>';
+                        '<a class="start" href="reading.html?set=' + encodeURIComponent(s.id) + '">Start Reading →</a> <a class="start" style="background:#6b3fa0" href="reading.html?mode=test&set=' + encodeURIComponent(s.id) + '">Real test →</a></div>';
                 }).join('');
                 return '<div class="cat"><div class="cat-head"><h2>' + esc(cat.name) + '</h2>' +
                     (cat.weight ? '<span class="wt">' + esc(cat.weight) + ' of the test</span>' : '') + '</div>' +

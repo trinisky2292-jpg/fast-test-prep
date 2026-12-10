@@ -93,7 +93,7 @@
                     const watch = L.videoId
                         ? '<button class="btn watch" data-vid="' + esc(L.videoId) + '" data-vtitle="' + esc(L.videoTitle || L.title) + '">📺 Watch</button>'
                         : '';
-                    const practice = '<a class="btn quiz" href="quiz.html?subject=' + subject + '&lesson=' + encodeURIComponent(L.code) + '">✏️ Practice</a>';
+                    const practice = '<a class="btn quiz" href="' + (subject === 'math' ? 'practice.html?lesson=' : 'quiz.html?subject=' + subject + '&lesson=') + encodeURIComponent(L.code) + '">✏️ Practice</a>';
                     const sheet = '<a class="btn sheet" href="worksheet.html?subject=' + subject + '&lesson=' + encodeURIComponent(L.code) + '">🖨️ Worksheet</a>';
                     return '<div class="lesson"><div class="lh"><span class="code">' + esc(L.code) + '</span><span class="lt">' + esc(L.title) + '</span></div>' +
                         '<div class="teach">' + esc(L.teach) + '</div>' +
