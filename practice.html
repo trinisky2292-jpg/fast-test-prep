@@ -33,8 +33,9 @@
 <script>
 (() => {
   const P = new URLSearchParams(location.search);
-  const lessonCode = (P.get('lesson') || '1-1').replace(/[^0-9-]/g, '');
-  const MODE = P.get('mode') === 'test' ? 'test' : 'learn';
+  const FULL = P.get('lesson') === 'full';
+  const lessonCode = FULL ? 'full' : (P.get('lesson') || '1-1').replace(/[^0-9-]/g, '');
+  const MODE = FULL || P.get('mode') === 'test' ? 'test' : 'learn';
   const COUNT = Math.min(40, Math.max(3, parseInt(P.get('n') || '10', 10) || 10));
   const $ = id => document.getElementById(id);
   // The same words are shown on the screen and spoken, so they can never disagree.
@@ -55,8 +56,29 @@
 
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
+  // In a full test each question remembers its own lesson (title, video, code).
+  const L = q => (q && q._lesson) || lesson;
+  const store = { get(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch (e) { return {}; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+  const SEEN = 'fast-seen-math', DUE = 'fast-due-math';
+  // The full practice test: the whole grade in the state's shares (36 questions).
+  // About one in four questions brings back a skill missed on an earlier test, always with a question not seen before.
+  const SHARES = { NSO: 14, AR: 11, GR: 6, DP: 5 };
+  const cat = q => ((q.standard || '').split('.')[2] || '');
+  function buildFull() {
+    const seen = store.get(SEEN), due = store.get(DUE), out = [], used = new Set();
+    const fresh = list => { const c = list.filter(q => !used.has(q.id)); if (!c.length) return null; const un = c.filter(q => !seen[q.id]); const q = un.length ? un[Math.floor(Math.random() * un.length)] : c.slice().sort((a, b) => seen[a.id] - seen[b.id])[0]; used.add(q.id); return q; };
+    for (const [c, n] of Object.entries(SHARES)) {
+      const inCat = pool.filter(q => cat(q) === c), byStd = {};
+      inCat.forEach(q => (byStd[q.standard] = byStd[q.standard] || []).push(q));
+      const dueStd = shuffle(Object.keys(byStd).filter(s => due[s])), back = Math.min(dueStd.length ? Math.max(1, Math.round(n / 4)) : 0, n);
+      for (let i = 0; i < back; i++) { const q = fresh(byStd[dueStd[i % dueStd.length]]); if (q) { q._back = true; out.push(q); } }
+      const stds = shuffle(Object.keys(byStd)); let k = 0, guard = 0;
+      while (out.filter(q => cat(q) === c).length < n && guard++ < 500) { const q = fresh(byStd[stds[k++ % stds.length]]); if (q) { q._back = false; out.push(q); } }
+    }
+    return shuffle(out);
+  }
   function build() {
-    qs = shuffle(pool.slice()).slice(0, COUNT);
+    qs = FULL ? buildFull() : shuffle(pool.slice()).slice(0, COUNT);
     let numericSeen = 0;
     qs.forEach(q => {
       // Some number questions become type-in answers, as on the state test.
@@ -102,7 +124,7 @@
     const why = s && s.checked && !s.correct && q._type !== 'type' && q.mistakes && q.mistakes[s.pick]
       ? `<div class="wrongwhy"><b>Where you went wrong:</b> ${esc(q.mistakes[s.pick])}</div>` : '';
     const tip = lesson.teach ? `<div class="tip"><b>Remember:</b> ${esc(lesson.teach)}</div>` : '';
-    const vid = lesson.videoId ? `<button class="vidbtn" data-video="1"><span class="play">▶</span>Watch a short lesson: ${esc(lesson.videoTitle || lesson.title)}</button><div class="vidslot"></div>` : '';
+    const vid = L(q).videoId ? `<button class="vidbtn" data-video="${esc(L(q).videoId)}"><span class="play">▶</span>Watch a short lesson: ${esc(L(q).videoTitle || L(q).title)}</button><div class="vidslot"></div>` : '';
     return `<div class="ansbox"><b>Answer</b><span>${ansText(q)}</span></div>${why}
       <details class="how"${open ? ' open' : ''}><summary>How to do it</summary><div class="body">${MODE === 'learn' && FastSpeak.supported && FastSpeak.on() ? `<button class="saybtn" data-say="${qs.indexOf(q)}">🔊 Read the steps to me</button>` : ''}${steps}${tip}</div></details>${vid}`;
   }
@@ -133,7 +155,7 @@
       ? (q._type === 'type' ? `<button class="btn" id="check"${answered(idx) ? '' : ' disabled'}>Check answer</button>` : '<span class="hint">Tap an answer to see if you are right.</span>')
       : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
     $('main').innerHTML = `<div class="card">
-      <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Math</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span><span class="chip">${esc(lesson.title)}</span></div>
+      <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Math</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span><span class="chip">${esc(FULL ? 'Full practice test' : lesson.title)}</span></div>
       <div class="qtext">${esc(q.question)}</div>${body}${fb}
       <div class="actions">${another || `<span class="hint">${strikeOn && q._type !== 'type' ? 'Cross out is on: tap a choice to rule it out.' : ''}</span>`}${primary}</div></div>`;
     renderBar();
@@ -142,7 +164,7 @@
   // Questions on the same skill that this child has not been given yet in this sitting.
   function spare(q) { const used = new Set(qs.map(x => x.id)); return pool.filter(x => !used.has(x.id) && (x.standard || '') === (q.standard || '')); }
   function missNote(q, s) {
-    if (s.correct || !lesson.videoId) return '';
+    if (s.correct || !L(q).videoId) return '';
     const n = st.filter((x, i) => x.checked && !x.correct && (qs[i].standard || '') === (q.standard || '')).length;
     return n >= 2 ? `<div class="missnote">You have missed this skill ${n} times. The short lesson above can help.</div>` : '';
   }
@@ -165,10 +187,15 @@
         <span class="tag ${s.correct ? 'ok' : 'no'}">${s.correct ? 'Correct' : 'Missed'}</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span>
         <div class="yours">Your answer: ${yours}</div>${helpHtml(q, false, s)}</div>`;
     }).join('');
-    const msg = right === qs.length ? 'Perfect score!' : right >= qs.length * 0.7 ? 'Strong work. Look over the ones you missed.' : 'Good effort. Open "How to do it" on the ones you missed, then try a new test.';
+    // What to do next: the skills missed, worst first, three at most.
+    const by = {};
+    qs.forEach((q, i) => { const k = q.standard || lesson.standard; const g = by[k] = by[k] || { total: 0, missed: 0, les: L(q), code: (q._lesson && q._lesson.code) || lessonCode }; g.total++; if (!st[i].correct) g.missed++; });
+    const weak = Object.values(by).filter(g => g.missed).sort((a, b) => b.missed / b.total - a.missed / a.total || b.missed - a.missed).slice(0, 3);
+    weak.forEach(g => { g.teach = g.missed >= 2 && g.missed / g.total >= 0.5; g.href = g.teach ? `lesson.html?subject=math&lesson=${encodeURIComponent(g.code)}` : `practice.html?lesson=${encodeURIComponent(g.code)}`; });
+    const nextHtml = MODE !== 'test' ? '' : weak.length ? `<div class="nextbox"><h3>What to do next</h3>${weak.map(g => `<div class="nextrow"><div><b>${esc(g.les.title)}</b><span>Missed ${g.missed} of ${g.total}</span></div><a class="btn" href="${g.href}" style="text-decoration:none">${g.teach ? 'Do this lesson' : 'Practice this skill'}</a></div>`).join('')}<p class="nexthint">Your next test will bring these skills back with new questions.</p></div>` : `<div class="nextbox"><h3>What to do next</h3><p>Nothing missed. Take another test to keep it sharp.</p></div>`;
     $('main').innerHTML = `<div class="card"><div class="score">${FastCelebrate.html(right, qs.length)}<p style="font-size:.85em">${savedNote}</p></div>
-      <div class="actions" style="justify-content:center"><button class="btn green" id="newtest">New test</button>${MODE === 'test' && right < qs.length ? `<a class="btn" href="practice.html?lesson=${encodeURIComponent(lessonCode)}" style="text-decoration:none">Practice this skill</a>` : ''}<a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">Back to lessons</a></div>
-      <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
+      <div class="actions" style="justify-content:center">${MODE === 'test' && weak.length ? `<a class="btn green" href="${weak[0].href}" style="text-decoration:none">Start my first lesson</a>` : ''}<button class="btn${MODE === 'test' && weak.length ? '' : ' green'}" id="newtest">${MODE === 'test' ? 'Take another test' : 'New practice'}</button><a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">Back to lessons</a></div>
+      ${nextHtml}<h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
     window._celebrated = FastCelebrate.celebrate(right, qs.length, FastSpeak.on());
     renderBar(); window.scrollTo(0, 0);
   }
@@ -184,6 +211,13 @@
       if (MODE === 'test') qs.forEach((_, i) => grade(i));
       finished = true;
       const saved = window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })));
+      if (MODE === 'test') {
+        const seen = store.get(SEEN), due = store.get(DUE), now = Date.now(), res = {};
+        qs.forEach((q, i) => { seen[q.id] = now; const k = q.standard || lesson.standard; res[k] = (res[k] === undefined ? true : res[k]) && !!st[i].correct; });
+        // A missed skill comes back until it is right on two tests in a row.
+        Object.entries(res).forEach(([k, allRight]) => { if (!allRight) due[k] = 2; else if (due[k]) { due[k]--; if (!due[k]) delete due[k]; } });
+        store.set(SEEN, seen); store.set(DUE, due);
+      }
       savedNote = saved ? 'Your score is saved.' : 'Your score could not be saved on this device.';
       render();
     }
@@ -194,7 +228,7 @@
     if (t.dataset.close) return $(t.dataset.close).classList.add('hidden');
     if (t.id === 'modalok') return $('modal').classList.add('hidden');
     if (t.id === 'newtest') return build();
-    if (t.dataset.video) { const slot = t.nextElementSibling; slot.innerHTML = slot.innerHTML ? '' : `<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(lesson.videoId)}?rel=0&modestbranding=1&playsinline=1" allow="encrypted-media; picture-in-picture" allowfullscreen title="Lesson video"></iframe></div>`; return; }
+    if (t.dataset.video) { const slot = t.nextElementSibling; slot.innerHTML = slot.innerHTML ? '' : `<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(t.dataset.video)}?rel=0&modestbranding=1&playsinline=1" allow="encrypted-media; picture-in-picture" allowfullscreen title="Lesson video"></iframe></div>`; return; }
     if (finished) return;
     const s = st[idx], q = qs[idx];
     if (t.dataset.go !== undefined) { const g = +t.dataset.go; if (MODE === 'test' ? (g <= idx || answered(idx)) : (g <= idx || s.checked)) { idx = g; render(); } return; }
@@ -241,8 +275,16 @@
 
   Promise.all([
     fetch('data/books/math.json').then(r => r.json()),
-    fetch(`data/books/math-practice/t${lessonCode.split('-')[0]}.json`).then(r => r.json())
+    FULL ? Promise.all([1, 2, 3, 4, 5, 6, 7, 8].map(n => fetch(`data/books/math-practice/t${n}.json`).then(r => r.json()))) : fetch(`data/books/math-practice/t${lessonCode.split('-')[0]}.json`).then(r => r.json())
   ]).then(([book, prac]) => {
+    if (FULL) {
+      const info = {}; for (const t of book.topics || []) for (const l of t.lessons || []) info[l.code] = l;
+      pool = [];
+      prac.forEach(file => Object.entries(file).forEach(([code, set]) => (set.questions || []).forEach(q => { q._lesson = Object.assign({ code, title: set.title || code, videoId: '' }, info[code] || {}); q.standard = q.standard || q._lesson.standard; pool.push(q); })));
+      lesson.title = 'Full practice test'; document.title = 'Full practice test — FAST Practice';
+      $('modehelp').textContent = 'The whole grade, in the same mix as the state test. No help until the end.';
+      return build();
+    }
     for (const t of book.topics || []) for (const l of t.lessons || []) if (l.code === lessonCode) lesson = Object.assign(lesson, l);
     const set = prac[lessonCode];
     if (!set || !set.questions || !set.questions.length) throw new Error('missing');
