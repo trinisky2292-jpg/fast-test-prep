@@ -7,12 +7,12 @@
         "section": "math",
         "question": "What does the word 'percent' mean?",
         "choices": {
-          "A": "Per 10",
-          "B": "Per 100",
+          "A": "Per 100",
+          "B": "Per 10",
           "C": "Per 1,000",
           "D": "Per 50"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Percent means 'per 100' — how many parts out of 100 equal parts.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -23,7 +23,7 @@
         ],
         "check": "Check with 50%: it means 50 out of 100, which is half. That fits per 100.",
         "mistakes": {
-          "A": "Per 10 is tenths. Percent is based on 100, not 10.",
+          "B": "Per 10 is tenths. Percent is based on 100, not 10.",
           "C": "Per 1,000 is thousandths. Percent is based on 100, not 1,000."
         }
       },
@@ -34,10 +34,10 @@
         "choices": {
           "A": "45 out of 10",
           "B": "45 out of 1,000",
-          "C": "45 out of 100",
-          "D": "45 out of 45"
+          "C": "45 out of 45",
+          "D": "45 out of 100"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Percent means out of 100, so 45% means 45 out of 100.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -84,11 +84,11 @@
         "question": "Which fraction is the same as 17%?",
         "choices": {
           "A": "17/10",
-          "B": "17/100",
-          "C": "17/1000",
+          "B": "17/1000",
+          "C": "17/100",
           "D": "100/17"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "17% means 17 out of 100, which is the fraction 17/100.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -101,7 +101,7 @@
         "check": "Check: 17/100 means 17 out of 100, which is 17%.",
         "mistakes": {
           "A": "17/10 puts 17 over 10. Percent is out of 100, so the bottom number is 100.",
-          "C": "17/1000 puts 17 over 1,000. Percent is out of 100, so the bottom number is 100.",
+          "B": "17/1000 puts 17 over 1,000. Percent is out of 100, so the bottom number is 100.",
           "D": "100/17 is upside down. The percent number goes on top and 100 goes on the bottom."
         }
       },
@@ -111,11 +111,11 @@
         "question": "Write 83/100 as a percent.",
         "choices": {
           "A": "8.3%",
-          "B": "83%",
-          "C": "830%",
-          "D": "0.83%"
+          "B": "830%",
+          "C": "0.83%",
+          "D": "83%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "A fraction over 100 is already 'out of 100,' so 83/100 = 83%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -128,8 +128,8 @@
         "check": "Check: 83% means 83 out of 100, which is 83/100.",
         "mistakes": {
           "A": "8.3% comes from dividing 83 by 10. The number on top already is the percent.",
-          "C": "830% comes from multiplying 83 by 10. The number on top already is the percent.",
-          "D": "0.83% turns 83/100 into the decimal 0.83 and adds a percent sign. The decimal 0.83 is really 83%."
+          "B": "830% comes from multiplying 83 by 10. The number on top already is the percent.",
+          "C": "0.83% turns 83/100 into the decimal 0.83 and adds a percent sign. The decimal 0.83 is really 83%."
         }
       },
       {
@@ -189,12 +189,12 @@
         "section": "math",
         "question": "A class of 100 students is surveyed. 7 students walk to school. What percent walk to school?",
         "choices": {
-          "A": "70%",
-          "B": "7%",
+          "A": "7%",
+          "B": "70%",
           "C": "0.7%",
           "D": "93%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "7 out of 100 students walk, and 7 out of 100 = 7%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -205,7 +205,7 @@
         ],
         "check": "Check: 7% means 7 out of 100, which matches the 7 we started with.",
         "mistakes": {
-          "A": "70% comes from multiplying 7 by 10. Out of 100, the number stays the same.",
+          "B": "70% comes from multiplying 7 by 10. Out of 100, the number stays the same.",
           "C": "0.7% comes from dividing 7 by 10. Out of 100, the number stays the same.",
           "D": "93% is the part that is left over (100 - 7), not the part the question asks about."
         }
@@ -216,11 +216,11 @@
         "question": "Which statement is TRUE about 25%?",
         "choices": {
           "A": "It means 25 out of 10",
-          "B": "It means 25 out of 100",
-          "C": "It is more than the whole",
-          "D": "It means 100 out of 25"
+          "B": "It is more than the whole",
+          "C": "It means 100 out of 25",
+          "D": "It means 25 out of 100"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "25% means 25 per 100, that is 25 out of 100.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -232,8 +232,8 @@
         "check": "Check: 25 out of 100 is 25/100, which is a quarter of the whole. That is less than the whole.",
         "mistakes": {
           "A": "25 out of 10 uses 10 as the whole. Percent always uses 100.",
-          "C": "The whole is 100%. 25% is less than 100%, so it is only part of the whole.",
-          "D": "100 out of 25 turns the numbers around. 25% means 25 out of 100."
+          "B": "The whole is 100%. 25% is less than 100%, so it is only part of the whole.",
+          "C": "100 out of 25 turns the numbers around. 25% means 25 out of 100."
         }
       },
       {
@@ -241,12 +241,12 @@
         "section": "math",
         "question": "A pizza is cut into 100 tiny pieces. If you eat 12 pieces, what percent of the pizza did you eat?",
         "choices": {
-          "A": "1.2%",
-          "B": "88%",
-          "C": "12%",
+          "A": "12%",
+          "B": "1.2%",
+          "C": "88%",
           "D": "120%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "You ate 12 out of 100 pieces, and 12 out of 100 = 12%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -257,8 +257,8 @@
         ],
         "check": "Check: 12% means 12 out of 100, which matches the 12 we started with.",
         "mistakes": {
-          "A": "1.2% comes from dividing 12 by 10. Out of 100, the number stays the same.",
-          "B": "88% is the part that is left over (100 - 12), not the part the question asks about.",
+          "B": "1.2% comes from dividing 12 by 10. Out of 100, the number stays the same.",
+          "C": "88% is the part that is left over (100 - 12), not the part the question asks about.",
           "D": "120% comes from multiplying 12 by 10. Out of 100, the number stays the same."
         }
       },
@@ -267,12 +267,12 @@
         "section": "math",
         "question": "What does 8% mean?",
         "choices": {
-          "A": "8 out of 100",
-          "B": "8 out of 10",
+          "A": "8 out of 10",
+          "B": "8 out of 100",
           "C": "8 out of 1,000",
           "D": "80 out of 100"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Percent means out of 100, so 8% means 8 out of 100.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -283,7 +283,7 @@
         ],
         "check": "Check: 8% written as a fraction is 8/100, and that reads 8 out of 100.",
         "mistakes": {
-          "B": "8 out of 10 uses 10 as the whole. Percent always uses 100 as the whole.",
+          "A": "8 out of 10 uses 10 as the whole. Percent always uses 100 as the whole.",
           "C": "8 out of 1,000 uses 1,000 as the whole. Percent always uses 100 as the whole.",
           "D": "80 out of 100 is 80%, not 8%."
         }
@@ -293,12 +293,12 @@
         "section": "math",
         "question": "A 100-square grid has 41 squares shaded. What percent is shaded?",
         "choices": {
-          "B": "41%",
           "A": "4.1%",
-          "C": "59%",
+          "B": "59%",
+          "C": "41%",
           "D": "410%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "41 out of 100 squares shaded equals 41%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -310,7 +310,7 @@
         "check": "Check: 41% means 41 out of 100, which matches the 41 we started with.",
         "mistakes": {
           "A": "4.1% comes from dividing 41 by 10. Out of 100, the number stays the same.",
-          "C": "59% is the part that is left over (100 - 41), not the part the question asks about.",
+          "B": "59% is the part that is left over (100 - 41), not the part the question asks about.",
           "D": "410% comes from multiplying 41 by 10. Out of 100, the number stays the same."
         }
       },
@@ -319,12 +319,12 @@
         "section": "math",
         "question": "Which fraction is the same as 63%?",
         "choices": {
-          "D": "63/100",
-          "A": "63/10",
-          "B": "63/1000",
-          "C": "100/63"
+          "A": "63/100",
+          "B": "63/10",
+          "C": "63/1000",
+          "D": "100/63"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "63% means 63 out of 100, which is 63/100.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -336,9 +336,9 @@
         ],
         "check": "Check: 63/100 means 63 out of 100, which is 63%.",
         "mistakes": {
-          "A": "63/10 puts 63 over 10. Percent is out of 100, so the bottom number is 100.",
-          "B": "63/1000 puts 63 over 1,000. Percent is out of 100, so the bottom number is 100.",
-          "C": "100/63 is upside down. The percent number goes on top and 100 goes on the bottom."
+          "B": "63/10 puts 63 over 10. Percent is out of 100, so the bottom number is 100.",
+          "C": "63/1000 puts 63 over 1,000. Percent is out of 100, so the bottom number is 100.",
+          "D": "100/63 is upside down. The percent number goes on top and 100 goes on the bottom."
         }
       },
       {
@@ -346,12 +346,12 @@
         "section": "math",
         "question": "Write 29/100 as a percent.",
         "choices": {
-          "C": "29%",
           "A": "2.9%",
-          "B": "290%",
+          "B": "29%",
+          "C": "290%",
           "D": "0.29%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "A fraction over 100 is out of 100, so 29/100 = 29%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -364,7 +364,7 @@
         "check": "Check: 29% means 29 out of 100, which is 29/100.",
         "mistakes": {
           "A": "2.9% comes from dividing 29 by 10. The number on top already is the percent.",
-          "B": "290% comes from multiplying 29 by 10. The number on top already is the percent.",
+          "C": "290% comes from multiplying 29 by 10. The number on top already is the percent.",
           "D": "0.29% turns 29/100 into the decimal 0.29 and adds a percent sign. The decimal 0.29 is really 29%."
         }
       },
@@ -373,12 +373,12 @@
         "section": "math",
         "question": "What does 90% mean?",
         "choices": {
-          "A": "90 out of 100",
-          "B": "90 out of 10",
-          "C": "9 out of 100",
-          "D": "90 out of 1,000"
+          "A": "90 out of 10",
+          "B": "9 out of 100",
+          "C": "90 out of 1,000",
+          "D": "90 out of 100"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Percent means out of 100, so 90% = 90 out of 100.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -389,9 +389,9 @@
         ],
         "check": "Check: 90% written as a fraction is 90/100, and that reads 90 out of 100.",
         "mistakes": {
-          "B": "90 out of 10 uses 10 as the whole. Percent always uses 100 as the whole.",
-          "C": "9 out of 100 is 9%. The zero in 90 was dropped.",
-          "D": "90 out of 1,000 uses 1,000 as the whole. Percent always uses 100 as the whole."
+          "A": "90 out of 10 uses 10 as the whole. Percent always uses 100 as the whole.",
+          "B": "9 out of 100 is 9%. The zero in 90 was dropped.",
+          "C": "90 out of 1,000 uses 1,000 as the whole. Percent always uses 100 as the whole."
         }
       },
       {
@@ -399,12 +399,12 @@
         "section": "math",
         "question": "A 100-square grid has 5 squares shaded. What percent is shaded?",
         "choices": {
-          "B": "5%",
           "A": "50%",
-          "C": "0.5%",
+          "B": "0.5%",
+          "C": "5%",
           "D": "95%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "5 out of 100 squares shaded = 5%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -416,7 +416,7 @@
         "check": "Check: 5% means 5 out of 100, which matches the 5 we started with.",
         "mistakes": {
           "A": "50% comes from multiplying 5 by 10. Out of 100, the number stays the same.",
-          "C": "0.5% comes from dividing 5 by 10. Out of 100, the number stays the same.",
+          "B": "0.5% comes from dividing 5 by 10. Out of 100, the number stays the same.",
           "D": "95% is the part that is left over (100 - 5), not the part the question asks about."
         }
       },
@@ -425,12 +425,12 @@
         "section": "math",
         "question": "Which fraction equals 50%?",
         "choices": {
-          "D": "50/100",
           "A": "50/10",
-          "B": "5/100",
-          "C": "100/50"
+          "B": "50/100",
+          "C": "5/100",
+          "D": "100/50"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "50% means 50 out of 100, written 50/100.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -443,8 +443,8 @@
         "check": "Check: 50/100 means 50 out of 100, which is 50%.",
         "mistakes": {
           "A": "50/10 puts 50 over 10. Percent is out of 100, so the bottom number is 100.",
-          "B": "5/100 drops the zero from the top. That is 5%, not 50%.",
-          "C": "100/50 is upside down. The percent number goes on top and 100 goes on the bottom."
+          "C": "5/100 drops the zero from the top. That is 5%, not 50%.",
+          "D": "100/50 is upside down. The percent number goes on top and 100 goes on the bottom."
         }
       },
       {
@@ -479,9 +479,9 @@
         "section": "math",
         "question": "Which of these represents the whole, 100%?",
         "choices": {
-          "C": "100 out of 100",
           "A": "10 out of 100",
           "B": "1 out of 100",
+          "C": "100 out of 100",
           "D": "99 out of 100"
         },
         "correctAnswer": "C",
@@ -506,10 +506,10 @@
         "section": "math",
         "question": "What does 2% mean?",
         "choices": {
-          "D": "2 out of 100",
           "A": "2 out of 10",
           "B": "20 out of 100",
-          "C": "2 out of 1,000"
+          "C": "2 out of 1,000",
+          "D": "2 out of 100"
         },
         "correctAnswer": "D",
         "explanation": "2% means 2 per 100, that is 2 out of 100.",
@@ -532,12 +532,12 @@
         "section": "math",
         "question": "A 100-square grid has 64 squares shaded. What percent is shaded?",
         "choices": {
-          "B": "64%",
           "A": "6.4%",
-          "C": "36%",
-          "D": "640%"
+          "B": "36%",
+          "C": "640%",
+          "D": "64%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "64 out of 100 shaded = 64%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -549,8 +549,8 @@
         "check": "Check: 64% means 64 out of 100, which matches the 64 we started with.",
         "mistakes": {
           "A": "6.4% comes from dividing 64 by 10. Out of 100, the number stays the same.",
-          "C": "36% is the part that is left over (100 - 64), not the part the question asks about.",
-          "D": "640% comes from multiplying 64 by 10. Out of 100, the number stays the same."
+          "B": "36% is the part that is left over (100 - 64), not the part the question asks about.",
+          "C": "640% comes from multiplying 64 by 10. Out of 100, the number stays the same."
         }
       },
       {
@@ -585,9 +585,9 @@
         "section": "math",
         "question": "On a 100-square grid, 38 squares are shaded. What percent is NOT shaded?",
         "choices": {
-          "C": "62%",
           "A": "38%",
           "B": "72%",
+          "C": "62%",
           "D": "48%"
         },
         "correctAnswer": "C",
@@ -610,8 +610,8 @@
         "section": "math",
         "question": "A survey of 100 people found 23 ride the bus. What percent ride the bus?",
         "choices": {
-          "B": "23%",
           "A": "77%",
+          "B": "23%",
           "C": "2.3%",
           "D": "230%"
         },
@@ -636,12 +636,12 @@
         "section": "math",
         "question": "In a box of 100 marbles, 19 are blue. What percent are NOT blue?",
         "choices": {
-          "D": "81%",
-          "A": "19%",
-          "B": "91%",
-          "C": "71%"
+          "A": "81%",
+          "B": "19%",
+          "C": "91%",
+          "D": "71%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "100 - 19 = 81 marbles are not blue, so 81%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -653,7 +653,7 @@
         ],
         "check": "Check: 19% + 81% = 100%, so the two parts make the whole.",
         "mistakes": {
-          "A": "19% is the part that was given in the problem. The question asks about the other part."
+          "B": "19% is the part that was given in the problem. The question asks about the other part."
         }
       },
       {
@@ -661,12 +661,12 @@
         "section": "math",
         "question": "A 100-point test: a student missed 14 points. What percent did the student earn?",
         "choices": {
-          "A": "86%",
-          "B": "14%",
+          "A": "14%",
+          "B": "86%",
           "C": "76%",
           "D": "96%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "100 - 14 = 86 points earned, so 86%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -678,7 +678,7 @@
         ],
         "check": "Check: 14% + 86% = 100%, so the two parts make the whole.",
         "mistakes": {
-          "B": "14% is the part that was given in the problem. The question asks about the other part."
+          "A": "14% is the part that was given in the problem. The question asks about the other part."
         }
       },
       {
@@ -686,12 +686,12 @@
         "section": "math",
         "question": "Out of 100 seats, 67 are filled. What percent of the seats are empty?",
         "choices": {
-          "B": "33%",
           "A": "67%",
-          "C": "43%",
+          "B": "43%",
+          "C": "33%",
           "D": "37%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "100 - 67 = 33 empty seats, so 33%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -711,10 +711,10 @@
         "section": "math",
         "question": "A class of 100 students: 48 are boys. What percent are girls?",
         "choices": {
-          "D": "52%",
           "A": "48%",
           "B": "42%",
-          "C": "58%"
+          "C": "58%",
+          "D": "52%"
         },
         "correctAnswer": "D",
         "explanation": "100 - 48 = 52 girls, so 52%.",
@@ -736,12 +736,12 @@
         "section": "math",
         "question": "A jar holds 100 jelly beans. 9 are green. What percent are green?",
         "choices": {
-          "A": "9%",
-          "B": "90%",
+          "A": "90%",
+          "B": "9%",
           "C": "91%",
           "D": "0.9%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "9 out of 100 are green = 9%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -752,7 +752,7 @@
         ],
         "check": "Check: 9% means 9 out of 100, which matches the 9 we started with.",
         "mistakes": {
-          "B": "90% comes from multiplying 9 by 10. Out of 100, the number stays the same.",
+          "A": "90% comes from multiplying 9 by 10. Out of 100, the number stays the same.",
           "C": "91% is the part that is left over (100 - 9), not the part the question asks about.",
           "D": "0.9% comes from dividing 9 by 10. Out of 100, the number stays the same."
         }
@@ -762,12 +762,12 @@
         "section": "math",
         "question": "On a 100-cell chart, 55 cells are colored. What percent are blank?",
         "choices": {
-          "B": "45%",
           "A": "55%",
-          "C": "65%",
+          "B": "65%",
+          "C": "45%",
           "D": "35%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "100 - 55 = 45 blank cells, so 45%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -787,10 +787,10 @@
         "section": "math",
         "question": "100 cars passed a corner. 31 were red. What percent were NOT red?",
         "choices": {
-          "D": "69%",
           "A": "31%",
           "B": "79%",
-          "C": "59%"
+          "C": "59%",
+          "D": "69%"
         },
         "correctAnswer": "D",
         "explanation": "100 - 31 = 69 cars not red, so 69%.",
@@ -839,8 +839,8 @@
         "section": "math",
         "question": "Of 100 books, 26 are mysteries. What percent are NOT mysteries?",
         "choices": {
-          "B": "74%",
           "A": "26%",
+          "B": "74%",
           "C": "84%",
           "D": "64%"
         },
@@ -864,12 +864,12 @@
         "section": "math",
         "question": "In 100 free throws, a player made 88. What percent did she miss?",
         "choices": {
-          "D": "12%",
-          "A": "88%",
-          "B": "22%",
-          "C": "2%"
+          "A": "12%",
+          "B": "88%",
+          "C": "22%",
+          "D": "2%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "100 - 88 = 12 missed, so 12%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -881,7 +881,7 @@
         ],
         "check": "Check: 88% + 12% = 100%, so the two parts make the whole.",
         "mistakes": {
-          "A": "88% is the part that was given in the problem. The question asks about the other part."
+          "B": "88% is the part that was given in the problem. The question asks about the other part."
         }
       },
       {
@@ -889,12 +889,12 @@
         "section": "math",
         "question": "A grid has 200 squares; 100 are shaded. What percent is shaded?",
         "choices": {
-          "C": "50%",
           "A": "100%",
           "B": "20%",
-          "D": "200%"
+          "C": "200%",
+          "D": "50%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "100 out of 200 = 50 out of 100 = 50%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -908,7 +908,7 @@
         "check": "Check: 50 x 200 = 10,000, and 10,000 / 100 = 100, so 50% of 200 is 100.",
         "mistakes": {
           "A": "100% uses the number 100 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
-          "D": "200% uses the whole amount 200 as the percent. A percent compares the part to the whole."
+          "C": "200% uses the whole amount 200 as the percent. A percent compares the part to the whole."
         }
       },
       {
@@ -916,12 +916,12 @@
         "section": "math",
         "question": "Out of 50 students, 50 turned in homework. What percent turned it in?",
         "choices": {
-          "B": "100%",
           "A": "50%",
-          "C": "5%",
+          "B": "5%",
+          "C": "100%",
           "D": "10%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "50 out of 50 is all of them = 100%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -941,12 +941,12 @@
         "section": "math",
         "question": "A grid has 200 squares; 50 are shaded. What percent is shaded?",
         "choices": {
-          "A": "25%",
-          "B": "50%",
-          "C": "2.5%",
+          "A": "50%",
+          "B": "2.5%",
+          "C": "25%",
           "D": "75%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "50 out of 200 = 25 out of 100 = 25%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -959,7 +959,7 @@
         ],
         "check": "Check: 25 x 200 = 5,000, and 5,000 / 100 = 50, so 25% of 200 is 50.",
         "mistakes": {
-          "B": "50% uses the number 50 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
+          "A": "50% uses the number 50 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
           "D": "75% is the percent for the 150 left over, not for the 50 the question asks about."
         }
       },
@@ -968,12 +968,12 @@
         "section": "math",
         "question": "In a set of 25 cards, all 25 are red. What percent are red?",
         "choices": {
-          "D": "100%",
-          "A": "25%",
-          "B": "2.5%",
-          "C": "50%"
+          "A": "100%",
+          "B": "25%",
+          "C": "2.5%",
+          "D": "50%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "25 out of 25 = the whole = 100%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -985,7 +985,7 @@
         ],
         "check": "Check: 25 out of 25 leaves nothing out, so it must be 100%.",
         "mistakes": {
-          "A": "25% uses the number 25 as the percent. Here 25 out of 25 is the whole, which is 100%."
+          "B": "25% uses the number 25 as the percent. Here 25 out of 25 is the whole, which is 100%."
         }
       },
       {
@@ -993,12 +993,12 @@
         "section": "math",
         "question": "A wall of 200 tiles has 150 painted. What percent is painted?",
         "choices": {
-          "B": "75%",
           "A": "150%",
-          "C": "50%",
-          "D": "25%"
+          "B": "50%",
+          "C": "25%",
+          "D": "75%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "150 out of 200 = 75 out of 100 = 75%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -1012,7 +1012,7 @@
         "check": "Check: 75 x 200 = 15,000, and 15,000 / 100 = 150, so 75% of 200 is 150.",
         "mistakes": {
           "A": "150% uses the number 150 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
-          "D": "25% is the percent for the 50 left over, not for the 150 the question asks about."
+          "C": "25% is the percent for the 50 left over, not for the 150 the question asks about."
         }
       },
       {
@@ -1020,12 +1020,12 @@
         "section": "math",
         "question": "Of 200 votes, 20 were blank. What percent were NOT blank?",
         "choices": {
-          "C": "90%",
           "A": "10%",
-          "B": "20%",
+          "B": "90%",
+          "C": "20%",
           "D": "80%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "200 - 20 = 180 not blank; 180 out of 200 = 90 out of 100 = 90%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -1039,7 +1039,7 @@
         "check": "Check: 90 x 200 = 18,000, and 18,000 / 100 = 180, so 90% of 200 is 180.",
         "mistakes": {
           "A": "10% is the percent for the 20 that was given. The question asks about the other part.",
-          "B": "20% uses the number 20 as the percent. The whole is 200, so it has to be changed to out of 100 first."
+          "C": "20% uses the number 20 as the percent. The whole is 200, so it has to be changed to out of 100 first."
         }
       }
     ]
@@ -1052,12 +1052,12 @@
         "section": "math",
         "question": "Write 1/2 as a percent.",
         "choices": {
-          "A": "5%",
-          "B": "50%",
+          "A": "50%",
+          "B": "5%",
           "C": "2%",
           "D": "12%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "1 ÷ 2 = 0.5, and 0.5 = 50%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1069,7 +1069,7 @@
         ],
         "check": "Check: 1 / 2 = 0.5, and 0.5 x 100 = 50, so it is 50%.",
         "mistakes": {
-          "A": "5% moves the decimal point only one place. It must move two places.",
+          "B": "5% moves the decimal point only one place. It must move two places.",
           "C": "2% uses the bottom number 2 as the percent. The fraction is 1 out of 2, not 2 out of 100.",
           "D": "12% just writes the top and bottom numbers side by side. The bottom number 2 has to become 100."
         }
@@ -1081,10 +1081,10 @@
         "choices": {
           "A": "3.5%",
           "B": "350%",
-          "C": "35%",
-          "D": "0.35%"
+          "C": "0.35%",
+          "D": "35%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "To change a decimal to a percent, move the decimal 2 places right: 0.35 = 35%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1098,7 +1098,7 @@
         "mistakes": {
           "A": "3.5% moves the decimal point one place. It must move two places to the right.",
           "B": "350% moves the decimal point three places. That is one place too many.",
-          "D": "0.35% does not move the decimal point at all. It only adds a percent sign."
+          "C": "0.35% does not move the decimal point at all. It only adds a percent sign."
         }
       },
       {
@@ -1162,10 +1162,10 @@
         "choices": {
           "A": "90%",
           "B": "0.09%",
-          "C": "9%",
-          "D": "0.9%"
+          "C": "0.9%",
+          "D": "9%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places right: 0.09 = 9%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1179,7 +1179,7 @@
         "mistakes": {
           "A": "90% moves the decimal point three places. That is one place too many.",
           "B": "0.09% does not move the decimal point at all. It only adds a percent sign.",
-          "D": "0.9% moves the decimal point one place. It must move two places to the right."
+          "C": "0.9% moves the decimal point one place. It must move two places to the right."
         }
       },
       {
@@ -1187,12 +1187,12 @@
         "section": "math",
         "question": "Write 25% as a fraction in simplest form.",
         "choices": {
-          "A": "25/10",
-          "B": "1/4",
+          "A": "1/4",
+          "B": "25/10",
           "C": "1/25",
           "D": "2/5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "25% = 25/100, and 25/100 reduces to 1/4.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1204,7 +1204,7 @@
         ],
         "check": "Check: 1 x 25 = 25 and 4 x 25 = 100, so 1/4 = 25/100.",
         "mistakes": {
-          "A": "25/10 puts 25 over 10. Percent is out of 100, so it starts as 25/100.",
+          "B": "25/10 puts 25 over 10. Percent is out of 100, so it starts as 25/100.",
           "C": "1/25 turns it around. The percent number goes on top: 25/100."
         }
       },
@@ -1267,11 +1267,11 @@
         "question": "Which is equal to 1/10?",
         "choices": {
           "A": "1% and 0.1",
-          "B": "10% and 0.1",
-          "C": "10% and 0.01",
+          "B": "10% and 0.01",
+          "C": "10% and 0.1",
           "D": "100% and 1.0"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "1 ÷ 10 = 0.1, and 0.1 = 10%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1283,7 +1283,7 @@
         "check": "Check: 10% means 10 out of 100, and 10/100 = 1/10.",
         "mistakes": {
           "A": "1% is 1/100 = 0.01, not 0.1. 0.1 is 10%.",
-          "C": "0.01 is 1/100, which is 1%. 10% is 0.1.",
+          "B": "0.01 is 1/100, which is 1%. 10% is 0.1.",
           "D": "100% and 1.0 both mean the whole, 1. That is much more than 1/10."
         }
       },
@@ -1292,12 +1292,12 @@
         "section": "math",
         "question": "A student got 0.65 of the questions right. What percent is that?",
         "choices": {
-          "A": "6.5%",
-          "B": "650%",
-          "C": "65%",
+          "A": "65%",
+          "B": "6.5%",
+          "C": "650%",
           "D": "0.65%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places right: 0.65 = 65%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1309,8 +1309,8 @@
         ],
         "check": "Check: 65 / 100 = 0.65, which is the decimal we started with.",
         "mistakes": {
-          "A": "6.5% moves the decimal point one place. It must move two places to the right.",
-          "B": "650% moves the decimal point three places. That is one place too many.",
+          "B": "6.5% moves the decimal point one place. It must move two places to the right.",
+          "C": "650% moves the decimal point three places. That is one place too many.",
           "D": "0.65% does not move the decimal point at all. It only adds a percent sign."
         }
       },
@@ -1319,12 +1319,12 @@
         "section": "math",
         "question": "Write 1/4 as a percent.",
         "choices": {
-          "A": "25%",
-          "B": "14%",
+          "A": "14%",
+          "B": "25%",
           "C": "4%",
           "D": "41%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "1 ÷ 4 = 0.25, and 0.25 = 25%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1336,7 +1336,7 @@
         ],
         "check": "Check: 1 / 4 = 0.25, and 0.25 x 100 = 25, so it is 25%.",
         "mistakes": {
-          "B": "14% just writes the top and bottom numbers side by side. The bottom number 4 has to become 100.",
+          "A": "14% just writes the top and bottom numbers side by side. The bottom number 4 has to become 100.",
           "C": "4% uses the bottom number 4 as the percent. The fraction is 1 out of 4, not 4 out of 100.",
           "D": "41% writes the bottom number first and then the top. Neither number is the percent by itself."
         }
@@ -1346,12 +1346,12 @@
         "section": "math",
         "question": "Write 0.20 as a percent.",
         "choices": {
-          "B": "20%",
           "A": "2%",
-          "C": "200%",
-          "D": "0.2%"
+          "B": "200%",
+          "C": "0.2%",
+          "D": "20%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places right: 0.20 = 20%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1364,8 +1364,8 @@
         "check": "Check: 20 / 100 = 0.2, which is the decimal we started with.",
         "mistakes": {
           "A": "2% moves the decimal point one place. It must move two places to the right.",
-          "C": "200% moves the decimal point three places. That is one place too many.",
-          "D": "0.2% does not move the decimal point at all. It only adds a percent sign."
+          "B": "200% moves the decimal point three places. That is one place too many.",
+          "C": "0.2% does not move the decimal point at all. It only adds a percent sign."
         }
       },
       {
@@ -1373,12 +1373,12 @@
         "section": "math",
         "question": "Write 40% as a decimal.",
         "choices": {
-          "C": "0.4",
           "A": "4.0",
           "B": "0.04",
-          "D": "40.0"
+          "C": "40.0",
+          "D": "0.4"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places left: 40% = 0.40 = 0.4.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1392,7 +1392,7 @@
         "mistakes": {
           "A": "4.0 divides by 10 and moves the point only one place. It must move two places.",
           "B": "0.04 moves the point three places. It must move only two places.",
-          "D": "40.0 leaves the number as it is. The percent sign means divide by 100."
+          "C": "40.0 leaves the number as it is. The percent sign means divide by 100."
         }
       },
       {
@@ -1400,12 +1400,12 @@
         "section": "math",
         "question": "Write 3/4 as a percent.",
         "choices": {
-          "A": "75%",
-          "B": "34%",
-          "C": "43%",
+          "A": "34%",
+          "B": "43%",
+          "C": "75%",
           "D": "7.5%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "3 ÷ 4 = 0.75, and 0.75 = 75%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1417,8 +1417,8 @@
         ],
         "check": "Check: 3 / 4 = 0.75, and 0.75 x 100 = 75, so it is 75%.",
         "mistakes": {
-          "B": "34% just writes the top and bottom numbers side by side. The bottom number 4 has to become 100.",
-          "C": "43% writes the bottom number first and then the top. Neither number is the percent by itself.",
+          "A": "34% just writes the top and bottom numbers side by side. The bottom number 4 has to become 100.",
+          "B": "43% writes the bottom number first and then the top. Neither number is the percent by itself.",
           "D": "7.5% moves the decimal point only one place. It must move two places."
         }
       },
@@ -1427,12 +1427,12 @@
         "section": "math",
         "question": "Write 0.6 as a percent.",
         "choices": {
-          "B": "60%",
-          "A": "6%",
+          "A": "60%",
+          "B": "6%",
           "C": "600%",
           "D": "0.6%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places right: 0.6 = 60%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1444,7 +1444,7 @@
         ],
         "check": "Check: 60 / 100 = 0.6, which is the decimal we started with.",
         "mistakes": {
-          "A": "6% moves the decimal point one place. It must move two places to the right.",
+          "B": "6% moves the decimal point one place. It must move two places to the right.",
           "C": "600% moves the decimal point three places. That is one place too many.",
           "D": "0.6% does not move the decimal point at all. It only adds a percent sign."
         }
@@ -1454,12 +1454,12 @@
         "section": "math",
         "question": "Write 90% as a decimal.",
         "choices": {
-          "C": "0.9",
           "A": "9.0",
-          "B": "0.09",
+          "B": "0.9",
+          "C": "0.09",
           "D": "90.0"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "Move the decimal 2 places left: 90% = 0.90 = 0.9.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1472,7 +1472,7 @@
         "check": "Check: 0.9 x 100 = 90, so 0.9 is 90%.",
         "mistakes": {
           "A": "9.0 divides by 10 and moves the point only one place. It must move two places.",
-          "B": "0.09 moves the point three places. It must move only two places.",
+          "C": "0.09 moves the point three places. It must move only two places.",
           "D": "90.0 leaves the number as it is. The percent sign means divide by 100."
         }
       },
@@ -1481,12 +1481,12 @@
         "section": "math",
         "question": "Write 0.07 as a percent.",
         "choices": {
-          "D": "7%",
-          "A": "70%",
-          "B": "0.7%",
-          "C": "700%"
+          "A": "7%",
+          "B": "70%",
+          "C": "0.7%",
+          "D": "700%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places right: 0.07 = 7%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1498,9 +1498,9 @@
         ],
         "check": "Check: 7 / 100 = 0.07, which is the decimal we started with.",
         "mistakes": {
-          "A": "70% moves the decimal point three places. That is one place too many.",
-          "B": "0.7% moves the decimal point one place. It must move two places to the right.",
-          "C": "700% moves the decimal point four places. That is two places too many."
+          "B": "70% moves the decimal point three places. That is one place too many.",
+          "C": "0.7% moves the decimal point one place. It must move two places to the right.",
+          "D": "700% moves the decimal point four places. That is two places too many."
         }
       },
       {
@@ -1508,12 +1508,12 @@
         "section": "math",
         "question": "Write 1/5 as a percent.",
         "choices": {
-          "A": "20%",
-          "B": "15%",
-          "C": "5%",
+          "A": "15%",
+          "B": "5%",
+          "C": "20%",
           "D": "51%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "1 ÷ 5 = 0.2, and 0.2 = 20%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1525,8 +1525,8 @@
         ],
         "check": "Check: 1 / 5 = 0.2, and 0.2 x 100 = 20, so it is 20%.",
         "mistakes": {
-          "B": "15% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100.",
-          "C": "5% uses the bottom number 5 as the percent. The fraction is 1 out of 5, not 5 out of 100.",
+          "A": "15% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100.",
+          "B": "5% uses the bottom number 5 as the percent. The fraction is 1 out of 5, not 5 out of 100.",
           "D": "51% writes the bottom number first and then the top. Neither number is the percent by itself."
         }
       },
@@ -1535,8 +1535,8 @@
         "section": "math",
         "question": "Write 0.55 as a percent.",
         "choices": {
-          "B": "55%",
           "A": "5.5%",
+          "B": "55%",
           "C": "550%",
           "D": "0.55%"
         },
@@ -1562,12 +1562,12 @@
         "section": "math",
         "question": "Write 30% as a decimal.",
         "choices": {
-          "C": "0.3",
           "A": "3.0",
           "B": "0.03",
-          "D": "30.0"
+          "C": "30.0",
+          "D": "0.3"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places left: 30% = 0.30 = 0.3.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1581,7 +1581,7 @@
         "mistakes": {
           "A": "3.0 divides by 10 and moves the point only one place. It must move two places.",
           "B": "0.03 moves the point three places. It must move only two places.",
-          "D": "30.0 leaves the number as it is. The percent sign means divide by 100."
+          "C": "30.0 leaves the number as it is. The percent sign means divide by 100."
         }
       },
       {
@@ -1589,12 +1589,12 @@
         "section": "math",
         "question": "Write 0.01 as a percent.",
         "choices": {
-          "D": "1%",
           "A": "10%",
           "B": "0.1%",
-          "C": "100%"
+          "C": "1%",
+          "D": "100%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places right: 0.01 = 1%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1608,7 +1608,7 @@
         "mistakes": {
           "A": "10% moves the decimal point three places. That is one place too many.",
           "B": "0.1% moves the decimal point one place. It must move two places to the right.",
-          "C": "100% moves the decimal point four places. That is two places too many."
+          "D": "100% moves the decimal point four places. That is two places too many."
         }
       },
       {
@@ -1616,12 +1616,12 @@
         "section": "math",
         "question": "Write 1/2 as a decimal.",
         "choices": {
-          "A": "0.5",
-          "B": "0.12",
+          "A": "0.12",
+          "B": "0.5",
           "C": "0.2",
           "D": "0.25"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "1 ÷ 2 = 0.5.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -1632,7 +1632,7 @@
         ],
         "check": "Check: 0.5 x 2 = 1, so 0.5 is half of 1.",
         "mistakes": {
-          "B": "0.12 puts the digits 1 and 2 side by side. The fraction means 1 divided by 2.",
+          "A": "0.12 puts the digits 1 and 2 side by side. The fraction means 1 divided by 2.",
           "C": "0.2 uses only the bottom number 2. Divide 1 by 2 instead.",
           "D": "0.25 is the decimal for 1/4, not 1/2."
         }
@@ -1642,12 +1642,12 @@
         "section": "math",
         "question": "Write 2/5 as a percent.",
         "choices": {
-          "B": "40%",
-          "A": "25%",
+          "A": "40%",
+          "B": "25%",
           "C": "20%",
           "D": "52%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "2 ÷ 5 = 0.4, and 0.4 = 40%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1659,7 +1659,7 @@
         ],
         "check": "Check: 2 / 5 = 0.4, and 0.4 x 100 = 40, so it is 40%.",
         "mistakes": {
-          "A": "25% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100.",
+          "B": "25% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100.",
           "C": "20% is 100 / 5 = 20. That finds how many times 5 fits in 100 but forgets to multiply by the top number 2.",
           "D": "52% writes the bottom number first and then the top. Neither number is the percent by itself."
         }
@@ -1669,10 +1669,10 @@
         "section": "math",
         "question": "Write 20% as a fraction in simplest form.",
         "choices": {
-          "D": "1/5",
           "A": "20/10",
           "B": "1/20",
-          "C": "2/5"
+          "C": "2/5",
+          "D": "1/5"
         },
         "correctAnswer": "D",
         "explanation": "20% = 20/100, which reduces to 1/5.",
@@ -1722,12 +1722,12 @@
         "section": "math",
         "question": "Write 7/10 as a percent.",
         "choices": {
-          "B": "70%",
           "A": "7%",
-          "C": "17%",
+          "B": "17%",
+          "C": "70%",
           "D": "0.7%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "7 ÷ 10 = 0.7, and 0.7 = 70%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1748,12 +1748,12 @@
         "section": "math",
         "question": "Write 5% as a fraction in simplest form.",
         "choices": {
-          "A": "1/20",
-          "B": "5/10",
+          "A": "5/10",
+          "B": "1/20",
           "C": "1/5",
           "D": "5/1000"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "5% = 5/100, which reduces to 1/20.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1765,7 +1765,7 @@
         ],
         "check": "Check: 1 x 5 = 5 and 20 x 5 = 100, so 1/20 = 5/100.",
         "mistakes": {
-          "B": "5/10 puts 5 over 10. Percent is out of 100, so it starts as 5/100.",
+          "A": "5/10 puts 5 over 10. Percent is out of 100, so it starts as 5/100.",
           "C": "1/5 turns it around. The percent number goes on top: 5/100.",
           "D": "5/1000 puts 5 over 1,000. Percent is out of 100, so it starts as 5/100."
         }
@@ -1775,12 +1775,12 @@
         "section": "math",
         "question": "Write 0.04 as a percent.",
         "choices": {
-          "B": "4%",
           "A": "40%",
-          "C": "0.4%",
-          "D": "400%"
+          "B": "0.4%",
+          "C": "400%",
+          "D": "4%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places right: 0.04 = 4%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1793,8 +1793,8 @@
         "check": "Check: 4 / 100 = 0.04, which is the decimal we started with.",
         "mistakes": {
           "A": "40% moves the decimal point three places. That is one place too many.",
-          "C": "0.4% moves the decimal point one place. It must move two places to the right.",
-          "D": "400% moves the decimal point four places. That is two places too many."
+          "B": "0.4% moves the decimal point one place. It must move two places to the right.",
+          "C": "400% moves the decimal point four places. That is two places too many."
         }
       },
       {
@@ -1802,12 +1802,12 @@
         "section": "math",
         "question": "Write 60% as a fraction in simplest form.",
         "choices": {
-          "D": "3/5",
-          "A": "6/10",
-          "B": "60/10",
-          "C": "1/6"
+          "A": "3/5",
+          "B": "6/10",
+          "C": "60/10",
+          "D": "1/6"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "60% = 60/100, which reduces to 3/5.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1819,8 +1819,8 @@
         ],
         "check": "Check: 3 x 20 = 60 and 5 x 20 = 100, so 3/5 = 60/100.",
         "mistakes": {
-          "A": "6/10 has the right value, but it can be divided again. In simplest form it is 3/5.",
-          "B": "60/10 puts 60 over 10. Percent is out of 100, so it starts as 60/100."
+          "B": "6/10 has the right value, but it can be divided again. In simplest form it is 3/5.",
+          "C": "60/10 puts 60 over 10. Percent is out of 100, so it starts as 60/100."
         }
       },
       {
@@ -1828,12 +1828,12 @@
         "section": "math",
         "question": "Write 9/10 as a percent.",
         "choices": {
-          "A": "90%",
-          "B": "9%",
-          "C": "19%",
+          "A": "9%",
+          "B": "19%",
+          "C": "90%",
           "D": "0.9%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "9 ÷ 10 = 0.9, and 0.9 = 90%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1845,7 +1845,7 @@
         ],
         "check": "Check: 9 / 10 = 0.9, and 0.9 x 100 = 90, so it is 90%.",
         "mistakes": {
-          "B": "9% uses only the top number 9. The bottom number 10 matters too.",
+          "A": "9% uses only the top number 9. The bottom number 10 matters too.",
           "D": "0.9% turns the fraction into the decimal 0.9 and just adds a percent sign. The decimal 0.9 is 90%."
         }
       },
@@ -1854,8 +1854,8 @@
         "section": "math",
         "question": "Write 0.45 as a fraction in simplest form.",
         "choices": {
-          "B": "9/20",
           "A": "45/10",
+          "B": "9/20",
           "C": "45/1000",
           "D": "1/45"
         },
@@ -1881,12 +1881,12 @@
         "section": "math",
         "question": "A student answered 4/5 of the questions correctly. What percent is that?",
         "choices": {
-          "A": "80%",
-          "B": "45%",
-          "C": "40%",
-          "D": "58%"
+          "A": "45%",
+          "B": "40%",
+          "C": "58%",
+          "D": "80%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "4 ÷ 5 = 0.8, and 0.8 = 80%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1898,7 +1898,7 @@
         ],
         "check": "Check: 4 / 5 = 0.8, and 0.8 x 100 = 80, so it is 80%.",
         "mistakes": {
-          "B": "45% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100."
+          "A": "45% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100."
         }
       },
       {
@@ -1906,12 +1906,12 @@
         "section": "math",
         "question": "Write 90% as a fraction in simplest form.",
         "choices": {
-          "B": "9/10",
           "A": "90/10",
-          "C": "1/9",
-          "D": "9/100"
+          "B": "1/9",
+          "C": "9/100",
+          "D": "9/10"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "90% = 90/100, which reduces to 9/10.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -1924,7 +1924,7 @@
         "check": "Check: 9 x 10 = 90 and 10 x 10 = 100, so 9/10 = 90/100.",
         "mistakes": {
           "A": "90/10 puts 90 over 10. Percent is out of 100, so it starts as 90/100.",
-          "D": "9/100 divides only the top by 10. The top and the bottom must be divided by the same number."
+          "C": "9/100 divides only the top by 10. The top and the bottom must be divided by the same number."
         }
       },
       {
@@ -1959,12 +1959,12 @@
         "section": "math",
         "question": "Which list shows 1/2, 0.35, and 80% from LEAST to GREATEST?",
         "choices": {
-          "A": "0.35, 1/2, 80%",
-          "B": "1/2, 0.35, 80%",
-          "C": "80%, 1/2, 0.35",
+          "A": "1/2, 0.35, 80%",
+          "B": "80%, 1/2, 0.35",
+          "C": "0.35, 1/2, 80%",
           "D": "0.35, 80%, 1/2"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "1/2 = 50%, 0.35 = 35%, 80% = 80%. Ordered: 0.35 (35%), 1/2 (50%), 80%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -1976,8 +1976,8 @@
         ],
         "check": "Check: each decimal in your list should be bigger than the one before it.",
         "mistakes": {
-          "B": "This lists them in the order they were written in the question without comparing them.",
-          "C": "This list is in order from greatest to least. The question asks for the opposite order."
+          "A": "This lists them in the order they were written in the question without comparing them.",
+          "B": "This list is in order from greatest to least. The question asks for the opposite order."
         }
       },
       {
@@ -1985,12 +1985,12 @@
         "section": "math",
         "question": "Which is GREATEST: 2/5, 0.5, or 45%?",
         "choices": {
-          "A": "0.5",
-          "B": "2/5",
+          "A": "2/5",
+          "B": "0.5",
           "C": "45%",
           "D": "they are equal"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "2/5 = 40%, 0.5 = 50%, 45% = 45%. The greatest is 0.5 (50%).",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -2002,7 +2002,7 @@
         ],
         "check": "Check: the other decimals (0.4, 0.45) are smaller than 0.5.",
         "mistakes": {
-          "B": "2/5 is 0.4. That is less than 0.5, so it is not the greatest.",
+          "A": "2/5 is 0.4. That is less than 0.5, so it is not the greatest.",
           "C": "45% is 0.45. That is less than 0.5, so it is not the greatest.",
           "D": "The decimals are 0.4, 0.5, 0.45. They are not equal."
         }
@@ -2012,12 +2012,12 @@
         "section": "math",
         "question": "Which list shows 1/4, 0.2, and 30% from LEAST to GREATEST?",
         "choices": {
-          "B": "0.2, 1/4, 30%",
-          "A": "1/4, 0.2, 30%",
+          "A": "0.2, 1/4, 30%",
+          "B": "1/4, 0.2, 30%",
           "C": "30%, 1/4, 0.2",
           "D": "0.2, 30%, 1/4"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "1/4 = 25%, 0.2 = 20%, 30% = 30%. Ordered: 0.2 (20%), 1/4 (25%), 30%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -2029,7 +2029,7 @@
         ],
         "check": "Check: each decimal in your list should be bigger than the one before it.",
         "mistakes": {
-          "A": "This lists them in the order they were written in the question without comparing them.",
+          "B": "This lists them in the order they were written in the question without comparing them.",
           "C": "This list is in order from greatest to least. The question asks for the opposite order."
         }
       },
@@ -2038,10 +2038,10 @@
         "section": "math",
         "question": "Which is LEAST: 3/5, 0.55, or 65%?",
         "choices": {
-          "D": "0.55",
           "A": "3/5",
           "B": "65%",
-          "C": "they are equal"
+          "C": "they are equal",
+          "D": "0.55"
         },
         "correctAnswer": "D",
         "explanation": "3/5 = 60%, 0.55 = 55%, 65% = 65%. The least is 0.55 (55%).",
@@ -2065,12 +2065,12 @@
         "section": "math",
         "question": "Which two are EQUAL: 1/2, 0.5, 5%?",
         "choices": {
-          "A": "1/2 and 0.5",
-          "B": "1/2 and 5%",
+          "A": "1/2 and 5%",
+          "B": "1/2 and 0.5",
           "C": "0.5 and 5%",
           "D": "none are equal"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "1/2 = 0.5 = 50%, but 5% = 0.05. So 1/2 and 0.5 are equal.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -2081,7 +2081,7 @@
         ],
         "check": "Check: 0.5 x 100 = 50, so 1/2 = 0.5 = 50%. That is not 5%.",
         "mistakes": {
-          "B": "5% is 0.05, but 1/2 is 0.5. They are not equal. 1/2 is 50%.",
+          "A": "5% is 0.05, but 1/2 is 0.5. They are not equal. 1/2 is 50%.",
           "C": "5% is 0.05, but 0.5 is 50%. The % sign makes the number 100 times smaller.",
           "D": "1/2 and 0.5 are both 0.5, so two of them are equal."
         }
@@ -2091,9 +2091,9 @@
         "section": "math",
         "question": "Which list shows 3/5, 0.85, and 25% from GREATEST to LEAST?",
         "choices": {
-          "C": "0.85, 3/5, 25%",
           "A": "3/5, 0.85, 25%",
           "B": "25%, 3/5, 0.85",
+          "C": "0.85, 3/5, 25%",
           "D": "0.85, 25%, 3/5"
         },
         "correctAnswer": "C",
@@ -2150,11 +2150,11 @@
         "question": "Write 200% as a decimal.",
         "choices": {
           "A": "0.02",
-          "B": "2.0",
-          "C": "20.0",
+          "B": "20.0",
+          "C": "2.0",
           "D": "0.2"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places left: 200% = 2.0.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2167,7 +2167,7 @@
         "check": "Check: 2 x 100 = 200, so 2 is 200%.",
         "mistakes": {
           "A": "0.02 moves the decimal point four places. That is two places too many.",
-          "C": "20.0 moves the decimal point only one place to the left. It must move two places.",
+          "B": "20.0 moves the decimal point only one place to the left. It must move two places.",
           "D": "0.2 moves the decimal point three places. That is one place too many."
         }
       },
@@ -2176,12 +2176,12 @@
         "section": "math",
         "question": "Write 150% as a decimal.",
         "choices": {
-          "A": "1.5",
-          "B": "0.15",
+          "A": "0.15",
+          "B": "1.5",
           "C": "15.0",
           "D": "0.015"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Move the decimal 2 places left: 150% = 1.50 = 1.5.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2193,7 +2193,7 @@
         ],
         "check": "Check: 1.5 x 100 = 150, so 1.5 is 150%.",
         "mistakes": {
-          "B": "0.15 moves the decimal point three places. That is one place too many.",
+          "A": "0.15 moves the decimal point three places. That is one place too many.",
           "C": "15.0 moves the decimal point only one place to the left. It must move two places.",
           "D": "0.015 moves the decimal point four places. That is two places too many."
         }
@@ -2203,12 +2203,12 @@
         "section": "math",
         "question": "Write 0.5% as a decimal.",
         "choices": {
-          "A": "0.5",
-          "B": "0.05",
-          "C": "0.005",
+          "A": "0.005",
+          "B": "0.5",
+          "C": "0.05",
           "D": "5.0"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places left: 0.5% = 0.005. It is a very small amount.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2220,8 +2220,8 @@
         ],
         "check": "Check: 0.005 x 100 = 0.5, so 0.005 is 0.5%.",
         "mistakes": {
-          "A": "0.5 does not move the decimal point at all. Dividing by 100 moves it two places left.",
-          "B": "0.05 moves the decimal point only one place to the left. It must move two places.",
+          "B": "0.5 does not move the decimal point at all. Dividing by 100 moves it two places left.",
+          "C": "0.05 moves the decimal point only one place to the left. It must move two places.",
           "D": "5.0 moves the decimal point to the right. Dividing by 100 moves it to the left."
         }
       },
@@ -2232,10 +2232,10 @@
         "choices": {
           "A": "24%",
           "B": "2.4%",
-          "C": "0.24%",
-          "D": "240%"
+          "C": "240%",
+          "D": "0.24%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places right: 2.4 = 240%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2249,7 +2249,7 @@
         "mistakes": {
           "A": "24% moves the decimal point one place. It must move two places to the right.",
           "B": "2.4% does not move the decimal point at all. It only adds a percent sign.",
-          "C": "0.24% moves the decimal point to the left. For a percent it must move two places to the right."
+          "D": "0.24% moves the decimal point to the left. For a percent it must move two places to the right."
         }
       },
       {
@@ -2257,12 +2257,12 @@
         "section": "math",
         "question": "Which is the SMALLEST amount?",
         "choices": {
-          "A": "1%",
-          "B": "0.2%",
+          "A": "0.2%",
+          "B": "1%",
           "C": "10%",
           "D": "100%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "0.2% = 0.002, which is smaller than 1% (0.01), 10% (0.1), and 100% (1).",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2274,7 +2274,7 @@
         ],
         "check": "Check: put the numbers in order and look at the first one: 0.2, 1, 10, 100.",
         "mistakes": {
-          "A": "1% is larger than 0.2%.",
+          "B": "1% is larger than 0.2%.",
           "C": "10% is larger than 0.2%.",
           "D": "100% is larger than 0.2%."
         }
@@ -2285,11 +2285,11 @@
         "question": "Write 0.008 as a percent.",
         "choices": {
           "A": "8%",
-          "B": "80%",
-          "C": "0.8%",
+          "B": "0.8%",
+          "C": "80%",
           "D": "0.08%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "Move the decimal 2 places right: 0.008 = 0.8%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -2302,7 +2302,7 @@
         "check": "Check: 0.8 / 100 = 0.008, which is the decimal we started with.",
         "mistakes": {
           "A": "8% moves the decimal point three places. That is one place too many.",
-          "B": "80% moves the decimal point four places. That is two places too many.",
+          "C": "80% moves the decimal point four places. That is two places too many.",
           "D": "0.08% moves the decimal point one place. It must move two places to the right."
         }
       },
@@ -2312,11 +2312,11 @@
         "question": "A recipe was scaled up to 300% of the original. What decimal is 300%?",
         "choices": {
           "A": "0.3",
-          "B": "3.0",
-          "C": "30.0",
-          "D": "0.03"
+          "B": "30.0",
+          "C": "0.03",
+          "D": "3.0"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places left: 300% = 3.0. The recipe is 3 times the original.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2329,8 +2329,8 @@
         "check": "Check: 3 x 100 = 300, so 3 is 300%.",
         "mistakes": {
           "A": "0.3 moves the decimal point three places. That is one place too many.",
-          "C": "30.0 moves the decimal point only one place to the left. It must move two places.",
-          "D": "0.03 moves the decimal point four places. That is two places too many."
+          "B": "30.0 moves the decimal point only one place to the left. It must move two places.",
+          "C": "0.03 moves the decimal point four places. That is two places too many."
         }
       },
       {
@@ -2340,10 +2340,10 @@
         "choices": {
           "A": "1%",
           "B": "10%",
-          "C": "100%",
-          "D": "1000%"
+          "C": "1000%",
+          "D": "100%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "100% = 1.0, which is one whole.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2356,7 +2356,7 @@
         "mistakes": {
           "A": "1% means 1 out of 100, which is a small part of one whole, not 1 whole.",
           "B": "10% is only 0.1 of a whole. 1 whole needs 100%.",
-          "D": "1000% is 10 wholes. 1 whole needs only 100%."
+          "C": "1000% is 10 wholes. 1 whole needs only 100%."
         }
       },
       {
@@ -2364,12 +2364,12 @@
         "section": "math",
         "question": "A bank pays interest of 0.25% per month. What is 0.25% as a decimal?",
         "choices": {
-          "A": "0.25",
-          "B": "0.025",
-          "C": "0.0025",
+          "A": "0.0025",
+          "B": "0.25",
+          "C": "0.025",
           "D": "2.5"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places left: 0.25% = 0.0025.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -2381,8 +2381,8 @@
         ],
         "check": "Check: 0.0025 x 100 = 0.25, so 0.0025 is 0.25%.",
         "mistakes": {
-          "A": "0.25 does not move the decimal point at all. Dividing by 100 moves it two places left.",
-          "B": "0.025 moves the decimal point only one place to the left. It must move two places.",
+          "B": "0.25 does not move the decimal point at all. Dividing by 100 moves it two places left.",
+          "C": "0.025 moves the decimal point only one place to the left. It must move two places.",
           "D": "2.5 moves the decimal point to the right. Dividing by 100 moves it to the left."
         }
       },
@@ -2391,12 +2391,12 @@
         "section": "math",
         "question": "Which percent means MORE than one whole?",
         "choices": {
-          "A": "225%",
-          "B": "75%",
+          "A": "75%",
+          "B": "225%",
           "C": "99%",
           "D": "100%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Any percent greater than 100% is more than one whole; 225% > 100%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2408,7 +2408,7 @@
         ],
         "check": "Check: 225% as a decimal is 2.25, which is more than 1.",
         "mistakes": {
-          "B": "75% is less than 100%, so it is only part of a whole.",
+          "A": "75% is less than 100%, so it is only part of a whole.",
           "C": "99% is less than 100%, so it is only part of a whole.",
           "D": "100% is exactly one whole, not more than one whole."
         }
@@ -2418,12 +2418,12 @@
         "section": "math",
         "question": "Write 400% as a decimal.",
         "choices": {
-          "D": "4.0",
           "A": "0.4",
           "B": "40.0",
-          "C": "0.04"
+          "C": "4.0",
+          "D": "0.04"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places left: 400% = 4.0.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2437,7 +2437,7 @@
         "mistakes": {
           "A": "0.4 moves the decimal point three places. That is one place too many.",
           "B": "40.0 moves the decimal point only one place to the left. It must move two places.",
-          "C": "0.04 moves the decimal point four places. That is two places too many."
+          "D": "0.04 moves the decimal point four places. That is two places too many."
         }
       },
       {
@@ -2445,12 +2445,12 @@
         "section": "math",
         "question": "Write 180% as a decimal.",
         "choices": {
-          "B": "1.8",
           "A": "0.18",
-          "C": "18.0",
+          "B": "18.0",
+          "C": "1.8",
           "D": "0.018"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places left: 180% = 1.80 = 1.8.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2463,7 +2463,7 @@
         "check": "Check: 1.8 x 100 = 180, so 1.8 is 180%.",
         "mistakes": {
           "A": "0.18 moves the decimal point three places. That is one place too many.",
-          "C": "18.0 moves the decimal point only one place to the left. It must move two places.",
+          "B": "18.0 moves the decimal point only one place to the left. It must move two places.",
           "D": "0.018 moves the decimal point four places. That is two places too many."
         }
       },
@@ -2472,12 +2472,12 @@
         "section": "math",
         "question": "Which percent is LESS than 1%?",
         "choices": {
-          "A": "0.5%",
-          "B": "5%",
-          "C": "10%",
-          "D": "50%"
+          "A": "5%",
+          "B": "10%",
+          "C": "50%",
+          "D": "0.5%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "0.5% is half of one percent, less than 1%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2489,9 +2489,9 @@
         ],
         "check": "Check: 0.5 / 100 = 0.005, and 1 / 100 = 0.01. Since 0.005 is less than 0.01, 0.5% is less than 1%.",
         "mistakes": {
-          "B": "5% is more than 1%, because 5 is more than 1.",
-          "C": "10% is more than 1%, because 10 is more than 1.",
-          "D": "50% is more than 1%, because 50 is more than 1."
+          "A": "5% is more than 1%, because 5 is more than 1.",
+          "B": "10% is more than 1%, because 10 is more than 1.",
+          "C": "50% is more than 1%, because 50 is more than 1."
         }
       },
       {
@@ -2499,12 +2499,12 @@
         "section": "math",
         "question": "Write 120% as a decimal.",
         "choices": {
-          "C": "1.2",
-          "A": "0.12",
-          "B": "12.0",
+          "A": "1.2",
+          "B": "0.12",
+          "C": "12.0",
           "D": "0.012"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places left: 120% = 1.20 = 1.2.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2516,8 +2516,8 @@
         ],
         "check": "Check: 1.2 x 100 = 120, so 1.2 is 120%.",
         "mistakes": {
-          "A": "0.12 moves the decimal point three places. That is one place too many.",
-          "B": "12.0 moves the decimal point only one place to the left. It must move two places.",
+          "B": "0.12 moves the decimal point three places. That is one place too many.",
+          "C": "12.0 moves the decimal point only one place to the left. It must move two places.",
           "D": "0.012 moves the decimal point four places. That is two places too many."
         }
       },
@@ -2526,8 +2526,8 @@
         "section": "math",
         "question": "Write 500% as a decimal.",
         "choices": {
-          "B": "5.0",
           "A": "0.5",
+          "B": "5.0",
           "C": "50.0",
           "D": "0.05"
         },
@@ -2553,12 +2553,12 @@
         "section": "math",
         "question": "Which percent is equal to the whole number 2?",
         "choices": {
-          "D": "200%",
           "A": "2%",
-          "B": "20%",
-          "C": "2000%"
+          "B": "200%",
+          "C": "20%",
+          "D": "2000%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "200% = 2.0, which is two wholes.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2570,8 +2570,8 @@
         "check": "Check: 200 / 100 = 2, so 200% is 2.",
         "mistakes": {
           "A": "2% means 2 out of 100, which is a small part of one whole, not 2 wholes.",
-          "B": "20% is only 0.2 of a whole. 2 wholes need 200%.",
-          "C": "2000% is 20 wholes. 2 wholes need only 200%."
+          "C": "20% is only 0.2 of a whole. 2 wholes need 200%.",
+          "D": "2000% is 20 wholes. 2 wholes need only 200%."
         }
       },
       {
@@ -2579,12 +2579,12 @@
         "section": "math",
         "question": "Write 250% as a decimal.",
         "choices": {
-          "A": "2.5",
-          "B": "0.25",
-          "C": "25.0",
-          "D": "0.025"
+          "A": "0.25",
+          "B": "25.0",
+          "C": "0.025",
+          "D": "2.5"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places left: 250% = 2.5.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2596,9 +2596,9 @@
         ],
         "check": "Check: 2.5 x 100 = 250, so 2.5 is 250%.",
         "mistakes": {
-          "B": "0.25 moves the decimal point three places. That is one place too many.",
-          "C": "25.0 moves the decimal point only one place to the left. It must move two places.",
-          "D": "0.025 moves the decimal point four places. That is two places too many."
+          "A": "0.25 moves the decimal point three places. That is one place too many.",
+          "B": "25.0 moves the decimal point only one place to the left. It must move two places.",
+          "C": "0.025 moves the decimal point four places. That is two places too many."
         }
       },
       {
@@ -2606,12 +2606,12 @@
         "section": "math",
         "question": "Write 0.8% as a decimal.",
         "choices": {
-          "B": "0.008",
           "A": "0.8",
-          "C": "0.08",
+          "B": "0.08",
+          "C": "0.008",
           "D": "8.0"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places left: 0.8% = 0.008.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2624,7 +2624,7 @@
         "check": "Check: 0.008 x 100 = 0.8, so 0.008 is 0.8%.",
         "mistakes": {
           "A": "0.8 does not move the decimal point at all. Dividing by 100 moves it two places left.",
-          "C": "0.08 moves the decimal point only one place to the left. It must move two places.",
+          "B": "0.08 moves the decimal point only one place to the left. It must move two places.",
           "D": "8.0 moves the decimal point to the right. Dividing by 100 moves it to the left."
         }
       },
@@ -2633,12 +2633,12 @@
         "section": "math",
         "question": "Which is the LARGEST amount?",
         "choices": {
-          "C": "300%",
-          "A": "3%",
-          "B": "30%",
+          "A": "300%",
+          "B": "3%",
+          "C": "30%",
           "D": "0.3%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "300% = 3.0, larger than 3% (0.03), 30% (0.3), and 0.3% (0.003).",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2650,8 +2650,8 @@
         ],
         "check": "Check: put the numbers in order and look at the last one: 0.3, 3, 30, 300.",
         "mistakes": {
-          "A": "3% is smaller than 300%.",
-          "B": "30% is smaller than 300%.",
+          "B": "3% is smaller than 300%.",
+          "C": "30% is smaller than 300%.",
           "D": "0.3% is smaller than 300%."
         }
       },
@@ -2687,12 +2687,12 @@
         "section": "math",
         "question": "Write 350% as a decimal.",
         "choices": {
-          "B": "3.5",
           "A": "0.35",
-          "C": "35.0",
-          "D": "0.035"
+          "B": "35.0",
+          "C": "0.035",
+          "D": "3.5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places left: 350% = 3.5.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
@@ -2705,8 +2705,8 @@
         "check": "Check: 3.5 x 100 = 350, so 3.5 is 350%.",
         "mistakes": {
           "A": "0.35 moves the decimal point three places. That is one place too many.",
-          "C": "35.0 moves the decimal point only one place to the left. It must move two places.",
-          "D": "0.035 moves the decimal point four places. That is two places too many."
+          "B": "35.0 moves the decimal point only one place to the left. It must move two places.",
+          "C": "0.035 moves the decimal point four places. That is two places too many."
         }
       },
       {
@@ -2714,12 +2714,12 @@
         "section": "math",
         "question": "Write 3.2 as a percent.",
         "choices": {
-          "D": "320%",
           "A": "32%",
-          "B": "3.2%",
-          "C": "0.32%"
+          "B": "320%",
+          "C": "3.2%",
+          "D": "0.32%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "Move the decimal 2 places right: 3.2 = 320%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2732,8 +2732,8 @@
         "check": "Check: 320 / 100 = 3.2, which is the decimal we started with.",
         "mistakes": {
           "A": "32% moves the decimal point one place. It must move two places to the right.",
-          "B": "3.2% does not move the decimal point at all. It only adds a percent sign.",
-          "C": "0.32% moves the decimal point to the left. For a percent it must move two places to the right."
+          "C": "3.2% does not move the decimal point at all. It only adds a percent sign.",
+          "D": "0.32% moves the decimal point to the left. For a percent it must move two places to the right."
         }
       },
       {
@@ -2741,12 +2741,12 @@
         "section": "math",
         "question": "Write 1.75 as a percent.",
         "choices": {
-          "A": "175%",
-          "B": "17.5%",
-          "C": "1.75%",
+          "A": "17.5%",
+          "B": "1.75%",
+          "C": "175%",
           "D": "1750%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places right: 1.75 = 175%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2758,8 +2758,8 @@
         ],
         "check": "Check: 175 / 100 = 1.75, which is the decimal we started with.",
         "mistakes": {
-          "B": "17.5% moves the decimal point one place. It must move two places to the right.",
-          "C": "1.75% does not move the decimal point at all. It only adds a percent sign.",
+          "A": "17.5% moves the decimal point one place. It must move two places to the right.",
+          "B": "1.75% does not move the decimal point at all. It only adds a percent sign.",
           "D": "1,750% moves the decimal point three places. That is one place too many."
         }
       },
@@ -2768,12 +2768,12 @@
         "section": "math",
         "question": "Write 0.003 as a percent.",
         "choices": {
-          "B": "0.3%",
           "A": "3%",
-          "C": "30%",
+          "B": "30%",
+          "C": "0.3%",
           "D": "0.03%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places right: 0.003 = 0.3%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2786,7 +2786,7 @@
         "check": "Check: 0.3 / 100 = 0.003, which is the decimal we started with.",
         "mistakes": {
           "A": "3% moves the decimal point three places. That is one place too many.",
-          "C": "30% moves the decimal point four places. That is two places too many.",
+          "B": "30% moves the decimal point four places. That is two places too many.",
           "D": "0.03% moves the decimal point one place. It must move two places to the right."
         }
       },
@@ -2795,12 +2795,12 @@
         "section": "math",
         "question": "Which is the SMALLEST amount?",
         "choices": {
-          "D": "0.4%",
           "A": "4%",
-          "B": "40%",
-          "C": "400%"
+          "B": "0.4%",
+          "C": "40%",
+          "D": "400%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "0.4% = 0.004, smaller than 4% (0.04), 40% (0.4), and 400% (4).",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2813,8 +2813,8 @@
         "check": "Check: put the numbers in order and look at the first one: 0.4, 4, 40, 400.",
         "mistakes": {
           "A": "4% is larger than 0.4%.",
-          "B": "40% is larger than 0.4%.",
-          "C": "400% is larger than 0.4%."
+          "C": "40% is larger than 0.4%.",
+          "D": "400% is larger than 0.4%."
         }
       },
       {
@@ -2822,12 +2822,12 @@
         "section": "math",
         "question": "Write 2.6 as a percent.",
         "choices": {
-          "A": "260%",
-          "B": "26%",
-          "C": "2.6%",
-          "D": "2600%"
+          "A": "26%",
+          "B": "2.6%",
+          "C": "2600%",
+          "D": "260%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places right: 2.6 = 260%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2839,9 +2839,9 @@
         ],
         "check": "Check: 260 / 100 = 2.6, which is the decimal we started with.",
         "mistakes": {
-          "B": "26% moves the decimal point one place. It must move two places to the right.",
-          "C": "2.6% does not move the decimal point at all. It only adds a percent sign.",
-          "D": "2,600% moves the decimal point three places. That is one place too many."
+          "A": "26% moves the decimal point one place. It must move two places to the right.",
+          "B": "2.6% does not move the decimal point at all. It only adds a percent sign.",
+          "C": "2,600% moves the decimal point three places. That is one place too many."
         }
       },
       {
@@ -2849,12 +2849,12 @@
         "section": "math",
         "question": "Write 0.009 as a percent.",
         "choices": {
-          "B": "0.9%",
-          "A": "9%",
+          "A": "0.9%",
+          "B": "9%",
           "C": "90%",
           "D": "0.09%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places right: 0.009 = 0.9%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2866,7 +2866,7 @@
         ],
         "check": "Check: 0.9 / 100 = 0.009, which is the decimal we started with.",
         "mistakes": {
-          "A": "9% moves the decimal point three places. That is one place too many.",
+          "B": "9% moves the decimal point three places. That is one place too many.",
           "C": "90% moves the decimal point four places. That is two places too many.",
           "D": "0.09% moves the decimal point one place. It must move two places to the right."
         }
@@ -2876,12 +2876,12 @@
         "section": "math",
         "question": "Write 0.25% as a decimal.",
         "choices": {
-          "D": "0.0025",
           "A": "0.25",
           "B": "0.025",
-          "C": "2.5"
+          "C": "0.0025",
+          "D": "2.5"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places left: 0.25% = 0.0025.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2895,7 +2895,7 @@
         "mistakes": {
           "A": "0.25 does not move the decimal point at all. Dividing by 100 moves it two places left.",
           "B": "0.025 moves the decimal point only one place to the left. It must move two places.",
-          "C": "2.5 moves the decimal point to the right. Dividing by 100 moves it to the left."
+          "D": "2.5 moves the decimal point to the right. Dividing by 100 moves it to the left."
         }
       },
       {
@@ -2903,12 +2903,12 @@
         "section": "math",
         "question": "A recipe is made at 400% of the original. How many times the original is that?",
         "choices": {
-          "A": "4 times",
-          "B": "40 times",
+          "A": "40 times",
+          "B": "4 times",
           "C": "0.4 times",
           "D": "4 hundred times"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "400% = 4.0, so it is 4 times the original.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2919,7 +2919,7 @@
         ],
         "check": "Check: 4 x 100 = 400, so 4 times the original is 400%.",
         "mistakes": {
-          "B": "40 times would be 4000%. Divide 400 by 100 to get the number of times.",
+          "A": "40 times would be 4000%. Divide 400 by 100 to get the number of times.",
           "C": "0.4 times would be 40%. 400% is more than the original, not less."
         }
       },
@@ -2928,12 +2928,12 @@
         "section": "math",
         "question": "Write 4.0 as a percent.",
         "choices": {
-          "B": "400%",
           "A": "40%",
-          "C": "4%",
-          "D": "4000%"
+          "B": "4%",
+          "C": "4000%",
+          "D": "400%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places right: 4.0 = 400%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2946,8 +2946,8 @@
         "check": "Check: 400 / 100 = 4, which is the decimal we started with.",
         "mistakes": {
           "A": "40% moves the decimal point one place. It must move two places to the right.",
-          "C": "4% does not move the decimal point at all. It only adds a percent sign.",
-          "D": "4,000% moves the decimal point three places. That is one place too many."
+          "B": "4% does not move the decimal point at all. It only adds a percent sign.",
+          "C": "4,000% moves the decimal point three places. That is one place too many."
         }
       },
       {
@@ -2955,12 +2955,12 @@
         "section": "math",
         "question": "Which percent equals the whole number 3?",
         "choices": {
-          "D": "300%",
-          "A": "3%",
-          "B": "30%",
-          "C": "3000%"
+          "A": "300%",
+          "B": "3%",
+          "C": "30%",
+          "D": "3000%"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "300% = 3.0, three wholes.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2971,9 +2971,9 @@
         ],
         "check": "Check: 300 / 100 = 3, so 300% is 3.",
         "mistakes": {
-          "A": "3% means 3 out of 100, which is a small part of one whole, not 3 wholes.",
-          "B": "30% is only 0.3 of a whole. 3 wholes need 300%.",
-          "C": "3000% is 30 wholes. 3 wholes need only 300%."
+          "B": "3% means 3 out of 100, which is a small part of one whole, not 3 wholes.",
+          "C": "30% is only 0.3 of a whole. 3 wholes need 300%.",
+          "D": "3000% is 30 wholes. 3 wholes need only 300%."
         }
       },
       {
@@ -2981,12 +2981,12 @@
         "section": "math",
         "question": "Write 0.05% as a decimal.",
         "choices": {
-          "A": "0.0005",
-          "B": "0.05",
-          "C": "0.005",
+          "A": "0.05",
+          "B": "0.005",
+          "C": "0.0005",
           "D": "0.5"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "Move the decimal 2 places left: 0.05% = 0.0005.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -2998,8 +2998,8 @@
         ],
         "check": "Check: 0.0005 x 100 = 0.05, so 0.0005 is 0.05%.",
         "mistakes": {
-          "B": "0.05 does not move the decimal point at all. Dividing by 100 moves it two places left.",
-          "C": "0.005 moves the decimal point only one place to the left. It must move two places.",
+          "A": "0.05 does not move the decimal point at all. Dividing by 100 moves it two places left.",
+          "B": "0.005 moves the decimal point only one place to the left. It must move two places.",
           "D": "0.5 moves the decimal point to the right. Dividing by 100 moves it to the left."
         }
       },
@@ -3008,12 +3008,12 @@
         "section": "math",
         "question": "A population grew to 150% of last year. As a decimal that is...",
         "choices": {
-          "B": "1.5",
-          "A": "0.15",
+          "A": "1.5",
+          "B": "0.15",
           "C": "15.0",
           "D": "0.015"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places left: 150% = 1.5.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
@@ -3025,7 +3025,7 @@
         ],
         "check": "Check: 1.5 x 100 = 150, so 1.5 is 150%.",
         "mistakes": {
-          "A": "0.15 moves the decimal point three places. That is one place too many.",
+          "B": "0.15 moves the decimal point three places. That is one place too many.",
           "C": "15.0 moves the decimal point only one place to the left. It must move two places.",
           "D": "0.015 moves the decimal point four places. That is two places too many."
         }
@@ -3035,12 +3035,12 @@
         "section": "math",
         "question": "Write 0.0045 as a percent.",
         "choices": {
-          "C": "0.45%",
           "A": "45%",
           "B": "4.5%",
-          "D": "0.045%"
+          "C": "0.045%",
+          "D": "0.45%"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places right: 0.0045 = 0.45%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -3054,7 +3054,7 @@
         "mistakes": {
           "A": "45% moves the decimal point four places. That is two places too many.",
           "B": "4.5% moves the decimal point three places. That is one place too many.",
-          "D": "0.045% moves the decimal point one place. It must move two places to the right."
+          "C": "0.045% moves the decimal point one place. It must move two places to the right."
         }
       },
       {
@@ -3062,12 +3062,12 @@
         "section": "math",
         "question": "Order from LEAST to GREATEST: 0.5%, 50%, 500%.",
         "choices": {
-          "A": "0.5%, 50%, 500%",
-          "B": "500%, 50%, 0.5%",
+          "A": "500%, 50%, 0.5%",
+          "B": "0.5%, 50%, 500%",
           "C": "50%, 0.5%, 500%",
           "D": "0.5%, 500%, 50%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "0.5% = 0.005, 50% = 0.5, 500% = 5. Least to greatest as listed.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -3079,7 +3079,7 @@
         ],
         "check": "Check: each decimal in your list should be bigger than the one before it.",
         "mistakes": {
-          "B": "This list is in order from greatest to least. The question asks for the opposite order."
+          "A": "This list is in order from greatest to least. The question asks for the opposite order."
         }
       },
       {
@@ -3087,12 +3087,12 @@
         "section": "math",
         "question": "Write 0.0012 as a percent.",
         "choices": {
-          "B": "0.12%",
           "A": "12%",
-          "C": "1.2%",
-          "D": "0.012%"
+          "B": "1.2%",
+          "C": "0.012%",
+          "D": "0.12%"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move the decimal 2 places right: 0.0012 = 0.12%.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -3105,8 +3105,8 @@
         "check": "Check: 0.12 / 100 = 0.0012, which is the decimal we started with.",
         "mistakes": {
           "A": "12% moves the decimal point four places. That is two places too many.",
-          "C": "1.2% moves the decimal point three places. That is one place too many.",
-          "D": "0.012% moves the decimal point one place. It must move two places to the right."
+          "B": "1.2% moves the decimal point three places. That is one place too many.",
+          "C": "0.012% moves the decimal point one place. It must move two places to the right."
         }
       },
       {
@@ -3114,12 +3114,12 @@
         "section": "math",
         "question": "A bank pays 0.75% interest. What is 0.75% as a decimal?",
         "choices": {
-          "D": "0.0075",
-          "A": "0.75",
-          "B": "0.075",
-          "C": "7.5"
+          "A": "0.0075",
+          "B": "0.75",
+          "C": "0.075",
+          "D": "7.5"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "Move the decimal 2 places left: 0.75% = 0.0075.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -3131,9 +3131,9 @@
         ],
         "check": "Check: 0.0075 x 100 = 0.75, so 0.0075 is 0.75%.",
         "mistakes": {
-          "A": "0.75 does not move the decimal point at all. Dividing by 100 moves it two places left.",
-          "B": "0.075 moves the decimal point only one place to the left. It must move two places.",
-          "C": "7.5 moves the decimal point to the right. Dividing by 100 moves it to the left."
+          "B": "0.75 does not move the decimal point at all. Dividing by 100 moves it two places left.",
+          "C": "0.075 moves the decimal point only one place to the left. It must move two places.",
+          "D": "7.5 moves the decimal point to the right. Dividing by 100 moves it to the left."
         }
       },
       {
@@ -3141,12 +3141,12 @@
         "section": "math",
         "question": "Which is GREATER, 0.3% or 0.03?",
         "choices": {
-          "A": "0.03 is greater",
-          "B": "0.3% is greater",
-          "C": "they are equal",
+          "A": "0.3% is greater",
+          "B": "they are equal",
+          "C": "0.03 is greater",
           "D": "cannot tell"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "0.3% = 0.003, and 0.003 is less than 0.03. So 0.03 is greater.",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -3158,8 +3158,8 @@
         ],
         "check": "Check: 0.03 x 100 = 3, so 0.03 = 3%. And 3% is more than 0.3%.",
         "mistakes": {
-          "B": "0.3% is only 0.003 as a decimal. It is not 0.3.",
-          "C": "0.3% is 0.003 and 0.03 is 0.030. These are different amounts."
+          "A": "0.3% is only 0.003 as a decimal. It is not 0.3.",
+          "B": "0.3% is 0.003 and 0.03 is 0.030. These are different amounts."
         }
       },
       {
@@ -3167,12 +3167,12 @@
         "section": "math",
         "question": "Order from GREATEST to LEAST: 3.0, 30%, 0.3%.",
         "choices": {
-          "A": "3.0, 30%, 0.3%",
-          "B": "0.3%, 30%, 3.0",
+          "A": "0.3%, 30%, 3.0",
+          "B": "3.0, 30%, 0.3%",
           "C": "30%, 3.0, 0.3%",
           "D": "3.0, 0.3%, 30%"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "3.0 = 300%, 30% = 0.3, 0.3% = 0.003. Greatest to least: 3.0 (300%), 30% (0.3), 0.3% (0.003).",
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
@@ -3184,7 +3184,7 @@
         ],
         "check": "Check: each decimal in your list should be smaller than the one before it.",
         "mistakes": {
-          "B": "This list is in order from least to greatest. The question asks for the opposite order.",
+          "A": "This list is in order from least to greatest. The question asks for the opposite order.",
           "C": "This treats each percent as a plain number (for example 5% as 5), so the percents look too big. Change every percent to a decimal first."
         }
       }
@@ -3198,12 +3198,12 @@
         "section": "math",
         "question": "What is 10% of 50?",
         "choices": {
-          "A": "0.5",
-          "B": "5",
+          "A": "5",
+          "B": "0.5",
           "C": "50",
           "D": "500"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "For 10%, move the decimal one place left: 50 becomes 5.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3214,7 +3214,7 @@
         ],
         "check": "Check: 5 / 50 = 0.1, which is 10%.",
         "mistakes": {
-          "A": "0.5 is 10 times too small. The decimal point moved too far.",
+          "B": "0.5 is 10 times too small. The decimal point moved too far.",
           "C": "50 is the whole amount. The percent was never taken.",
           "D": "500 multiplies 50 by 10. Finding 10% means dividing by 10."
         }
@@ -3226,10 +3226,10 @@
         "choices": {
           "A": "0.9",
           "B": "90",
-          "C": "9",
-          "D": "19"
+          "C": "19",
+          "D": "9"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "For 10%, move the decimal one place left: 90 becomes 9.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3242,7 +3242,7 @@
         "mistakes": {
           "A": "0.9 is 10 times too small. The decimal point moved too far.",
           "B": "90 is the whole amount. The percent was never taken.",
-          "D": "19 is 9 + 10. The 10 from 10% was added on instead of being used as a percent."
+          "C": "19 is 9 + 10. The 10 from 10% was added on instead of being used as a percent."
         }
       },
       {
@@ -3276,12 +3276,12 @@
         "section": "math",
         "question": "If 10% of 60 is 6, what is 5% of 60?",
         "choices": {
-          "A": "3",
-          "B": "6",
+          "A": "6",
+          "B": "3",
           "C": "12",
           "D": "30"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "5% is half of 10%. Half of 6 = 3.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3292,7 +3292,7 @@
         ],
         "check": "Check: 3 / 60 = 0.05, which is 5%.",
         "mistakes": {
-          "B": "6 is the same as the 10% amount. 5% is a different amount.",
+          "A": "6 is the same as the 10% amount. 5% is a different amount.",
           "C": "12 doubles 6 instead of halving it.",
           "D": "30 is half of 60, which is 50%, not 5%."
         }
@@ -3303,11 +3303,11 @@
         "question": "Estimate a 20% tip on a $30 meal.",
         "choices": {
           "A": "$3",
-          "B": "$6",
-          "C": "$9",
+          "B": "$9",
+          "C": "$6",
           "D": "$15"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "10% of 30 = 3. 20% is double, so 2 x 3 = $6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3327,12 +3327,12 @@
         "section": "math",
         "question": "What is 15% of 40?",
         "choices": {
-          "A": "4",
-          "B": "6",
+          "A": "6",
+          "B": "4",
           "C": "8",
           "D": "10"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "10% of 40 = 4 and 5% of 40 = 2. 15% = 4 + 2 = 6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -3345,7 +3345,7 @@
         ],
         "check": "Check: 6 / 40 = 0.15, which is 15%.",
         "mistakes": {
-          "A": "4 is only 10% of 40. 15% needs all the parts added: 10% + 5%.",
+          "B": "4 is only 10% of 40. 15% needs all the parts added: 10% + 5%.",
           "C": "8 counts 10% for every part. The last part is only 5%, which is half of 10%."
         }
       },
@@ -3355,11 +3355,11 @@
         "question": "What is 1% of 300?",
         "choices": {
           "A": "30",
-          "B": "3",
-          "C": "0.3",
-          "D": "300"
+          "B": "0.3",
+          "C": "300",
+          "D": "3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "For 1%, move the decimal two places left: 300 becomes 3.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3371,8 +3371,8 @@
         "check": "Check: 3 / 300 = 0.01, which is 1%.",
         "mistakes": {
           "A": "30 is 10 times too big. The decimal point went the wrong way.",
-          "C": "0.3 is 10 times too small. The decimal point moved too far.",
-          "D": "300 is the whole amount. The percent was never taken."
+          "B": "0.3 is 10 times too small. The decimal point moved too far.",
+          "C": "300 is the whole amount. The percent was never taken."
         }
       },
       {
@@ -3405,12 +3405,12 @@
         "section": "math",
         "question": "What is 25% of 80? (Hint: 25% = 10% + 10% + 5%)",
         "choices": {
-          "A": "16",
-          "B": "20",
+          "A": "20",
+          "B": "16",
           "C": "24",
           "D": "25"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "10% of 80 = 8, so 10% + 10% = 16, and 5% = 4. 16 + 4 = 20.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -3424,7 +3424,7 @@
         ],
         "check": "Check: 20 / 80 = 0.25, which is 25%.",
         "mistakes": {
-          "A": "16 is only 20% of 80. 25% needs all the parts added: 10% + 10% + 5%.",
+          "B": "16 is only 20% of 80. 25% needs all the parts added: 10% + 10% + 5%.",
           "C": "24 counts 10% for every part. The last part is only 5%, which is half of 10%.",
           "D": "25 is the percent number itself, not 25% of 80."
         }
@@ -3461,12 +3461,12 @@
         "section": "math",
         "question": "What is 10% of 70?",
         "choices": {
-          "A": "7",
-          "B": "0.7",
-          "C": "70",
-          "D": "17"
+          "A": "0.7",
+          "B": "70",
+          "C": "17",
+          "D": "7"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "For 10%, move the decimal one place left: 70 becomes 7.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3477,9 +3477,9 @@
         ],
         "check": "Check: 7 / 70 = 0.1, which is 10%.",
         "mistakes": {
-          "B": "0.7 is 10 times too small. The decimal point moved too far.",
-          "C": "70 is the whole amount. The percent was never taken.",
-          "D": "17 is 7 + 10. The 10 from 10% was added on instead of being used as a percent."
+          "A": "0.7 is 10 times too small. The decimal point moved too far.",
+          "B": "70 is the whole amount. The percent was never taken.",
+          "C": "17 is 7 + 10. The 10 from 10% was added on instead of being used as a percent."
         }
       },
       {
@@ -3487,8 +3487,8 @@
         "section": "math",
         "question": "What is 10% of 120?",
         "choices": {
-          "B": "12",
           "A": "1.2",
+          "B": "12",
           "C": "120",
           "D": "20"
         },
@@ -3512,12 +3512,12 @@
         "section": "math",
         "question": "What is 10% of 40?",
         "choices": {
-          "C": "4",
           "A": "0.4",
           "B": "40",
-          "D": "14"
+          "C": "14",
+          "D": "4"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "For 10%, move the decimal one place left: 40 becomes 4.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3530,7 +3530,7 @@
         "mistakes": {
           "A": "0.4 is 10 times too small. The decimal point moved too far.",
           "B": "40 is the whole amount. The percent was never taken.",
-          "D": "14 is 4 + 10. The 10 from 10% was added on instead of being used as a percent."
+          "C": "14 is 4 + 10. The 10 from 10% was added on instead of being used as a percent."
         }
       },
       {
@@ -3538,12 +3538,12 @@
         "section": "math",
         "question": "What is 1% of 400?",
         "choices": {
-          "A": "4",
-          "B": "40",
+          "A": "40",
+          "B": "4",
           "C": "0.4",
           "D": "400"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "For 1%, move the decimal two places left: 400 becomes 4.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3554,7 +3554,7 @@
         ],
         "check": "Check: 4 / 400 = 0.01, which is 1%.",
         "mistakes": {
-          "B": "40 is 10 times too big. The decimal point went the wrong way.",
+          "A": "40 is 10 times too big. The decimal point went the wrong way.",
           "C": "0.4 is 10 times too small. The decimal point moved too far.",
           "D": "400 is the whole amount. The percent was never taken."
         }
@@ -3564,12 +3564,12 @@
         "section": "math",
         "question": "What is 10% of 200?",
         "choices": {
-          "B": "20",
           "A": "2",
-          "C": "200",
+          "B": "200",
+          "C": "20",
           "D": "120"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "For 10%, move the decimal one place left: 200 becomes 20.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3581,7 +3581,7 @@
         "check": "Check: 20 / 200 = 0.1, which is 10%.",
         "mistakes": {
           "A": "2 is 10 times too small. The decimal point moved too far.",
-          "C": "200 is the whole amount. The percent was never taken."
+          "B": "200 is the whole amount. The percent was never taken."
         }
       },
       {
@@ -3589,12 +3589,12 @@
         "section": "math",
         "question": "What is 1% of 600?",
         "choices": {
-          "D": "6",
-          "A": "60",
-          "B": "0.6",
-          "C": "600"
+          "A": "6",
+          "B": "60",
+          "C": "0.6",
+          "D": "600"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "For 1%, move the decimal two places left: 600 becomes 6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3605,9 +3605,9 @@
         ],
         "check": "Check: 6 / 600 = 0.01, which is 1%.",
         "mistakes": {
-          "A": "60 is 10 times too big. The decimal point went the wrong way.",
-          "B": "0.6 is 10 times too small. The decimal point moved too far.",
-          "C": "600 is the whole amount. The percent was never taken."
+          "B": "60 is 10 times too big. The decimal point went the wrong way.",
+          "C": "0.6 is 10 times too small. The decimal point moved too far.",
+          "D": "600 is the whole amount. The percent was never taken."
         }
       },
       {
@@ -3615,12 +3615,12 @@
         "section": "math",
         "question": "A $30 shirt has a 10% discount. About how much is off?",
         "choices": {
-          "A": "$3",
-          "B": "$0.30",
-          "C": "$30",
+          "A": "$0.30",
+          "B": "$30",
+          "C": "$3",
           "D": "$13"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "10% of 30: move the decimal one place left = $3.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3631,8 +3631,8 @@
         ],
         "check": "Check: 3 / 30 = 0.1, which is 10%.",
         "mistakes": {
-          "B": "0.3 is 10 times too small. The decimal point moved too far.",
-          "C": "30 is the whole amount. The percent was never taken.",
+          "A": "0.3 is 10 times too small. The decimal point moved too far.",
+          "B": "30 is the whole amount. The percent was never taken.",
           "D": "13 is 3 + 10. The 10 from 10% was added on instead of being used as a percent."
         }
       },
@@ -3641,12 +3641,12 @@
         "section": "math",
         "question": "What is 10% of 90?",
         "choices": {
-          "B": "9",
-          "A": "0.9",
+          "A": "9",
+          "B": "0.9",
           "C": "90",
           "D": "19"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "For 10%, move the decimal one place left: 90 becomes 9.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3657,7 +3657,7 @@
         ],
         "check": "Check: 9 / 90 = 0.1, which is 10%.",
         "mistakes": {
-          "A": "0.9 is 10 times too small. The decimal point moved too far.",
+          "B": "0.9 is 10 times too small. The decimal point moved too far.",
           "C": "90 is the whole amount. The percent was never taken.",
           "D": "19 is 9 + 10. The 10 from 10% was added on instead of being used as a percent."
         }
@@ -3667,12 +3667,12 @@
         "section": "math",
         "question": "What is 10% of 50?",
         "choices": {
-          "D": "5",
           "A": "0.5",
-          "B": "50",
-          "C": "15"
+          "B": "5",
+          "C": "50",
+          "D": "15"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "For 10%, move the decimal one place left: 50 becomes 5.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3684,8 +3684,8 @@
         "check": "Check: 5 / 50 = 0.1, which is 10%.",
         "mistakes": {
           "A": "0.5 is 10 times too small. The decimal point moved too far.",
-          "B": "50 is the whole amount. The percent was never taken.",
-          "C": "15 is 5 + 10. The 10 from 10% was added on instead of being used as a percent."
+          "C": "50 is the whole amount. The percent was never taken.",
+          "D": "15 is 5 + 10. The 10 from 10% was added on instead of being used as a percent."
         }
       },
       {
@@ -3693,12 +3693,12 @@
         "section": "math",
         "question": "What is 1% of 800?",
         "choices": {
-          "A": "8",
-          "B": "80",
-          "C": "0.8",
-          "D": "800"
+          "A": "80",
+          "B": "0.8",
+          "C": "800",
+          "D": "8"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "For 1%, move the decimal two places left: 800 becomes 8.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3709,9 +3709,9 @@
         ],
         "check": "Check: 8 / 800 = 0.01, which is 1%.",
         "mistakes": {
-          "B": "80 is 10 times too big. The decimal point went the wrong way.",
-          "C": "0.8 is 10 times too small. The decimal point moved too far.",
-          "D": "800 is the whole amount. The percent was never taken."
+          "A": "80 is 10 times too big. The decimal point went the wrong way.",
+          "B": "0.8 is 10 times too small. The decimal point moved too far.",
+          "C": "800 is the whole amount. The percent was never taken."
         }
       },
       {
@@ -3719,12 +3719,12 @@
         "section": "math",
         "question": "What is 10% of 300?",
         "choices": {
-          "B": "30",
           "A": "3",
-          "C": "300",
-          "D": "130"
+          "B": "300",
+          "C": "130",
+          "D": "30"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "For 10%, move the decimal one place left: 300 becomes 30.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3736,7 +3736,7 @@
         "check": "Check: 30 / 300 = 0.1, which is 10%.",
         "mistakes": {
           "A": "3 is 10 times too small. The decimal point moved too far.",
-          "C": "300 is the whole amount. The percent was never taken."
+          "B": "300 is the whole amount. The percent was never taken."
         }
       },
       {
@@ -3744,12 +3744,12 @@
         "section": "math",
         "question": "A $60 game has a 10% discount. About how much is off?",
         "choices": {
-          "D": "$6",
           "A": "$0.60",
           "B": "$60",
-          "C": "$16"
+          "C": "$6",
+          "D": "$16"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "10% of 60: move the decimal one place left = $6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -3762,7 +3762,7 @@
         "mistakes": {
           "A": "0.6 is 10 times too small. The decimal point moved too far.",
           "B": "60 is the whole amount. The percent was never taken.",
-          "C": "16 is 6 + 10. The 10 from 10% was added on instead of being used as a percent."
+          "D": "16 is 6 + 10. The 10 from 10% was added on instead of being used as a percent."
         }
       },
       {
@@ -3795,8 +3795,8 @@
         "section": "math",
         "question": "If 10% of 80 is 8, what is 5% of 80?",
         "choices": {
-          "B": "4",
           "A": "8",
+          "B": "4",
           "C": "16",
           "D": "40"
         },
@@ -3821,12 +3821,12 @@
         "section": "math",
         "question": "Estimate a 20% tip on a $45 meal.",
         "choices": {
-          "D": "$9",
           "A": "$4.50",
-          "B": "$18",
-          "C": "$22.50"
+          "B": "$9",
+          "C": "$18",
+          "D": "$22.50"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "10% of 45 = 4.50. 20% is double: 2 × 4.50 = $9.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3846,12 +3846,12 @@
         "section": "math",
         "question": "What is 5% of 120?",
         "choices": {
-          "A": "6",
-          "B": "12",
-          "C": "24",
+          "A": "12",
+          "B": "24",
+          "C": "6",
           "D": "60"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "10% of 120 = 12; 5% is half = 6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3862,8 +3862,8 @@
         ],
         "check": "Check: 6 / 120 = 0.05, which is 5%.",
         "mistakes": {
-          "B": "12 is 10% of 120. A 5% amount is half of that.",
-          "C": "24 doubles 10% instead of halving it.",
+          "A": "12 is 10% of 120. A 5% amount is half of that.",
+          "B": "24 doubles 10% instead of halving it.",
           "D": "60 is 10 times too big. The decimal point went the wrong way."
         }
       },
@@ -3872,12 +3872,12 @@
         "section": "math",
         "question": "What is 30% of 60?",
         "choices": {
-          "B": "18",
-          "A": "6",
+          "A": "18",
+          "B": "6",
           "C": "12",
           "D": "30"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "10% of 60 = 6; 30% is three times that: 3 × 6 = 18.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3889,7 +3889,7 @@
         ],
         "check": "Check: 18 / 60 = 0.3, which is 30%.",
         "mistakes": {
-          "A": "6 is only 10% of 60. 30% needs all the parts added: 10% + 10% + 10%.",
+          "B": "6 is only 10% of 60. 30% needs all the parts added: 10% + 10% + 10%.",
           "C": "12 is only 20% of 60. 30% needs all the parts added: 10% + 10% + 10%.",
           "D": "30 is the percent number itself, not 30% of 60."
         }
@@ -3899,12 +3899,12 @@
         "section": "math",
         "question": "What is 2% of 300?",
         "choices": {
-          "C": "6",
           "A": "3",
           "B": "30",
-          "D": "60"
+          "C": "60",
+          "D": "6"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "1% of 300 = 3; 2% is double: 2 × 3 = 6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3916,7 +3916,7 @@
         "check": "Check: 6 / 300 = 0.02, which is 2%.",
         "mistakes": {
           "A": "3 is only 1% of 300. 2% needs all the parts added: 1% + 1%.",
-          "D": "60 is 10 times too big. The decimal point went the wrong way."
+          "C": "60 is 10 times too big. The decimal point went the wrong way."
         }
       },
       {
@@ -3924,12 +3924,12 @@
         "section": "math",
         "question": "Estimate a 20% tip on a $50 meal.",
         "choices": {
-          "A": "$10",
-          "B": "$5",
-          "C": "$15",
-          "D": "$25"
+          "A": "$5",
+          "B": "$15",
+          "C": "$25",
+          "D": "$10"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "10% of 50 = 5. 20% is double: 2 × 5 = $10.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3941,7 +3941,7 @@
         ],
         "check": "Check: 10 / 50 = 0.2, which is 20%.",
         "mistakes": {
-          "B": "5 is only 10% of 50. 20% needs all the parts added: 10% + 10%."
+          "A": "5 is only 10% of 50. 20% needs all the parts added: 10% + 10%."
         }
       },
       {
@@ -3949,12 +3949,12 @@
         "section": "math",
         "question": "What is 30% of 90?",
         "choices": {
-          "B": "27",
           "A": "9",
-          "C": "18",
+          "B": "18",
+          "C": "27",
           "D": "36"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "10% of 90 = 9; 30% is three times that: 3 × 9 = 27.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3967,7 +3967,7 @@
         "check": "Check: 27 / 90 = 0.3, which is 30%.",
         "mistakes": {
           "A": "9 is only 10% of 90. 30% needs all the parts added: 10% + 10% + 10%.",
-          "C": "18 is only 20% of 90. 30% needs all the parts added: 10% + 10% + 10%."
+          "B": "18 is only 20% of 90. 30% needs all the parts added: 10% + 10% + 10%."
         }
       },
       {
@@ -3975,12 +3975,12 @@
         "section": "math",
         "question": "If 10% of 200 is 20, what is 40% of 200?",
         "choices": {
-          "D": "80",
           "A": "40",
-          "B": "60",
-          "C": "100"
+          "B": "80",
+          "C": "60",
+          "D": "100"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "40% is four times 10%. 4 × 20 = 80.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -3992,7 +3992,7 @@
         "check": "Check: 80 / 200 = 0.4, which is 40%.",
         "mistakes": {
           "A": "40 is 2 x 20. Use 4 groups of 10%, not 2.",
-          "B": "60 is 3 x 20. Use 4 groups of 10%, not 3."
+          "C": "60 is 3 x 20. Use 4 groups of 10%, not 3."
         }
       },
       {
@@ -4026,12 +4026,12 @@
         "section": "math",
         "question": "What is 20% of 45?",
         "choices": {
-          "B": "9",
-          "A": "4.5",
+          "A": "9",
+          "B": "4.5",
           "C": "18",
           "D": "22.5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "10% of 45 = 4.5; 20% is double = 9.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4043,7 +4043,7 @@
         ],
         "check": "Check: 9 / 45 = 0.2, which is 20%.",
         "mistakes": {
-          "A": "4.5 is only 10% of 45. 20% needs all the parts added: 10% + 10%."
+          "B": "4.5 is only 10% of 45. 20% needs all the parts added: 10% + 10%."
         }
       },
       {
@@ -4051,10 +4051,10 @@
         "section": "math",
         "question": "A $40 item is 30% off. About how much is taken off?",
         "choices": {
-          "D": "$12",
           "A": "$4",
           "B": "$8",
-          "C": "$16"
+          "C": "$16",
+          "D": "$12"
         },
         "correctAnswer": "D",
         "explanation": "10% of 40 = 4; 30% is 3 × 4 = $12 off.",
@@ -4077,12 +4077,12 @@
         "section": "math",
         "question": "What is 15% of 80? (Hint: 15% = 10% + 5%)",
         "choices": {
-          "A": "12",
-          "B": "8",
-          "C": "16",
+          "A": "8",
+          "B": "16",
+          "C": "12",
           "D": "20"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "10% of 80 = 8 and 5% = 4. 15% = 8 + 4 = 12.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -4095,8 +4095,8 @@
         ],
         "check": "Check: 12 / 80 = 0.15, which is 15%.",
         "mistakes": {
-          "B": "8 is only 10% of 80. 15% needs all the parts added: 10% + 5%.",
-          "C": "16 counts 10% for every part. The last part is only 5%, which is half of 10%."
+          "A": "8 is only 10% of 80. 15% needs all the parts added: 10% + 5%.",
+          "B": "16 counts 10% for every part. The last part is only 5%, which is half of 10%."
         }
       },
       {
@@ -4104,8 +4104,8 @@
         "section": "math",
         "question": "What is 25% of 120? (Hint: 25% = 10% + 10% + 5%)",
         "choices": {
-          "B": "30",
           "A": "24",
+          "B": "30",
           "C": "36",
           "D": "48"
         },
@@ -4132,12 +4132,12 @@
         "section": "math",
         "question": "What is 15% of 200? (Hint: 15% = 10% + 5%)",
         "choices": {
-          "D": "30",
           "A": "20",
           "B": "25",
-          "C": "40"
+          "C": "30",
+          "D": "40"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "10% of 200 = 20 and 5% = 10. 15% = 20 + 10 = 30.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -4151,7 +4151,7 @@
         "check": "Check: 30 / 200 = 0.15, which is 15%.",
         "mistakes": {
           "A": "20 is only 10% of 200. 15% needs all the parts added: 10% + 5%.",
-          "C": "40 counts 10% for every part. The last part is only 5%, which is half of 10%."
+          "D": "40 counts 10% for every part. The last part is only 5%, which is half of 10%."
         }
       },
       {
@@ -4187,12 +4187,12 @@
         "section": "math",
         "question": "Estimate a 15% tip on a $120 bill.",
         "choices": {
-          "B": "$18",
           "A": "$12",
-          "C": "$24",
-          "D": "$30"
+          "B": "$24",
+          "C": "$30",
+          "D": "$18"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "10% of 120 = 12 and 5% = 6. 15% = 12 + 6 = $18.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -4206,7 +4206,7 @@
         "check": "Check: 18 / 120 = 0.15, which is 15%.",
         "mistakes": {
           "A": "12 is only 10% of 120. 15% needs all the parts added: 10% + 5%.",
-          "C": "24 counts 10% for every part. The last part is only 5%, which is half of 10%."
+          "B": "24 counts 10% for every part. The last part is only 5%, which is half of 10%."
         }
       },
       {
@@ -4214,12 +4214,12 @@
         "section": "math",
         "question": "What is 45% of 80? (Hint: 45% = 40% + 5%)",
         "choices": {
-          "C": "36",
           "A": "32",
-          "B": "40",
+          "B": "36",
+          "C": "40",
           "D": "44"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "10% of 80 = 8, so 40% = 32 and 5% = 4. 32 + 4 = 36.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -4234,7 +4234,7 @@
         "check": "Check: 36 / 80 = 0.45, which is 45%.",
         "mistakes": {
           "A": "32 is only 40% of 80. 45% needs all the parts added: 10% + 10% + 10% + 10% + 5%.",
-          "B": "40 counts 10% for every part. The last part is only 5%, which is half of 10%."
+          "C": "40 counts 10% for every part. The last part is only 5%, which is half of 10%."
         }
       }
     ]
@@ -4248,11 +4248,11 @@
         "question": "What is 50% of 40?",
         "choices": {
           "A": "4",
-          "B": "20",
-          "C": "80",
-          "D": "2"
+          "B": "80",
+          "C": "2",
+          "D": "20"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "50% = 0.5, and 0.5 x 40 = 20.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4264,8 +4264,8 @@
         "check": "Check: 20 / 40 = 0.5, which is 50%.",
         "mistakes": {
           "A": "4 is only 10% of 40.",
-          "C": "80 doubles 40 instead of halving it.",
-          "D": "2 is 10 times too small. The decimal point is in the wrong place."
+          "B": "80 doubles 40 instead of halving it.",
+          "C": "2 is 10 times too small. The decimal point is in the wrong place."
         }
       },
       {
@@ -4274,11 +4274,11 @@
         "question": "What is 10% of 90?",
         "choices": {
           "A": "0.9",
-          "B": "9",
-          "C": "19",
+          "B": "19",
+          "C": "9",
           "D": "90"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "10% = 0.10, and 0.10 x 90 = 9.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4322,12 +4322,12 @@
         "section": "math",
         "question": "What is 30% of 200?",
         "choices": {
-          "A": "6",
-          "B": "30",
-          "C": "60",
+          "A": "60",
+          "B": "6",
+          "C": "30",
           "D": "600"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "30% = 0.30, and 0.30 x 200 = 60.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4339,8 +4339,8 @@
         ],
         "check": "Check: 60 / 200 = 0.3, which is 30%.",
         "mistakes": {
-          "A": "6 is 10 times too small. The decimal point is in the wrong place.",
-          "B": "30 is the percent number itself, not 30% of 200.",
+          "B": "6 is 10 times too small. The decimal point is in the wrong place.",
+          "C": "30 is the percent number itself, not 30% of 200.",
           "D": "600 is 10 times too big. The decimal point is in the wrong place."
         }
       },
@@ -4349,12 +4349,12 @@
         "section": "math",
         "question": "What is 5% of 80?",
         "choices": {
-          "A": "4",
-          "B": "8",
+          "A": "8",
+          "B": "4",
           "C": "16",
           "D": "40"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "5% = 0.05, and 0.05 x 80 = 4.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4365,7 +4365,7 @@
         ],
         "check": "Check: 4 / 80 = 0.05, which is 5%.",
         "mistakes": {
-          "B": "8 is only 10% of 80.",
+          "A": "8 is only 10% of 80.",
           "D": "40 is 10 times too big. The decimal point is in the wrong place."
         }
       },
@@ -4374,12 +4374,12 @@
         "section": "math",
         "question": "A $50 game is 40% off. How many dollars are taken off?",
         "choices": {
-          "A": "$10",
-          "B": "$20",
+          "A": "$20",
+          "B": "$10",
           "C": "$30",
           "D": "$40"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "40% = 0.40, and 0.40 x 50 = $20 off.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4401,11 +4401,11 @@
         "question": "What is 15% of 200?",
         "choices": {
           "A": "15",
-          "B": "30",
-          "C": "45",
-          "D": "300"
+          "B": "45",
+          "C": "300",
+          "D": "30"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "15% = 0.15, and 0.15 x 200 = 30.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4418,7 +4418,7 @@
         "check": "Check: 30 / 200 = 0.15, which is 15%.",
         "mistakes": {
           "A": "15 is the percent number itself, not 15% of 200.",
-          "D": "300 is 10 times too big. The decimal point is in the wrong place."
+          "C": "300 is 10 times too big. The decimal point is in the wrong place."
         }
       },
       {
@@ -4452,12 +4452,12 @@
         "section": "math",
         "question": "What is 100% of 35?",
         "choices": {
-          "A": "0",
-          "B": "3.5",
-          "C": "35",
+          "A": "35",
+          "B": "0",
+          "C": "3.5",
           "D": "70"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "100% = 1, and 1 x 35 = 35. 100% of a number is the whole number itself.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4468,7 +4468,7 @@
         ],
         "check": "Check: 35 / 35 = 1, which is 100%.",
         "mistakes": {
-          "B": "3.5 is 10 times too small. The decimal point is in the wrong place.",
+          "C": "3.5 is 10 times too small. The decimal point is in the wrong place.",
           "D": "70 doubles 35. 100% is the whole amount, not twice it."
         }
       },
@@ -4478,11 +4478,11 @@
         "question": "A $120 bill includes a 18% tip. How much is the tip?",
         "choices": {
           "A": "$18",
-          "B": "$21.60",
-          "C": "$24",
-          "D": "$36"
+          "B": "$24",
+          "C": "$36",
+          "D": "$21.60"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "18% = 0.18, and 0.18 x 120 = $21.60.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -4502,12 +4502,12 @@
         "section": "math",
         "question": "What is 50% of 60?",
         "choices": {
-          "B": "30",
           "A": "6",
-          "C": "12",
+          "B": "12",
+          "C": "30",
           "D": "120"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "50% = 0.5, and 0.5 × 60 = 30.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4527,12 +4527,12 @@
         "section": "math",
         "question": "What is 10% of 140?",
         "choices": {
-          "A": "14",
-          "B": "1.4",
+          "A": "1.4",
+          "B": "14",
           "C": "140",
           "D": "40"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "10% = 0.10, and 0.10 × 140 = 14.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4543,7 +4543,7 @@
         ],
         "check": "Check: 14 / 140 = 0.1, which is 10%.",
         "mistakes": {
-          "B": "1.4 is 10 times too small. The decimal point is in the wrong place.",
+          "A": "1.4 is 10 times too small. The decimal point is in the wrong place.",
           "C": "140 is the whole amount. The percent was never taken."
         }
       },
@@ -4552,12 +4552,12 @@
         "section": "math",
         "question": "What is 25% of 40?",
         "choices": {
-          "C": "10",
           "A": "4",
-          "B": "20",
+          "B": "10",
+          "C": "20",
           "D": "25"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "25% = 0.25, and 0.25 × 40 = 10. (Also 1/4 of 40 = 10.)",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4577,12 +4577,12 @@
         "section": "math",
         "question": "What is 100% of 48?",
         "choices": {
-          "A": "48",
-          "B": "0",
-          "C": "4.8",
-          "D": "96"
+          "A": "0",
+          "B": "4.8",
+          "C": "96",
+          "D": "48"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "100% = 1, and 1 × 48 = 48. 100% of a number is the number itself.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4593,8 +4593,8 @@
         ],
         "check": "Check: 48 / 48 = 1, which is 100%.",
         "mistakes": {
-          "C": "4.8 is 10 times too small. The decimal point is in the wrong place.",
-          "D": "96 doubles 48. 100% is the whole amount, not twice it."
+          "B": "4.8 is 10 times too small. The decimal point is in the wrong place.",
+          "C": "96 doubles 48. 100% is the whole amount, not twice it."
         }
       },
       {
@@ -4602,12 +4602,12 @@
         "section": "math",
         "question": "What is 50% of 90?",
         "choices": {
-          "B": "45",
-          "A": "9",
+          "A": "45",
+          "B": "9",
           "C": "18",
           "D": "180"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "50% = 0.5, and 0.5 × 90 = 45.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4618,7 +4618,7 @@
         ],
         "check": "Check: 45 / 90 = 0.5, which is 50%.",
         "mistakes": {
-          "A": "9 is only 10% of 90.",
+          "B": "9 is only 10% of 90.",
           "D": "180 doubles 90 instead of halving it."
         }
       },
@@ -4627,12 +4627,12 @@
         "section": "math",
         "question": "What is 10% of 250?",
         "choices": {
-          "D": "25",
           "A": "2.5",
           "B": "250",
-          "C": "50"
+          "C": "25",
+          "D": "50"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "10% = 0.10, and 0.10 × 250 = 25.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4652,12 +4652,12 @@
         "section": "math",
         "question": "What is 25% of 80?",
         "choices": {
-          "A": "20",
-          "B": "8",
+          "A": "8",
+          "B": "20",
           "C": "40",
           "D": "25"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "25% = 0.25, and 0.25 × 80 = 20. (Also 1/4 of 80 = 20.)",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4668,7 +4668,7 @@
         ],
         "check": "Check: 20 / 80 = 0.25, which is 25%.",
         "mistakes": {
-          "B": "8 is only 10% of 80.",
+          "A": "8 is only 10% of 80.",
           "D": "25 is the percent number itself, not 25% of 80."
         }
       },
@@ -4677,12 +4677,12 @@
         "section": "math",
         "question": "What is 50% of 24?",
         "choices": {
-          "B": "12",
           "A": "6",
-          "C": "2.4",
-          "D": "48"
+          "B": "2.4",
+          "C": "48",
+          "D": "12"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "50% = 0.5, and 0.5 × 24 = 12.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4693,8 +4693,8 @@
         ],
         "check": "Check: 12 / 24 = 0.5, which is 50%.",
         "mistakes": {
-          "C": "2.4 is only 10% of 24.",
-          "D": "48 doubles 24 instead of halving it."
+          "B": "2.4 is only 10% of 24.",
+          "C": "48 doubles 24 instead of halving it."
         }
       },
       {
@@ -4702,12 +4702,12 @@
         "section": "math",
         "question": "What is 100% of 35?",
         "choices": {
-          "D": "35",
           "A": "0",
           "B": "3.5",
-          "C": "70"
+          "C": "35",
+          "D": "70"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "100% = 1, and 1 × 35 = 35.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4719,7 +4719,7 @@
         "check": "Check: 35 / 35 = 1, which is 100%.",
         "mistakes": {
           "B": "3.5 is 10 times too small. The decimal point is in the wrong place.",
-          "C": "70 doubles 35. 100% is the whole amount, not twice it."
+          "D": "70 doubles 35. 100% is the whole amount, not twice it."
         }
       },
       {
@@ -4752,12 +4752,12 @@
         "section": "math",
         "question": "What is 50% of 200?",
         "choices": {
-          "B": "100",
           "A": "20",
-          "C": "2",
-          "D": "400"
+          "B": "2",
+          "C": "400",
+          "D": "100"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "50% = 0.5, and 0.5 × 200 = 100.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4769,7 +4769,7 @@
         "check": "Check: 100 / 200 = 0.5, which is 50%.",
         "mistakes": {
           "A": "20 is only 10% of 200.",
-          "D": "400 doubles 200 instead of halving it."
+          "C": "400 doubles 200 instead of halving it."
         }
       },
       {
@@ -4777,12 +4777,12 @@
         "section": "math",
         "question": "What is 25% of 120?",
         "choices": {
-          "C": "30",
           "A": "12",
-          "B": "60",
+          "B": "30",
+          "C": "60",
           "D": "25"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "25% = 0.25, and 0.25 × 120 = 30. (Also 1/4 of 120 = 30.)",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -4802,12 +4802,12 @@
         "section": "math",
         "question": "What is 30% of 150?",
         "choices": {
-          "B": "45",
           "A": "15",
-          "C": "30",
+          "B": "30",
+          "C": "45",
           "D": "60"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "30% = 0.30, and 0.30 × 150 = 45.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4820,7 +4820,7 @@
         "check": "Check: 45 / 150 = 0.3, which is 30%.",
         "mistakes": {
           "A": "15 is only 10% of 150.",
-          "C": "30 is the percent number itself, not 30% of 150."
+          "B": "30 is the percent number itself, not 30% of 150."
         }
       },
       {
@@ -4828,12 +4828,12 @@
         "section": "math",
         "question": "What is 40% of 90?",
         "choices": {
-          "D": "36",
-          "A": "9",
-          "B": "18",
-          "C": "54"
+          "A": "36",
+          "B": "9",
+          "C": "18",
+          "D": "54"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "40% = 0.40, and 0.40 × 90 = 36.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4845,8 +4845,8 @@
         ],
         "check": "Check: 36 / 90 = 0.4, which is 40%.",
         "mistakes": {
-          "A": "9 is only 10% of 90.",
-          "C": "54 is what is left over (90 - 36), not the 40% part."
+          "B": "9 is only 10% of 90.",
+          "D": "54 is what is left over (90 - 36), not the 40% part."
         }
       },
       {
@@ -4854,12 +4854,12 @@
         "section": "math",
         "question": "What is 5% of 140?",
         "choices": {
-          "A": "7",
-          "B": "14",
+          "A": "14",
+          "B": "7",
           "C": "28",
           "D": "70"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "5% = 0.05, and 0.05 × 140 = 7.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4870,7 +4870,7 @@
         ],
         "check": "Check: 7 / 140 = 0.05, which is 5%.",
         "mistakes": {
-          "B": "14 is only 10% of 140.",
+          "A": "14 is only 10% of 140.",
           "D": "70 is 10 times too big. The decimal point is in the wrong place."
         }
       },
@@ -4879,12 +4879,12 @@
         "section": "math",
         "question": "What is 60% of 25?",
         "choices": {
-          "B": "15",
           "A": "6",
-          "C": "10",
+          "B": "10",
+          "C": "15",
           "D": "20"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "60% = 0.60, and 0.60 × 25 = 15.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4896,7 +4896,7 @@
         ],
         "check": "Check: 15 / 25 = 0.6, which is 60%.",
         "mistakes": {
-          "C": "10 is what is left over (25 - 15), not the 60% part."
+          "B": "10 is what is left over (25 - 15), not the 60% part."
         }
       },
       {
@@ -4904,12 +4904,12 @@
         "section": "math",
         "question": "What is 15% of 80?",
         "choices": {
-          "D": "12",
-          "A": "8",
-          "B": "16",
-          "C": "24"
+          "A": "12",
+          "B": "8",
+          "C": "16",
+          "D": "24"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "15% = 0.15, and 0.15 × 80 = 12.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4921,7 +4921,7 @@
         ],
         "check": "Check: 12 / 80 = 0.15, which is 15%.",
         "mistakes": {
-          "A": "8 is only 10% of 80."
+          "B": "8 is only 10% of 80."
         }
       },
       {
@@ -4929,12 +4929,12 @@
         "section": "math",
         "question": "A $90 jacket is 40% off. How many dollars are taken off?",
         "choices": {
-          "A": "$36",
-          "B": "$9",
-          "C": "$18",
-          "D": "$54"
+          "A": "$9",
+          "B": "$18",
+          "C": "$54",
+          "D": "$36"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "40% = 0.40, and 0.40 × 90 = $36 off.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4946,8 +4946,8 @@
         ],
         "check": "Check: 36 / 90 = 0.4, which is 40%.",
         "mistakes": {
-          "B": "9 is only 10% of 90.",
-          "D": "54 is what is left to pay after the discount (90 - 36), not the amount taken off."
+          "A": "9 is only 10% of 90.",
+          "C": "54 is what is left to pay after the discount (90 - 36), not the amount taken off."
         }
       },
       {
@@ -4955,12 +4955,12 @@
         "section": "math",
         "question": "What is 75% of 40?",
         "choices": {
-          "B": "30",
           "A": "10",
-          "C": "20",
-          "D": "34"
+          "B": "20",
+          "C": "34",
+          "D": "30"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "75% = 0.75, and 0.75 × 40 = 30. (Also 3/4 of 40 = 30.)",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -4980,12 +4980,12 @@
         "section": "math",
         "question": "What is 90% of 30?",
         "choices": {
-          "D": "27",
           "A": "3",
-          "B": "9",
-          "C": "33"
+          "B": "27",
+          "C": "9",
+          "D": "33"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "90% = 0.90, and 0.90 × 30 = 27.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5005,12 +5005,12 @@
         "section": "math",
         "question": "What is 20% of 85?",
         "choices": {
-          "A": "17",
-          "B": "8.5",
-          "C": "34",
+          "A": "8.5",
+          "B": "34",
+          "C": "17",
           "D": "42.5"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "20% = 0.20, and 0.20 × 85 = 17.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5022,7 +5022,7 @@
         ],
         "check": "Check: 17 / 85 = 0.2, which is 20%.",
         "mistakes": {
-          "B": "8.5 is only 10% of 85."
+          "A": "8.5 is only 10% of 85."
         }
       },
       {
@@ -5030,12 +5030,12 @@
         "section": "math",
         "question": "What is 2% of 500?",
         "choices": {
-          "B": "10",
-          "A": "5",
+          "A": "10",
+          "B": "5",
           "C": "20",
           "D": "50"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "2% = 0.02, and 0.02 × 500 = 10.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5055,12 +5055,12 @@
         "section": "math",
         "question": "What is 6% of 150?",
         "choices": {
-          "D": "9",
           "A": "6",
           "B": "15",
-          "C": "18"
+          "C": "9",
+          "D": "18"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "6% = 0.06, and 0.06 × 150 = 9.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5081,12 +5081,12 @@
         "section": "math",
         "question": "What is 7% of 200?",
         "choices": {
-          "A": "14",
-          "B": "7",
+          "A": "7",
+          "B": "14",
           "C": "21",
           "D": "70"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "7% = 0.07, and 0.07 × 200 = 14.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5098,7 +5098,7 @@
         ],
         "check": "Check: 14 / 200 = 0.07, which is 7%.",
         "mistakes": {
-          "B": "7 is the percent number itself, not 7% of 200."
+          "A": "7 is the percent number itself, not 7% of 200."
         }
       },
       {
@@ -5106,12 +5106,12 @@
         "section": "math",
         "question": "A class has 45 students. 80% turned in homework. How many turned it in?",
         "choices": {
-          "A": "36",
-          "B": "9",
-          "C": "18",
-          "D": "40"
+          "A": "9",
+          "B": "18",
+          "C": "40",
+          "D": "36"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "80% = 0.80, and 0.80 × 45 = 36 students.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -5123,7 +5123,7 @@
         ],
         "check": "Check: 36 / 45 = 0.8, which is 80%.",
         "mistakes": {
-          "B": "9 is what is left over (45 - 36), not the 80% part."
+          "A": "9 is what is left over (45 - 36), not the 80% part."
         }
       },
       {
@@ -5131,12 +5131,12 @@
         "section": "math",
         "question": "What is 18% of 200?",
         "choices": {
-          "B": "36",
-          "A": "18",
+          "A": "36",
+          "B": "18",
           "C": "54",
           "D": "72"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "18% = 0.18, and 0.18 × 200 = 36.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -5148,7 +5148,7 @@
         ],
         "check": "Check: 36 / 200 = 0.18, which is 18%.",
         "mistakes": {
-          "A": "18 is the percent number itself, not 18% of 200."
+          "B": "18 is the percent number itself, not 18% of 200."
         }
       },
       {
@@ -5156,12 +5156,12 @@
         "section": "math",
         "question": "What is 110% of 50?",
         "choices": {
-          "D": "55",
           "A": "5.5",
           "B": "45",
-          "C": "60"
+          "C": "55",
+          "D": "60"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "110% = 1.10, and 1.10 × 50 = 55. (More than 100%, so more than 50.)",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -5175,7 +5175,7 @@
         "mistakes": {
           "A": "5.5 is 10 times too small. The decimal point is in the wrong place.",
           "B": "45 takes 10% away. Over 100% means adding 10% of 50 to 50.",
-          "C": "60 adds the number 10 to 50. It should add 10% of 50."
+          "D": "60 adds the number 10 to 50. It should add 10% of 50."
         }
       },
       {
@@ -5183,12 +5183,12 @@
         "section": "math",
         "question": "What is 150% of 40?",
         "choices": {
-          "A": "60",
-          "B": "20",
-          "C": "45",
-          "D": "80"
+          "A": "20",
+          "B": "45",
+          "C": "80",
+          "D": "60"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "150% = 1.50, and 1.50 × 40 = 60.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -5200,7 +5200,7 @@
         ],
         "check": "Check: 60 / 40 = 1.5, which is 150%.",
         "mistakes": {
-          "B": "20 takes 50% away. Over 100% means adding 50% of 40 to 40."
+          "A": "20 takes 50% away. Over 100% means adding 50% of 40 to 40."
         }
       },
       {
@@ -5208,8 +5208,8 @@
         "section": "math",
         "question": "A $200 bill includes a 35% service charge. How much is the charge?",
         "choices": {
-          "B": "$70",
           "A": "$35",
+          "B": "$70",
           "C": "$50",
           "D": "$135"
         },
@@ -5233,12 +5233,12 @@
         "section": "math",
         "question": "What is 125% of 80?",
         "choices": {
-          "C": "100",
-          "A": "80",
-          "B": "90",
+          "A": "100",
+          "B": "80",
+          "C": "90",
           "D": "105"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "125% = 1.25, and 1.25 × 80 = 100. (More than 100%, so more than 80.)",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -5250,7 +5250,7 @@
         ],
         "check": "Check: 100 / 80 = 1.25, which is 125%.",
         "mistakes": {
-          "A": "80 is the whole amount. The percent was never taken.",
+          "B": "80 is the whole amount. The percent was never taken.",
           "D": "105 adds the number 25 to 80. It should add 25% of 80."
         }
       }
@@ -5264,12 +5264,12 @@
         "section": "math",
         "question": "10 is 50% of what number?",
         "choices": {
-          "A": "5",
-          "B": "15",
-          "C": "20",
+          "A": "20",
+          "B": "5",
+          "C": "15",
           "D": "100"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "50% = 0.5. 10 divided by 0.5 = 20. Check: 0.5 x 20 = 10.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5280,7 +5280,7 @@
         ],
         "check": "Check: 20 x 50 = 1,000 and 1,000 / 100 = 10, which is the amount we started with.",
         "mistakes": {
-          "A": "5 is 50% of 10, which goes the wrong way. 10 is the part, so the whole must be bigger than 10.",
+          "B": "5 is 50% of 10, which goes the wrong way. 10 is the part, so the whole must be bigger than 10.",
           "D": "100 is 10 x 10. That would be right if 10 were 10%, but here it is 50%."
         }
       },
@@ -5289,12 +5289,12 @@
         "section": "math",
         "question": "6 is 10% of what number?",
         "choices": {
-          "A": "60",
-          "B": "16",
-          "C": "6",
-          "D": "0.6"
+          "A": "16",
+          "B": "6",
+          "C": "0.6",
+          "D": "60"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "10% = 0.10. 6 divided by 0.10 = 60. Check: 0.10 x 60 = 6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5305,9 +5305,9 @@
         ],
         "check": "Check: 60 x 10 = 600 and 600 / 100 = 6, which is the amount we started with.",
         "mistakes": {
-          "B": "16 is 6 + 10. The 10 from 10% was added on instead of working backward.",
-          "C": "6 is the part given in the problem, not the whole.",
-          "D": "0.6 is 10% of 6, which goes the wrong way. 6 is the part, so the whole must be bigger than 6."
+          "A": "16 is 6 + 10. The 10 from 10% was added on instead of working backward.",
+          "B": "6 is the part given in the problem, not the whole.",
+          "C": "0.6 is 10% of 6, which goes the wrong way. 6 is the part, so the whole must be bigger than 6."
         }
       },
       {
@@ -5343,11 +5343,11 @@
         "question": "15 is 25% of what number?",
         "choices": {
           "A": "30",
-          "B": "45",
-          "C": "60",
+          "B": "60",
+          "C": "45",
           "D": "75"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "25% = 0.25. 15 divided by 0.25 = 60. Check: 0.25 x 60 = 15.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5389,11 +5389,11 @@
         "question": "30 is 100% of what number?",
         "choices": {
           "A": "3",
-          "B": "30",
-          "C": "60",
-          "D": "300"
+          "B": "60",
+          "C": "300",
+          "D": "30"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "100% = 1. 30 divided by 1 = 30. If 30 is the whole 100%, the number is 30.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5405,8 +5405,8 @@
         "check": "Check: 30 x 100 = 3,000 and 3,000 / 100 = 30, which is the amount we started with.",
         "mistakes": {
           "A": "3 divides 30 by 10. 100% is the whole, so the whole is the same as the part.",
-          "C": "60 doubles 30. That would be right for 50%, not 100%.",
-          "D": "300 is 30 x 10. That would be right if 30 were 10%, but here it is 100%."
+          "B": "60 doubles 30. That would be right for 50%, not 100%.",
+          "C": "300 is 30 x 10. That would be right if 30 were 10%, but here it is 100%."
         }
       },
       {
@@ -5414,12 +5414,12 @@
         "section": "math",
         "question": "A store sold 18 hats, which was 30% of its stock. How many hats were in stock?",
         "choices": {
-          "A": "48",
-          "B": "54",
-          "C": "60",
+          "A": "60",
+          "B": "48",
+          "C": "54",
           "D": "90"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "30% = 0.30. 18 divided by 0.30 = 60. Check: 0.30 x 60 = 18.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -5431,8 +5431,8 @@
         ],
         "check": "Check: 60 x 30 = 1,800 and 1,800 / 100 = 18, which is the amount we started with.",
         "mistakes": {
-          "A": "48 is 18 + 30. The percent number was added instead of working backward.",
-          "B": "54 multiplies 18 by 3. It should divide by 3 to find 10% and then multiply by 10."
+          "B": "48 is 18 + 30. The percent number was added instead of working backward.",
+          "C": "54 multiplies 18 by 3. It should divide by 3 to find 10% and then multiply by 10."
         }
       },
       {
@@ -5466,11 +5466,11 @@
         "question": "45 is 90% of what number?",
         "choices": {
           "A": "40",
-          "B": "50",
-          "C": "55",
+          "B": "55",
+          "C": "50",
           "D": "90"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "90% = 0.90. 45 divided by 0.90 = 50. Check: 0.90 x 50 = 45.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5482,7 +5482,7 @@
         ],
         "check": "Check: 50 x 90 = 4,500 and 4,500 / 100 = 45, which is the amount we started with.",
         "mistakes": {
-          "C": "55 is 45 + 10. The 10 from 10% was added on instead of working backward.",
+          "B": "55 is 45 + 10. The 10 from 10% was added on instead of working backward.",
           "D": "90 is the percent number itself, not the whole."
         }
       },
@@ -5491,12 +5491,12 @@
         "section": "math",
         "question": "A student answered 14 questions correctly, which was 70% of the test. How many questions were on the test?",
         "choices": {
-          "A": "18",
-          "B": "20",
+          "A": "20",
+          "B": "18",
           "C": "21",
           "D": "24"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "70% = 0.70. 14 divided by 0.70 = 20. Check: 0.70 x 20 = 14.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5516,12 +5516,12 @@
         "section": "math",
         "question": "5 is 50% of what number?",
         "choices": {
-          "A": "10",
-          "B": "2.5",
-          "C": "15",
-          "D": "25"
+          "A": "2.5",
+          "B": "15",
+          "C": "25",
+          "D": "10"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "50% = 0.5. 5 ÷ 0.5 = 10. Check: 0.5 × 10 = 5.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5532,9 +5532,9 @@
         ],
         "check": "Check: 10 x 50 = 500 and 500 / 100 = 5, which is the amount we started with.",
         "mistakes": {
-          "B": "2.5 is 50% of 5, which goes the wrong way. 5 is the part, so the whole must be bigger than 5.",
-          "C": "15 is 5 + 10. The 10 from 10% was added on instead of working backward.",
-          "D": "25 multiplies 5 by 5. It should divide by 5 to find 10% and then multiply by 10."
+          "A": "2.5 is 50% of 5, which goes the wrong way. 5 is the part, so the whole must be bigger than 5.",
+          "B": "15 is 5 + 10. The 10 from 10% was added on instead of working backward.",
+          "C": "25 multiplies 5 by 5. It should divide by 5 to find 10% and then multiply by 10."
         }
       },
       {
@@ -5542,8 +5542,8 @@
         "section": "math",
         "question": "9 is 10% of what number?",
         "choices": {
-          "B": "90",
           "A": "19",
+          "B": "90",
           "C": "9",
           "D": "0.9"
         },
@@ -5568,12 +5568,12 @@
         "section": "math",
         "question": "7 is 10% of what number?",
         "choices": {
-          "C": "70",
           "A": "17",
           "B": "7",
-          "D": "0.7"
+          "C": "0.7",
+          "D": "70"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "10% = 0.10. 7 ÷ 0.10 = 70. Check: 0.10 × 70 = 7.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5586,7 +5586,7 @@
         "mistakes": {
           "A": "17 is 7 + 10. The 10 from 10% was added on instead of working backward.",
           "B": "7 is the part given in the problem, not the whole.",
-          "D": "0.7 is 10% of 7, which goes the wrong way. 7 is the part, so the whole must be bigger than 7."
+          "C": "0.7 is 10% of 7, which goes the wrong way. 7 is the part, so the whole must be bigger than 7."
         }
       },
       {
@@ -5594,12 +5594,12 @@
         "section": "math",
         "question": "22 is 50% of what number?",
         "choices": {
-          "A": "44",
-          "B": "11",
+          "A": "11",
+          "B": "44",
           "C": "33",
           "D": "66"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "50% = 0.5. 22 ÷ 0.5 = 44. Check: 0.5 × 44 = 22.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5610,7 +5610,7 @@
         ],
         "check": "Check: 44 x 50 = 2,200 and 2,200 / 100 = 22, which is the amount we started with.",
         "mistakes": {
-          "B": "11 is 50% of 22, which goes the wrong way. 22 is the part, so the whole must be bigger than 22."
+          "A": "11 is 50% of 22, which goes the wrong way. 22 is the part, so the whole must be bigger than 22."
         }
       },
       {
@@ -5618,12 +5618,12 @@
         "section": "math",
         "question": "4 is 10% of what number?",
         "choices": {
-          "B": "40",
-          "A": "14",
+          "A": "40",
+          "B": "14",
           "C": "4",
           "D": "0.4"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "10% = 0.10. 4 ÷ 0.10 = 40. Check: 0.10 × 40 = 4.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5634,7 +5634,7 @@
         ],
         "check": "Check: 40 x 10 = 400 and 400 / 100 = 4, which is the amount we started with.",
         "mistakes": {
-          "A": "14 is 4 + 10. The 10 from 10% was added on instead of working backward.",
+          "B": "14 is 4 + 10. The 10 from 10% was added on instead of working backward.",
           "C": "4 is the part given in the problem, not the whole.",
           "D": "0.4 is 10% of 4, which goes the wrong way. 4 is the part, so the whole must be bigger than 4."
         }
@@ -5644,12 +5644,12 @@
         "section": "math",
         "question": "8 is 50% of what number?",
         "choices": {
-          "D": "16",
           "A": "4",
           "B": "12",
-          "C": "24"
+          "C": "16",
+          "D": "24"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "50% = 0.5. 8 ÷ 0.5 = 16. Check: 0.5 × 16 = 8.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5668,12 +5668,12 @@
         "section": "math",
         "question": "35 is 100% of what number?",
         "choices": {
-          "A": "35",
-          "B": "3.5",
-          "C": "70",
+          "A": "3.5",
+          "B": "70",
+          "C": "35",
           "D": "350"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "100% = 1. 35 ÷ 1 = 35. If 35 is the whole 100%, the number is 35.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5684,8 +5684,8 @@
         ],
         "check": "Check: 35 x 100 = 3,500 and 3,500 / 100 = 35, which is the amount we started with.",
         "mistakes": {
-          "B": "3.5 divides 35 by 10. 100% is the whole, so the whole is the same as the part.",
-          "C": "70 doubles 35. That would be right for 50%, not 100%.",
+          "A": "3.5 divides 35 by 10. 100% is the whole, so the whole is the same as the part.",
+          "B": "70 doubles 35. That would be right for 50%, not 100%.",
           "D": "350 is 35 x 10. That would be right if 35 were 10%, but here it is 100%."
         }
       },
@@ -5694,12 +5694,12 @@
         "section": "math",
         "question": "6 is 10% of what number?",
         "choices": {
-          "B": "60",
           "A": "16",
-          "C": "6",
-          "D": "0.6"
+          "B": "6",
+          "C": "0.6",
+          "D": "60"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "10% = 0.10. 6 ÷ 0.10 = 60. Check: 0.10 × 60 = 6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5711,8 +5711,8 @@
         "check": "Check: 60 x 10 = 600 and 600 / 100 = 6, which is the amount we started with.",
         "mistakes": {
           "A": "16 is 6 + 10. The 10 from 10% was added on instead of working backward.",
-          "C": "6 is the part given in the problem, not the whole.",
-          "D": "0.6 is 10% of 6, which goes the wrong way. 6 is the part, so the whole must be bigger than 6."
+          "B": "6 is the part given in the problem, not the whole.",
+          "C": "0.6 is 10% of 6, which goes the wrong way. 6 is the part, so the whole must be bigger than 6."
         }
       },
       {
@@ -5720,12 +5720,12 @@
         "section": "math",
         "question": "15 is 50% of what number?",
         "choices": {
-          "D": "30",
-          "A": "7.5",
-          "B": "22.5",
-          "C": "45"
+          "A": "30",
+          "B": "7.5",
+          "C": "22.5",
+          "D": "45"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "50% = 0.5. 15 ÷ 0.5 = 30. Check: 0.5 × 30 = 15.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5736,7 +5736,7 @@
         ],
         "check": "Check: 30 x 50 = 1,500 and 1,500 / 100 = 15, which is the amount we started with.",
         "mistakes": {
-          "A": "7.5 is 50% of 15, which goes the wrong way. 15 is the part, so the whole must be bigger than 15."
+          "B": "7.5 is 50% of 15, which goes the wrong way. 15 is the part, so the whole must be bigger than 15."
         }
       },
       {
@@ -5744,12 +5744,12 @@
         "section": "math",
         "question": "3 is 10% of what number?",
         "choices": {
-          "A": "30",
-          "B": "13",
+          "A": "13",
+          "B": "30",
           "C": "3",
           "D": "0.3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "10% = 0.10. 3 ÷ 0.10 = 30. Check: 0.10 × 30 = 3.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5760,7 +5760,7 @@
         ],
         "check": "Check: 30 x 10 = 300 and 300 / 100 = 3, which is the amount we started with.",
         "mistakes": {
-          "B": "13 is 3 + 10. The 10 from 10% was added on instead of working backward.",
+          "A": "13 is 3 + 10. The 10 from 10% was added on instead of working backward.",
           "C": "3 is the part given in the problem, not the whole.",
           "D": "0.3 is 10% of 3, which goes the wrong way. 3 is the part, so the whole must be bigger than 3."
         }
@@ -5770,12 +5770,12 @@
         "section": "math",
         "question": "20 is 100% of what number?",
         "choices": {
-          "B": "20",
-          "A": "2",
+          "A": "20",
+          "B": "2",
           "C": "40",
           "D": "200"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "100% = 1. 20 ÷ 1 = 20. If 20 is the whole 100%, the number is 20.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5786,7 +5786,7 @@
         ],
         "check": "Check: 20 x 100 = 2,000 and 2,000 / 100 = 20, which is the amount we started with.",
         "mistakes": {
-          "A": "2 divides 20 by 10. 100% is the whole, so the whole is the same as the part.",
+          "B": "2 divides 20 by 10. 100% is the whole, so the whole is the same as the part.",
           "C": "40 doubles 20. That would be right for 50%, not 100%.",
           "D": "200 is 20 x 10. That would be right if 20 were 10%, but here it is 100%."
         }
@@ -5796,12 +5796,12 @@
         "section": "math",
         "question": "11 is 50% of what number?",
         "choices": {
-          "D": "22",
           "A": "5.5",
-          "B": "16.5",
-          "C": "33"
+          "B": "22",
+          "C": "16.5",
+          "D": "33"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "50% = 0.5. 11 ÷ 0.5 = 22. Check: 0.5 × 22 = 11.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
@@ -5820,12 +5820,12 @@
         "section": "math",
         "question": "12 is 20% of what number?",
         "choices": {
-          "A": "60",
-          "B": "24",
-          "C": "48",
+          "A": "24",
+          "B": "48",
+          "C": "60",
           "D": "72"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "20% = 0.20. 12 ÷ 0.20 = 60. Check: 0.20 × 60 = 12.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5837,7 +5837,7 @@
         ],
         "check": "Check: 60 x 20 = 1,200 and 1,200 / 100 = 12, which is the amount we started with.",
         "mistakes": {
-          "B": "24 multiplies 12 by 2. It should divide by 2 to find 10% and then multiply by 10."
+          "A": "24 multiplies 12 by 2. It should divide by 2 to find 10% and then multiply by 10."
         }
       },
       {
@@ -5845,12 +5845,12 @@
         "section": "math",
         "question": "16 is 20% of what number?",
         "choices": {
-          "B": "80",
           "A": "32",
-          "C": "64",
-          "D": "96"
+          "B": "64",
+          "C": "96",
+          "D": "80"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "20% = 0.20. 16 ÷ 0.20 = 80. Check: 0.20 × 80 = 16.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5870,12 +5870,12 @@
         "section": "math",
         "question": "24 is 40% of what number?",
         "choices": {
-          "D": "60",
-          "A": "48",
-          "B": "72",
-          "C": "96"
+          "A": "60",
+          "B": "48",
+          "C": "72",
+          "D": "96"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "40% = 0.40. 24 ÷ 0.40 = 60. Check: 0.40 × 60 = 24.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5887,7 +5887,7 @@
         ],
         "check": "Check: 60 x 40 = 2,400 and 2,400 / 100 = 24, which is the amount we started with.",
         "mistakes": {
-          "C": "96 multiplies 24 by 4. It should divide by 4 to find 10% and then multiply by 10."
+          "D": "96 multiplies 24 by 4. It should divide by 4 to find 10% and then multiply by 10."
         }
       },
       {
@@ -5895,12 +5895,12 @@
         "section": "math",
         "question": "45 is 90% of what number?",
         "choices": {
-          "A": "50",
-          "B": "40",
-          "C": "55",
+          "A": "40",
+          "B": "55",
+          "C": "50",
           "D": "90"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "90% = 0.90. 45 ÷ 0.90 = 50. Check: 0.90 × 50 = 45.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5912,7 +5912,7 @@
         ],
         "check": "Check: 50 x 90 = 4,500 and 4,500 / 100 = 45, which is the amount we started with.",
         "mistakes": {
-          "C": "55 is 45 + 10. The 10 from 10% was added on instead of working backward.",
+          "B": "55 is 45 + 10. The 10 from 10% was added on instead of working backward.",
           "D": "90 is the percent number itself, not the whole."
         }
       },
@@ -5921,12 +5921,12 @@
         "section": "math",
         "question": "14 is 70% of what number?",
         "choices": {
-          "B": "20",
           "A": "18",
-          "C": "21",
-          "D": "28"
+          "B": "21",
+          "C": "28",
+          "D": "20"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "70% = 0.70. 14 ÷ 0.70 = 20. Check: 0.70 × 20 = 14.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5943,12 +5943,12 @@
         "section": "math",
         "question": "12 is 30% of what number?",
         "choices": {
-          "C": "40",
           "A": "30",
-          "B": "36",
+          "B": "40",
+          "C": "36",
           "D": "48"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "30% = 0.30. 12 ÷ 0.30 = 40. Check: 0.30 × 40 = 12.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -5961,7 +5961,7 @@
         "check": "Check: 40 x 30 = 1,200 and 1,200 / 100 = 12, which is the amount we started with.",
         "mistakes": {
           "A": "30 is the percent number itself, not the whole.",
-          "B": "36 multiplies 12 by 3. It should divide by 3 to find 10% and then multiply by 10."
+          "C": "36 multiplies 12 by 3. It should divide by 3 to find 10% and then multiply by 10."
         }
       },
       {
@@ -5996,12 +5996,12 @@
         "section": "math",
         "question": "42 is 70% of what number?",
         "choices": {
-          "B": "60",
           "A": "49",
-          "C": "54",
+          "B": "54",
+          "C": "60",
           "D": "70"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "70% = 0.70. 42 ÷ 0.70 = 60. Check: 0.70 × 60 = 42.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -6021,10 +6021,10 @@
         "section": "math",
         "question": "27 is 90% of what number?",
         "choices": {
-          "D": "30",
           "A": "24",
           "B": "33",
-          "C": "36"
+          "C": "36",
+          "D": "30"
         },
         "correctAnswer": "D",
         "explanation": "90% = 0.90. 27 ÷ 0.90 = 30. Check: 0.90 × 30 = 27.",
@@ -6043,12 +6043,12 @@
         "section": "math",
         "question": "28 is 40% of what number?",
         "choices": {
-          "A": "70",
-          "B": "56",
+          "A": "56",
+          "B": "70",
           "C": "84",
           "D": "112"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "40% = 0.40. 28 ÷ 0.40 = 70. Check: 0.40 × 70 = 28.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -6068,12 +6068,12 @@
         "section": "math",
         "question": "36 is 60% of what number?",
         "choices": {
-          "B": "60",
-          "A": "48",
+          "A": "60",
+          "B": "48",
           "C": "72",
           "D": "90"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "60% = 0.60. 36 ÷ 0.60 = 60. Check: 0.60 × 60 = 36.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
@@ -6090,10 +6090,10 @@
         "section": "math",
         "question": "30 is 60% of what number?",
         "choices": {
-          "D": "50",
           "A": "40",
           "B": "55",
-          "C": "48"
+          "C": "48",
+          "D": "50"
         },
         "correctAnswer": "D",
         "explanation": "60% = 0.60. 30 ÷ 0.60 = 50. Check: 0.60 × 50 = 30.",
@@ -6115,12 +6115,12 @@
         "section": "math",
         "question": "18 is 25% of what number?",
         "choices": {
-          "A": "72",
-          "B": "45",
+          "A": "45",
+          "B": "72",
           "C": "54",
           "D": "90"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "25% = 0.25. 18 ÷ 0.25 = 72. Check: 0.25 × 72 = 18.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -6136,12 +6136,12 @@
         "section": "math",
         "question": "27 is 75% of what number?",
         "choices": {
-          "B": "36",
           "A": "20",
-          "C": "32",
+          "B": "32",
+          "C": "36",
           "D": "40"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "75% = 0.75. 27 ÷ 0.75 = 36. Check: 0.75 × 36 = 27.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -6158,12 +6158,12 @@
         "section": "math",
         "question": "9 is 5% of what number?",
         "choices": {
-          "D": "180",
           "A": "45",
           "B": "90",
-          "C": "450"
+          "C": "180",
+          "D": "450"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "5% = 0.05. 9 ÷ 0.05 = 180. Check: 0.05 × 180 = 9.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
@@ -6204,8 +6204,8 @@
         "section": "math",
         "question": "A team won 21 games, which was 75% of all games. How many games did they play?",
         "choices": {
-          "B": "28",
           "A": "16",
+          "B": "28",
           "C": "24",
           "D": "32"
         },
@@ -6226,12 +6226,12 @@
         "section": "math",
         "question": "16 is 5% of what number?",
         "choices": {
-          "C": "320",
           "A": "80",
           "B": "160",
-          "D": "640"
+          "C": "640",
+          "D": "320"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "5% = 0.05. 16 ÷ 0.05 = 320. Check: 0.05 × 320 = 16.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",

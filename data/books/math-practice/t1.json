@@ -10,11 +10,11 @@
         "question": "Add: 3.4 + 5.27",
         "choices": {
           "A": "8.31",
-          "B": "8.67",
-          "C": "8.61",
-          "D": "9.27"
+          "B": "8.61",
+          "C": "9.27",
+          "D": "8.67"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Line up the decimals: 3.40 + 5.27. Adding gives 8.67.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -34,12 +34,12 @@
         "section": "math",
         "question": "Subtract: 12.5 - 4.83",
         "choices": {
-          "A": "8.67",
-          "B": "7.67",
+          "A": "7.67",
+          "B": "8.67",
           "C": "8.33",
           "D": "7.33"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Line up as 12.50 - 4.83. Subtracting gives 7.67.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -55,7 +55,7 @@
         "work": "  12.50\n-  4.83\n-------\n   7.67",
         "check": "Check by adding back: 7.67 + 4.83 = 12.50.",
         "mistakes": {
-          "A": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+          "B": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
         }
       },
       {
@@ -64,11 +64,11 @@
         "question": "Multiply: 0.6 x 0.7",
         "choices": {
           "A": "4.2",
-          "B": "0.13",
-          "C": "0.42",
+          "B": "0.42",
+          "C": "0.13",
           "D": "0.042"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "6 x 7 = 42, and there are 2 decimal places total, so 0.42.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -89,11 +89,11 @@
         "question": "Multiply: 1.2 x 0.05",
         "choices": {
           "A": "0.6",
-          "B": "0.06",
-          "C": "0.006",
+          "B": "0.006",
+          "C": "0.06",
           "D": "6.0"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "12 x 5 = 60, with 3 decimal places total: 0.060 = 0.06.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -106,7 +106,7 @@
         "check": "Check: multiplying 1.2 by a number less than 1 should give an answer less than 1.2. 0.06 fits.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
         }
       },
@@ -116,11 +116,11 @@
         "question": "Add: 4.25 + 0.7",
         "choices": {
           "A": "4.32",
-          "B": "4.95",
-          "C": "5.25",
-          "D": "11.25"
+          "B": "5.25",
+          "C": "11.25",
+          "D": "4.95"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Line up as 4.25 + 0.70 = 4.95.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -172,11 +172,11 @@
         "question": "Multiply: 0.3 x 0.3",
         "choices": {
           "A": "0.9",
-          "B": "0.6",
-          "C": "0.09",
+          "B": "0.09",
+          "C": "0.6",
           "D": "0.009"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "3 x 3 = 9, with 2 decimal places total: 0.09.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -188,7 +188,7 @@
         "check": "Check: multiplying 0.3 by a number less than 1 should give an answer less than 0.3. 0.09 fits.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "B": "This is what you get by adding the two numbers. The question asks you to multiply.",
+          "C": "This is what you get by adding the two numbers. The question asks you to multiply.",
           "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
         }
       },
@@ -198,11 +198,11 @@
         "question": "Multiply: 2.5 x 4",
         "choices": {
           "A": "1.0",
-          "B": "10",
-          "C": "100",
+          "B": "100",
+          "C": "10",
           "D": "8.5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "25 x 4 = 100, with 1 decimal place: 10.0 = 10.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -215,7 +215,7 @@
         "check": "Check: multiplying 2.5 by a number more than 1 should give an answer more than 2.5. 10 fits.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
         }
       },
       {
@@ -252,12 +252,12 @@
         "section": "math",
         "question": "Multiply: 1.5 x 1.5",
         "choices": {
-          "A": "2.25",
-          "B": "3.0",
+          "A": "3.0",
+          "B": "2.25",
           "C": "1.25",
           "D": "22.5"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "15 x 15 = 225, with 2 decimal places total: 2.25.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -268,7 +268,7 @@
         ],
         "check": "Check: multiplying 1.5 by a number more than 1 should give an answer more than 1.5. 2.25 fits.",
         "mistakes": {
-          "B": "This is what you get by adding the two numbers. The question asks you to multiply.",
+          "A": "This is what you get by adding the two numbers. The question asks you to multiply.",
           "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
         }
       },
@@ -279,10 +279,10 @@
         "choices": {
           "A": "8.1",
           "B": "8.11",
-          "C": "9.11",
-          "D": "9.1"
+          "C": "9.1",
+          "D": "9.11"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "6.3 + 2.8: 3+8=11, write 1 carry 1; 6+2+1=9, so 9.1.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -296,7 +296,7 @@
         "check": "Check by rounding each number: 6 + 3 = 9. 9.1 is close to that.",
         "mistakes": {
           "A": "This is close. Check each column again and make sure every carried 1 was added.",
-          "C": "This is close. Check each column again and make sure every carried 1 was added."
+          "D": "This is close. Check each column again and make sure every carried 1 was added."
         }
       },
       {
@@ -306,10 +306,10 @@
         "choices": {
           "A": "0.90",
           "B": "0.10",
-          "C": "1.0",
-          "D": "1.10"
+          "C": "1.10",
+          "D": "1.0"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "0.45 + 0.55 = 1.00 = 1.0.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -326,7 +326,7 @@
         "mistakes": {
           "A": "This is close. Check each column again and make sure every carried 1 was added.",
           "B": "The digits were added without lining up the decimal points first.",
-          "D": "This is close. Check each column again and make sure every carried 1 was added."
+          "C": "This is close. Check each column again and make sure every carried 1 was added."
         }
       },
       {
@@ -360,12 +360,12 @@
         "section": "math",
         "question": "Subtract: 10 - 3.6",
         "choices": {
-          "A": "7.4",
-          "B": "6.6",
-          "C": "6.4",
+          "A": "6.4",
+          "B": "7.4",
+          "C": "6.6",
           "D": "7.6"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "Write 10 as 10.0: 10.0 - 3.6 = 6.4.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -380,7 +380,7 @@
         "work": "  10.0\n-  3.6\n------\n   6.4",
         "check": "Check by adding back: 6.4 + 3.6 = 10.0.",
         "mistakes": {
-          "A": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
+          "B": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
         }
       },
       {
@@ -389,11 +389,11 @@
         "question": "Multiply: 0.4 x 0.2",
         "choices": {
           "A": "0.8",
-          "B": "0.008",
-          "C": "0.08",
+          "B": "0.08",
+          "C": "0.008",
           "D": "0.6"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "4 x 2 = 8, with 2 decimal places total: 0.08.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -405,7 +405,7 @@
         "check": "Check: multiplying 0.4 by a number less than 1 should give an answer less than 0.4. 0.08 fits.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
           "D": "This is what you get by adding the two numbers. The question asks you to multiply."
         }
       },
@@ -416,10 +416,10 @@
         "choices": {
           "A": "0.15",
           "B": "15",
-          "C": "1.5",
-          "D": "3.5"
+          "C": "3.5",
+          "D": "1.5"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "3 x 5 = 15, with 1 decimal place: 1.5.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -432,7 +432,7 @@
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
           "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "D": "This is what you get by adding the two numbers. The question asks you to multiply."
+          "C": "This is what you get by adding the two numbers. The question asks you to multiply."
         }
       },
       {
@@ -440,12 +440,12 @@
         "section": "math",
         "question": "Add: 12.6 + 7.45",
         "choices": {
-          "A": "19.05",
-          "B": "20.05",
+          "A": "20.05",
+          "B": "19.05",
           "C": "20.5",
           "D": "19.55"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Line up as 12.60 + 7.45 = 20.05.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -461,7 +461,7 @@
         "work": "  12.60\n+  7.45\n-------\n  20.05",
         "check": "Check by rounding each number: 13 + 7 = 20. 20.05 is close to that.",
         "mistakes": {
-          "A": "This is close. Check each column again and make sure every carried 1 was added."
+          "B": "This is close. Check each column again and make sure every carried 1 was added."
         }
       },
       {
@@ -469,12 +469,12 @@
         "section": "math",
         "question": "Subtract: 15.2 - 6.75",
         "choices": {
-          "A": "8.45",
-          "B": "9.45",
+          "A": "9.45",
+          "B": "8.45",
           "C": "8.55",
           "D": "9.55"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Line up as 15.20 - 6.75 = 8.45.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -490,7 +490,7 @@
         "work": "  15.20\n-  6.75\n-------\n   8.45",
         "check": "Check by adding back: 8.45 + 6.75 = 15.20.",
         "mistakes": {
-          "B": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "A": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
           "C": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
         }
       },
@@ -526,10 +526,10 @@
         "choices": {
           "A": "2.5",
           "B": "15.6",
-          "C": "1.5",
-          "D": "1.56"
+          "C": "1.56",
+          "D": "1.5"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "12 x 13 = 156, with 2 decimal places total: 1.56.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -550,11 +550,11 @@
         "question": "Add: 0.9 + 0.85 + 0.05",
         "choices": {
           "A": "1.7",
-          "B": "1.8",
-          "C": "1.85",
-          "D": "1.9"
+          "B": "1.85",
+          "C": "1.9",
+          "D": "1.8"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "0.90 + 0.85 = 1.75, plus 0.05 = 1.80.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -571,7 +571,7 @@
         "check": "Check by rounding each number: 1 + 1 + 0 = 2. 1.8 is close to that.",
         "mistakes": {
           "A": "This is close. Check each column again and make sure every carried 1 was added.",
-          "D": "This is close. Check each column again and make sure every carried 1 was added."
+          "C": "This is close. Check each column again and make sure every carried 1 was added."
         }
       },
       {
@@ -609,11 +609,11 @@
         "question": "Multiply: 5 x 1.25",
         "choices": {
           "A": "5.25",
-          "B": "6.25",
-          "C": "62.5",
+          "B": "62.5",
+          "C": "6.25",
           "D": "6.5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "5 x 125 = 625, with 2 decimal places: 6.25.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -624,7 +624,7 @@
         ],
         "check": "Check: multiplying 5 by a number more than 1 should give an answer more than 5. 6.25 fits.",
         "mistakes": {
-          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
         }
       },
       {
@@ -632,12 +632,12 @@
         "section": "math",
         "question": "Add: 8.99 + 1.01",
         "choices": {
-          "A": "9.00",
-          "B": "10.0",
+          "A": "10.0",
+          "B": "9.00",
           "C": "9.99",
           "D": "10.10"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "8.99 + 1.01 = 10.00 = 10.0.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -653,7 +653,7 @@
         "work": "   8.99\n+  1.01\n-------\n  10.00",
         "check": "Check by rounding each number: 9 + 1 = 10. 10 is close to that.",
         "mistakes": {
-          "A": "This is close. Check each column again and make sure every carried 1 was added.",
+          "B": "This is close. Check each column again and make sure every carried 1 was added.",
           "C": "This is close. Check each column again and make sure every carried 1 was added.",
           "D": "This is close. Check each column again and make sure every carried 1 was added."
         }
@@ -663,12 +663,12 @@
         "section": "math",
         "question": "Subtract: 4 - 0.07",
         "choices": {
-          "A": "3.93",
-          "B": "3.03",
-          "C": "3.97",
-          "D": "4.07"
+          "A": "3.03",
+          "B": "3.97",
+          "C": "4.07",
+          "D": "3.93"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Write 4 as 4.00: 4.00 - 0.07 = 3.93.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -683,7 +683,7 @@
         "work": "  4.00\n- 0.07\n------\n  3.93",
         "check": "Check by adding back: 3.93 + 0.07 = 4.00.",
         "mistakes": {
-          "D": "This is what you get by adding. The question asks you to subtract."
+          "C": "This is what you get by adding. The question asks you to subtract."
         }
       },
       {
@@ -692,11 +692,11 @@
         "question": "Multiply: 0.25 x 0.4",
         "choices": {
           "A": "1.0",
-          "B": "0.001",
-          "C": "0.01",
-          "D": "0.1"
+          "B": "0.1",
+          "C": "0.001",
+          "D": "0.01"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "25 x 4 = 100, with 3 decimal places total: 0.100 = 0.1.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -709,8 +709,8 @@
         "check": "Check: multiplying 0.25 by a number less than 1 should give an answer less than 0.25. 0.1 fits.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
         }
       },
       {
@@ -719,11 +719,11 @@
         "question": "Multiply: 0.12 x 0.5",
         "choices": {
           "A": "0.6",
-          "B": "0.06",
-          "C": "0.006",
+          "B": "0.006",
+          "C": "0.06",
           "D": "0.066"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "12 x 5 = 60, with 3 decimal places total: 0.060 = 0.06.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -736,7 +736,7 @@
         "check": "Check: multiplying 0.12 by a number less than 1 should give an answer less than 0.12. 0.06 fits.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
         }
       },
       {
@@ -744,12 +744,12 @@
         "section": "math",
         "question": "Subtract: 20.1 - 13.46",
         "choices": {
-          "A": "7.64",
-          "B": "6.64",
+          "A": "6.64",
+          "B": "7.64",
           "C": "6.74",
           "D": "7.36"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Line up as 20.10 - 13.46 = 6.64.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -765,7 +765,7 @@
         "work": "  20.10\n- 13.46\n-------\n   6.64",
         "check": "Check by adding back: 6.64 + 13.46 = 20.10.",
         "mistakes": {
-          "A": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
+          "B": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1.",
           "C": "This is close. A regrouping step was missed: when you take 1 from the next place, that place goes down by 1."
         }
       },
@@ -776,10 +776,10 @@
         "choices": {
           "A": "0.12",
           "B": "12",
-          "C": "1.2",
-          "D": "1.3"
+          "C": "1.3",
+          "D": "1.2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "15 x 8 = 120, with 2 decimal places total: 1.20 = 1.2.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -801,11 +801,11 @@
         "question": "Which sum is correct?",
         "choices": {
           "A": "0.5 + 0.5 = 0.55",
-          "B": "0.5 + 0.5 = 0.10",
-          "C": "0.5 + 0.5 = 1.0",
+          "B": "0.5 + 0.5 = 1.0",
+          "C": "0.5 + 0.5 = 0.10",
           "D": "0.5 + 0.5 = 10"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "0.5 + 0.5 = 1.0; the others misplace the decimal point.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -822,11 +822,11 @@
         "question": "When multiplying 0.3 x 0.3, how many decimal places does the answer have?",
         "choices": {
           "A": "1",
-          "B": "2",
-          "C": "0",
+          "B": "0",
+          "C": "2",
           "D": "3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Each factor has 1 decimal place, so the product has 1+1 = 2 places (0.09).",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -873,12 +873,12 @@
         "section": "math",
         "question": "Multiply: 4.5 x 2",
         "choices": {
-          "A": "9.0",
-          "B": "8.5",
-          "C": "90",
-          "D": "6.5"
+          "A": "8.5",
+          "B": "90",
+          "C": "6.5",
+          "D": "9.0"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "45 x 2 = 90, with 1 decimal place: 9.0.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -890,8 +890,8 @@
         ],
         "check": "Check: multiplying 4.5 by a number more than 1 should give an answer more than 4.5. 9 fits.",
         "mistakes": {
-          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "D": "This is what you get by adding the two numbers. The question asks you to multiply."
+          "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
+          "C": "This is what you get by adding the two numbers. The question asks you to multiply."
         }
       },
       {
@@ -899,12 +899,12 @@
         "section": "math",
         "question": "Subtract: 6.4 - 6.04",
         "choices": {
-          "A": "0.36",
-          "B": "0.40",
+          "A": "0.40",
+          "B": "0.36",
           "C": "0.46",
           "D": "1.36"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Line up as 6.40 - 6.04 = 0.36.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -930,10 +930,10 @@
         "choices": {
           "A": "1.5",
           "B": "56",
-          "C": "0.56",
-          "D": "5.6"
+          "C": "5.6",
+          "D": "0.56"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "7 x 8 = 56, with 1 decimal place: 5.6.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -945,7 +945,7 @@
         "check": "Check: multiplying 0.7 by a number more than 1 should give an answer more than 0.7. 5.6 fits.",
         "mistakes": {
           "B": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
+          "D": "The digits are right, but the decimal point is in the wrong place. Count the decimal places in both numbers."
         }
       },
       {
@@ -1009,12 +1009,12 @@
         "section": "math",
         "question": "Subtract: 9.3 - 0.45",
         "choices": {
-          "A": "8.85",
-          "B": "9.15",
+          "A": "9.15",
+          "B": "8.85",
           "C": "8.95",
           "D": "8.75"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Line up as 9.30 - 0.45 = 8.85.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1040,10 +1040,10 @@
         "choices": {
           "A": "4.25",
           "B": "4.0",
-          "C": "5.5",
-          "D": "4.5"
+          "C": "4.5",
+          "D": "5.5"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "1.50 + 2.75 = 4.25, plus 0.25 = 4.50.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -1059,7 +1059,7 @@
         "work": "  1.50\n  2.75\n+ 0.25\n------\n  4.50",
         "check": "Check by rounding each number: 2 + 3 + 0 = 5. 4.5 is close to that.",
         "mistakes": {
-          "C": "This is close. Check each column again and make sure every carried 1 was added."
+          "D": "This is close. Check each column again and make sure every carried 1 was added."
         }
       },
       {
@@ -1120,11 +1120,11 @@
         "question": "Divide: 6.4 / 0.8",
         "choices": {
           "A": "0.8",
-          "B": "8",
-          "C": "80",
+          "B": "80",
+          "C": "8",
           "D": "0.08"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Move both decimals 1 place: 64 / 8 = 8.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1135,7 +1135,7 @@
         "check": "Check by multiplying back: 8 x 0.8 = 6.4.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
@@ -1144,12 +1144,12 @@
         "section": "math",
         "question": "Divide: 12.5 / 0.5",
         "choices": {
-          "A": "2.5",
-          "B": "25",
+          "A": "25",
+          "B": "2.5",
           "C": "250",
           "D": "6.25"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Move both decimals 1 place: 125 / 5 = 25.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1163,7 +1163,7 @@
         ],
         "check": "Check by multiplying back: 25 x 0.5 = 12.5.",
         "mistakes": {
-          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "This is what you get by multiplying. The question asks you to divide."
         }
@@ -1175,10 +1175,10 @@
         "choices": {
           "A": "3",
           "B": "0.3",
-          "C": "30",
-          "D": "300"
+          "C": "300",
+          "D": "30"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Move both decimals 2 places: 90 / 3 = 30.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -1193,7 +1193,7 @@
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
       {
@@ -1341,11 +1341,11 @@
         "question": "Divide: 0.84 / 0.4",
         "choices": {
           "A": "21",
-          "B": "2.1",
-          "C": "0.21",
-          "D": "2.4"
+          "B": "0.21",
+          "C": "2.4",
+          "D": "2.1"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move both decimals 1 place: 8.4 / 4 = 2.1.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1360,7 +1360,7 @@
         "check": "Check by multiplying back: 2.1 x 0.4 = 0.84.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
       {
@@ -1388,11 +1388,11 @@
         "question": "Divide: 81 / 9",
         "choices": {
           "A": "8",
-          "B": "7",
-          "C": "10",
-          "D": "9"
+          "B": "9",
+          "C": "7",
+          "D": "10"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "9 x 9 = 81, so 81 / 9 = 9.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -1434,11 +1434,11 @@
         "question": "Divide: 9.6 / 0.8",
         "choices": {
           "A": "1.2",
-          "B": "0.12",
-          "C": "120",
-          "D": "12"
+          "B": "12",
+          "C": "0.12",
+          "D": "120"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "Move both decimals 1 place: 96 / 8 = 12.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1449,8 +1449,8 @@
         "check": "Check by multiplying back: 12 x 0.8 = 9.6.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
       {
@@ -1458,12 +1458,12 @@
         "section": "math",
         "question": "Divide: 1.5 / 0.5",
         "choices": {
-          "A": "3",
-          "B": "0.3",
-          "C": "30",
+          "A": "0.3",
+          "B": "30",
+          "C": "3",
           "D": "0.03"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "Move both decimals 1 place: 15 / 5 = 3.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -1473,8 +1473,8 @@
         ],
         "check": "Check by multiplying back: 3 x 0.5 = 1.5.",
         "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
@@ -1503,11 +1503,11 @@
         "question": "Divide: 4.5 / 9",
         "choices": {
           "A": "5",
-          "B": "0.5",
-          "C": "0.05",
+          "B": "0.05",
+          "C": "0.5",
           "D": "2"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "45 / 9 = 5, keep 1 decimal place: 0.5.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -1521,7 +1521,7 @@
         "check": "Check by multiplying back: 0.5 x 9 = 4.5.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+          "B": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
         }
       },
       {
@@ -1557,11 +1557,11 @@
         "question": "Divide: 2.4 / 0.06",
         "choices": {
           "A": "4",
-          "B": "0.4",
-          "C": "40",
+          "B": "40",
+          "C": "0.4",
           "D": "400"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "Move both decimals 2 places: 240 / 6 = 40.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -1576,7 +1576,7 @@
         "check": "Check by multiplying back: 40 x 0.06 = 2.4.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
@@ -1585,12 +1585,12 @@
         "section": "math",
         "question": "Divide: 63 / 4",
         "choices": {
-          "A": "15.5",
-          "B": "15.25",
-          "C": "16.25",
-          "D": "15.75"
+          "A": "15.75",
+          "B": "15.5",
+          "C": "15.25",
+          "D": "16.25"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "4 x 15 = 60, remainder 3; 3/4 = 0.75, so 15.75.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1611,11 +1611,11 @@
         "question": "Divide: 8 / 0.25",
         "choices": {
           "A": "2",
-          "B": "32",
-          "C": "4",
-          "D": "16"
+          "B": "4",
+          "C": "16",
+          "D": "32"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move both decimals 2 places: 800 / 25 = 32.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -1637,12 +1637,12 @@
         "section": "math",
         "question": "Divide: 1.44 / 0.12",
         "choices": {
-          "A": "12",
-          "B": "1.2",
-          "C": "120",
+          "A": "1.2",
+          "B": "120",
+          "C": "12",
           "D": "0.12"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "Move both decimals 2 places: 144 / 12 = 12.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -1652,8 +1652,8 @@
         ],
         "check": "Check by multiplying back: 12 x 0.12 = 1.44.",
         "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
@@ -1663,11 +1663,11 @@
         "question": "Divide: 35 / 4",
         "choices": {
           "A": "8.25",
-          "B": "8.5",
-          "C": "9.25",
-          "D": "8.75"
+          "B": "8.75",
+          "C": "8.5",
+          "D": "9.25"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "4 x 8 = 32, remainder 3; 3/4 = 0.75, so 8.75.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1687,12 +1687,12 @@
         "section": "math",
         "question": "Divide: 0.6 / 0.2",
         "choices": {
-          "A": "0.3",
-          "B": "3",
+          "A": "3",
+          "B": "0.3",
           "C": "30",
           "D": "0.03"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Move both decimals 1 place: 6 / 2 = 3.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -1702,7 +1702,7 @@
         ],
         "check": "Check by multiplying back: 3 x 0.2 = 0.6.",
         "mistakes": {
-          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
@@ -1713,11 +1713,11 @@
         "question": "Divide: 7 / 0.5",
         "choices": {
           "A": "3.5",
-          "B": "14",
-          "C": "1.4",
-          "D": "35"
+          "B": "1.4",
+          "C": "35",
+          "D": "14"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Move both decimals 1 place: 70 / 5 = 14.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1731,7 +1731,7 @@
         "check": "Check by multiplying back: 14 x 0.5 = 7.",
         "mistakes": {
           "A": "This is what you get by multiplying. The question asks you to divide.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
       {
@@ -1739,12 +1739,12 @@
         "section": "math",
         "question": "Divide: 15 / 0.03",
         "choices": {
-          "A": "5",
-          "B": "50",
-          "C": "500",
+          "A": "500",
+          "B": "5",
+          "C": "50",
           "D": "5000"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "Move both decimals 2 places: 1500 / 3 = 500.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -1759,8 +1759,8 @@
         ],
         "check": "Check by multiplying back: 500 x 0.03 = 15.",
         "mistakes": {
-          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
@@ -1771,10 +1771,10 @@
         "choices": {
           "A": "1.6",
           "B": "6",
-          "C": "0.06",
-          "D": "0.6"
+          "C": "0.6",
+          "D": "0.06"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "42 / 7 = 6, keep 1 decimal place: 0.6.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -1788,7 +1788,7 @@
         "check": "Check by multiplying back: 0.6 x 7 = 4.2.",
         "mistakes": {
           "B": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+          "D": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
         }
       },
       {
@@ -1820,11 +1820,11 @@
         "question": "Divide: 3.6 / 0.4",
         "choices": {
           "A": "0.9",
-          "B": "90",
-          "C": "9",
+          "B": "9",
+          "C": "90",
           "D": "0.09"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "Move both decimals 1 place: 36 / 4 = 9.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1835,7 +1835,7 @@
         "check": "Check by multiplying back: 9 x 0.4 = 3.6.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
@@ -1844,12 +1844,12 @@
         "section": "math",
         "question": "Divide: 5 / 8",
         "choices": {
-          "A": "0.625",
-          "B": "0.8",
-          "C": "1.6",
+          "A": "0.8",
+          "B": "1.6",
+          "C": "0.625",
           "D": "0.58"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "5 / 8 = 0.625 (8 goes into 5.000 exactly 0.625 times).",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -1892,10 +1892,10 @@
         "choices": {
           "A": "0.25",
           "B": "2.5",
-          "C": "4",
-          "D": "0.4"
+          "C": "0.4",
+          "D": "4"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Move both decimals 2 places: 100 / 25 = 4.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -1906,7 +1906,7 @@
         "check": "Check by multiplying back: 4 x 0.25 = 1.",
         "mistakes": {
           "A": "This is what you get by multiplying. The question asks you to divide.",
-          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
       {
@@ -1915,11 +1915,11 @@
         "question": "Divide: 9.9 / 3",
         "choices": {
           "A": "33",
-          "B": "3.3",
-          "C": "0.33",
-          "D": "3.0"
+          "B": "0.33",
+          "C": "3.0",
+          "D": "3.3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "99 / 3 = 33, keep 1 decimal place: 3.3.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -1933,7 +1933,7 @@
         "check": "Check by multiplying back: 3.3 x 3 = 9.9.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+          "B": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
         }
       },
       {
@@ -2018,12 +2018,12 @@
         "section": "math",
         "question": "Divide: 27 / 4",
         "choices": {
-          "A": "6.75",
-          "B": "6.5",
+          "A": "6.5",
+          "B": "6.75",
           "C": "7.25",
           "D": "6.25"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "4 x 6 = 24, remainder 3; 3/4 = 0.75, so 6.75.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "medium",
@@ -2044,11 +2044,11 @@
         "question": "Divide: 0.49 / 0.7",
         "choices": {
           "A": "7",
-          "B": "0.7",
-          "C": "0.07",
+          "B": "0.07",
+          "C": "0.7",
           "D": "70"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Move both decimals 1 place: 4.9 / 7 = 0.7.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "hard",
@@ -2063,7 +2063,7 @@
         "check": "Check by multiplying back: 0.7 x 0.7 = 0.49.",
         "mistakes": {
           "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
-          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
           "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
         }
       },
@@ -2099,10 +2099,10 @@
         "choices": {
           "A": "2",
           "B": "5",
-          "C": "20",
-          "D": "50"
+          "C": "50",
+          "D": "20"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Move both decimals 1 place: 100 / 5 = 20.",
         "standard": "MA.6.NSO.2.1",
         "difficulty": "easy",
@@ -2155,11 +2155,11 @@
         "question": "Multiply: 1/2 x 4/5",
         "choices": {
           "A": "5/7",
-          "B": "2/5",
-          "C": "4/10",
+          "B": "4/10",
+          "C": "2/5",
           "D": "1/5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "1x4=4 over 2x5=10, and 4/10 simplifies to 2/5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -2177,11 +2177,11 @@
         "question": "Multiply: 3/4 x 2/9",
         "choices": {
           "A": "5/13",
-          "B": "6/13",
-          "C": "1/6",
+          "B": "1/6",
+          "C": "6/13",
           "D": "5/36"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "3x2=6 over 4x9=36, and 6/36 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -2198,12 +2198,12 @@
         "section": "math",
         "question": "Multiply: 5/6 x 3/10",
         "choices": {
-          "A": "1/4",
-          "B": "8/16",
-          "C": "15/16",
-          "D": "1/2"
+          "A": "8/16",
+          "B": "15/16",
+          "C": "1/2",
+          "D": "1/4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "5x3=15 over 6x10=60, and 15/60 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -2316,11 +2316,11 @@
         "question": "Multiply: 7/10 x 5/14",
         "choices": {
           "A": "12/24",
-          "B": "1/4",
-          "C": "35/24",
+          "B": "35/24",
+          "C": "1/4",
           "D": "1/2"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "7x5=35 over 10x14=140, and 35/140 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -2388,10 +2388,10 @@
         "choices": {
           "A": "3/8",
           "B": "2/8",
-          "C": "2/15",
-          "D": "1/5"
+          "C": "1/5",
+          "D": "2/15"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "2x1=2 over 5x3=15, which is 2/15.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -2408,12 +2408,12 @@
         "section": "math",
         "question": "Multiply: 3/4 x 1/2",
         "choices": {
-          "A": "3/8",
-          "B": "4/6",
-          "C": "3/6",
+          "A": "4/6",
+          "B": "3/6",
+          "C": "3/8",
           "D": "1/2"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "3x1=3 over 4x2=8, which is 3/8.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -2452,12 +2452,12 @@
         "section": "math",
         "question": "Multiply: 2/3 x 6",
         "choices": {
-          "A": "4",
-          "B": "12",
-          "C": "8/3",
-          "D": "2/18"
+          "A": "12",
+          "B": "8/3",
+          "C": "2/18",
+          "D": "4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Write 6 as 6/1: 2x6=12 over 3x1=3, and 12/3 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -2470,7 +2470,7 @@
         ],
         "check": "Check: 2/3 of 6 should be smaller than 6. 4 fits.",
         "mistakes": {
-          "D": "This is what you get by dividing. The question asks you to multiply."
+          "C": "This is what you get by dividing. The question asks you to multiply."
         }
       },
       {
@@ -2478,12 +2478,12 @@
         "section": "math",
         "question": "Multiply: 3/8 x 4/9",
         "choices": {
-          "A": "7/72",
-          "B": "7/17",
-          "C": "12/72",
-          "D": "1/6"
+          "A": "1/6",
+          "B": "7/72",
+          "C": "7/17",
+          "D": "12/72"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "3x4=12 over 8x9=72, and 12/72 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -2500,12 +2500,12 @@
         "section": "math",
         "question": "Multiply: 5/8 x 2/5",
         "choices": {
-          "A": "1/4",
-          "B": "7/13",
+          "A": "7/13",
+          "B": "1/4",
           "C": "10/40",
           "D": "1/2"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "5x2=10 over 8x5=40, and 10/40 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -2548,10 +2548,10 @@
         "choices": {
           "A": "9/13",
           "B": "2/3",
-          "C": "20/40",
-          "D": "1/2"
+          "C": "1/2",
+          "D": "20/40"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "4x5=20 over 5x8=40, and 20/40 simplifies to 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -2569,11 +2569,11 @@
         "question": "Multiply: 2/9 x 3/4",
         "choices": {
           "A": "5/13",
-          "B": "1/6",
-          "C": "6/36",
-          "D": "5/36"
+          "B": "6/36",
+          "C": "5/36",
+          "D": "1/6"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "2x3=6 over 9x4=36, and 6/36 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -2613,11 +2613,11 @@
         "question": "Multiply: 3/7 x 7/9",
         "choices": {
           "A": "6/16",
-          "B": "1/3",
-          "C": "10/16",
+          "B": "10/16",
+          "C": "1/3",
           "D": "21/63"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "3x7=21 over 7x9=63, and 21/63 simplifies to 1/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -2634,12 +2634,12 @@
         "section": "math",
         "question": "Multiply: 1/2 x 8",
         "choices": {
-          "A": "16",
-          "B": "1/16",
-          "C": "4",
+          "A": "4",
+          "B": "16",
+          "C": "1/16",
           "D": "8 1/2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "Write 8 as 8/1: 1x8=8 over 2x1=2, and 8/2 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -2652,7 +2652,7 @@
         ],
         "check": "Check: 1/2 of 8 should be smaller than 8. 4 fits.",
         "mistakes": {
-          "B": "This is what you get by dividing. The question asks you to multiply.",
+          "C": "This is what you get by dividing. The question asks you to multiply.",
           "D": "This is what you get by adding. The question asks you to multiply."
         }
       },
@@ -2662,11 +2662,11 @@
         "question": "Multiply: 5/6 x 4/5",
         "choices": {
           "A": "9/11",
-          "B": "2/3",
-          "C": "20/30",
-          "D": "1/2"
+          "B": "20/30",
+          "C": "1/2",
+          "D": "2/3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "5x4=20 over 6x5=30, and 20/30 simplifies to 2/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -2683,12 +2683,12 @@
         "section": "math",
         "question": "What is 1/3 of 12?",
         "choices": {
-          "A": "4",
-          "B": "9",
+          "A": "9",
+          "B": "4",
           "C": "36",
           "D": "15"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "'Of' means multiply: 1/3 x 12 = 12/3 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -2754,12 +2754,12 @@
         "section": "math",
         "question": "When multiplying two fractions, what do you do?",
         "choices": {
-          "A": "Multiply tops together and bottoms together",
-          "B": "Find a common denominator first",
-          "C": "Add the numerators and keep the denominator",
+          "A": "Find a common denominator first",
+          "B": "Add the numerators and keep the denominator",
+          "C": "Multiply tops together and bottoms together",
           "D": "Flip the second fraction"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "To multiply fractions, multiply numerators together and denominators together; no common denominator needed.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -2777,10 +2777,10 @@
         "choices": {
           "A": "1/3",
           "B": "8/19",
-          "C": "15/90",
-          "D": "1/6"
+          "C": "1/6",
+          "D": "15/90"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "3x5=15 over 10x9=90, and 15/90 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -2797,12 +2797,12 @@
         "section": "math",
         "question": "Multiply: 4/7 x 1/2",
         "choices": {
-          "A": "5/9",
-          "B": "2/7",
+          "A": "2/7",
+          "B": "5/9",
           "C": "4/14",
           "D": "1/7"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "4x1=4 over 7x2=14, and 4/14 simplifies to 2/7.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -2865,12 +2865,12 @@
         "section": "math",
         "question": "Multiply: 6/7 x 7/8",
         "choices": {
-          "A": "42/56",
-          "B": "13/15",
-          "C": "3/4",
+          "A": "3/4",
+          "B": "42/56",
+          "C": "13/15",
           "D": "1/2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "6x7=42 over 7x8=56, and 42/56 simplifies to 3/4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -2888,11 +2888,11 @@
         "question": "Multiply: 1/4 x 12",
         "choices": {
           "A": "48",
-          "B": "1/48",
-          "C": "3",
+          "B": "3",
+          "C": "1/48",
           "D": "12 1/4"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "Write 12 as 12/1: 1x12=12 over 4x1=4, and 12/4 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -2905,7 +2905,7 @@
         ],
         "check": "Check: 1/4 of 12 should be smaller than 12. 3 fits.",
         "mistakes": {
-          "B": "This is what you get by dividing. The question asks you to multiply.",
+          "C": "This is what you get by dividing. The question asks you to multiply.",
           "D": "This is what you get by adding. The question asks you to multiply."
         }
       },
@@ -2916,10 +2916,10 @@
         "choices": {
           "A": "15/90",
           "B": "8/19",
-          "C": "1/6",
-          "D": "1/3"
+          "C": "1/3",
+          "D": "1/6"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "5x3=15 over 9x10=90, and 15/90 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -2959,11 +2959,11 @@
         "question": "What is 5/6 of 12?",
         "choices": {
           "A": "11",
-          "B": "2",
-          "C": "72",
-          "D": "10"
+          "B": "10",
+          "C": "2",
+          "D": "72"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "'Of' means multiply: 5/6 x 12 = 60/6 = 10.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3056,11 +3056,11 @@
         "question": "How many 1/2 cups are in 4 cups?  (4 / (1/2))",
         "choices": {
           "A": "2",
-          "B": "4",
-          "C": "8",
+          "B": "8",
+          "C": "4",
           "D": "1/8"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "Each cup holds two halves, so 4 x 2 = 8. Reciprocal: 4 x 2/1 = 8.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3079,12 +3079,12 @@
         "section": "math",
         "question": "Divide: 3 / (1/4)",
         "choices": {
-          "A": "12",
-          "B": "3/4",
-          "C": "7",
+          "A": "3/4",
+          "B": "7",
+          "C": "12",
           "D": "4/3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "3 x 4/1 = 12. There are 12 fourths in 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3102,10 +3102,10 @@
         "choices": {
           "A": "2",
           "B": "9",
-          "C": "18",
-          "D": "1/18"
+          "C": "1/18",
+          "D": "18"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "6 x 3/1 = 18. There are 18 thirds in 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3116,7 +3116,7 @@
         ],
         "check": "Check: there are 18 pieces of size 1/3 in 6.",
         "mistakes": {
-          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+          "C": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
         }
       },
       {
@@ -3124,12 +3124,12 @@
         "section": "math",
         "question": "What is the reciprocal of 2/5?",
         "choices": {
-          "A": "2/5",
-          "B": "5/2",
+          "A": "5/2",
+          "B": "2/5",
           "C": "-2/5",
           "D": "10"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Flip numerator and denominator: 2/5 becomes 5/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3138,7 +3138,7 @@
         ],
         "check": "Check: 2/5 x 5/2 = 10/10, which is 1.",
         "mistakes": {
-          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+          "B": "This is the same number you started with. The reciprocal is the flipped fraction."
         }
       },
       {
@@ -3168,11 +3168,11 @@
         "question": "How many 1/4 pieces are in 2 wholes?",
         "choices": {
           "A": "6",
-          "B": "8",
-          "C": "2",
+          "B": "2",
+          "C": "8",
           "D": "1/8"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Each whole has four fourths, so 2 x 4 = 8.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3191,12 +3191,12 @@
         "section": "math",
         "question": "Divide: 5 / (1/2)",
         "choices": {
-          "A": "2.5",
-          "B": "5",
-          "C": "10",
+          "A": "10",
+          "B": "2.5",
+          "C": "5",
           "D": "1/10"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "5 x 2/1 = 10. There are 10 halves in 5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3239,11 +3239,11 @@
         "question": "Divide: 1 / (1/6)",
         "choices": {
           "A": "1/6",
-          "B": "6",
-          "C": "1",
-          "D": "7"
+          "B": "1",
+          "C": "7",
+          "D": "6"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "1 x 6/1 = 6. There are 6 sixths in 1 whole.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3283,12 +3283,12 @@
         "section": "math",
         "question": "How many 1/3 cups are in 3 cups?  (3 / (1/3))",
         "choices": {
-          "A": "9",
-          "B": "6",
-          "C": "1",
+          "A": "6",
+          "B": "1",
+          "C": "9",
           "D": "1/9"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "Each cup holds three thirds, so 3 x 3 = 9. Reciprocal: 3 x 3/1 = 9.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3308,11 +3308,11 @@
         "question": "Divide: 4 / (1/4)",
         "choices": {
           "A": "1",
-          "B": "8",
-          "C": "16",
+          "B": "16",
+          "C": "8",
           "D": "1/16"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "4 x 4/1 = 16. There are 16 fourths in 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3331,12 +3331,12 @@
         "section": "math",
         "question": "What is the reciprocal of 3/7?",
         "choices": {
-          "A": "7/3",
-          "B": "3/7",
-          "C": "-3/7",
-          "D": "21"
+          "A": "3/7",
+          "B": "-3/7",
+          "C": "21",
+          "D": "7/3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Flip numerator and denominator: 3/7 becomes 7/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3345,7 +3345,7 @@
         ],
         "check": "Check: 3/7 x 7/3 = 21/21, which is 1.",
         "mistakes": {
-          "B": "This is the same number you started with. The reciprocal is the flipped fraction."
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
         }
       },
       {
@@ -3353,12 +3353,12 @@
         "section": "math",
         "question": "Divide: 2 / (1/5)",
         "choices": {
-          "A": "5",
-          "B": "2/5",
-          "C": "10",
+          "A": "10",
+          "B": "5",
+          "C": "2/5",
           "D": "1/10"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "2 x 5/1 = 10. There are 10 fifths in 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3400,10 +3400,10 @@
         "choices": {
           "A": "5",
           "B": "10",
-          "C": "-5",
-          "D": "1/5"
+          "C": "1/5",
+          "D": "-5"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "Write 5 as 5/1, then flip it to get 1/5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3470,11 +3470,11 @@
         "question": "How many 1/8 pieces are in 1 whole?",
         "choices": {
           "A": "4",
-          "B": "16",
-          "C": "8",
+          "B": "8",
+          "C": "16",
           "D": "1/8"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "Each whole has eight eighths, so 1 x 8 = 8.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3517,11 +3517,11 @@
         "question": "Divide: 3 / (1/6)",
         "choices": {
           "A": "9",
-          "B": "18",
-          "C": "2",
-          "D": "1/18"
+          "B": "2",
+          "C": "1/18",
+          "D": "18"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "3 x 6/1 = 18. There are 18 sixths in 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3532,7 +3532,7 @@
         ],
         "check": "Check: there are 18 pieces of size 1/6 in 3.",
         "mistakes": {
-          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+          "C": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
         }
       },
       {
@@ -3541,11 +3541,11 @@
         "question": "Divide: 5 / (1/4)",
         "choices": {
           "A": "9",
-          "B": "20",
-          "C": "5/4",
+          "B": "5/4",
+          "C": "20",
           "D": "1/20"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "5 x 4/1 = 20. There are 20 fourths in 5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3564,12 +3564,12 @@
         "section": "math",
         "question": "What is the reciprocal of 4/9?",
         "choices": {
-          "A": "4/9",
-          "B": "36",
-          "C": "-4/9",
-          "D": "9/4"
+          "A": "9/4",
+          "B": "4/9",
+          "C": "36",
+          "D": "-4/9"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "Flip numerator and denominator: 4/9 becomes 9/4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3578,7 +3578,7 @@
         ],
         "check": "Check: 4/9 x 9/4 = 36/36, which is 1.",
         "mistakes": {
-          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+          "B": "This is the same number you started with. The reciprocal is the flipped fraction."
         }
       },
       {
@@ -3587,11 +3587,11 @@
         "question": "How many 1/2 cups are in 6 cups?",
         "choices": {
           "A": "3",
-          "B": "1/12",
-          "C": "8",
-          "D": "12"
+          "B": "12",
+          "C": "1/12",
+          "D": "8"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "Each cup holds two halves, so 6 x 2 = 12.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3602,7 +3602,7 @@
         ],
         "check": "Check: 12 pieces of 1/2 make 6, because 12 ÷ 2 = 6.",
         "mistakes": {
-          "B": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+          "C": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
         }
       },
       {
@@ -3610,12 +3610,12 @@
         "section": "math",
         "question": "Divide: 10 / (1/2)",
         "choices": {
-          "A": "20",
-          "B": "12",
-          "C": "5",
+          "A": "12",
+          "B": "5",
+          "C": "20",
           "D": "1/20"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "10 x 2/1 = 20. There are 20 halves in 10.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3634,12 +3634,12 @@
         "section": "math",
         "question": "What number times 2/3 equals 1?",
         "choices": {
-          "A": "3",
-          "B": "2/3",
-          "C": "1/3",
-          "D": "3/2"
+          "A": "3/2",
+          "B": "3",
+          "C": "2/3",
+          "D": "1/3"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "A number times its reciprocal equals 1: 2/3 x 3/2 = 1, so the answer is 3/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -3649,7 +3649,7 @@
         ],
         "check": "Check: 2/3 x 3/2 = 6/6, which is 1.",
         "mistakes": {
-          "B": "This is the same number you started with. The reciprocal is the flipped fraction."
+          "C": "This is the same number you started with. The reciprocal is the flipped fraction."
         }
       },
       {
@@ -3658,11 +3658,11 @@
         "question": "Divide: 8 / (1/4)",
         "choices": {
           "A": "2",
-          "B": "32",
-          "C": "12",
-          "D": "1/32"
+          "B": "12",
+          "C": "1/32",
+          "D": "32"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "8 x 4/1 = 32. There are 32 fourths in 8.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3673,7 +3673,7 @@
         ],
         "check": "Check: there are 32 pieces of size 1/4 in 8.",
         "mistakes": {
-          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+          "C": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
         }
       },
       {
@@ -3682,11 +3682,11 @@
         "question": "What is the reciprocal of 6/5?",
         "choices": {
           "A": "6/5",
-          "B": "30",
-          "C": "-6/5",
-          "D": "5/6"
+          "B": "5/6",
+          "C": "30",
+          "D": "-6/5"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "Flip numerator and denominator: 6/5 becomes 5/6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3703,12 +3703,12 @@
         "section": "math",
         "question": "How many 1/5 pieces are in 4 wholes?",
         "choices": {
-          "A": "20",
-          "B": "9",
-          "C": "16",
-          "D": "5"
+          "A": "9",
+          "B": "16",
+          "C": "5",
+          "D": "20"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Each whole has five fifths, so 4 x 5 = 20.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3725,11 +3725,11 @@
         "question": "To divide 6 by 1/3, which step is correct?",
         "choices": {
           "A": "Multiply 6 by 1/3",
-          "B": "Multiply 6 by the reciprocal 3/1",
-          "C": "Add 6 and 3",
+          "B": "Add 6 and 3",
+          "C": "Multiply 6 by the reciprocal 3/1",
           "D": "Divide 6 by 3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Dividing by 1/3 means multiplying by its reciprocal 3/1: 6 x 3 = 18.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3745,12 +3745,12 @@
         "section": "math",
         "question": "Divide: 1 / (1/10)",
         "choices": {
-          "A": "1/10",
-          "B": "1",
-          "C": "10",
+          "A": "10",
+          "B": "1/10",
+          "C": "1",
           "D": "11"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "1 x 10/1 = 10. There are 10 tenths in 1 whole.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3761,7 +3761,7 @@
         ],
         "check": "Check: there are 10 pieces of size 1/10 in 1.",
         "mistakes": {
-          "A": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+          "B": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
         }
       },
       {
@@ -3792,12 +3792,12 @@
         "section": "math",
         "question": "Divide: 6 / (1/2)",
         "choices": {
-          "A": "3",
-          "B": "8",
-          "C": "1/12",
-          "D": "12"
+          "A": "12",
+          "B": "3",
+          "C": "8",
+          "D": "1/12"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "6 x 2/1 = 12. There are 12 halves in 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3808,7 +3808,7 @@
         ],
         "check": "Check: there are 12 pieces of size 1/2 in 6.",
         "mistakes": {
-          "C": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
         }
       },
       {
@@ -3817,11 +3817,11 @@
         "question": "How many 1/7 pieces are in 2 wholes?",
         "choices": {
           "A": "9",
-          "B": "14",
-          "C": "7",
-          "D": "2/7"
+          "B": "7",
+          "C": "2/7",
+          "D": "14"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Each whole has seven sevenths, so 2 x 7 = 14.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3861,12 +3861,12 @@
         "section": "math",
         "question": "What number times 3/5 equals 1?",
         "choices": {
-          "A": "5/3",
-          "B": "3/5",
+          "A": "3/5",
+          "B": "5/3",
           "C": "1/5",
           "D": "5"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "A number times its reciprocal equals 1: 3/5 x 5/3 = 1, so the answer is 5/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -3876,7 +3876,7 @@
         ],
         "check": "Check: 3/5 x 5/3 = 15/15, which is 1.",
         "mistakes": {
-          "B": "This is the same number you started with. The reciprocal is the flipped fraction."
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
         }
       },
       {
@@ -3908,12 +3908,12 @@
         "section": "math",
         "question": "When you divide a whole number by a unit fraction like 1/5, the answer is:",
         "choices": {
-          "A": "Larger than the whole number",
-          "B": "Smaller than the whole number",
+          "A": "Smaller than the whole number",
+          "B": "Larger than the whole number",
           "C": "Equal to the whole number",
           "D": "Always zero"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Each whole contains many small pieces, so dividing by 1/5 (multiplying by 5) makes the answer larger.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -3931,10 +3931,10 @@
         "choices": {
           "A": "8/3",
           "B": "-8/3",
-          "C": "3/8",
-          "D": "24"
+          "C": "24",
+          "D": "3/8"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Flip numerator and denominator: 8/3 becomes 3/8.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -3952,11 +3952,11 @@
         "question": "Divide: 5 / (1/5)",
         "choices": {
           "A": "1",
-          "B": "25",
-          "C": "10",
+          "B": "10",
+          "C": "25",
           "D": "1/25"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "5 x 5/1 = 25. There are 25 fifths in 5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -3982,12 +3982,12 @@
         "section": "math",
         "question": "Divide: 1/2 / 1/4",
         "choices": {
-          "A": "1/8",
-          "B": "2",
+          "A": "2",
+          "B": "1/8",
           "C": "1/2",
           "D": "4"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Keep-Change-Flip: 1/2 x 4/1 = 4/2 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -4000,7 +4000,7 @@
         ],
         "check": "Check by multiplying back: 2 x 1/4 = 1/2.",
         "mistakes": {
-          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "B": "This is what you get by multiplying without flipping the second fraction first.",
           "C": "The wrong fraction was flipped. Flip only the second one."
         }
       },
@@ -4037,11 +4037,11 @@
         "question": "Divide: 3/4 / 1/8",
         "choices": {
           "A": "3/32",
-          "B": "6",
-          "C": "3",
-          "D": "1/6"
+          "B": "3",
+          "C": "1/6",
+          "D": "6"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "3/4 x 8/1 = 24/4 = 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -4055,7 +4055,7 @@
         "check": "Check by multiplying back: 6 x 1/8 = 3/4.",
         "mistakes": {
           "A": "This is what you get by multiplying without flipping the second fraction first.",
-          "D": "The wrong fraction was flipped. Flip only the second one."
+          "C": "The wrong fraction was flipped. Flip only the second one."
         }
       },
       {
@@ -4064,11 +4064,11 @@
         "question": "Divide: 5/6 / 5/12",
         "choices": {
           "A": "1/2",
-          "B": "25/72",
-          "C": "2",
+          "B": "2",
+          "C": "25/72",
           "D": "10"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "5/6 x 12/5 = 60/30 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -4082,7 +4082,7 @@
         "check": "Check by multiplying back: 2 x 5/12 = 5/6.",
         "mistakes": {
           "A": "The wrong fraction was flipped. Flip only the second one.",
-          "B": "This is what you get by multiplying without flipping the second fraction first."
+          "C": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4118,11 +4118,11 @@
         "question": "Divide: 1/2 / 1/3",
         "choices": {
           "A": "1/6",
-          "B": "2/3",
-          "C": "1 1/2",
+          "B": "1 1/2",
+          "C": "2/3",
           "D": "6"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "1/2 x 3/1 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -4137,7 +4137,7 @@
         "check": "Check by multiplying back: 1 1/2 x 1/3 = 1/2.",
         "mistakes": {
           "A": "This is what you get by multiplying without flipping the second fraction first.",
-          "B": "The wrong fraction was flipped. Flip only the second one."
+          "C": "The wrong fraction was flipped. Flip only the second one."
         }
       },
       {
@@ -4146,11 +4146,11 @@
         "question": "Divide: 3/4 / 3/4",
         "choices": {
           "A": "0",
-          "B": "1",
-          "C": "9/16",
+          "B": "9/16",
+          "C": "1",
           "D": "3/4"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "3/4 x 4/3 = 12/12 = 1. Any number divided by itself is 1.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -4163,7 +4163,7 @@
         ],
         "check": "Check by multiplying back: 1 x 3/4 = 3/4.",
         "mistakes": {
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "B": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4173,10 +4173,10 @@
         "choices": {
           "A": "7/32",
           "B": "2",
-          "C": "3 1/2",
-          "D": "1/2"
+          "C": "1/2",
+          "D": "3 1/2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "7/8 x 4/1 = 28/8 = 7/2 = 3 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -4199,11 +4199,11 @@
         "question": "Divide: 4/5 / 2/15",
         "choices": {
           "A": "8/75",
-          "B": "6",
-          "C": "2/3",
+          "B": "2/3",
+          "C": "6",
           "D": "3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "4/5 x 15/2 = 60/10 = 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -4224,12 +4224,12 @@
         "section": "math",
         "question": "Divide: 1/3 / 2/3",
         "choices": {
-          "A": "2",
-          "B": "1/2",
+          "A": "1/2",
+          "B": "2",
           "C": "2/9",
           "D": "1/9"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "1/3 x 3/2 = 3/6 = 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -4242,7 +4242,7 @@
         ],
         "check": "Check by multiplying back: 1/2 x 2/3 = 1/3.",
         "mistakes": {
-          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "B": "The wrong fraction was flipped. Flip only the second one.",
           "C": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
@@ -4306,11 +4306,11 @@
         "question": "Divide: 2/3 / 1/3",
         "choices": {
           "A": "1/2",
-          "B": "2",
-          "C": "2/9",
-          "D": "6"
+          "B": "2/9",
+          "C": "6",
+          "D": "2"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "2/3 x 3/1 = 6/3 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -4324,7 +4324,7 @@
         "check": "Check by multiplying back: 2 x 1/3 = 2/3.",
         "mistakes": {
           "A": "The wrong fraction was flipped. Flip only the second one.",
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "B": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4332,12 +4332,12 @@
         "section": "math",
         "question": "Divide: 3/5 / 1/5",
         "choices": {
-          "A": "1/3",
-          "B": "3",
+          "A": "3",
+          "B": "1/3",
           "C": "3/25",
           "D": "15"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "3/5 x 5/1 = 15/5 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -4350,7 +4350,7 @@
         ],
         "check": "Check by multiplying back: 3 x 1/5 = 3/5.",
         "mistakes": {
-          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "B": "The wrong fraction was flipped. Flip only the second one.",
           "C": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
@@ -4387,11 +4387,11 @@
         "question": "Divide: 4/9 / 2/3",
         "choices": {
           "A": "3/2",
-          "B": "8/27",
-          "C": "2/3",
+          "B": "2/3",
+          "C": "8/27",
           "D": "2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "4/9 x 3/2 = 12/18 = 2/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -4405,7 +4405,7 @@
         "check": "Check by multiplying back: 2/3 x 2/3 = 4/9.",
         "mistakes": {
           "A": "The wrong fraction was flipped. Flip only the second one.",
-          "B": "This is what you get by multiplying without flipping the second fraction first."
+          "C": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4413,12 +4413,12 @@
         "section": "math",
         "question": "Divide: 3/8 / 3/4",
         "choices": {
-          "A": "1/4",
-          "B": "2",
-          "C": "9/32",
-          "D": "1/2"
+          "A": "1/2",
+          "B": "1/4",
+          "C": "2",
+          "D": "9/32"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "3/8 x 4/3 = 12/24 = 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -4431,8 +4431,8 @@
         ],
         "check": "Check by multiplying back: 1/2 x 3/4 = 3/8.",
         "mistakes": {
-          "B": "The wrong fraction was flipped. Flip only the second one.",
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "C": "The wrong fraction was flipped. Flip only the second one.",
+          "D": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4469,10 +4469,10 @@
         "choices": {
           "A": "7/50",
           "B": "7/2",
-          "C": "3 1/2",
-          "D": "2"
+          "C": "2",
+          "D": "3 1/2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "7/10 x 5/1 = 35/10 = 7/2 = 3 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -4494,12 +4494,12 @@
         "section": "math",
         "question": "Divide: 2/3 / 4/9",
         "choices": {
-          "A": "1 1/2",
-          "B": "8/27",
+          "A": "8/27",
+          "B": "1 1/2",
           "C": "3/2",
           "D": "2"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "2/3 x 9/4 = 18/12 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -4513,7 +4513,7 @@
         ],
         "check": "Check by multiplying back: 1 1/2 x 4/9 = 2/3.",
         "mistakes": {
-          "B": "This is what you get by multiplying without flipping the second fraction first."
+          "A": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4522,11 +4522,11 @@
         "question": "Divide: 1/2 / 1/2",
         "choices": {
           "A": "0",
-          "B": "1/4",
-          "C": "1",
+          "B": "1",
+          "C": "1/4",
           "D": "2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "1/2 x 2/1 = 2/2 = 1. Any number divided by itself is 1.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -4539,7 +4539,7 @@
         ],
         "check": "Check by multiplying back: 1 x 1/2 = 1/2.",
         "mistakes": {
-          "B": "This is what you get by multiplying without flipping the second fraction first."
+          "C": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4576,11 +4576,11 @@
         "question": "Divide: 3/4 / 1/2",
         "choices": {
           "A": "3/8",
-          "B": "1 1/2",
-          "C": "2",
+          "B": "2",
+          "C": "1 1/2",
           "D": "3/2"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "3/4 x 2/1 = 6/4 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -4652,10 +4652,10 @@
         "choices": {
           "A": "25/72",
           "B": "2",
-          "C": "1/2",
-          "D": "1/4"
+          "C": "1/4",
+          "D": "1/2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "5/12 x 6/5 = 30/60 = 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -4677,12 +4677,12 @@
         "section": "math",
         "question": "Divide: 2/3 / 2/3",
         "choices": {
-          "A": "0",
-          "B": "2/3",
-          "C": "4/9",
-          "D": "1"
+          "A": "1",
+          "B": "0",
+          "C": "2/3",
+          "D": "4/9"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "2/3 x 3/2 = 6/6 = 1. Any number divided by itself is 1.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -4695,7 +4695,7 @@
         ],
         "check": "Check by multiplying back: 1 x 2/3 = 2/3.",
         "mistakes": {
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "D": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4703,12 +4703,12 @@
         "section": "math",
         "question": "Divide: 7/8 / 1/2",
         "choices": {
-          "A": "1 3/4",
-          "B": "7/16",
-          "C": "7/4",
+          "A": "7/16",
+          "B": "7/4",
+          "C": "1 3/4",
           "D": "2"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "7/8 x 2/1 = 14/8 = 7/4 = 1 3/4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -4722,7 +4722,7 @@
         ],
         "check": "Check by multiplying back: 1 3/4 x 1/2 = 7/8.",
         "mistakes": {
-          "B": "This is what you get by multiplying without flipping the second fraction first."
+          "A": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4730,12 +4730,12 @@
         "section": "math",
         "question": "Divide: 3/10 / 3/5",
         "choices": {
-          "A": "1/2",
-          "B": "2",
+          "A": "2",
+          "B": "1/2",
           "C": "9/50",
           "D": "1/4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "3/10 x 5/3 = 15/30 = 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -4748,7 +4748,7 @@
         ],
         "check": "Check by multiplying back: 1/2 x 3/5 = 3/10.",
         "mistakes": {
-          "B": "The wrong fraction was flipped. Flip only the second one.",
+          "A": "The wrong fraction was flipped. Flip only the second one.",
           "C": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
@@ -4759,10 +4759,10 @@
         "choices": {
           "A": "1/2",
           "B": "4",
-          "C": "8/25",
-          "D": "2"
+          "C": "2",
+          "D": "8/25"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "4/5 x 5/2 = 20/10 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -4776,7 +4776,7 @@
         "check": "Check by multiplying back: 2 x 2/5 = 4/5.",
         "mistakes": {
           "A": "The wrong fraction was flipped. Flip only the second one.",
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "D": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -4838,12 +4838,12 @@
         "section": "math",
         "question": "Divide: 1/2 / 1/6",
         "choices": {
-          "A": "3",
-          "B": "1/12",
-          "C": "1/3",
-          "D": "12"
+          "A": "1/12",
+          "B": "1/3",
+          "C": "12",
+          "D": "3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "1/2 x 6/1 = 6/2 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -4856,8 +4856,8 @@
         ],
         "check": "Check by multiplying back: 3 x 1/6 = 1/2.",
         "mistakes": {
-          "B": "This is what you get by multiplying without flipping the second fraction first.",
-          "C": "The wrong fraction was flipped. Flip only the second one."
+          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "B": "The wrong fraction was flipped. Flip only the second one."
         }
       },
       {
@@ -4919,12 +4919,12 @@
         "section": "math",
         "question": "Divide: 3/4 / 1/8",
         "choices": {
-          "A": "3/32",
-          "B": "6",
+          "A": "6",
+          "B": "3/32",
           "C": "3",
           "D": "1/6"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "3/4 x 8/1 = 24/4 = 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -4937,7 +4937,7 @@
         ],
         "check": "Check by multiplying back: 6 x 1/8 = 3/4.",
         "mistakes": {
-          "A": "This is what you get by multiplying without flipping the second fraction first.",
+          "B": "This is what you get by multiplying without flipping the second fraction first.",
           "D": "The wrong fraction was flipped. Flip only the second one."
         }
       },
@@ -4973,12 +4973,12 @@
         "section": "math",
         "question": "Divide: 5/8 / 5/8",
         "choices": {
-          "A": "1",
-          "B": "0",
-          "C": "25/64",
+          "A": "0",
+          "B": "25/64",
+          "C": "1",
           "D": "5/8"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "5/8 x 8/5 = 40/40 = 1. Any number divided by itself is 1.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -4991,7 +4991,7 @@
         ],
         "check": "Check by multiplying back: 1 x 5/8 = 5/8.",
         "mistakes": {
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "B": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -5000,11 +5000,11 @@
         "question": "Divide: 9/10 / 1/5",
         "choices": {
           "A": "9/50",
-          "B": "4 1/2",
-          "C": "9/2",
-          "D": "5"
+          "B": "9/2",
+          "C": "5",
+          "D": "4 1/2"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "9/10 x 5/1 = 45/10 = 9/2 = 4 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5027,11 +5027,11 @@
         "question": "Divide: 4/5 / 1/10",
         "choices": {
           "A": "4/50",
-          "B": "1/8",
-          "C": "2/5",
-          "D": "8"
+          "B": "8",
+          "C": "1/8",
+          "D": "2/5"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "4/5 x 10/1 = 40/5 = 8.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5045,7 +5045,7 @@
         "check": "Check by multiplying back: 8 x 1/10 = 4/5.",
         "mistakes": {
           "A": "This is what you get by multiplying without flipping the second fraction first.",
-          "B": "The wrong fraction was flipped. Flip only the second one."
+          "C": "The wrong fraction was flipped. Flip only the second one."
         }
       }
     ]
@@ -5060,12 +5060,12 @@
         "section": "math",
         "question": "Divide: 2 1/2 / 1 1/4",
         "choices": {
-          "A": "2",
-          "B": "3",
+          "A": "3",
+          "B": "2",
           "C": "1 1/2",
           "D": "4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "5/2 / 5/4 = 5/2 x 4/5 = 20/10 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5085,12 +5085,12 @@
         "section": "math",
         "question": "Divide: 3 1/3 / 1 2/3",
         "choices": {
-          "A": "1 1/2",
-          "B": "2",
+          "A": "2",
+          "B": "1 1/2",
           "C": "3",
           "D": "5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "10/3 / 5/3 = 10/3 x 3/5 = 30/15 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5111,11 +5111,11 @@
         "question": "Divide: 4 1/2 / 1 1/2",
         "choices": {
           "A": "2",
-          "B": "3",
-          "C": "6",
-          "D": "4"
+          "B": "6",
+          "C": "4",
+          "D": "3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "9/2 / 3/2 = 9/2 x 2/3 = 18/6 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5135,12 +5135,12 @@
         "section": "math",
         "question": "Divide: 2 1/4 / 1 1/2",
         "choices": {
-          "A": "1 1/2",
-          "B": "2",
-          "C": "3/4",
+          "A": "2",
+          "B": "3/4",
+          "C": "1 1/2",
           "D": "3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "9/4 / 3/2 = 9/4 x 2/3 = 18/12 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5190,12 +5190,12 @@
         "section": "math",
         "question": "Divide: 5 / 1 1/4",
         "choices": {
-          "A": "4",
-          "B": "5",
+          "A": "5",
+          "B": "4",
           "C": "6 1/4",
           "D": "1/4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "5 / 5/4 = 5 x 4/5 = 20/5 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5219,12 +5219,12 @@
         "section": "math",
         "question": "Divide: 6 2/3 / 2",
         "choices": {
-          "A": "3 1/3",
-          "B": "4",
-          "C": "13 1/3",
-          "D": "3"
+          "A": "4",
+          "B": "13 1/3",
+          "C": "3",
+          "D": "3 1/3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "20/3 / 2 = 20/3 x 1/2 = 20/6 = 10/3 = 3 1/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5240,7 +5240,7 @@
         ],
         "check": "Check by multiplying back: 3 1/3 x 2 = 6 2/3.",
         "mistakes": {
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "B": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -5249,11 +5249,11 @@
         "question": "Divide: 3 3/4 / 1 1/4",
         "choices": {
           "A": "2",
-          "B": "3",
-          "C": "4 1/2",
+          "B": "4 1/2",
+          "C": "3",
           "D": "5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "15/4 / 5/4 = 15/4 x 4/5 = 60/20 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5274,11 +5274,11 @@
         "question": "Divide: 2 2/5 / 1 1/5",
         "choices": {
           "A": "1 1/2",
-          "B": "2",
-          "C": "3",
+          "B": "3",
+          "C": "2",
           "D": "2 1/5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "12/5 / 6/5 = 12/5 x 5/6 = 60/30 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5298,12 +5298,12 @@
         "section": "math",
         "question": "Divide: 1 2/3 / 5/6",
         "choices": {
-          "A": "1/2",
-          "B": "2",
+          "A": "2",
+          "B": "1/2",
           "C": "1 1/2",
           "D": "25/18"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "5/3 / 5/6 = 5/3 x 6/5 = 30/15 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5317,7 +5317,7 @@
         ],
         "check": "Check by multiplying back: 2 x 5/6 = 1 2/3.",
         "mistakes": {
-          "A": "The wrong fraction was flipped. Flip only the second one.",
+          "B": "The wrong fraction was flipped. Flip only the second one.",
           "D": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
@@ -5327,11 +5327,11 @@
         "question": "Divide: 3 / 1 1/2",
         "choices": {
           "A": "1 1/2",
-          "B": "3",
-          "C": "4 1/2",
-          "D": "2"
+          "B": "2",
+          "C": "3",
+          "D": "4 1/2"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "3 / 3/2 = 3 x 2/3 = 6/3 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5346,7 +5346,7 @@
         ],
         "check": "Check by multiplying back: 2 x 1 1/2 = 3.",
         "mistakes": {
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "D": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -5356,10 +5356,10 @@
         "choices": {
           "A": "1 1/4",
           "B": "2 1/2",
-          "C": "5",
-          "D": "4"
+          "C": "4",
+          "D": "5"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "5/2 / 1/2 = 5/2 x 2/1 = 10/2 = 5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5381,12 +5381,12 @@
         "section": "math",
         "question": "First, write 3 1/4 as an improper fraction.",
         "choices": {
-          "A": "13/4",
-          "B": "7/4",
-          "C": "12/4",
+          "A": "7/4",
+          "B": "12/4",
+          "C": "13/4",
           "D": "31/4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "Multiply 3 x 4 = 12, add 1 = 13, keep denominator 4: 13/4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5403,10 +5403,10 @@
         "choices": {
           "A": "1 1/2",
           "B": "2",
-          "C": "1 3/5",
-          "D": "10"
+          "C": "10",
+          "D": "1 3/5"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "4 / 5/2 = 4 x 2/5 = 8/5 = 1 3/5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5422,7 +5422,7 @@
         ],
         "check": "Check by multiplying back: 1 3/5 x 2 1/2 = 4.",
         "mistakes": {
-          "D": "This is what you get by multiplying without flipping the second fraction first."
+          "C": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -5430,12 +5430,12 @@
         "section": "math",
         "question": "Divide: 2 1/2 / 1 1/2",
         "choices": {
-          "A": "1 1/2",
-          "B": "2",
-          "C": "1 2/3",
+          "A": "1 2/3",
+          "B": "1 1/2",
+          "C": "2",
           "D": "3"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "5/2 / 3/2 = 5/2 x 2/3 = 10/6 = 5/3 = 1 2/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5457,11 +5457,11 @@
         "question": "Divide: 3 1/2 / 1 3/4",
         "choices": {
           "A": "1 1/2",
-          "B": "2 1/2",
-          "C": "3",
-          "D": "2"
+          "B": "2",
+          "C": "2 1/2",
+          "D": "3"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "7/2 / 7/4 = 7/2 x 4/7 = 28/14 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5482,11 +5482,11 @@
         "question": "Divide: 1 1/2 / 3/4",
         "choices": {
           "A": "1 1/8",
-          "B": "1 1/2",
-          "C": "2",
+          "B": "2",
+          "C": "1 1/2",
           "D": "1/2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "3/2 / 3/4 = 3/2 x 4/3 = 12/6 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5509,12 +5509,12 @@
         "section": "math",
         "question": "Divide: 5 / 2 1/2",
         "choices": {
-          "A": "2 1/2",
-          "B": "2",
+          "A": "2",
+          "B": "2 1/2",
           "C": "12 1/2",
           "D": "3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "5 / 5/2 = 5 x 2/5 = 10/5 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5539,10 +5539,10 @@
         "choices": {
           "A": "1 1/2",
           "B": "3",
-          "C": "2",
-          "D": "2 1/4"
+          "C": "2 1/4",
+          "D": "2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "9/2 / 9/4 = 9/2 x 4/9 = 36/18 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5563,11 +5563,11 @@
         "question": "Divide: 2 2/3 / 1 1/3",
         "choices": {
           "A": "1 1/2",
-          "B": "2",
-          "C": "3",
+          "B": "3",
+          "C": "2",
           "D": "2 1/3"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "8/3 / 4/3 = 8/3 x 3/4 = 24/12 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5587,12 +5587,12 @@
         "section": "math",
         "question": "Write 4 2/5 as an improper fraction.",
         "choices": {
-          "A": "22/5",
-          "B": "8/5",
-          "C": "20/5",
-          "D": "42/5"
+          "A": "8/5",
+          "B": "20/5",
+          "C": "42/5",
+          "D": "22/5"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Multiply 4 x 5 = 20, add 2 = 22, keep denominator 5: 22/5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5607,12 +5607,12 @@
         "section": "math",
         "question": "Divide: 3 1/3 / 1 1/9",
         "choices": {
-          "A": "3",
-          "B": "2",
+          "A": "2",
+          "B": "3",
           "C": "1 1/2",
           "D": "2 1/3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "10/3 / 10/9 = 10/3 x 9/10 = 90/30 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5632,12 +5632,12 @@
         "section": "math",
         "question": "Divide: 1 1/4 / 5/8",
         "choices": {
-          "A": "1 1/2",
-          "B": "2 1/2",
-          "C": "1/2",
-          "D": "2"
+          "A": "2",
+          "B": "1 1/2",
+          "C": "2 1/2",
+          "D": "1/2"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "5/4 / 5/8 = 5/4 x 8/5 = 40/20 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5651,7 +5651,7 @@
         ],
         "check": "Check by multiplying back: 2 x 5/8 = 1 1/4.",
         "mistakes": {
-          "C": "The wrong fraction was flipped. Flip only the second one."
+          "D": "The wrong fraction was flipped. Flip only the second one."
         }
       },
       {
@@ -5659,12 +5659,12 @@
         "section": "math",
         "question": "Divide: 6 / 1 1/2",
         "choices": {
-          "A": "4",
-          "B": "3",
-          "C": "9",
+          "A": "3",
+          "B": "9",
+          "C": "4",
           "D": "5"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "6 / 3/2 = 6 x 2/3 = 12/3 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5679,7 +5679,7 @@
         ],
         "check": "Check by multiplying back: 4 x 1 1/2 = 6.",
         "mistakes": {
-          "C": "This is what you get by multiplying without flipping the second fraction first."
+          "B": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -5687,12 +5687,12 @@
         "section": "math",
         "question": "Divide: 2 1/2 / 5",
         "choices": {
-          "A": "12 1/2",
-          "B": "2",
-          "C": "1/5",
-          "D": "1/2"
+          "A": "1/2",
+          "B": "12 1/2",
+          "C": "2",
+          "D": "1/5"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "5/2 / 5 = 5/2 x 1/5 = 5/10 = 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5707,8 +5707,8 @@
         ],
         "check": "Check by multiplying back: 1/2 x 5 = 2 1/2.",
         "mistakes": {
-          "A": "This is what you get by multiplying without flipping the second fraction first.",
-          "B": "The wrong fraction was flipped. Flip only the second one."
+          "B": "This is what you get by multiplying without flipping the second fraction first.",
+          "C": "The wrong fraction was flipped. Flip only the second one."
         }
       },
       {
@@ -5717,11 +5717,11 @@
         "question": "Divide: 7 1/2 / 2 1/2",
         "choices": {
           "A": "2",
-          "B": "3",
-          "C": "4",
+          "B": "4",
+          "C": "3",
           "D": "5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "15/2 / 5/2 = 15/2 x 2/5 = 30/10 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5742,11 +5742,11 @@
         "question": "Divide: 3 3/4 / 2 1/2",
         "choices": {
           "A": "2",
-          "B": "1 1/2",
-          "C": "1 1/4",
-          "D": "3"
+          "B": "1 1/4",
+          "C": "3",
+          "D": "1 1/2"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "15/4 / 5/2 = 15/4 x 2/5 = 30/20 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5815,10 +5815,10 @@
         "choices": {
           "A": "2",
           "B": "1 1/2",
-          "C": "3",
-          "D": "4"
+          "C": "4",
+          "D": "3"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "9/4 / 3/4 = 9/4 x 4/3 = 36/12 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5837,12 +5837,12 @@
         "section": "math",
         "question": "Divide: 5 1/4 / 1 3/4",
         "choices": {
-          "A": "3",
-          "B": "2",
-          "C": "2 1/2",
+          "A": "2",
+          "B": "2 1/2",
+          "C": "3",
           "D": "4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "C",
         "explanation": "21/4 / 7/4 = 21/4 x 4/7 = 84/28 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5862,12 +5862,12 @@
         "section": "math",
         "question": "Divide: 1 1/3 / 2/3",
         "choices": {
-          "A": "2",
-          "B": "1 1/2",
+          "A": "1 1/2",
+          "B": "2",
           "C": "1/2",
           "D": "3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "4/3 / 2/3 = 4/3 x 3/2 = 12/6 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5889,12 +5889,12 @@
         "section": "math",
         "question": "Write 2 5/6 as an improper fraction.",
         "choices": {
-          "A": "13/6",
-          "B": "17/6",
+          "A": "17/6",
+          "B": "13/6",
           "C": "10/6",
           "D": "256/6"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Multiply 2 x 6 = 12, add 5 = 17, keep denominator 6: 17/6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5911,10 +5911,10 @@
         "choices": {
           "A": "1/7",
           "B": "2",
-          "C": "1/2",
-          "D": "24 1/2"
+          "C": "24 1/2",
+          "D": "1/2"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "7/2 / 7 = 7/2 x 1/7 = 7/14 = 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -5930,7 +5930,7 @@
         "check": "Check by multiplying back: 1/2 x 7 = 3 1/2.",
         "mistakes": {
           "B": "The wrong fraction was flipped. Flip only the second one.",
-          "D": "This is what you get by multiplying without flipping the second fraction first."
+          "C": "This is what you get by multiplying without flipping the second fraction first."
         }
       },
       {
@@ -5939,11 +5939,11 @@
         "question": "Divide: 6 / 2 1/4",
         "choices": {
           "A": "1 1/2",
-          "B": "3",
-          "C": "2",
-          "D": "2 2/3"
+          "B": "2 2/3",
+          "C": "3",
+          "D": "2"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "6 / 9/4 = 6 x 4/9 = 24/9 = 8/3 = 2 2/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -5966,10 +5966,10 @@
         "choices": {
           "A": "1 1/2",
           "B": "2 1/4",
-          "C": "3",
-          "D": "2"
+          "C": "2",
+          "D": "3"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "5/2 / 5/4 = 5/2 x 4/5 = 20/10 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
@@ -5989,12 +5989,12 @@
         "section": "math",
         "question": "Divide: 4 1/2 / 3/4",
         "choices": {
-          "A": "5",
-          "B": "6",
+          "A": "6",
+          "B": "5",
           "C": "4",
           "D": "7"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "9/2 / 3/4 = 9/2 x 4/3 = 36/6 = 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
@@ -6013,12 +6013,12 @@
         "section": "math",
         "question": "Divide: 1 7/8 / 5/8",
         "choices": {
-          "A": "3",
-          "B": "2",
+          "A": "2",
+          "B": "3",
           "C": "1 1/2",
           "D": "4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "15/8 / 5/8 = 15/8 x 8/5 = 120/40 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -6063,11 +6063,11 @@
         "question": "Divide: 3 1/3 / 5/6",
         "choices": {
           "A": "2",
-          "B": "4",
-          "C": "3",
+          "B": "3",
+          "C": "4",
           "D": "5"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "10/3 / 5/6 = 10/3 x 6/5 = 60/15 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
@@ -6094,11 +6094,11 @@
         "question": "A ribbon 3/4 meter long is cut into 1/8 meter pieces. How many pieces?",
         "choices": {
           "A": "3",
-          "B": "6",
-          "C": "8",
+          "B": "8",
+          "C": "6",
           "D": "4"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Divide: 3/4 / 1/8 = 3/4 x 8/1 = 24/4 = 6 pieces.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6144,11 +6144,11 @@
         "question": "You have $20.00 and spend $7.45. How much money is left?",
         "choices": {
           "A": "$13.55",
-          "B": "$12.55",
-          "C": "$12.45",
-          "D": "$13.45"
+          "B": "$12.45",
+          "C": "$13.45",
+          "D": "$12.55"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Subtract: 20.00 - 7.45 = 12.55.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6164,12 +6164,12 @@
         "section": "math",
         "question": "A recipe needs 2/3 cup of sugar. You make half the recipe. How much sugar?",
         "choices": {
-          "A": "1/3 cup",
-          "B": "1 1/3 cups",
+          "A": "1 1/3 cups",
+          "B": "1/3 cup",
           "C": "2/6 cup, which is more than 1/2",
           "D": "4/3 cup"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Half of 2/3: 1/2 x 2/3 = 2/6 = 1/3 cup.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6181,7 +6181,7 @@
         ],
         "check": "Check: 2 x 1/3 = 2/3, which is the whole recipe.",
         "mistakes": {
-          "B": "This is 2/3 x 2 = 4/3, which is 1 1/3. That doubles the recipe. Half means multiply by 1/2.",
+          "A": "This is 2/3 x 2 = 4/3, which is 1 1/3. That doubles the recipe. Half means multiply by 1/2.",
           "C": "2/6 is the right answer before simplifying, but it is not in simplest form. Divide the top and bottom by 2 to get 1/3. It is also less than 1/2, not more.",
           "D": "This is 2/3 x 2 = 4/3. That doubles the recipe. Half means multiply by 1/2."
         }
@@ -6265,10 +6265,10 @@
         "choices": {
           "A": "$5.50",
           "B": "$6.00",
-          "C": "$7.00",
-          "D": "$5.00"
+          "C": "$5.00",
+          "D": "$7.00"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Multiply: 3.5 x 2.00 = 7.00.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6288,12 +6288,12 @@
         "section": "math",
         "question": "A board is 5/6 meter long. You use 1/3 meter. How much is left?",
         "choices": {
-          "A": "1/2 meter",
-          "B": "4/3 meter",
-          "C": "1/6 meter",
-          "D": "2/3 meter"
+          "A": "4/3 meter",
+          "B": "1/6 meter",
+          "C": "2/3 meter",
+          "D": "1/2 meter"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Subtract: 5/6 - 1/3 = 5/6 - 2/6 = 3/6 = 1/2 meter.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6306,8 +6306,8 @@
         ],
         "check": "Check: 1/2 is 3/6 and 1/3 is 2/6. Add them: 3/6 + 2/6 = 5/6, the board you started with.",
         "mistakes": {
-          "B": "This subtracts the tops (5 - 1 = 4) and the bottoms (6 - 3 = 3) to get 4/3. Fractions need the same bottom first, and then only the tops are subtracted.",
-          "D": "This subtracts only the tops, 5 - 1 = 4, over the 6 without changing 1/3 to 2/6. The tops should be 5 - 2 = 3. 4/6 = 2/3."
+          "A": "This subtracts the tops (5 - 1 = 4) and the bottoms (6 - 3 = 3) to get 4/3. Fractions need the same bottom first, and then only the tops are subtracted.",
+          "C": "This subtracts only the tops, 5 - 1 = 4, over the 6 without changing 1/3 to 2/6. The tops should be 5 - 2 = 3. 4/6 = 2/3."
         }
       },
       {
@@ -6316,11 +6316,11 @@
         "question": "A water bottle holds 0.75 liter. How many liters do 8 bottles hold?",
         "choices": {
           "A": "5.6 liters",
-          "B": "6 liters",
-          "C": "6.4 liters",
+          "B": "6.4 liters",
+          "C": "6 liters",
           "D": "5 liters"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Multiply: 0.75 x 8 = 6 liters.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6364,11 +6364,11 @@
         "question": "Pens cost $0.85 each. How much do 5 pens cost?",
         "choices": {
           "A": "$4.50",
-          "B": "$4.05",
-          "C": "$4.25",
+          "B": "$4.25",
+          "C": "$4.05",
           "D": "$3.85"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "B",
         "explanation": "Multiply: 0.85 x 5 = 4.25.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "easy",
@@ -6380,7 +6380,7 @@
         ],
         "check": "Check: 4.25 / 5 = 0.85, the price of one pen.",
         "mistakes": {
-          "B": "This is 0.8 x 5 = 4 plus 0.05 left as it was. The 0.05 must also be multiplied by 5."
+          "C": "This is 0.8 x 5 = 4 plus 0.05 left as it was. The 0.05 must also be multiplied by 5."
         }
       },
       {
@@ -6438,10 +6438,10 @@
         "choices": {
           "A": "6.2 gallons",
           "B": "5.2 gallons",
-          "C": "6 gallons",
-          "D": "7 gallons"
+          "C": "7 gallons",
+          "D": "6 gallons"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "Multiply: 1.2 x 5 = 6 gallons.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "easy",
@@ -6462,12 +6462,12 @@
         "section": "math",
         "question": "A 6 pound bag of flour is split into 3/4 pound bags. How many bags?",
         "choices": {
-          "A": "8",
-          "B": "6",
+          "A": "6",
+          "B": "8",
           "C": "9",
           "D": "4"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Divide: 6 / (3/4) = 6 x 4/3 = 24/3 = 8 bags.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6536,12 +6536,12 @@
         "section": "math",
         "question": "A rope is 7/8 meter long. You use 1/4 meter. How much is left?",
         "choices": {
-          "A": "5/8 meter",
-          "B": "3/4 meter",
-          "C": "6/8 meter",
-          "D": "1/2 meter"
+          "A": "3/4 meter",
+          "B": "6/8 meter",
+          "C": "1/2 meter",
+          "D": "5/8 meter"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Subtract: 7/8 - 1/4 = 7/8 - 2/8 = 5/8 meter.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6554,8 +6554,8 @@
         ],
         "check": "Check: 5/8 + 2/8 = 7/8, the rope you started with.",
         "mistakes": {
-          "B": "This subtracts 1 from 7 without changing 1/4 to 2/8, which gives 6/8 = 3/4. The tops must be 7 - 2 = 5.",
-          "C": "This subtracts 1 from 7 without changing 1/4 to 2/8. The tops must be 7 - 2 = 5."
+          "A": "This subtracts 1 from 7 without changing 1/4 to 2/8, which gives 6/8 = 3/4. The tops must be 7 - 2 = 5.",
+          "B": "This subtracts 1 from 7 without changing 1/4 to 2/8. The tops must be 7 - 2 = 5."
         }
       },
       {
@@ -6563,12 +6563,12 @@
         "section": "math",
         "question": "A juice box holds 0.2 liter. How many liters do 15 juice boxes hold?",
         "choices": {
-          "A": "3.5 liters",
-          "B": "2.5 liters",
-          "C": "3 liters",
+          "A": "3 liters",
+          "B": "3.5 liters",
+          "C": "2.5 liters",
           "D": "30 liters"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "A",
         "explanation": "Multiply: 0.2 x 15 = 3 liters.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "easy",
@@ -6589,11 +6589,11 @@
         "question": "Sara saves $3.25 each week. How much does she save in 8 weeks?",
         "choices": {
           "A": "$24.00",
-          "B": "$26.00",
-          "C": "$26.50",
+          "B": "$26.50",
+          "C": "$26.00",
           "D": "$25.00"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Multiply: 3.25 x 8 = 26.00.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6613,12 +6613,12 @@
         "section": "math",
         "question": "A wall is 2 1/2 meters tall. A poster is 1/2 meter tall. How many posters stack to fill the wall?",
         "choices": {
-          "A": "5",
-          "B": "4",
+          "A": "4",
+          "B": "5",
           "C": "6",
           "D": "3"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Divide: 5/2 / (1/2) = 5/2 x 2/1 = 10/2 = 5 posters.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6632,7 +6632,7 @@
         ],
         "check": "Check: 5 x 1/2 = 5/2, which is 2 1/2 meters, the height of the wall.",
         "mistakes": {
-          "B": "This divides only the 2 whole meters: 2 / 1/2 = 4. The extra 1/2 meter holds one more poster."
+          "A": "This divides only the 2 whole meters: 2 / 1/2 = 4. The extra 1/2 meter holds one more poster."
         }
       },
       {
@@ -6641,11 +6641,11 @@
         "question": "A book costs $12.50. How much do 3 books cost?",
         "choices": {
           "A": "$36.50",
-          "B": "$37.50",
-          "C": "$37.00",
-          "D": "$36.00"
+          "B": "$37.00",
+          "C": "$36.00",
+          "D": "$37.50"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Multiply: 12.50 x 3 = 37.50.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "easy",
@@ -6658,7 +6658,7 @@
         "check": "Check: 37.50 / 3 = 12.50, the price of one book.",
         "mistakes": {
           "A": "This is 12 x 3 = 36 plus 0.50 left as it was. The 0.50 must also be multiplied by 3.",
-          "D": "This is 12 x 3 = 36. The $0.50 part was left out."
+          "C": "This is 12 x 3 = 36. The $0.50 part was left out."
         }
       },
       {
@@ -6666,12 +6666,12 @@
         "section": "math",
         "question": "You walk 0.6 mile to school and 0.6 mile home. How far do you walk in 5 school days?",
         "choices": {
-          "A": "6.5 miles",
-          "B": "5 miles",
-          "C": "3 miles",
-          "D": "6 miles"
+          "A": "6 miles",
+          "B": "6.5 miles",
+          "C": "5 miles",
+          "D": "3 miles"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "Each day is 0.6 + 0.6 = 1.2 miles; 1.2 x 5 = 6 miles.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6684,7 +6684,7 @@
         ],
         "check": "Check: 6 / 5 = 1.2 miles a day, and 1.2 / 2 = 0.6 mile each way.",
         "mistakes": {
-          "C": "This is 0.6 x 5 = 3. That counts only the walk to school. You also walk home each day."
+          "D": "This is 0.6 x 5 = 3. That counts only the walk to school. You also walk home each day."
         }
       },
       {
@@ -6692,12 +6692,12 @@
         "section": "math",
         "question": "A 3/4 pound bag of nuts is shared by 3 people equally. How much does each get?",
         "choices": {
-          "A": "9/4 pound",
-          "B": "1/2 pound",
-          "C": "1/3 pound",
-          "D": "1/4 pound"
+          "A": "1/4 pound",
+          "B": "9/4 pound",
+          "C": "1/2 pound",
+          "D": "1/3 pound"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "Divide: 3/4 / 3 = 3/4 x 1/3 = 3/12 = 1/4 pound.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6710,7 +6710,7 @@
         ],
         "check": "Check: 1/4 x 3 = 3/4, the whole bag.",
         "mistakes": {
-          "A": "This is 3/4 x 3 = 9/4. Sharing means divide, not multiply."
+          "B": "This is 3/4 x 3 = 9/4. Sharing means divide, not multiply."
         }
       },
       {
@@ -6767,11 +6767,11 @@
         "question": "A 5 1/4 foot board is cut into 3/4 foot pieces. How many pieces?",
         "choices": {
           "A": "6",
-          "B": "7",
-          "C": "5",
+          "B": "5",
+          "C": "7",
           "D": "8"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Divide: 21/4 / (3/4) = 21/4 x 4/3 = 84/12 = 7 pieces.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6791,11 +6791,11 @@
         "question": "Apples are $1.50 per pound. You buy 2.5 pounds and pay with $10. How much change?",
         "choices": {
           "A": "$5.25",
-          "B": "$5.75",
-          "C": "$6.75",
-          "D": "$6.25"
+          "B": "$6.25",
+          "C": "$5.75",
+          "D": "$6.75"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "B",
         "explanation": "Cost: 1.50 x 2.5 = 3.75; change: 10.00 - 3.75 = 6.25.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6813,12 +6813,12 @@
         "section": "math",
         "question": "A class has 24 students and 2/3 are girls. How many girls?",
         "choices": {
-          "A": "18",
-          "B": "8",
-          "C": "12",
-          "D": "16"
+          "A": "16",
+          "B": "18",
+          "C": "8",
+          "D": "12"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "Multiply: 2/3 x 24 = 48/3 = 16 girls.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6830,7 +6830,7 @@
         ],
         "check": "Check: 24 - 16 = 8 boys, and 8 is 1/3 of 24, so the girls are 2/3.",
         "mistakes": {
-          "B": "This is 24 / 3 = 8, which is only 1/3 of the class. You need 2 of those thirds, so 2 x 8 = 16."
+          "C": "This is 24 / 3 = 8, which is only 1/3 of the class. You need 2 of those thirds, so 2 x 8 = 16."
         }
       },
       {
@@ -6840,10 +6840,10 @@
         "choices": {
           "A": "Subtraction",
           "B": "Addition",
-          "C": "Division",
-          "D": "Just counting to 3"
+          "C": "Just counting to 3",
+          "D": "Division"
         },
-        "correctAnswer": "C",
+        "correctAnswer": "D",
         "explanation": "'How many fit' means divide: 3 / (1/2) = 6 scoops.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "easy",
@@ -6862,10 +6862,10 @@
         "choices": {
           "A": "$12.40",
           "B": "$11.60",
-          "C": "$10.40",
-          "D": "$11.40"
+          "C": "$11.40",
+          "D": "$10.40"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "C",
         "explanation": "Divide: 45.60 / 4 = 11.40.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6904,12 +6904,12 @@
         "section": "math",
         "question": "You have 4 1/2 yards of fabric and use 1 3/4 yards. How much is left?",
         "choices": {
-          "A": "3 yards",
-          "B": "3 1/4 yards",
-          "C": "2 1/4 yards",
-          "D": "2 3/4 yards"
+          "A": "2 3/4 yards",
+          "B": "3 yards",
+          "C": "3 1/4 yards",
+          "D": "2 1/4 yards"
         },
-        "correctAnswer": "D",
+        "correctAnswer": "A",
         "explanation": "Subtract: 4 1/2 - 1 3/4 = 9/2 - 7/4 = 18/4 - 7/4 = 11/4 = 2 3/4 yards.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6922,8 +6922,8 @@
         ],
         "check": "Check: 11/4 + 7/4 = 18/4, which is 4 1/2 yards, the fabric you started with.",
         "mistakes": {
-          "A": "This is 4 - 1 = 3 and ignores the fractions 1/2 and 3/4.",
-          "B": "This subtracts the wholes (4 - 1 = 3) and then takes the smaller fraction from the larger: 3/4 - 1/2 = 1/4. But 1/2 is less than 3/4, so you must borrow 1 whole first."
+          "B": "This is 4 - 1 = 3 and ignores the fractions 1/2 and 3/4.",
+          "C": "This subtracts the wholes (4 - 1 = 3) and then takes the smaller fraction from the larger: 3/4 - 1/2 = 1/4. But 1/2 is less than 3/4, so you must borrow 1 whole first."
         }
       },
       {
@@ -6931,12 +6931,12 @@
         "section": "math",
         "question": "Stickers cost $0.15 each. How much do 20 stickers cost?",
         "choices": {
-          "A": "$3.00",
-          "B": "$2.50",
-          "C": "$3.50",
-          "D": "$1.50"
+          "A": "$2.50",
+          "B": "$3.50",
+          "C": "$1.50",
+          "D": "$3.00"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "D",
         "explanation": "Multiply: 0.15 x 20 = 3.00.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "easy",
@@ -6953,12 +6953,12 @@
         "section": "math",
         "question": "A garden is 3/4 acre. You plant 2/3 of it with corn. How much is corn?",
         "choices": {
-          "A": "1/2 acre",
-          "B": "5/12 acre",
+          "A": "5/12 acre",
+          "B": "1/2 acre",
           "C": "1/4 acre",
           "D": "2/3 acre"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Multiply: 2/3 x 3/4 = 6/12 = 1/2 acre.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -6975,12 +6975,12 @@
         "section": "math",
         "question": "A movie is 2.25 hours long. You have watched 1.5 hours. How much is left?",
         "choices": {
-          "A": "0.5 hour",
-          "B": "0.75 hour",
+          "A": "0.75 hour",
+          "B": "0.5 hour",
           "C": "1.0 hour",
           "D": "0.85 hour"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "A",
         "explanation": "Subtract: 2.25 - 1.5 = 0.75 hour.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -6997,11 +6997,11 @@
         "question": "Three boxes weigh 4.5 lb, 3.25 lb, and 2.75 lb. What is the total weight?",
         "choices": {
           "A": "10.0 lb",
-          "B": "10.5 lb",
-          "C": "11.5 lb",
+          "B": "11.5 lb",
+          "C": "10.5 lb",
           "D": "9.5 lb"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "C",
         "explanation": "Add: 4.5 + 3.25 + 2.75 = 10.5 lb.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -7019,11 +7019,11 @@
         "question": "A 2 1/4 liter jug is poured into 3/8 liter cups. How many cups can be filled?",
         "choices": {
           "A": "5",
-          "B": "6",
-          "C": "7",
-          "D": "4"
+          "B": "7",
+          "C": "4",
+          "D": "6"
         },
-        "correctAnswer": "B",
+        "correctAnswer": "D",
         "explanation": "Divide: 9/4 / (3/8) = 9/4 x 8/3 = 72/12 = 6 cups.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
@@ -7042,12 +7042,12 @@
         "section": "math",
         "question": "A worker earns $13.50 per hour and works 6 hours. How much is earned?",
         "choices": {
-          "A": "$81.00",
-          "B": "$78.00",
+          "A": "$78.00",
+          "B": "$81.00",
           "C": "$80.00",
           "D": "$82.50"
         },
-        "correctAnswer": "A",
+        "correctAnswer": "B",
         "explanation": "Multiply: 13.50 x 6 = 81.00.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
@@ -7059,7 +7059,7 @@
         ],
         "check": "Check: 81.00 / 6 = 13.50, the pay for one hour.",
         "mistakes": {
-          "B": "This is 13 x 6 = 78. The $0.50 part of the hourly pay was left out."
+          "A": "This is 13 x 6 = 78. The $0.50 part of the hourly pay was left out."
         }
       }
     ]
