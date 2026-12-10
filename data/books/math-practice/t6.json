@@ -174,7 +174,7 @@
         "steps": [
           "100% means 100 out of 100.",
           "That is every part, the whole thing.",
-          "Look for the choice with the same number on top and on the bottom.",
+          "Look for the choice where the number before \"out of\" matches the number after it.",
           "So the answer is 100 out of 100."
         ],
         "check": "Check: 100 out of 100 means nothing is left over, so it is the whole.",
@@ -491,7 +491,7 @@
         "steps": [
           "100% means 100 out of 100.",
           "That is every part, the whole thing.",
-          "Look for the choice with the same number on top and on the bottom.",
+          "Look for the choice where the number before \"out of\" matches the number after it.",
           "So the answer is 100 out of 100."
         ],
         "check": "Check: 100 out of 100 means nothing is left over, so it is the whole.",
@@ -901,11 +901,11 @@
         "steps": [
           "Percent means out of 100, but the whole here is 200, not 100.",
           "The part is 100 out of 200.",
-          "200 / 2 = 100, so divide the top and bottom by 2: 100 / 2 = 50.",
+          "200 ÷ 2 = 100, so divide the top and bottom by 2: 100 ÷ 2 = 50.",
           "100/200 = 50/100.",
           "So the answer is 50%."
         ],
-        "check": "Check: 50 x 200 = 10,000, and 10,000 / 100 = 100, so 50% of 200 is 100.",
+        "check": "Check: 50 × 200 = 10,000, and 10,000 ÷ 100 = 100, so 50% of 200 is 100.",
         "mistakes": {
           "A": "100% uses the number 100 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
           "C": "200% uses the whole amount 200 as the percent. A percent compares the part to the whole."
@@ -953,11 +953,11 @@
         "steps": [
           "Percent means out of 100, but the whole here is 200, not 100.",
           "The part is 50 out of 200.",
-          "200 / 2 = 100, so divide the top and bottom by 2: 50 / 2 = 25.",
+          "200 ÷ 2 = 100, so divide the top and bottom by 2: 50 ÷ 2 = 25.",
           "50/200 = 25/100.",
           "So the answer is 25%."
         ],
-        "check": "Check: 25 x 200 = 5,000, and 5,000 / 100 = 50, so 25% of 200 is 50.",
+        "check": "Check: 25 × 200 = 5,000, and 5,000 ÷ 100 = 50, so 25% of 200 is 50.",
         "mistakes": {
           "A": "50% uses the number 50 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
           "D": "75% is the percent for the 150 left over, not for the 50 the question asks about."
@@ -1005,11 +1005,11 @@
         "steps": [
           "Percent means out of 100, but the whole here is 200, not 100.",
           "The part is 150 out of 200.",
-          "200 / 2 = 100, so divide the top and bottom by 2: 150 / 2 = 75.",
+          "200 ÷ 2 = 100, so divide the top and bottom by 2: 150 ÷ 2 = 75.",
           "150/200 = 75/100.",
           "So the answer is 75%."
         ],
-        "check": "Check: 75 x 200 = 15,000, and 15,000 / 100 = 150, so 75% of 200 is 150.",
+        "check": "Check: 75 × 200 = 15,000, and 15,000 ÷ 100 = 150, so 75% of 200 is 150.",
         "mistakes": {
           "A": "150% uses the number 150 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
           "C": "25% is the percent for the 50 left over, not for the 150 the question asks about."
@@ -1032,11 +1032,11 @@
         "steps": [
           "Percent means out of 100, but the whole here is 200, not 100.",
           "The question asks about the other part: 200 - 20 = 180.",
-          "200 / 2 = 100, so divide the top and bottom by 2: 180 / 2 = 90.",
+          "200 ÷ 2 = 100, so divide the top and bottom by 2: 180 ÷ 2 = 90.",
           "180/200 = 90/100.",
           "So the answer is 90%."
         ],
-        "check": "Check: 90 x 200 = 18,000, and 18,000 / 100 = 180, so 90% of 200 is 180.",
+        "check": "Check: 90 × 200 = 18,000, and 18,000 ÷ 100 = 180, so 90% of 200 is 180.",
         "mistakes": {
           "A": "10% is the percent for the 20 that was given. The question asks about the other part.",
           "C": "20% uses the number 20 as the percent. The whole is 200, so it has to be changed to out of 100 first."
@@ -1063,11 +1063,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "2 x 50 = 100, so multiply the top and the bottom by 50.",
-          "1 x 50 = 50, so 1/2 = 50/100.",
+          "2 × 50 = 100, so multiply the top and the bottom by 50.",
+          "1 × 50 = 50, so 1/2 = 50/100.",
           "50 out of 100 is 50%, so the answer is 50%."
         ],
-        "check": "Check: 1 / 2 = 0.5, and 0.5 x 100 = 50, so it is 50%.",
+        "check": "Check: 1 ÷ 2 = 0.5, and 0.5 × 100 = 50, so it is 50%.",
         "mistakes": {
           "B": "5% moves the decimal point only one place. It must move two places.",
           "C": "2% uses the bottom number 2 as the percent. The fraction is 1 out of 2, not 2 out of 100.",
@@ -1091,10 +1091,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.35 x 100 = 35.",
+          "0.35 × 100 = 35.",
           "So 0.35 = 35%."
         ],
-        "check": "Check: 35 / 100 = 0.35, which is the decimal we started with.",
+        "check": "Check: 35 ÷ 100 = 0.35, which is the decimal we started with.",
         "mistakes": {
           "A": "3.5% moves the decimal point one place. It must move two places to the right.",
           "B": "350% moves the decimal point three places. That is one place too many.",
@@ -1118,10 +1118,10 @@
         "steps": [
           "Percent means out of 100, so divide by 100.",
           "Dividing by 100 moves the decimal point two places to the left.",
-          "70 / 100 = 0.7.",
+          "70 ÷ 100 = 0.7.",
           "So 70% = 0.7."
         ],
-        "check": "Check: 0.7 x 100 = 70, so 0.7 is 70%.",
+        "check": "Check: 0.7 × 100 = 70, so 0.7 is 70%.",
         "mistakes": {
           "A": "7.0 divides by 10 and moves the point only one place. It must move two places.",
           "B": "0.07 moves the point three places. It must move only two places.",
@@ -1144,11 +1144,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "4 x 25 = 100, so multiply the top and the bottom by 25.",
-          "3 x 25 = 75, so 3/4 = 75/100.",
+          "4 × 25 = 100, so multiply the top and the bottom by 25.",
+          "3 × 25 = 75, so 3/4 = 75/100.",
           "75 out of 100 is 75%, so the answer is 75%."
         ],
-        "check": "Check: 3 / 4 = 0.75, and 0.75 x 100 = 75, so it is 75%.",
+        "check": "Check: 3 ÷ 4 = 0.75, and 0.75 × 100 = 75, so it is 75%.",
         "mistakes": {
           "A": "34% just writes the top and bottom numbers side by side. The bottom number 4 has to become 100.",
           "C": "43% writes the bottom number first and then the top. Neither number is the percent by itself.",
@@ -1172,10 +1172,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.09 x 100 = 9.",
+          "0.09 × 100 = 9.",
           "So 0.09 = 9%."
         ],
-        "check": "Check: 9 / 100 = 0.09, which is the decimal we started with.",
+        "check": "Check: 9 ÷ 100 = 0.09, which is the decimal we started with.",
         "mistakes": {
           "A": "90% moves the decimal point three places. That is one place too many.",
           "B": "0.09% does not move the decimal point at all. It only adds a percent sign.",
@@ -1199,10 +1199,10 @@
         "steps": [
           "Percent means out of 100, so 25% = 25/100.",
           "The biggest number that divides 25 and 100 is 25.",
-          "25 / 25 = 1 and 100 / 25 = 4.",
+          "25 ÷ 25 = 1 and 100 ÷ 25 = 4.",
           "So 25% = 1/4."
         ],
-        "check": "Check: 1 x 25 = 25 and 4 x 25 = 100, so 1/4 = 25/100.",
+        "check": "Check: 1 × 25 = 25 and 4 × 25 = 100, so 1/4 = 25/100.",
         "mistakes": {
           "B": "25/10 puts 25 over 10. Percent is out of 100, so it starts as 25/100.",
           "C": "1/25 turns it around. The percent number goes on top: 25/100."
@@ -1228,7 +1228,7 @@
           "Put them in order from least to greatest: 0.05, 0.2, 0.5.",
           "So the order is 5%, 1/5, 0.5."
         ],
-        "check": "Check: each decimal in your list should be bigger than the one before it.",
+        "check": "Check: 0.05 is less than 0.2, and 0.2 is less than 0.5. The list is in order.",
         "mistakes": {
           "A": "This lists them in the order they were written in the question without comparing them.",
           "C": "This list is in order from greatest to least. The question asks for the opposite order."
@@ -1251,13 +1251,13 @@
         "steps": [
           "0.8 has 1 decimal place, so write the digits over 10: 0.8 = 8/10.",
           "The biggest number that divides 8 and 10 is 2.",
-          "8 / 2 = 4 and 10 / 2 = 5.",
+          "8 ÷ 2 = 4 and 10 ÷ 2 = 5.",
           "So 0.8 = 4/5."
         ],
-        "check": "Check: 4 x 2 = 8 and 5 x 2 = 10, so 4/5 = 8/10 = 0.8.",
+        "check": "Check: 4 × 2 = 8 and 5 × 2 = 10, so 4/5 = 8/10 = 0.8.",
         "mistakes": {
           "A": "8/100 uses 100 on the bottom, but 0.8 has only 1 decimal place, so the bottom is 10.",
-          "B": "1/8 turns it around. The digits 8 go on top, not the bottom.",
+          "B": "1/8 turns it around. The digit 8 goes on top, not the bottom.",
           "D": "8/10 has the right value, but it can be divided again. In simplest form it is 4/5."
         }
       },
@@ -1276,8 +1276,8 @@
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
         "steps": [
-          "Change 1/10 to a decimal: 1 / 10 = 0.1.",
-          "Change 0.1 to a percent: 0.1 x 100 = 10, so 0.1 = 10%.",
+          "Change 1/10 to a decimal: 1 ÷ 10 = 0.1.",
+          "Change 0.1 to a percent: 0.1 × 100 = 10, so 0.1 = 10%.",
           "So 1/10 equals 10% and 0.1."
         ],
         "check": "Check: 10% means 10 out of 100, and 10/100 = 1/10.",
@@ -1304,10 +1304,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.65 x 100 = 65.",
+          "0.65 × 100 = 65.",
           "So 0.65 = 65%."
         ],
-        "check": "Check: 65 / 100 = 0.65, which is the decimal we started with.",
+        "check": "Check: 65 ÷ 100 = 0.65, which is the decimal we started with.",
         "mistakes": {
           "B": "6.5% moves the decimal point one place. It must move two places to the right.",
           "C": "650% moves the decimal point three places. That is one place too many.",
@@ -1330,11 +1330,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "4 x 25 = 100, so multiply the top and the bottom by 25.",
-          "1 x 25 = 25, so 1/4 = 25/100.",
+          "4 × 25 = 100, so multiply the top and the bottom by 25.",
+          "1 × 25 = 25, so 1/4 = 25/100.",
           "25 out of 100 is 25%, so the answer is 25%."
         ],
-        "check": "Check: 1 / 4 = 0.25, and 0.25 x 100 = 25, so it is 25%.",
+        "check": "Check: 1 ÷ 4 = 0.25, and 0.25 × 100 = 25, so it is 25%.",
         "mistakes": {
           "A": "14% just writes the top and bottom numbers side by side. The bottom number 4 has to become 100.",
           "C": "4% uses the bottom number 4 as the percent. The fraction is 1 out of 4, not 4 out of 100.",
@@ -1358,10 +1358,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.20 x 100 = 20.",
+          "0.20 × 100 = 20.",
           "So 0.20 = 20%."
         ],
-        "check": "Check: 20 / 100 = 0.2, which is the decimal we started with.",
+        "check": "Check: 20 ÷ 100 = 0.2, which is the decimal we started with.",
         "mistakes": {
           "A": "2% moves the decimal point one place. It must move two places to the right.",
           "B": "200% moves the decimal point three places. That is one place too many.",
@@ -1385,10 +1385,10 @@
         "steps": [
           "Percent means out of 100, so divide by 100.",
           "Dividing by 100 moves the decimal point two places to the left.",
-          "40 / 100 = 0.4.",
+          "40 ÷ 100 = 0.4.",
           "So 40% = 0.4."
         ],
-        "check": "Check: 0.4 x 100 = 40, so 0.4 is 40%.",
+        "check": "Check: 0.4 × 100 = 40, so 0.4 is 40%.",
         "mistakes": {
           "A": "4.0 divides by 10 and moves the point only one place. It must move two places.",
           "B": "0.04 moves the point three places. It must move only two places.",
@@ -1411,11 +1411,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "4 x 25 = 100, so multiply the top and the bottom by 25.",
-          "3 x 25 = 75, so 3/4 = 75/100.",
+          "4 × 25 = 100, so multiply the top and the bottom by 25.",
+          "3 × 25 = 75, so 3/4 = 75/100.",
           "75 out of 100 is 75%, so the answer is 75%."
         ],
-        "check": "Check: 3 / 4 = 0.75, and 0.75 x 100 = 75, so it is 75%.",
+        "check": "Check: 3 ÷ 4 = 0.75, and 0.75 × 100 = 75, so it is 75%.",
         "mistakes": {
           "A": "34% just writes the top and bottom numbers side by side. The bottom number 4 has to become 100.",
           "B": "43% writes the bottom number first and then the top. Neither number is the percent by itself.",
@@ -1439,10 +1439,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.6 x 100 = 60.",
+          "0.6 × 100 = 60.",
           "So 0.6 = 60%."
         ],
-        "check": "Check: 60 / 100 = 0.6, which is the decimal we started with.",
+        "check": "Check: 60 ÷ 100 = 0.6, which is the decimal we started with.",
         "mistakes": {
           "B": "6% moves the decimal point one place. It must move two places to the right.",
           "C": "600% moves the decimal point three places. That is one place too many.",
@@ -1466,10 +1466,10 @@
         "steps": [
           "Percent means out of 100, so divide by 100.",
           "Dividing by 100 moves the decimal point two places to the left.",
-          "90 / 100 = 0.9.",
+          "90 ÷ 100 = 0.9.",
           "So 90% = 0.9."
         ],
-        "check": "Check: 0.9 x 100 = 90, so 0.9 is 90%.",
+        "check": "Check: 0.9 × 100 = 90, so 0.9 is 90%.",
         "mistakes": {
           "A": "9.0 divides by 10 and moves the point only one place. It must move two places.",
           "C": "0.09 moves the point three places. It must move only two places.",
@@ -1493,10 +1493,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.07 x 100 = 7.",
+          "0.07 × 100 = 7.",
           "So 0.07 = 7%."
         ],
-        "check": "Check: 7 / 100 = 0.07, which is the decimal we started with.",
+        "check": "Check: 7 ÷ 100 = 0.07, which is the decimal we started with.",
         "mistakes": {
           "B": "70% moves the decimal point three places. That is one place too many.",
           "C": "0.7% moves the decimal point one place. It must move two places to the right.",
@@ -1519,11 +1519,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "5 x 20 = 100, so multiply the top and the bottom by 20.",
-          "1 x 20 = 20, so 1/5 = 20/100.",
+          "5 × 20 = 100, so multiply the top and the bottom by 20.",
+          "1 × 20 = 20, so 1/5 = 20/100.",
           "20 out of 100 is 20%, so the answer is 20%."
         ],
-        "check": "Check: 1 / 5 = 0.2, and 0.2 x 100 = 20, so it is 20%.",
+        "check": "Check: 1 ÷ 5 = 0.2, and 0.2 × 100 = 20, so it is 20%.",
         "mistakes": {
           "A": "15% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100.",
           "B": "5% uses the bottom number 5 as the percent. The fraction is 1 out of 5, not 5 out of 100.",
@@ -1547,10 +1547,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.55 x 100 = 55.",
+          "0.55 × 100 = 55.",
           "So 0.55 = 55%."
         ],
-        "check": "Check: 55 / 100 = 0.55, which is the decimal we started with.",
+        "check": "Check: 55 ÷ 100 = 0.55, which is the decimal we started with.",
         "mistakes": {
           "A": "5.5% moves the decimal point one place. It must move two places to the right.",
           "C": "550% moves the decimal point three places. That is one place too many.",
@@ -1574,10 +1574,10 @@
         "steps": [
           "Percent means out of 100, so divide by 100.",
           "Dividing by 100 moves the decimal point two places to the left.",
-          "30 / 100 = 0.3.",
+          "30 ÷ 100 = 0.3.",
           "So 30% = 0.3."
         ],
-        "check": "Check: 0.3 x 100 = 30, so 0.3 is 30%.",
+        "check": "Check: 0.3 × 100 = 30, so 0.3 is 30%.",
         "mistakes": {
           "A": "3.0 divides by 10 and moves the point only one place. It must move two places.",
           "B": "0.03 moves the point three places. It must move only two places.",
@@ -1601,10 +1601,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.01 x 100 = 1.",
+          "0.01 × 100 = 1.",
           "So 0.01 = 1%."
         ],
-        "check": "Check: 1 / 100 = 0.01, which is the decimal we started with.",
+        "check": "Check: 1 ÷ 100 = 0.01, which is the decimal we started with.",
         "mistakes": {
           "A": "10% moves the decimal point three places. That is one place too many.",
           "B": "0.1% moves the decimal point one place. It must move two places to the right.",
@@ -1626,11 +1626,11 @@
         "standard": "MA.6.NSO.3.5",
         "difficulty": "easy",
         "steps": [
-          "A fraction bar means divide, so 1/2 means 1 / 2.",
-          "1 / 2 = 0.5.",
+          "A fraction bar means divide, so 1/2 means 1 ÷ 2.",
+          "1 ÷ 2 = 0.5.",
           "So 1/2 = 0.5."
         ],
-        "check": "Check: 0.5 x 2 = 1, so 0.5 is half of 1.",
+        "check": "Check: 0.5 × 2 = 1, so 0.5 is half of 1.",
         "mistakes": {
           "A": "0.12 puts the digits 1 and 2 side by side. The fraction means 1 divided by 2.",
           "C": "0.2 uses only the bottom number 2. Divide 1 by 2 instead.",
@@ -1653,14 +1653,14 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "5 x 20 = 100, so multiply the top and the bottom by 20.",
-          "2 x 20 = 40, so 2/5 = 40/100.",
+          "5 × 20 = 100, so multiply the top and the bottom by 20.",
+          "2 × 20 = 40, so 2/5 = 40/100.",
           "40 out of 100 is 40%, so the answer is 40%."
         ],
-        "check": "Check: 2 / 5 = 0.4, and 0.4 x 100 = 40, so it is 40%.",
+        "check": "Check: 2 ÷ 5 = 0.4, and 0.4 × 100 = 40, so it is 40%.",
         "mistakes": {
           "B": "25% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100.",
-          "C": "20% is 100 / 5 = 20. That finds how many times 5 fits in 100 but forgets to multiply by the top number 2.",
+          "C": "20% is 100 ÷ 5 = 20. That finds how many times 5 fits in 100 but forgets to multiply by the top number 2.",
           "D": "52% writes the bottom number first and then the top. Neither number is the percent by itself."
         }
       },
@@ -1681,10 +1681,10 @@
         "steps": [
           "Percent means out of 100, so 20% = 20/100.",
           "The biggest number that divides 20 and 100 is 20.",
-          "20 / 20 = 1 and 100 / 20 = 5.",
+          "20 ÷ 20 = 1 and 100 ÷ 20 = 5.",
           "So 20% = 1/5."
         ],
-        "check": "Check: 1 x 20 = 20 and 5 x 20 = 100, so 1/5 = 20/100.",
+        "check": "Check: 1 × 20 = 20 and 5 × 20 = 100, so 1/5 = 20/100.",
         "mistakes": {
           "A": "20/10 puts 20 over 10. Percent is out of 100, so it starts as 20/100.",
           "B": "1/20 turns it around. The percent number goes on top: 20/100."
@@ -1707,13 +1707,13 @@
         "steps": [
           "0.6 has 1 decimal place, so write the digits over 10: 0.6 = 6/10.",
           "The biggest number that divides 6 and 10 is 2.",
-          "6 / 2 = 3 and 10 / 2 = 5.",
+          "6 ÷ 2 = 3 and 10 ÷ 2 = 5.",
           "So 0.6 = 3/5."
         ],
-        "check": "Check: 3 x 2 = 6 and 5 x 2 = 10, so 3/5 = 6/10 = 0.6.",
+        "check": "Check: 3 × 2 = 6 and 5 × 2 = 10, so 3/5 = 6/10 = 0.6.",
         "mistakes": {
           "B": "6/100 uses 100 on the bottom, but 0.6 has only 1 decimal place, so the bottom is 10.",
-          "C": "1/6 turns it around. The digits 6 go on top, not the bottom.",
+          "C": "1/6 turns it around. The digit 6 goes on top, not the bottom.",
           "D": "6/10 has the right value, but it can be divided again. In simplest form it is 3/5."
         }
       },
@@ -1733,11 +1733,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "10 x 10 = 100, so multiply the top and the bottom by 10.",
-          "7 x 10 = 70, so 7/10 = 70/100.",
+          "10 × 10 = 100, so multiply the top and the bottom by 10.",
+          "7 × 10 = 70, so 7/10 = 70/100.",
           "70 out of 100 is 70%, so the answer is 70%."
         ],
-        "check": "Check: 7 / 10 = 0.7, and 0.7 x 100 = 70, so it is 70%.",
+        "check": "Check: 7 ÷ 10 = 0.7, and 0.7 × 100 = 70, so it is 70%.",
         "mistakes": {
           "A": "7% uses only the top number 7. The bottom number 10 matters too.",
           "D": "0.7% turns the fraction into the decimal 0.7 and just adds a percent sign. The decimal 0.7 is 70%."
@@ -1760,10 +1760,10 @@
         "steps": [
           "Percent means out of 100, so 5% = 5/100.",
           "The biggest number that divides 5 and 100 is 5.",
-          "5 / 5 = 1 and 100 / 5 = 20.",
+          "5 ÷ 5 = 1 and 100 ÷ 5 = 20.",
           "So 5% = 1/20."
         ],
-        "check": "Check: 1 x 5 = 5 and 20 x 5 = 100, so 1/20 = 5/100.",
+        "check": "Check: 1 × 5 = 5 and 20 × 5 = 100, so 1/20 = 5/100.",
         "mistakes": {
           "A": "5/10 puts 5 over 10. Percent is out of 100, so it starts as 5/100.",
           "C": "1/5 turns it around. The percent number goes on top: 5/100.",
@@ -1787,10 +1787,10 @@
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
-          "0.04 x 100 = 4.",
+          "0.04 × 100 = 4.",
           "So 0.04 = 4%."
         ],
-        "check": "Check: 4 / 100 = 0.04, which is the decimal we started with.",
+        "check": "Check: 4 ÷ 100 = 0.04, which is the decimal we started with.",
         "mistakes": {
           "A": "40% moves the decimal point three places. That is one place too many.",
           "B": "0.4% moves the decimal point one place. It must move two places to the right.",
@@ -1814,10 +1814,10 @@
         "steps": [
           "Percent means out of 100, so 60% = 60/100.",
           "The biggest number that divides 60 and 100 is 20.",
-          "60 / 20 = 3 and 100 / 20 = 5.",
+          "60 ÷ 20 = 3 and 100 ÷ 20 = 5.",
           "So 60% = 3/5."
         ],
-        "check": "Check: 3 x 20 = 60 and 5 x 20 = 100, so 3/5 = 60/100.",
+        "check": "Check: 3 × 20 = 60 and 5 × 20 = 100, so 3/5 = 60/100.",
         "mistakes": {
           "B": "6/10 has the right value, but it can be divided again. In simplest form it is 3/5.",
           "C": "60/10 puts 60 over 10. Percent is out of 100, so it starts as 60/100."
@@ -1839,11 +1839,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "10 x 10 = 100, so multiply the top and the bottom by 10.",
-          "9 x 10 = 90, so 9/10 = 90/100.",
+          "10 × 10 = 100, so multiply the top and the bottom by 10.",
+          "9 × 10 = 90, so 9/10 = 90/100.",
           "90 out of 100 is 90%, so the answer is 90%."
         ],
-        "check": "Check: 9 / 10 = 0.9, and 0.9 x 100 = 90, so it is 90%.",
+        "check": "Check: 9 ÷ 10 = 0.9, and 0.9 × 100 = 90, so it is 90%.",
         "mistakes": {
           "A": "9% uses only the top number 9. The bottom number 10 matters too.",
           "D": "0.9% turns the fraction into the decimal 0.9 and just adds a percent sign. The decimal 0.9 is 90%."
@@ -1866,10 +1866,10 @@
         "steps": [
           "0.45 has 2 decimal places, so write the digits over 100: 0.45 = 45/100.",
           "The biggest number that divides 45 and 100 is 5.",
-          "45 / 5 = 9 and 100 / 5 = 20.",
+          "45 ÷ 5 = 9 and 100 ÷ 5 = 20.",
           "So 0.45 = 9/20."
         ],
-        "check": "Check: 9 x 5 = 45 and 20 x 5 = 100, so 9/20 = 45/100 = 0.45.",
+        "check": "Check: 9 × 5 = 45 and 20 × 5 = 100, so 9/20 = 45/100 = 0.45.",
         "mistakes": {
           "A": "45/10 uses 10 on the bottom, but 0.45 has 2 decimal places, so the bottom is 100.",
           "C": "45/1000 uses 1000 on the bottom, but 0.45 has only 2 decimal places, so the bottom is 100.",
@@ -1892,11 +1892,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so make the bottom number 100.",
-          "5 x 20 = 100, so multiply the top and the bottom by 20.",
-          "4 x 20 = 80, so 4/5 = 80/100.",
+          "5 × 20 = 100, so multiply the top and the bottom by 20.",
+          "4 × 20 = 80, so 4/5 = 80/100.",
           "80 out of 100 is 80%, so the answer is 80%."
         ],
-        "check": "Check: 4 / 5 = 0.8, and 0.8 x 100 = 80, so it is 80%.",
+        "check": "Check: 4 ÷ 5 = 0.8, and 0.8 × 100 = 80, so it is 80%.",
         "mistakes": {
           "A": "45% just writes the top and bottom numbers side by side. The bottom number 5 has to become 100."
         }
@@ -1918,10 +1918,10 @@
         "steps": [
           "Percent means out of 100, so 90% = 90/100.",
           "The biggest number that divides 90 and 100 is 10.",
-          "90 / 10 = 9 and 100 / 10 = 10.",
+          "90 ÷ 10 = 9 and 100 ÷ 10 = 10.",
           "So 90% = 9/10."
         ],
-        "check": "Check: 9 x 10 = 90 and 10 x 10 = 100, so 9/10 = 90/100.",
+        "check": "Check: 9 × 10 = 90 and 10 × 10 = 100, so 9/10 = 90/100.",
         "mistakes": {
           "A": "90/10 puts 90 over 10. Percent is out of 100, so it starts as 90/100.",
           "C": "9/100 divides only the top by 10. The top and the bottom must be divided by the same number."
@@ -1944,10 +1944,10 @@
         "steps": [
           "0.12 has 2 decimal places, so write the digits over 100: 0.12 = 12/100.",
           "The biggest number that divides 12 and 100 is 4.",
-          "12 / 4 = 3 and 100 / 4 = 25.",
+          "12 ÷ 4 = 3 and 100 ÷ 4 = 25.",
           "So 0.12 = 3/25."
         ],
-        "check": "Check: 3 x 4 = 12 and 25 x 4 = 100, so 3/25 = 12/100 = 0.12.",
+        "check": "Check: 3 × 4 = 12 and 25 × 4 = 100, so 3/25 = 12/100 = 0.12.",
         "mistakes": {
           "B": "12/10 uses 10 on the bottom, but 0.12 has 2 decimal places, so the bottom is 100.",
           "C": "1/12 turns it around. The digits 12 go on top, not the bottom.",
@@ -1974,7 +1974,7 @@
           "Put them in order from least to greatest: 0.35, 0.5, 0.8.",
           "So the order is 0.35, 1/2, 80%."
         ],
-        "check": "Check: each decimal in your list should be bigger than the one before it.",
+        "check": "Check: 0.35 is less than 0.5, and 0.5 is less than 0.8. The list is in order.",
         "mistakes": {
           "A": "This lists them in the order they were written in the question without comparing them.",
           "B": "This list is in order from greatest to least. The question asks for the opposite order."
@@ -2027,7 +2027,7 @@
           "Put them in order from least to greatest: 0.2, 0.25, 0.3.",
           "So the order is 0.2, 1/4, 30%."
         ],
-        "check": "Check: each decimal in your list should be bigger than the one before it.",
+        "check": "Check: 0.2 is less than 0.25, and 0.25 is less than 0.3. The list is in order.",
         "mistakes": {
           "B": "This lists them in the order they were written in the question without comparing them.",
           "C": "This list is in order from greatest to least. The question asks for the opposite order."
@@ -2075,11 +2075,11 @@
         "standard": "MA.6.NSO.3.5",
         "difficulty": "hard",
         "steps": [
-          "Write each one as a decimal: 1 / 2 = 0.5, 0.5 stays 0.5, and 5 / 100 = 0.05.",
+          "Write each one as a decimal: 1 ÷ 2 = 0.5, 0.5 stays 0.5, and 5 ÷ 100 = 0.05.",
           "1/2 and 0.5 are both 0.5. The 5% is 0.05, which is different.",
           "So 1/2 and 0.5 are equal."
         ],
-        "check": "Check: 0.5 x 100 = 50, so 1/2 = 0.5 = 50%. That is not 5%.",
+        "check": "Check: 0.5 × 100 = 50, so 1/2 = 0.5 = 50%. That is not 5%.",
         "mistakes": {
           "A": "5% is 0.05, but 1/2 is 0.5. They are not equal. 1/2 is 50%.",
           "C": "5% is 0.05, but 0.5 is 50%. The % sign makes the number 100 times smaller.",
@@ -2106,7 +2106,7 @@
           "Put them in order from greatest to least: 0.85, 0.6, 0.25.",
           "So the order is 0.85, 3/5, 25%."
         ],
-        "check": "Check: each decimal in your list should be smaller than the one before it.",
+        "check": "Check: 0.85 is greater than 0.6, and 0.6 is greater than 0.25. The list is in order.",
         "mistakes": {
           "A": "This lists them in the order they were written in the question without comparing them.",
           "B": "This list is in order from least to greatest. The question asks for the opposite order."
@@ -2160,11 +2160,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "200 / 100 = 2.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "200 ÷ 100 = 2.",
           "So 200% = 2.0."
         ],
-        "check": "Check: 2 x 100 = 200, so 2 is 200%.",
+        "check": "Check: 2 × 100 = 200, so 2 is 200%.",
         "mistakes": {
           "A": "0.02 moves the decimal point four places. That is two places too many.",
           "B": "20.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2187,11 +2187,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "150 / 100 = 1.5.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "150 ÷ 100 = 1.5.",
           "So 150% = 1.5."
         ],
-        "check": "Check: 1.5 x 100 = 150, so 1.5 is 150%.",
+        "check": "Check: 1.5 × 100 = 150, so 1.5 is 150%.",
         "mistakes": {
           "A": "0.15 moves the decimal point three places. That is one place too many.",
           "C": "15.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2214,11 +2214,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "0.5 / 100 = 0.005.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "0.5 ÷ 100 = 0.005.",
           "So 0.5% = 0.005."
         ],
-        "check": "Check: 0.005 x 100 = 0.5, so 0.005 is 0.5%.",
+        "check": "Check: 0.005 × 100 = 0.5, so 0.005 is 0.5%.",
         "mistakes": {
           "B": "0.5 does not move the decimal point at all. Dividing by 100 moves it two places left.",
           "C": "0.05 moves the decimal point only one place to the left. It must move two places.",
@@ -2241,11 +2241,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "2.4 x 100 = 240.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "2.4 × 100 = 240.",
           "So 2.4 = 240%."
         ],
-        "check": "Check: 240 / 100 = 2.4, which is the decimal we started with.",
+        "check": "Check: 240 ÷ 100 = 2.4, which is the decimal we started with.",
         "mistakes": {
           "A": "24% moves the decimal point one place. It must move two places to the right.",
           "B": "2.4% does not move the decimal point at all. It only adds a percent sign.",
@@ -2295,11 +2295,11 @@
         "difficulty": "hard",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "0.008 x 100 = 0.8.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "0.008 × 100 = 0.8.",
           "So 0.008 = 0.8%."
         ],
-        "check": "Check: 0.8 / 100 = 0.008, which is the decimal we started with.",
+        "check": "Check: 0.8 ÷ 100 = 0.008, which is the decimal we started with.",
         "mistakes": {
           "A": "8% moves the decimal point three places. That is one place too many.",
           "C": "80% moves the decimal point four places. That is two places too many.",
@@ -2322,11 +2322,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "300 / 100 = 3.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "300 ÷ 100 = 3.",
           "So 300% = 3.0."
         ],
-        "check": "Check: 3 x 100 = 300, so 3 is 300%.",
+        "check": "Check: 3 × 100 = 300, so 3 is 300%.",
         "mistakes": {
           "A": "0.3 moves the decimal point three places. That is one place too many.",
           "B": "30.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2349,10 +2349,10 @@
         "difficulty": "easy",
         "steps": [
           "One whole is 100%.",
-          "For 1 whole, multiply: 1 x 100 = 100.",
+          "For 1 whole, multiply: 1 × 100 = 100.",
           "So 1 = 100%."
         ],
-        "check": "Check: 100 / 100 = 1, so 100% is 1.",
+        "check": "Check: 100 ÷ 100 = 1, so 100% is 1.",
         "mistakes": {
           "A": "1% means 1 out of 100, which is a small part of one whole, not 1 whole.",
           "B": "10% is only 0.1 of a whole. 1 whole needs 100%.",
@@ -2375,11 +2375,11 @@
         "difficulty": "hard",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "0.25 / 100 = 0.0025.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "0.25 ÷ 100 = 0.0025.",
           "So 0.25% = 0.0025."
         ],
-        "check": "Check: 0.0025 x 100 = 0.25, so 0.0025 is 0.25%.",
+        "check": "Check: 0.0025 × 100 = 0.25, so 0.0025 is 0.25%.",
         "mistakes": {
           "B": "0.25 does not move the decimal point at all. Dividing by 100 moves it two places left.",
           "C": "0.025 moves the decimal point only one place to the left. It must move two places.",
@@ -2429,11 +2429,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "400 / 100 = 4.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "400 ÷ 100 = 4.",
           "So 400% = 4.0."
         ],
-        "check": "Check: 4 x 100 = 400, so 4 is 400%.",
+        "check": "Check: 4 × 100 = 400, so 4 is 400%.",
         "mistakes": {
           "A": "0.4 moves the decimal point three places. That is one place too many.",
           "B": "40.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2456,11 +2456,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "180 / 100 = 1.8.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "180 ÷ 100 = 1.8.",
           "So 180% = 1.8."
         ],
-        "check": "Check: 1.8 x 100 = 180, so 1.8 is 180%.",
+        "check": "Check: 1.8 × 100 = 180, so 1.8 is 180%.",
         "mistakes": {
           "A": "0.18 moves the decimal point three places. That is one place too many.",
           "B": "18.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2487,7 +2487,7 @@
           "0.5 is less than 1, while 5, 10 and 50 are all more than 1.",
           "So the answer is 0.5%."
         ],
-        "check": "Check: 0.5 / 100 = 0.005, and 1 / 100 = 0.01. Since 0.005 is less than 0.01, 0.5% is less than 1%.",
+        "check": "Check: 0.5 ÷ 100 = 0.005, and 1 ÷ 100 = 0.01. Since 0.005 is less than 0.01, 0.5% is less than 1%.",
         "mistakes": {
           "A": "5% is more than 1%, because 5 is more than 1.",
           "B": "10% is more than 1%, because 10 is more than 1.",
@@ -2510,11 +2510,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "120 / 100 = 1.2.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "120 ÷ 100 = 1.2.",
           "So 120% = 1.2."
         ],
-        "check": "Check: 1.2 x 100 = 120, so 1.2 is 120%.",
+        "check": "Check: 1.2 × 100 = 120, so 1.2 is 120%.",
         "mistakes": {
           "B": "0.12 moves the decimal point three places. That is one place too many.",
           "C": "12.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2537,11 +2537,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "500 / 100 = 5.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "500 ÷ 100 = 5.",
           "So 500% = 5.0."
         ],
-        "check": "Check: 5 x 100 = 500, so 5 is 500%.",
+        "check": "Check: 5 × 100 = 500, so 5 is 500%.",
         "mistakes": {
           "A": "0.5 moves the decimal point three places. That is one place too many.",
           "C": "50.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2564,10 +2564,10 @@
         "difficulty": "easy",
         "steps": [
           "One whole is 100%.",
-          "For 2 wholes, multiply: 2 x 100 = 200.",
+          "For 2 wholes, multiply: 2 × 100 = 200.",
           "So 2 = 200%."
         ],
-        "check": "Check: 200 / 100 = 2, so 200% is 2.",
+        "check": "Check: 200 ÷ 100 = 2, so 200% is 2.",
         "mistakes": {
           "A": "2% means 2 out of 100, which is a small part of one whole, not 2 wholes.",
           "C": "20% is only 0.2 of a whole. 2 wholes need 200%.",
@@ -2590,11 +2590,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "250 / 100 = 2.5.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "250 ÷ 100 = 2.5.",
           "So 250% = 2.5."
         ],
-        "check": "Check: 2.5 x 100 = 250, so 2.5 is 250%.",
+        "check": "Check: 2.5 × 100 = 250, so 2.5 is 250%.",
         "mistakes": {
           "A": "0.25 moves the decimal point three places. That is one place too many.",
           "B": "25.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2617,11 +2617,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "0.8 / 100 = 0.008.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "0.8 ÷ 100 = 0.008.",
           "So 0.8% = 0.008."
         ],
-        "check": "Check: 0.008 x 100 = 0.8, so 0.008 is 0.8%.",
+        "check": "Check: 0.008 × 100 = 0.8, so 0.008 is 0.8%.",
         "mistakes": {
           "A": "0.8 does not move the decimal point at all. Dividing by 100 moves it two places left.",
           "B": "0.08 moves the decimal point only one place to the left. It must move two places.",
@@ -2671,11 +2671,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "0.6 / 100 = 0.006.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "0.6 ÷ 100 = 0.006.",
           "So 0.6% = 0.006."
         ],
-        "check": "Check: 0.006 x 100 = 0.6, so 0.006 is 0.6%.",
+        "check": "Check: 0.006 × 100 = 0.6, so 0.006 is 0.6%.",
         "mistakes": {
           "B": "0.6 does not move the decimal point at all. Dividing by 100 moves it two places left.",
           "C": "0.06 moves the decimal point only one place to the left. It must move two places.",
@@ -2698,11 +2698,11 @@
         "difficulty": "easy",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "350 / 100 = 3.5.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "350 ÷ 100 = 3.5.",
           "So 350% = 3.5."
         ],
-        "check": "Check: 3.5 x 100 = 350, so 3.5 is 350%.",
+        "check": "Check: 3.5 × 100 = 350, so 3.5 is 350%.",
         "mistakes": {
           "A": "0.35 moves the decimal point three places. That is one place too many.",
           "B": "35.0 moves the decimal point only one place to the left. It must move two places.",
@@ -2725,11 +2725,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "3.2 x 100 = 320.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "3.2 × 100 = 320.",
           "So 3.2 = 320%."
         ],
-        "check": "Check: 320 / 100 = 3.2, which is the decimal we started with.",
+        "check": "Check: 320 ÷ 100 = 3.2, which is the decimal we started with.",
         "mistakes": {
           "A": "32% moves the decimal point one place. It must move two places to the right.",
           "C": "3.2% does not move the decimal point at all. It only adds a percent sign.",
@@ -2752,11 +2752,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "1.75 x 100 = 175.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "1.75 × 100 = 175.",
           "So 1.75 = 175%."
         ],
-        "check": "Check: 175 / 100 = 1.75, which is the decimal we started with.",
+        "check": "Check: 175 ÷ 100 = 1.75, which is the decimal we started with.",
         "mistakes": {
           "A": "17.5% moves the decimal point one place. It must move two places to the right.",
           "B": "1.75% does not move the decimal point at all. It only adds a percent sign.",
@@ -2779,11 +2779,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "0.003 x 100 = 0.3.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "0.003 × 100 = 0.3.",
           "So 0.003 = 0.3%."
         ],
-        "check": "Check: 0.3 / 100 = 0.003, which is the decimal we started with.",
+        "check": "Check: 0.3 ÷ 100 = 0.003, which is the decimal we started with.",
         "mistakes": {
           "A": "3% moves the decimal point three places. That is one place too many.",
           "B": "30% moves the decimal point four places. That is two places too many.",
@@ -2833,11 +2833,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "2.6 x 100 = 260.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "2.6 × 100 = 260.",
           "So 2.6 = 260%."
         ],
-        "check": "Check: 260 / 100 = 2.6, which is the decimal we started with.",
+        "check": "Check: 260 ÷ 100 = 2.6, which is the decimal we started with.",
         "mistakes": {
           "A": "26% moves the decimal point one place. It must move two places to the right.",
           "B": "2.6% does not move the decimal point at all. It only adds a percent sign.",
@@ -2860,11 +2860,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "0.009 x 100 = 0.9.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "0.009 × 100 = 0.9.",
           "So 0.009 = 0.9%."
         ],
-        "check": "Check: 0.9 / 100 = 0.009, which is the decimal we started with.",
+        "check": "Check: 0.9 ÷ 100 = 0.009, which is the decimal we started with.",
         "mistakes": {
           "B": "9% moves the decimal point three places. That is one place too many.",
           "C": "90% moves the decimal point four places. That is two places too many.",
@@ -2887,11 +2887,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "0.25 / 100 = 0.0025.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "0.25 ÷ 100 = 0.0025.",
           "So 0.25% = 0.0025."
         ],
-        "check": "Check: 0.0025 x 100 = 0.25, so 0.0025 is 0.25%.",
+        "check": "Check: 0.0025 × 100 = 0.25, so 0.0025 is 0.25%.",
         "mistakes": {
           "A": "0.25 does not move the decimal point at all. Dividing by 100 moves it two places left.",
           "B": "0.025 moves the decimal point only one place to the left. It must move two places.",
@@ -2913,11 +2913,11 @@
         "standard": "MA.6.NSO.3.5",
         "difficulty": "medium",
         "steps": [
-          "100% means 1 times the original.",
-          "400 / 100 = 4.",
+          "100% means 1 time the original.",
+          "400 ÷ 100 = 4.",
           "So 400% is 4 times the original."
         ],
-        "check": "Check: 4 x 100 = 400, so 4 times the original is 400%.",
+        "check": "Check: 4 × 100 = 400, so 4 times the original is 400%.",
         "mistakes": {
           "A": "40 times would be 4000%. Divide 400 by 100 to get the number of times.",
           "C": "0.4 times would be 40%. 400% is more than the original, not less."
@@ -2939,11 +2939,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "4.0 x 100 = 400.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "4.0 × 100 = 400.",
           "So 4.0 = 400%."
         ],
-        "check": "Check: 400 / 100 = 4, which is the decimal we started with.",
+        "check": "Check: 400 ÷ 100 = 4, which is the decimal we started with.",
         "mistakes": {
           "A": "40% moves the decimal point one place. It must move two places to the right.",
           "B": "4% does not move the decimal point at all. It only adds a percent sign.",
@@ -2966,10 +2966,10 @@
         "difficulty": "medium",
         "steps": [
           "One whole is 100%.",
-          "For 3 wholes, multiply: 3 x 100 = 300.",
+          "For 3 wholes, multiply: 3 × 100 = 300.",
           "So 3 = 300%."
         ],
-        "check": "Check: 300 / 100 = 3, so 300% is 3.",
+        "check": "Check: 300 ÷ 100 = 3, so 300% is 3.",
         "mistakes": {
           "B": "3% means 3 out of 100, which is a small part of one whole, not 3 wholes.",
           "C": "30% is only 0.3 of a whole. 3 wholes need 300%.",
@@ -2992,11 +2992,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "0.05 / 100 = 0.0005.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "0.05 ÷ 100 = 0.0005.",
           "So 0.05% = 0.0005."
         ],
-        "check": "Check: 0.0005 x 100 = 0.05, so 0.0005 is 0.05%.",
+        "check": "Check: 0.0005 × 100 = 0.05, so 0.0005 is 0.05%.",
         "mistakes": {
           "A": "0.05 does not move the decimal point at all. Dividing by 100 moves it two places left.",
           "B": "0.005 moves the decimal point only one place to the left. It must move two places.",
@@ -3019,11 +3019,11 @@
         "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "150 / 100 = 1.5.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "150 ÷ 100 = 1.5.",
           "So 150% = 1.5."
         ],
-        "check": "Check: 1.5 x 100 = 150, so 1.5 is 150%.",
+        "check": "Check: 1.5 × 100 = 150, so 1.5 is 150%.",
         "mistakes": {
           "B": "0.15 moves the decimal point three places. That is one place too many.",
           "C": "15.0 moves the decimal point only one place to the left. It must move two places.",
@@ -3046,11 +3046,11 @@
         "difficulty": "hard",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "0.0045 x 100 = 0.45.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "0.0045 × 100 = 0.45.",
           "So 0.0045 = 0.45%."
         ],
-        "check": "Check: 0.45 / 100 = 0.0045, which is the decimal we started with.",
+        "check": "Check: 0.45 ÷ 100 = 0.0045, which is the decimal we started with.",
         "mistakes": {
           "A": "45% moves the decimal point four places. That is two places too many.",
           "B": "4.5% moves the decimal point three places. That is one place too many.",
@@ -3077,7 +3077,7 @@
           "Put them in order from least to greatest: 0.005, 0.5, 5.",
           "So the order is 0.5%, 50%, 500%."
         ],
-        "check": "Check: each decimal in your list should be bigger than the one before it.",
+        "check": "Check: 0.005 is less than 0.5, and 0.5 is less than 5. The list is in order.",
         "mistakes": {
           "A": "This list is in order from greatest to least. The question asks for the opposite order."
         }
@@ -3098,11 +3098,11 @@
         "difficulty": "hard",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
-          "0.0012 x 100 = 0.12.",
           "Multiplying by 100 moves the decimal point two places to the right.",
+          "0.0012 × 100 = 0.12.",
           "So 0.0012 = 0.12%."
         ],
-        "check": "Check: 0.12 / 100 = 0.0012, which is the decimal we started with.",
+        "check": "Check: 0.12 ÷ 100 = 0.0012, which is the decimal we started with.",
         "mistakes": {
           "A": "12% moves the decimal point four places. That is two places too many.",
           "B": "1.2% moves the decimal point three places. That is one place too many.",
@@ -3125,11 +3125,11 @@
         "difficulty": "hard",
         "steps": [
           "Percent means out of 100, so divide by 100.",
-          "0.75 / 100 = 0.0075.",
           "Dividing by 100 moves the decimal point two places to the left.",
+          "0.75 ÷ 100 = 0.0075.",
           "So 0.75% = 0.0075."
         ],
-        "check": "Check: 0.0075 x 100 = 0.75, so 0.0075 is 0.75%.",
+        "check": "Check: 0.0075 × 100 = 0.75, so 0.0075 is 0.75%.",
         "mistakes": {
           "B": "0.75 does not move the decimal point at all. Dividing by 100 moves it two places left.",
           "C": "0.075 moves the decimal point only one place to the left. It must move two places.",
@@ -3152,11 +3152,11 @@
         "difficulty": "hard",
         "steps": [
           "Write both as decimals.",
-          "0.3% = 0.3 / 100 = 0.003.",
+          "0.3% = 0.3 ÷ 100 = 0.003.",
           "0.03 stays 0.03.",
-          "0.03 is 0.030 and 0.003 is smaller, so 0.03 is greater."
+          "0.03 is the same as 0.030, which is bigger than 0.003, so 0.03 is greater."
         ],
-        "check": "Check: 0.03 x 100 = 3, so 0.03 = 3%. And 3% is more than 0.3%.",
+        "check": "Check: 0.03 × 100 = 3, so 0.03 = 3%. And 3% is more than 0.3%.",
         "mistakes": {
           "A": "0.3% is only 0.003 as a decimal. It is not 0.3.",
           "B": "0.3% is 0.003 and 0.03 is 0.030. These are different amounts."
@@ -3182,7 +3182,7 @@
           "Put them in order from greatest to least: 3.0, 0.3, 0.003.",
           "So the order is 3.0, 30%, 0.3%."
         ],
-        "check": "Check: each decimal in your list should be smaller than the one before it.",
+        "check": "Check: 3.0 is greater than 0.3, and 0.3 is greater than 0.003. The list is in order.",
         "mistakes": {
           "A": "This list is in order from least to greatest. The question asks for the opposite order.",
           "C": "This treats each percent as a plain number (for example 5% as 5), so the percents look too big. Change every percent to a decimal first."
@@ -3209,10 +3209,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "50 / 10 = 5.",
+          "50 ÷ 10 = 5.",
           "So 10% of 50 is 5."
         ],
-        "check": "Check: 5 / 50 = 0.1, which is 10%.",
+        "check": "Check: 5 ÷ 50 = 0.1, which is 10%.",
         "mistakes": {
           "B": "0.5 is 10 times too small. The decimal point moved too far.",
           "C": "50 is the whole amount. The percent was never taken.",
@@ -3235,10 +3235,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "90 / 10 = 9.",
+          "90 ÷ 10 = 9.",
           "So 10% of 90 is 9."
         ],
-        "check": "Check: 9 / 90 = 0.1, which is 10%.",
+        "check": "Check: 9 ÷ 90 = 0.1, which is 10%.",
         "mistakes": {
           "A": "0.9 is 10 times too small. The decimal point moved too far.",
           "B": "90 is the whole amount. The percent was never taken.",
@@ -3261,10 +3261,10 @@
         "difficulty": "medium",
         "steps": [
           "20% is 2 times 10%.",
-          "10% of 80 is 8, so 2 x 8 = 16.",
+          "10% of 80 is 8, so 2 × 8 = 16.",
           "So 20% of 80 is 16."
         ],
-        "check": "Check: 16 / 80 = 0.2, which is 20%.",
+        "check": "Check: 16 ÷ 80 = 0.2, which is 20%.",
         "mistakes": {
           "A": "4 halves 8. For 20%, multiply by 2 instead.",
           "B": "8 is the same as the 10% amount. 20% is a different amount.",
@@ -3287,10 +3287,10 @@
         "difficulty": "medium",
         "steps": [
           "5% is half of 10%.",
-          "10% of 60 is 6, so 6 / 2 = 3.",
+          "10% of 60 is 6, so 6 ÷ 2 = 3.",
           "So 5% of 60 is 3."
         ],
-        "check": "Check: 3 / 60 = 0.05, which is 5%.",
+        "check": "Check: 3 ÷ 60 = 0.05, which is 5%.",
         "mistakes": {
           "A": "6 is the same as the 10% amount. 5% is a different amount.",
           "C": "12 doubles 6 instead of halving it.",
@@ -3312,12 +3312,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 30 / 10 = 3.",
+          "First find 10%: 30 ÷ 10 = 3.",
           "20% is 2 groups of 10%.",
-          "2 x 3 = 6.",
+          "2 × 3 = 6.",
           "So the answer is $6."
         ],
-        "check": "Check: 6 / 30 = 0.2, which is 20%.",
+        "check": "Check: 6 ÷ 30 = 0.2, which is 20%.",
         "mistakes": {
           "A": "3 is only 10% of 30. 20% needs all the parts added: 10% + 10%."
         }
@@ -3338,12 +3338,12 @@
         "difficulty": "hard",
         "steps": [
           "Split 15% into easy parts: 15% = 10% + 5%.",
-          "First find 10%: 40 / 10 = 4.",
-          "5% is half of 10%: 4 / 2 = 2.",
+          "First find 10%: 40 ÷ 10 = 4.",
+          "5% is half of 10%: 4 ÷ 2 = 2.",
           "Add the parts: 4 + 2 = 6.",
           "So 15% of 40 is 6."
         ],
-        "check": "Check: 6 / 40 = 0.15, which is 15%.",
+        "check": "Check: 6 ÷ 40 = 0.15, which is 15%.",
         "mistakes": {
           "B": "4 is only 10% of 40. 15% needs all the parts added: 10% + 5%.",
           "C": "8 counts 10% for every part. The last part is only 5%, which is half of 10%."
@@ -3365,12 +3365,12 @@
         "difficulty": "medium",
         "steps": [
           "1% means 1 out of 100, so divide by 100.",
-          "300 / 100 = 3.",
+          "300 ÷ 100 = 3.",
           "So 1% of 300 is 3."
         ],
-        "check": "Check: 3 / 300 = 0.01, which is 1%.",
+        "check": "Check: 3 ÷ 300 = 0.01, which is 1%.",
         "mistakes": {
-          "A": "30 is 10 times too big. The decimal point went the wrong way.",
+          "A": "30 moved the decimal point only one place. Dividing by 100 moves it two places.",
           "B": "0.3 is 10 times too small. The decimal point moved too far.",
           "C": "300 is the whole amount. The percent was never taken."
         }
@@ -3391,10 +3391,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "20 / 10 = 2.",
+          "20 ÷ 10 = 2.",
           "So the answer is $2."
         ],
-        "check": "Check: 2 / 20 = 0.1, which is 10%.",
+        "check": "Check: 2 ÷ 20 = 0.1, which is 10%.",
         "mistakes": {
           "C": "10 is the percent number itself, not 10% of 20.",
           "D": "0.2 is 10 times too small. The decimal point moved too far."
@@ -3416,13 +3416,13 @@
         "difficulty": "hard",
         "steps": [
           "Split 25% into easy parts: 25% = 10% + 10% + 5%.",
-          "First find 10%: 80 / 10 = 8.",
-          "20% is 2 groups of 10%: 2 x 8 = 16.",
-          "5% is half of 10%: 8 / 2 = 4.",
+          "First find 10%: 80 ÷ 10 = 8.",
+          "20% is 2 groups of 10%: 2 × 8 = 16.",
+          "5% is half of 10%: 8 ÷ 2 = 4.",
           "Add the parts: 16 + 4 = 20.",
           "So 25% of 80 is 20."
         ],
-        "check": "Check: 20 / 80 = 0.25, which is 25%.",
+        "check": "Check: 20 ÷ 80 = 0.25, which is 25%.",
         "mistakes": {
           "B": "16 is only 20% of 80. 25% needs all the parts added: 10% + 10% + 5%.",
           "C": "24 counts 10% for every part. The last part is only 5%, which is half of 10%.",
@@ -3444,12 +3444,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 50 / 10 = 5.",
+          "First find 10%: 50 ÷ 10 = 5.",
           "30% is 3 groups of 10%.",
-          "3 x 5 = 15.",
+          "3 × 5 = 15.",
           "So 30% of 50 is 15."
         ],
-        "check": "Check: 15 / 50 = 0.3, which is 30%.",
+        "check": "Check: 15 ÷ 50 = 0.3, which is 30%.",
         "mistakes": {
           "A": "5 is only 10% of 50. 30% needs all the parts added: 10% + 10% + 10%.",
           "B": "10 is only 20% of 50. 30% needs all the parts added: 10% + 10% + 10%.",
@@ -3472,10 +3472,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "70 / 10 = 7.",
+          "70 ÷ 10 = 7.",
           "So 10% of 70 is 7."
         ],
-        "check": "Check: 7 / 70 = 0.1, which is 10%.",
+        "check": "Check: 7 ÷ 70 = 0.1, which is 10%.",
         "mistakes": {
           "A": "0.7 is 10 times too small. The decimal point moved too far.",
           "B": "70 is the whole amount. The percent was never taken.",
@@ -3498,10 +3498,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "120 / 10 = 12.",
+          "120 ÷ 10 = 12.",
           "So 10% of 120 is 12."
         ],
-        "check": "Check: 12 / 120 = 0.1, which is 10%.",
+        "check": "Check: 12 ÷ 120 = 0.1, which is 10%.",
         "mistakes": {
           "A": "1.2 is 10 times too small. The decimal point moved too far.",
           "C": "120 is the whole amount. The percent was never taken."
@@ -3523,10 +3523,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "40 / 10 = 4.",
+          "40 ÷ 10 = 4.",
           "So 10% of 40 is 4."
         ],
-        "check": "Check: 4 / 40 = 0.1, which is 10%.",
+        "check": "Check: 4 ÷ 40 = 0.1, which is 10%.",
         "mistakes": {
           "A": "0.4 is 10 times too small. The decimal point moved too far.",
           "B": "40 is the whole amount. The percent was never taken.",
@@ -3549,12 +3549,12 @@
         "difficulty": "easy",
         "steps": [
           "1% means 1 out of 100, so divide by 100.",
-          "400 / 100 = 4.",
+          "400 ÷ 100 = 4.",
           "So 1% of 400 is 4."
         ],
-        "check": "Check: 4 / 400 = 0.01, which is 1%.",
+        "check": "Check: 4 ÷ 400 = 0.01, which is 1%.",
         "mistakes": {
-          "A": "40 is 10 times too big. The decimal point went the wrong way.",
+          "A": "40 moved the decimal point only one place. Dividing by 100 moves it two places.",
           "C": "0.4 is 10 times too small. The decimal point moved too far.",
           "D": "400 is the whole amount. The percent was never taken."
         }
@@ -3575,10 +3575,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "200 / 10 = 20.",
+          "200 ÷ 10 = 20.",
           "So 10% of 200 is 20."
         ],
-        "check": "Check: 20 / 200 = 0.1, which is 10%.",
+        "check": "Check: 20 ÷ 200 = 0.1, which is 10%.",
         "mistakes": {
           "A": "2 is 10 times too small. The decimal point moved too far.",
           "B": "200 is the whole amount. The percent was never taken."
@@ -3600,12 +3600,12 @@
         "difficulty": "easy",
         "steps": [
           "1% means 1 out of 100, so divide by 100.",
-          "600 / 100 = 6.",
+          "600 ÷ 100 = 6.",
           "So 1% of 600 is 6."
         ],
-        "check": "Check: 6 / 600 = 0.01, which is 1%.",
+        "check": "Check: 6 ÷ 600 = 0.01, which is 1%.",
         "mistakes": {
-          "B": "60 is 10 times too big. The decimal point went the wrong way.",
+          "B": "60 moved the decimal point only one place. Dividing by 100 moves it two places.",
           "C": "0.6 is 10 times too small. The decimal point moved too far.",
           "D": "600 is the whole amount. The percent was never taken."
         }
@@ -3626,10 +3626,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "30 / 10 = 3.",
+          "30 ÷ 10 = 3.",
           "So the answer is $3."
         ],
-        "check": "Check: 3 / 30 = 0.1, which is 10%.",
+        "check": "Check: 3 ÷ 30 = 0.1, which is 10%.",
         "mistakes": {
           "A": "0.3 is 10 times too small. The decimal point moved too far.",
           "B": "30 is the whole amount. The percent was never taken.",
@@ -3652,10 +3652,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "90 / 10 = 9.",
+          "90 ÷ 10 = 9.",
           "So 10% of 90 is 9."
         ],
-        "check": "Check: 9 / 90 = 0.1, which is 10%.",
+        "check": "Check: 9 ÷ 90 = 0.1, which is 10%.",
         "mistakes": {
           "B": "0.9 is 10 times too small. The decimal point moved too far.",
           "C": "90 is the whole amount. The percent was never taken.",
@@ -3678,10 +3678,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "50 / 10 = 5.",
+          "50 ÷ 10 = 5.",
           "So 10% of 50 is 5."
         ],
-        "check": "Check: 5 / 50 = 0.1, which is 10%.",
+        "check": "Check: 5 ÷ 50 = 0.1, which is 10%.",
         "mistakes": {
           "A": "0.5 is 10 times too small. The decimal point moved too far.",
           "C": "50 is the whole amount. The percent was never taken.",
@@ -3704,12 +3704,12 @@
         "difficulty": "easy",
         "steps": [
           "1% means 1 out of 100, so divide by 100.",
-          "800 / 100 = 8.",
+          "800 ÷ 100 = 8.",
           "So 1% of 800 is 8."
         ],
-        "check": "Check: 8 / 800 = 0.01, which is 1%.",
+        "check": "Check: 8 ÷ 800 = 0.01, which is 1%.",
         "mistakes": {
-          "A": "80 is 10 times too big. The decimal point went the wrong way.",
+          "A": "80 moved the decimal point only one place. Dividing by 100 moves it two places.",
           "B": "0.8 is 10 times too small. The decimal point moved too far.",
           "C": "800 is the whole amount. The percent was never taken."
         }
@@ -3730,10 +3730,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "300 / 10 = 30.",
+          "300 ÷ 10 = 30.",
           "So 10% of 300 is 30."
         ],
-        "check": "Check: 30 / 300 = 0.1, which is 10%.",
+        "check": "Check: 30 ÷ 300 = 0.1, which is 10%.",
         "mistakes": {
           "A": "3 is 10 times too small. The decimal point moved too far.",
           "B": "300 is the whole amount. The percent was never taken."
@@ -3755,10 +3755,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "60 / 10 = 6.",
+          "60 ÷ 10 = 6.",
           "So the answer is $6."
         ],
-        "check": "Check: 6 / 60 = 0.1, which is 10%.",
+        "check": "Check: 6 ÷ 60 = 0.1, which is 10%.",
         "mistakes": {
           "A": "0.6 is 10 times too small. The decimal point moved too far.",
           "B": "60 is the whole amount. The percent was never taken.",
@@ -3781,10 +3781,10 @@
         "difficulty": "medium",
         "steps": [
           "20% is 2 times 10%.",
-          "10% of 90 is 9, so 2 x 9 = 18.",
+          "10% of 90 is 9, so 2 × 9 = 18.",
           "So 20% of 90 is 18."
         ],
-        "check": "Check: 18 / 90 = 0.2, which is 20%.",
+        "check": "Check: 18 ÷ 90 = 0.2, which is 20%.",
         "mistakes": {
           "B": "4.5 halves 9. For 20%, multiply by 2 instead.",
           "C": "9 is the same as the 10% amount. 20% is a different amount."
@@ -3806,10 +3806,10 @@
         "difficulty": "medium",
         "steps": [
           "5% is half of 10%.",
-          "10% of 80 is 8, so 8 / 2 = 4.",
+          "10% of 80 is 8, so 8 ÷ 2 = 4.",
           "So 5% of 80 is 4."
         ],
-        "check": "Check: 4 / 80 = 0.05, which is 5%.",
+        "check": "Check: 4 ÷ 80 = 0.05, which is 5%.",
         "mistakes": {
           "A": "8 is the same as the 10% amount. 5% is a different amount.",
           "C": "16 doubles 8 instead of halving it.",
@@ -3831,12 +3831,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 45 / 10 = 4.5.",
+          "First find 10%: 45 ÷ 10 = 4.5.",
           "20% is 2 groups of 10%.",
-          "2 x 4.5 = 9.",
+          "2 × 4.5 = 9.",
           "So the answer is $9."
         ],
-        "check": "Check: 9 / 45 = 0.2, which is 20%.",
+        "check": "Check: 9 ÷ 45 = 0.2, which is 20%.",
         "mistakes": {
           "A": "4.5 is only 10% of 45. 20% needs all the parts added: 10% + 10%."
         }
@@ -3856,15 +3856,15 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 120 / 10 = 12.",
-          "5% is half of 10%: 12 / 2 = 6.",
+          "First find 10%: 120 ÷ 10 = 12.",
+          "5% is half of 10%: 12 ÷ 2 = 6.",
           "So 5% of 120 is 6."
         ],
-        "check": "Check: 6 / 120 = 0.05, which is 5%.",
+        "check": "Check: 6 ÷ 120 = 0.05, which is 5%.",
         "mistakes": {
           "A": "12 is 10% of 120. A 5% amount is half of that.",
           "B": "24 doubles 10% instead of halving it.",
-          "D": "60 is 10 times too big. The decimal point went the wrong way."
+          "D": "60 is half of 120, which is 50%. This answer used 50% instead of 5%."
         }
       },
       {
@@ -3882,12 +3882,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 60 / 10 = 6.",
+          "First find 10%: 60 ÷ 10 = 6.",
           "30% is 3 groups of 10%.",
-          "3 x 6 = 18.",
+          "3 × 6 = 18.",
           "So 30% of 60 is 18."
         ],
-        "check": "Check: 18 / 60 = 0.3, which is 30%.",
+        "check": "Check: 18 ÷ 60 = 0.3, which is 30%.",
         "mistakes": {
           "B": "6 is only 10% of 60. 30% needs all the parts added: 10% + 10% + 10%.",
           "C": "12 is only 20% of 60. 30% needs all the parts added: 10% + 10% + 10%.",
@@ -3909,14 +3909,14 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 1%: 300 / 100 = 3.",
-          "2% is 2 x 1%, so 2 x 3 = 6.",
+          "First find 1%: 300 ÷ 100 = 3.",
+          "2% is 2 × 1%, so 2 × 3 = 6.",
           "So 2% of 300 is 6."
         ],
-        "check": "Check: 6 / 300 = 0.02, which is 2%.",
+        "check": "Check: 6 ÷ 300 = 0.02, which is 2%.",
         "mistakes": {
-          "A": "3 is only 1% of 300. 2% needs all the parts added: 1% + 1%.",
-          "C": "60 is 10 times too big. The decimal point went the wrong way."
+          "A": "3 is only 1% of 300. 2% needs two of those parts: 1% + 1%.",
+          "C": "60 is 20% of 300. This answer used 20% instead of 2%."
         }
       },
       {
@@ -3934,12 +3934,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 50 / 10 = 5.",
+          "First find 10%: 50 ÷ 10 = 5.",
           "20% is 2 groups of 10%.",
-          "2 x 5 = 10.",
+          "2 × 5 = 10.",
           "So the answer is $10."
         ],
-        "check": "Check: 10 / 50 = 0.2, which is 20%.",
+        "check": "Check: 10 ÷ 50 = 0.2, which is 20%.",
         "mistakes": {
           "A": "5 is only 10% of 50. 20% needs all the parts added: 10% + 10%."
         }
@@ -3959,12 +3959,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 90 / 10 = 9.",
+          "First find 10%: 90 ÷ 10 = 9.",
           "30% is 3 groups of 10%.",
-          "3 x 9 = 27.",
+          "3 × 9 = 27.",
           "So 30% of 90 is 27."
         ],
-        "check": "Check: 27 / 90 = 0.3, which is 30%.",
+        "check": "Check: 27 ÷ 90 = 0.3, which is 30%.",
         "mistakes": {
           "A": "9 is only 10% of 90. 30% needs all the parts added: 10% + 10% + 10%.",
           "B": "18 is only 20% of 90. 30% needs all the parts added: 10% + 10% + 10%."
@@ -3986,13 +3986,13 @@
         "difficulty": "medium",
         "steps": [
           "40% is 4 times 10%.",
-          "10% of 200 is 20, so 4 x 20 = 80.",
+          "10% of 200 is 20, so 4 × 20 = 80.",
           "So 40% of 200 is 80."
         ],
-        "check": "Check: 80 / 200 = 0.4, which is 40%.",
+        "check": "Check: 80 ÷ 200 = 0.4, which is 40%.",
         "mistakes": {
-          "A": "40 is 2 x 20. Use 4 groups of 10%, not 2.",
-          "C": "60 is 3 x 20. Use 4 groups of 10%, not 3."
+          "A": "40 is 2 × 20. Use 4 groups of 10%, not 2.",
+          "C": "60 is 3 × 20. Use 4 groups of 10%, not 3."
         }
       },
       {
@@ -4010,15 +4010,15 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 60 / 10 = 6.",
-          "5% is half of 10%: 6 / 2 = 3.",
+          "First find 10%: 60 ÷ 10 = 6.",
+          "5% is half of 10%: 6 ÷ 2 = 3.",
           "So 5% of 60 is 3."
         ],
-        "check": "Check: 3 / 60 = 0.05, which is 5%.",
+        "check": "Check: 3 ÷ 60 = 0.05, which is 5%.",
         "mistakes": {
           "B": "6 is 10% of 60. A 5% amount is half of that.",
           "C": "12 doubles 10% instead of halving it.",
-          "D": "30 is 10 times too big. The decimal point went the wrong way."
+          "D": "30 is half of 60, which is 50%. This answer used 50% instead of 5%."
         }
       },
       {
@@ -4036,12 +4036,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 45 / 10 = 4.5.",
+          "First find 10%: 45 ÷ 10 = 4.5.",
           "20% is 2 groups of 10%.",
-          "2 x 4.5 = 9.",
+          "2 × 4.5 = 9.",
           "So 20% of 45 is 9."
         ],
-        "check": "Check: 9 / 45 = 0.2, which is 20%.",
+        "check": "Check: 9 ÷ 45 = 0.2, which is 20%.",
         "mistakes": {
           "B": "4.5 is only 10% of 45. 20% needs all the parts added: 10% + 10%."
         }
@@ -4061,12 +4061,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 40 / 10 = 4.",
+          "First find 10%: 40 ÷ 10 = 4.",
           "30% is 3 groups of 10%.",
-          "3 x 4 = 12.",
+          "3 × 4 = 12.",
           "So the answer is $12."
         ],
-        "check": "Check: 12 / 40 = 0.3, which is 30%.",
+        "check": "Check: 12 ÷ 40 = 0.3, which is 30%.",
         "mistakes": {
           "A": "4 is only 10% of 40. 30% needs all the parts added: 10% + 10% + 10%.",
           "B": "8 is only 20% of 40. 30% needs all the parts added: 10% + 10% + 10%."
@@ -4088,12 +4088,12 @@
         "difficulty": "hard",
         "steps": [
           "Split 15% into easy parts: 15% = 10% + 5%.",
-          "First find 10%: 80 / 10 = 8.",
-          "5% is half of 10%: 8 / 2 = 4.",
+          "First find 10%: 80 ÷ 10 = 8.",
+          "5% is half of 10%: 8 ÷ 2 = 4.",
           "Add the parts: 8 + 4 = 12.",
           "So 15% of 80 is 12."
         ],
-        "check": "Check: 12 / 80 = 0.15, which is 15%.",
+        "check": "Check: 12 ÷ 80 = 0.15, which is 15%.",
         "mistakes": {
           "A": "8 is only 10% of 80. 15% needs all the parts added: 10% + 5%.",
           "B": "16 counts 10% for every part. The last part is only 5%, which is half of 10%."
@@ -4115,13 +4115,13 @@
         "difficulty": "hard",
         "steps": [
           "Split 25% into easy parts: 25% = 10% + 10% + 5%.",
-          "First find 10%: 120 / 10 = 12.",
-          "20% is 2 groups of 10%: 2 x 12 = 24.",
-          "5% is half of 10%: 12 / 2 = 6.",
+          "First find 10%: 120 ÷ 10 = 12.",
+          "20% is 2 groups of 10%: 2 × 12 = 24.",
+          "5% is half of 10%: 12 ÷ 2 = 6.",
           "Add the parts: 24 + 6 = 30.",
           "So 25% of 120 is 30."
         ],
-        "check": "Check: 30 / 120 = 0.25, which is 25%.",
+        "check": "Check: 30 ÷ 120 = 0.25, which is 25%.",
         "mistakes": {
           "A": "24 is only 20% of 120. 25% needs all the parts added: 10% + 10% + 5%.",
           "C": "36 counts 10% for every part. The last part is only 5%, which is half of 10%."
@@ -4143,12 +4143,12 @@
         "difficulty": "hard",
         "steps": [
           "Split 15% into easy parts: 15% = 10% + 5%.",
-          "First find 10%: 200 / 10 = 20.",
-          "5% is half of 10%: 20 / 2 = 10.",
+          "First find 10%: 200 ÷ 10 = 20.",
+          "5% is half of 10%: 20 ÷ 2 = 10.",
           "Add the parts: 20 + 10 = 30.",
           "So 15% of 200 is 30."
         ],
-        "check": "Check: 30 / 200 = 0.15, which is 15%.",
+        "check": "Check: 30 ÷ 200 = 0.15, which is 15%.",
         "mistakes": {
           "A": "20 is only 10% of 200. 15% needs all the parts added: 10% + 5%.",
           "D": "40 counts 10% for every part. The last part is only 5%, which is half of 10%."
@@ -4170,13 +4170,13 @@
         "difficulty": "hard",
         "steps": [
           "Split 35% into easy parts: 35% = 10% + 10% + 10% + 5%.",
-          "First find 10%: 60 / 10 = 6.",
-          "30% is 3 groups of 10%: 3 x 6 = 18.",
-          "5% is half of 10%: 6 / 2 = 3.",
+          "First find 10%: 60 ÷ 10 = 6.",
+          "30% is 3 groups of 10%: 3 × 6 = 18.",
+          "5% is half of 10%: 6 ÷ 2 = 3.",
           "Add the parts: 18 + 3 = 21.",
           "So 35% of 60 is 21."
         ],
-        "check": "Check: 21 / 60 = 0.35, which is 35%.",
+        "check": "Check: 21 ÷ 60 = 0.35, which is 35%.",
         "mistakes": {
           "B": "18 is only 30% of 60. 35% needs all the parts added: 10% + 10% + 10% + 5%.",
           "C": "24 counts 10% for every part. The last part is only 5%, which is half of 10%."
@@ -4198,12 +4198,12 @@
         "difficulty": "hard",
         "steps": [
           "Split 15% into easy parts: 15% = 10% + 5%.",
-          "First find 10%: 120 / 10 = 12.",
-          "5% is half of 10%: 12 / 2 = 6.",
+          "First find 10%: 120 ÷ 10 = 12.",
+          "5% is half of 10%: 12 ÷ 2 = 6.",
           "Add the parts: 12 + 6 = 18.",
           "So the answer is $18."
         ],
-        "check": "Check: 18 / 120 = 0.15, which is 15%.",
+        "check": "Check: 18 ÷ 120 = 0.15, which is 15%.",
         "mistakes": {
           "A": "12 is only 10% of 120. 15% needs all the parts added: 10% + 5%.",
           "B": "24 counts 10% for every part. The last part is only 5%, which is half of 10%."
@@ -4225,13 +4225,13 @@
         "difficulty": "hard",
         "steps": [
           "Split 45% into easy parts: 45% = 10% + 10% + 10% + 10% + 5%.",
-          "First find 10%: 80 / 10 = 8.",
-          "40% is 4 groups of 10%: 4 x 8 = 32.",
-          "5% is half of 10%: 8 / 2 = 4.",
+          "First find 10%: 80 ÷ 10 = 8.",
+          "40% is 4 groups of 10%: 4 × 8 = 32.",
+          "5% is half of 10%: 8 ÷ 2 = 4.",
           "Add the parts: 32 + 4 = 36.",
           "So 45% of 80 is 36."
         ],
-        "check": "Check: 36 / 80 = 0.45, which is 45%.",
+        "check": "Check: 36 ÷ 80 = 0.45, which is 45%.",
         "mistakes": {
           "A": "32 is only 40% of 80. 45% needs all the parts added: 10% + 10% + 10% + 10% + 5%.",
           "C": "40 counts 10% for every part. The last part is only 5%, which is half of 10%."
@@ -4258,10 +4258,10 @@
         "difficulty": "easy",
         "steps": [
           "50% means half, because 50 out of 100 is 1/2.",
-          "Half of 40: 40 / 2 = 20.",
+          "Half of 40: 40 ÷ 2 = 20.",
           "So 50% of 40 is 20."
         ],
-        "check": "Check: 20 / 40 = 0.5, which is 50%.",
+        "check": "Check: 20 ÷ 40 = 0.5, which is 50%.",
         "mistakes": {
           "A": "4 is only 10% of 40.",
           "B": "80 doubles 40 instead of halving it.",
@@ -4284,10 +4284,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "90 / 10 = 9.",
+          "90 ÷ 10 = 9.",
           "So 10% of 90 is 9."
         ],
-        "check": "Check: 9 / 90 = 0.1, which is 10%.",
+        "check": "Check: 9 ÷ 90 = 0.1, which is 10%.",
         "mistakes": {
           "A": "0.9 is 10 times too small. The decimal point is in the wrong place.",
           "D": "90 is the whole amount. The percent was never taken."
@@ -4309,10 +4309,10 @@
         "difficulty": "medium",
         "steps": [
           "25% means one quarter, because 25 out of 100 is 1/4.",
-          "A quarter of 60: 60 / 4 = 15.",
+          "A quarter of 60: 60 ÷ 4 = 15.",
           "So 25% of 60 is 15."
         ],
-        "check": "Check: 15 / 60 = 0.25, which is 25%.",
+        "check": "Check: 15 ÷ 60 = 0.25, which is 25%.",
         "mistakes": {
           "D": "25 is the percent number itself, not 25% of 60."
         }
@@ -4333,11 +4333,11 @@
         "difficulty": "medium",
         "steps": [
           "30% means 30 out of 100, so multiply by 30 and divide by 100.",
-          "30 x 200 = 6,000.",
-          "6,000 / 100 = 60.",
+          "30 × 200 = 6,000.",
+          "6,000 ÷ 100 = 60.",
           "So 30% of 200 is 60."
         ],
-        "check": "Check: 60 / 200 = 0.3, which is 30%.",
+        "check": "Check: 60 ÷ 200 = 0.3, which is 30%.",
         "mistakes": {
           "B": "6 is 10 times too small. The decimal point is in the wrong place.",
           "C": "30 is the percent number itself, not 30% of 200.",
@@ -4359,11 +4359,11 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 80 / 10 = 8.",
-          "5% is half of 10%: 8 / 2 = 4.",
+          "First find 10%: 80 ÷ 10 = 8.",
+          "5% is half of 10%: 8 ÷ 2 = 4.",
           "So 5% of 80 is 4."
         ],
-        "check": "Check: 4 / 80 = 0.05, which is 5%.",
+        "check": "Check: 4 ÷ 80 = 0.05, which is 5%.",
         "mistakes": {
           "A": "8 is only 10% of 80.",
           "D": "40 is 10 times too big. The decimal point is in the wrong place."
@@ -4385,11 +4385,11 @@
         "difficulty": "medium",
         "steps": [
           "40% means 40 out of 100, so multiply by 40 and divide by 100.",
-          "40 x 50 = 2,000.",
-          "2,000 / 100 = 20.",
+          "40 × 50 = 2,000.",
+          "2,000 ÷ 100 = 20.",
           "So the answer is $20."
         ],
-        "check": "Check: 20 / 50 = 0.4, which is 40%.",
+        "check": "Check: 20 ÷ 50 = 0.4, which is 40%.",
         "mistakes": {
           "C": "30 is what is left to pay after the discount (50 - 20), not the amount taken off.",
           "D": "40 is the percent number itself, not 40% of 50."
@@ -4411,11 +4411,11 @@
         "difficulty": "medium",
         "steps": [
           "15% means 15 out of 100, so multiply by 15 and divide by 100.",
-          "15 x 200 = 3,000.",
-          "3,000 / 100 = 30.",
+          "15 × 200 = 3,000.",
+          "3,000 ÷ 100 = 30.",
           "So 15% of 200 is 30."
         ],
-        "check": "Check: 30 / 200 = 0.15, which is 15%.",
+        "check": "Check: 30 ÷ 200 = 0.15, which is 15%.",
         "mistakes": {
           "A": "15 is the percent number itself, not 15% of 200.",
           "C": "300 is 10 times too big. The decimal point is in the wrong place."
@@ -4437,11 +4437,11 @@
         "difficulty": "hard",
         "steps": [
           "80% means 80 out of 100, so multiply by 80 and divide by 100.",
-          "80 x 25 = 2,000.",
-          "2,000 / 100 = 20.",
+          "80 × 25 = 2,000.",
+          "2,000 ÷ 100 = 20.",
           "So the answer is 20."
         ],
-        "check": "Check: 20 / 25 = 0.8, which is 80%.",
+        "check": "Check: 20 ÷ 25 = 0.8, which is 80%.",
         "mistakes": {
           "A": "5 is what is left over (25 - 20), not the 80% part.",
           "D": "25 is the whole amount. The percent was never taken."
@@ -4463,10 +4463,9 @@
         "difficulty": "easy",
         "steps": [
           "100% means the whole amount.",
-          "100% of 35 is 35.",
           "So 100% of 35 is 35."
         ],
-        "check": "Check: 35 / 35 = 1, which is 100%.",
+        "check": "Check: 35 ÷ 35 = 1, which is 100%.",
         "mistakes": {
           "C": "3.5 is 10 times too small. The decimal point is in the wrong place.",
           "D": "70 doubles 35. 100% is the whole amount, not twice it."
@@ -4475,7 +4474,7 @@
       {
         "id": "6-5-q10",
         "section": "math",
-        "question": "A $120 bill includes a 18% tip. How much is the tip?",
+        "question": "A $120 bill includes an 18% tip. How much is the tip?",
         "choices": {
           "A": "$18",
           "B": "$24",
@@ -4488,11 +4487,11 @@
         "difficulty": "hard",
         "steps": [
           "18% means 18 out of 100, so multiply by 18 and divide by 100.",
-          "18 x 120 = 2,160.",
-          "2,160 / 100 = 21.6.",
+          "18 × 120 = 2,160.",
+          "2,160 ÷ 100 = 21.6.",
           "So the answer is $21.60."
         ],
-        "check": "Check: 21.6 / 120 = 0.18, which is 18%.",
+        "check": "Check: 21.6 ÷ 120 = 0.18, which is 18%.",
         "mistakes": {
           "A": "18 is the percent number itself, not 18% of 120."
         }
@@ -4513,10 +4512,10 @@
         "difficulty": "easy",
         "steps": [
           "50% means half, because 50 out of 100 is 1/2.",
-          "Half of 60: 60 / 2 = 30.",
+          "Half of 60: 60 ÷ 2 = 30.",
           "So 50% of 60 is 30."
         ],
-        "check": "Check: 30 / 60 = 0.5, which is 50%.",
+        "check": "Check: 30 ÷ 60 = 0.5, which is 50%.",
         "mistakes": {
           "A": "6 is only 10% of 60.",
           "D": "120 doubles 60 instead of halving it."
@@ -4538,10 +4537,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "140 / 10 = 14.",
+          "140 ÷ 10 = 14.",
           "So 10% of 140 is 14."
         ],
-        "check": "Check: 14 / 140 = 0.1, which is 10%.",
+        "check": "Check: 14 ÷ 140 = 0.1, which is 10%.",
         "mistakes": {
           "A": "1.4 is 10 times too small. The decimal point is in the wrong place.",
           "C": "140 is the whole amount. The percent was never taken."
@@ -4563,10 +4562,10 @@
         "difficulty": "easy",
         "steps": [
           "25% means one quarter, because 25 out of 100 is 1/4.",
-          "A quarter of 40: 40 / 4 = 10.",
+          "A quarter of 40: 40 ÷ 4 = 10.",
           "So 25% of 40 is 10."
         ],
-        "check": "Check: 10 / 40 = 0.25, which is 25%.",
+        "check": "Check: 10 ÷ 40 = 0.25, which is 25%.",
         "mistakes": {
           "A": "4 is only 10% of 40.",
           "D": "25 is the percent number itself, not 25% of 40."
@@ -4588,10 +4587,9 @@
         "difficulty": "easy",
         "steps": [
           "100% means the whole amount.",
-          "100% of 48 is 48.",
           "So 100% of 48 is 48."
         ],
-        "check": "Check: 48 / 48 = 1, which is 100%.",
+        "check": "Check: 48 ÷ 48 = 1, which is 100%.",
         "mistakes": {
           "B": "4.8 is 10 times too small. The decimal point is in the wrong place.",
           "C": "96 doubles 48. 100% is the whole amount, not twice it."
@@ -4613,10 +4611,10 @@
         "difficulty": "easy",
         "steps": [
           "50% means half, because 50 out of 100 is 1/2.",
-          "Half of 90: 90 / 2 = 45.",
+          "Half of 90: 90 ÷ 2 = 45.",
           "So 50% of 90 is 45."
         ],
-        "check": "Check: 45 / 90 = 0.5, which is 50%.",
+        "check": "Check: 45 ÷ 90 = 0.5, which is 50%.",
         "mistakes": {
           "B": "9 is only 10% of 90.",
           "D": "180 doubles 90 instead of halving it."
@@ -4638,10 +4636,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "250 / 10 = 25.",
+          "250 ÷ 10 = 25.",
           "So 10% of 250 is 25."
         ],
-        "check": "Check: 25 / 250 = 0.1, which is 10%.",
+        "check": "Check: 25 ÷ 250 = 0.1, which is 10%.",
         "mistakes": {
           "A": "2.5 is 10 times too small. The decimal point is in the wrong place.",
           "B": "250 is the whole amount. The percent was never taken."
@@ -4663,10 +4661,10 @@
         "difficulty": "easy",
         "steps": [
           "25% means one quarter, because 25 out of 100 is 1/4.",
-          "A quarter of 80: 80 / 4 = 20.",
+          "A quarter of 80: 80 ÷ 4 = 20.",
           "So 25% of 80 is 20."
         ],
-        "check": "Check: 20 / 80 = 0.25, which is 25%.",
+        "check": "Check: 20 ÷ 80 = 0.25, which is 25%.",
         "mistakes": {
           "A": "8 is only 10% of 80.",
           "D": "25 is the percent number itself, not 25% of 80."
@@ -4688,10 +4686,10 @@
         "difficulty": "easy",
         "steps": [
           "50% means half, because 50 out of 100 is 1/2.",
-          "Half of 24: 24 / 2 = 12.",
+          "Half of 24: 24 ÷ 2 = 12.",
           "So 50% of 24 is 12."
         ],
-        "check": "Check: 12 / 24 = 0.5, which is 50%.",
+        "check": "Check: 12 ÷ 24 = 0.5, which is 50%.",
         "mistakes": {
           "B": "2.4 is only 10% of 24.",
           "C": "48 doubles 24 instead of halving it."
@@ -4713,10 +4711,9 @@
         "difficulty": "easy",
         "steps": [
           "100% means the whole amount.",
-          "100% of 35 is 35.",
           "So 100% of 35 is 35."
         ],
-        "check": "Check: 35 / 35 = 1, which is 100%.",
+        "check": "Check: 35 ÷ 35 = 1, which is 100%.",
         "mistakes": {
           "B": "3.5 is 10 times too small. The decimal point is in the wrong place.",
           "D": "70 doubles 35. 100% is the whole amount, not twice it."
@@ -4738,10 +4735,10 @@
         "difficulty": "easy",
         "steps": [
           "10% means 1 out of 10, so divide by 10.",
-          "70 / 10 = 7.",
+          "70 ÷ 10 = 7.",
           "So 10% of 70 is 7."
         ],
-        "check": "Check: 7 / 70 = 0.1, which is 10%.",
+        "check": "Check: 7 ÷ 70 = 0.1, which is 10%.",
         "mistakes": {
           "B": "0.7 is 10 times too small. The decimal point is in the wrong place.",
           "C": "70 is the whole amount. The percent was never taken."
@@ -4763,10 +4760,10 @@
         "difficulty": "easy",
         "steps": [
           "50% means half, because 50 out of 100 is 1/2.",
-          "Half of 200: 200 / 2 = 100.",
+          "Half of 200: 200 ÷ 2 = 100.",
           "So 50% of 200 is 100."
         ],
-        "check": "Check: 100 / 200 = 0.5, which is 50%.",
+        "check": "Check: 100 ÷ 200 = 0.5, which is 50%.",
         "mistakes": {
           "A": "20 is only 10% of 200.",
           "C": "400 doubles 200 instead of halving it."
@@ -4788,10 +4785,10 @@
         "difficulty": "easy",
         "steps": [
           "25% means one quarter, because 25 out of 100 is 1/4.",
-          "A quarter of 120: 120 / 4 = 30.",
+          "A quarter of 120: 120 ÷ 4 = 30.",
           "So 25% of 120 is 30."
         ],
-        "check": "Check: 30 / 120 = 0.25, which is 25%.",
+        "check": "Check: 30 ÷ 120 = 0.25, which is 25%.",
         "mistakes": {
           "A": "12 is only 10% of 120.",
           "D": "25 is the percent number itself, not 25% of 120."
@@ -4813,11 +4810,11 @@
         "difficulty": "medium",
         "steps": [
           "30% means 30 out of 100, so multiply by 30 and divide by 100.",
-          "30 x 150 = 4,500.",
-          "4,500 / 100 = 45.",
+          "30 × 150 = 4,500.",
+          "4,500 ÷ 100 = 45.",
           "So 30% of 150 is 45."
         ],
-        "check": "Check: 45 / 150 = 0.3, which is 30%.",
+        "check": "Check: 45 ÷ 150 = 0.3, which is 30%.",
         "mistakes": {
           "A": "15 is only 10% of 150.",
           "B": "30 is the percent number itself, not 30% of 150."
@@ -4839,11 +4836,11 @@
         "difficulty": "medium",
         "steps": [
           "40% means 40 out of 100, so multiply by 40 and divide by 100.",
-          "40 x 90 = 3,600.",
-          "3,600 / 100 = 36.",
+          "40 × 90 = 3,600.",
+          "3,600 ÷ 100 = 36.",
           "So 40% of 90 is 36."
         ],
-        "check": "Check: 36 / 90 = 0.4, which is 40%.",
+        "check": "Check: 36 ÷ 90 = 0.4, which is 40%.",
         "mistakes": {
           "B": "9 is only 10% of 90.",
           "D": "54 is what is left over (90 - 36), not the 40% part."
@@ -4864,11 +4861,11 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "First find 10%: 140 / 10 = 14.",
-          "5% is half of 10%: 14 / 2 = 7.",
+          "First find 10%: 140 ÷ 10 = 14.",
+          "5% is half of 10%: 14 ÷ 2 = 7.",
           "So 5% of 140 is 7."
         ],
-        "check": "Check: 7 / 140 = 0.05, which is 5%.",
+        "check": "Check: 7 ÷ 140 = 0.05, which is 5%.",
         "mistakes": {
           "A": "14 is only 10% of 140.",
           "D": "70 is 10 times too big. The decimal point is in the wrong place."
@@ -4890,11 +4887,11 @@
         "difficulty": "medium",
         "steps": [
           "60% means 60 out of 100, so multiply by 60 and divide by 100.",
-          "60 x 25 = 1,500.",
-          "1,500 / 100 = 15.",
+          "60 × 25 = 1,500.",
+          "1,500 ÷ 100 = 15.",
           "So 60% of 25 is 15."
         ],
-        "check": "Check: 15 / 25 = 0.6, which is 60%.",
+        "check": "Check: 15 ÷ 25 = 0.6, which is 60%.",
         "mistakes": {
           "B": "10 is what is left over (25 - 15), not the 60% part."
         }
@@ -4915,11 +4912,11 @@
         "difficulty": "medium",
         "steps": [
           "15% means 15 out of 100, so multiply by 15 and divide by 100.",
-          "15 x 80 = 1,200.",
-          "1,200 / 100 = 12.",
+          "15 × 80 = 1,200.",
+          "1,200 ÷ 100 = 12.",
           "So 15% of 80 is 12."
         ],
-        "check": "Check: 12 / 80 = 0.15, which is 15%.",
+        "check": "Check: 12 ÷ 80 = 0.15, which is 15%.",
         "mistakes": {
           "B": "8 is only 10% of 80."
         }
@@ -4940,11 +4937,11 @@
         "difficulty": "medium",
         "steps": [
           "40% means 40 out of 100, so multiply by 40 and divide by 100.",
-          "40 x 90 = 3,600.",
-          "3,600 / 100 = 36.",
+          "40 × 90 = 3,600.",
+          "3,600 ÷ 100 = 36.",
           "So the answer is $36."
         ],
-        "check": "Check: 36 / 90 = 0.4, which is 40%.",
+        "check": "Check: 36 ÷ 90 = 0.4, which is 40%.",
         "mistakes": {
           "A": "9 is only 10% of 90.",
           "C": "54 is what is left to pay after the discount (90 - 36), not the amount taken off."
@@ -4966,11 +4963,11 @@
         "difficulty": "medium",
         "steps": [
           "75% means three quarters, because 75 out of 100 is 3/4.",
-          "One quarter of 40: 40 / 4 = 10.",
-          "Three quarters: 3 x 10 = 30.",
+          "One quarter of 40: 40 ÷ 4 = 10.",
+          "Three quarters: 3 × 10 = 30.",
           "So 75% of 40 is 30."
         ],
-        "check": "Check: 30 / 40 = 0.75, which is 75%.",
+        "check": "Check: 30 ÷ 40 = 0.75, which is 75%.",
         "mistakes": {
           "A": "10 is only one quarter of 40. 75% is three quarters, so multiply by 3."
         }
@@ -4991,11 +4988,11 @@
         "difficulty": "medium",
         "steps": [
           "90% means 90 out of 100, so multiply by 90 and divide by 100.",
-          "90 x 30 = 2,700.",
-          "2,700 / 100 = 27.",
+          "90 × 30 = 2,700.",
+          "2,700 ÷ 100 = 27.",
           "So 90% of 30 is 27."
         ],
-        "check": "Check: 27 / 30 = 0.9, which is 90%.",
+        "check": "Check: 27 ÷ 30 = 0.9, which is 90%.",
         "mistakes": {
           "A": "3 is what is left over (30 - 27), not the 90% part."
         }
@@ -5016,11 +5013,11 @@
         "difficulty": "medium",
         "steps": [
           "20% means 20 out of 100, so multiply by 20 and divide by 100.",
-          "20 x 85 = 1,700.",
-          "1,700 / 100 = 17.",
+          "20 × 85 = 1,700.",
+          "1,700 ÷ 100 = 17.",
           "So 20% of 85 is 17."
         ],
-        "check": "Check: 17 / 85 = 0.2, which is 20%.",
+        "check": "Check: 17 ÷ 85 = 0.2, which is 20%.",
         "mistakes": {
           "A": "8.5 is only 10% of 85."
         }
@@ -5041,11 +5038,11 @@
         "difficulty": "medium",
         "steps": [
           "2% means 2 out of 100, so multiply by 2 and divide by 100.",
-          "2 x 500 = 1,000.",
-          "1,000 / 100 = 10.",
+          "2 × 500 = 1,000.",
+          "1,000 ÷ 100 = 10.",
           "So 2% of 500 is 10."
         ],
-        "check": "Check: 10 / 500 = 0.02, which is 2%.",
+        "check": "Check: 10 ÷ 500 = 0.02, which is 2%.",
         "mistakes": {
           "D": "50 is only 10% of 500."
         }
@@ -5066,11 +5063,11 @@
         "difficulty": "medium",
         "steps": [
           "6% means 6 out of 100, so multiply by 6 and divide by 100.",
-          "6 x 150 = 900.",
-          "900 / 100 = 9.",
+          "6 × 150 = 900.",
+          "900 ÷ 100 = 9.",
           "So 6% of 150 is 9."
         ],
-        "check": "Check: 9 / 150 = 0.06, which is 6%.",
+        "check": "Check: 9 ÷ 150 = 0.06, which is 6%.",
         "mistakes": {
           "A": "6 is the percent number itself, not 6% of 150.",
           "B": "15 is only 10% of 150."
@@ -5092,11 +5089,11 @@
         "difficulty": "medium",
         "steps": [
           "7% means 7 out of 100, so multiply by 7 and divide by 100.",
-          "7 x 200 = 1,400.",
-          "1,400 / 100 = 14.",
+          "7 × 200 = 1,400.",
+          "1,400 ÷ 100 = 14.",
           "So 7% of 200 is 14."
         ],
-        "check": "Check: 14 / 200 = 0.07, which is 7%.",
+        "check": "Check: 14 ÷ 200 = 0.07, which is 7%.",
         "mistakes": {
           "A": "7 is the percent number itself, not 7% of 200."
         }
@@ -5117,11 +5114,11 @@
         "difficulty": "hard",
         "steps": [
           "80% means 80 out of 100, so multiply by 80 and divide by 100.",
-          "80 x 45 = 3,600.",
-          "3,600 / 100 = 36.",
+          "80 × 45 = 3,600.",
+          "3,600 ÷ 100 = 36.",
           "So the answer is 36."
         ],
-        "check": "Check: 36 / 45 = 0.8, which is 80%.",
+        "check": "Check: 36 ÷ 45 = 0.8, which is 80%.",
         "mistakes": {
           "A": "9 is what is left over (45 - 36), not the 80% part."
         }
@@ -5142,11 +5139,11 @@
         "difficulty": "hard",
         "steps": [
           "18% means 18 out of 100, so multiply by 18 and divide by 100.",
-          "18 x 200 = 3,600.",
-          "3,600 / 100 = 36.",
+          "18 × 200 = 3,600.",
+          "3,600 ÷ 100 = 36.",
           "So 18% of 200 is 36."
         ],
-        "check": "Check: 36 / 200 = 0.18, which is 18%.",
+        "check": "Check: 36 ÷ 200 = 0.18, which is 18%.",
         "mistakes": {
           "B": "18 is the percent number itself, not 18% of 200."
         }
@@ -5167,11 +5164,11 @@
         "difficulty": "hard",
         "steps": [
           "110% means 110 out of 100, so multiply by 110 and divide by 100.",
-          "110 x 50 = 5,500.",
-          "5,500 / 100 = 55.",
+          "110 × 50 = 5,500.",
+          "5,500 ÷ 100 = 55.",
           "So 110% of 50 is 55."
         ],
-        "check": "Check: 55 / 50 = 1.1, which is 110%.",
+        "check": "Check: 55 ÷ 50 = 1.1, which is 110%.",
         "mistakes": {
           "A": "5.5 is 10 times too small. The decimal point is in the wrong place.",
           "B": "45 takes 10% away. Over 100% means adding 10% of 50 to 50.",
@@ -5194,11 +5191,11 @@
         "difficulty": "hard",
         "steps": [
           "150% means 150 out of 100, so multiply by 150 and divide by 100.",
-          "150 x 40 = 6,000.",
-          "6,000 / 100 = 60.",
+          "150 × 40 = 6,000.",
+          "6,000 ÷ 100 = 60.",
           "So 150% of 40 is 60."
         ],
-        "check": "Check: 60 / 40 = 1.5, which is 150%.",
+        "check": "Check: 60 ÷ 40 = 1.5, which is 150%.",
         "mistakes": {
           "A": "20 takes 50% away. Over 100% means adding 50% of 40 to 40."
         }
@@ -5219,11 +5216,11 @@
         "difficulty": "hard",
         "steps": [
           "35% means 35 out of 100, so multiply by 35 and divide by 100.",
-          "35 x 200 = 7,000.",
-          "7,000 / 100 = 70.",
+          "35 × 200 = 7,000.",
+          "7,000 ÷ 100 = 70.",
           "So the answer is $70."
         ],
-        "check": "Check: 70 / 200 = 0.35, which is 35%.",
+        "check": "Check: 70 ÷ 200 = 0.35, which is 35%.",
         "mistakes": {
           "A": "35 is the percent number itself, not 35% of 200."
         }
@@ -5244,11 +5241,11 @@
         "difficulty": "hard",
         "steps": [
           "125% means 125 out of 100, so multiply by 125 and divide by 100.",
-          "125 x 80 = 10,000.",
-          "10,000 / 100 = 100.",
+          "125 × 80 = 10,000.",
+          "10,000 ÷ 100 = 100.",
           "So 125% of 80 is 100."
         ],
-        "check": "Check: 100 / 80 = 1.25, which is 125%.",
+        "check": "Check: 100 ÷ 80 = 1.25, which is 125%.",
         "mistakes": {
           "B": "80 is the whole amount. The percent was never taken.",
           "D": "105 adds the number 25 to 80. It should add 25% of 80."
@@ -5275,13 +5272,13 @@
         "difficulty": "easy",
         "steps": [
           "50% is half of the whole, so 10 is half.",
-          "The whole is double: 2 x 10 = 20.",
-          "So the whole number is 20."
+          "The whole is double: 2 × 10 = 20.",
+          "So the whole is 20."
         ],
-        "check": "Check: 20 x 50 = 1,000 and 1,000 / 100 = 10, which is the amount we started with.",
+        "check": "Check: 20 × 50 = 1,000 and 1,000 ÷ 100 = 10, which is the number we started with.",
         "mistakes": {
           "B": "5 is 50% of 10, which goes the wrong way. 10 is the part, so the whole must be bigger than 10.",
-          "D": "100 is 10 x 10. That would be right if 10 were 10%, but here it is 50%."
+          "D": "100 is 10 × 10. That would be right if 10 were 10%, but here it is 50%."
         }
       },
       {
@@ -5300,10 +5297,10 @@
         "difficulty": "easy",
         "steps": [
           "10% is one tenth of the whole, so 6 is one tenth.",
-          "The whole is 10 tenths: 10 x 6 = 60.",
-          "So the whole number is 60."
+          "The whole is 10 tenths: 10 × 6 = 60.",
+          "So the whole is 60."
         ],
-        "check": "Check: 60 x 10 = 600 and 600 / 100 = 6, which is the amount we started with.",
+        "check": "Check: 60 × 10 = 600 and 600 ÷ 100 = 6, which is the number we started with.",
         "mistakes": {
           "A": "16 is 6 + 10. The 10 from 10% was added on instead of working backward.",
           "B": "6 is the part given in the problem, not the whole.",
@@ -5325,12 +5322,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "20% is 2 groups of 10%, so divide the amount by 2 to find 10%.",
-          "8 / 2 = 4, so 10% is 4.",
-          "The whole is 10 groups of 10%: 10 x 4 = 40.",
-          "So the whole number is 40."
+          "20% is 2 groups of 10%, so divide 8 by 2 to find 10%.",
+          "8 ÷ 2 = 4, so 10% is 4.",
+          "The whole is 10 groups of 10%: 10 × 4 = 40.",
+          "So the whole is 40."
         ],
-        "check": "Check: 40 x 20 = 800 and 800 / 100 = 8, which is the amount we started with.",
+        "check": "Check: 40 × 20 = 800 and 800 ÷ 100 = 8, which is the number we started with.",
         "mistakes": {
           "A": "16 multiplies 8 by 2. It should divide by 2 to find 10% and then multiply by 10.",
           "B": "28 is 8 + 20. The percent number was added instead of working backward.",
@@ -5353,10 +5350,10 @@
         "difficulty": "medium",
         "steps": [
           "25% is one quarter, so 15 is one quarter of the whole.",
-          "The whole is 4 quarters: 4 x 15 = 60.",
-          "So the whole number is 60."
+          "The whole is 4 quarters: 4 × 15 = 60.",
+          "So the whole is 60."
         ],
-        "check": "Check: 60 x 25 = 1,500 and 1,500 / 100 = 15, which is the amount we started with."
+        "check": "Check: 60 × 25 = 1,500 and 1,500 ÷ 100 = 15, which is the number we started with."
       },
       {
         "id": "6-6-q5",
@@ -5373,14 +5370,14 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
-          "75% is three quarters, so the amount is 3 quarters of the whole.",
-          "One quarter: 21 / 3 = 7.",
-          "The whole is 4 quarters: 4 x 7 = 28.",
-          "So the whole number is 28."
+          "75% is three quarters, so 21 is 3 quarters of the whole.",
+          "One quarter: 21 ÷ 3 = 7.",
+          "The whole is 4 quarters: 4 × 7 = 28.",
+          "So the whole is 28."
         ],
-        "check": "Check: 28 x 75 = 2,100 and 2,100 / 100 = 21, which is the amount we started with.",
+        "check": "Check: 28 × 75 = 2,100 and 2,100 ÷ 100 = 21, which is the number we started with.",
         "mistakes": {
-          "D": "63 is 21 x 3. It uses the 3 from 3/4 but ignores that 21 is already 3 quarters."
+          "D": "63 is 21 × 3. It uses the 3 from 3/4 but ignores that 21 is already 3 quarters."
         }
       },
       {
@@ -5399,14 +5396,13 @@
         "difficulty": "easy",
         "steps": [
           "100% is the whole thing, so the whole is the same as the part.",
-          "The whole is 30.",
-          "So the whole number is 30."
+          "So the whole is 30."
         ],
-        "check": "Check: 30 x 100 = 3,000 and 3,000 / 100 = 30, which is the amount we started with.",
+        "check": "Check: 30 × 100 = 3,000 and 3,000 ÷ 100 = 30, which is the number we started with.",
         "mistakes": {
           "A": "3 divides 30 by 10. 100% is the whole, so the whole is the same as the part.",
           "B": "60 doubles 30. That would be right for 50%, not 100%.",
-          "C": "300 is 30 x 10. That would be right if 30 were 10%, but here it is 100%."
+          "C": "300 is 30 × 10. That would be right if 30 were 10%, but here it is 100%."
         }
       },
       {
@@ -5424,12 +5420,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
-          "30% is 3 groups of 10%, so divide the amount by 3 to find 10%.",
-          "18 / 3 = 6, so 10% is 6.",
-          "The whole is 10 groups of 10%: 10 x 6 = 60.",
-          "So the whole number is 60."
+          "30% is 3 groups of 10%, so divide 18 by 3 to find 10%.",
+          "18 ÷ 3 = 6, so 10% is 6.",
+          "The whole is 10 groups of 10%: 10 × 6 = 60.",
+          "So the store had 60 hats in stock."
         ],
-        "check": "Check: 60 x 30 = 1,800 and 1,800 / 100 = 18, which is the amount we started with.",
+        "check": "Check: 60 × 30 = 1,800 and 1,800 ÷ 100 = 18, which is the number we started with.",
         "mistakes": {
           "B": "48 is 18 + 30. The percent number was added instead of working backward.",
           "C": "54 multiplies 18 by 3. It should divide by 3 to find 10% and then multiply by 10."
@@ -5450,14 +5446,14 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
-          "5% is half of 10%, so 10% is double 4: 2 x 4 = 8.",
-          "The whole is 10 groups of 10%: 10 x 8 = 80.",
-          "So the whole number is 80."
+          "5% is half of 10%, so 10% is double 4: 2 × 4 = 8.",
+          "The whole is 10 groups of 10%: 10 × 8 = 80.",
+          "So the whole is 80."
         ],
-        "check": "Check: 80 x 5 = 400 and 400 / 100 = 4, which is the amount we started with.",
+        "check": "Check: 80 × 5 = 400 and 400 ÷ 100 = 4, which is the number we started with.",
         "mistakes": {
           "A": "20 multiplies 4 by the percent number 5.",
-          "B": "40 is 4 x 10. That would be right if 4 were 10%, but here it is 5%."
+          "B": "40 is 4 × 10. That would be right if 4 were 10%, but here it is 5%."
         }
       },
       {
@@ -5475,12 +5471,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "90% is 9 groups of 10%, so divide the amount by 9 to find 10%.",
-          "45 / 9 = 5, so 10% is 5.",
-          "The whole is 10 groups of 10%: 10 x 5 = 50.",
-          "So the whole number is 50."
+          "90% is 9 groups of 10%, so divide 45 by 9 to find 10%.",
+          "45 ÷ 9 = 5, so 10% is 5.",
+          "The whole is 10 groups of 10%: 10 × 5 = 50.",
+          "So the whole is 50."
         ],
-        "check": "Check: 50 x 90 = 4,500 and 4,500 / 100 = 45, which is the amount we started with.",
+        "check": "Check: 50 × 90 = 4,500 and 4,500 ÷ 100 = 45, which is the number we started with.",
         "mistakes": {
           "B": "55 is 45 + 10. The 10 from 10% was added on instead of working backward.",
           "D": "90 is the percent number itself, not the whole."
@@ -5501,12 +5497,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "70% is 7 groups of 10%, so divide the amount by 7 to find 10%.",
-          "14 / 7 = 2, so 10% is 2.",
-          "The whole is 10 groups of 10%: 10 x 2 = 20.",
-          "So the whole number is 20."
+          "70% is 7 groups of 10%, so divide 14 by 7 to find 10%.",
+          "14 ÷ 7 = 2, so 10% is 2.",
+          "The whole is 10 groups of 10%: 10 × 2 = 20.",
+          "So the test had 20 questions."
         ],
-        "check": "Check: 20 x 70 = 1,400 and 1,400 / 100 = 14, which is the amount we started with.",
+        "check": "Check: 20 × 70 = 1,400 and 1,400 ÷ 100 = 14, which is the number we started with.",
         "mistakes": {
           "D": "24 is 14 + 10. The 10 from 10% was added on instead of working backward."
         }
@@ -5527,10 +5523,10 @@
         "difficulty": "easy",
         "steps": [
           "50% is half of the whole, so 5 is half.",
-          "The whole is double: 2 x 5 = 10.",
-          "So the whole number is 10."
+          "The whole is double: 2 × 5 = 10.",
+          "So the whole is 10."
         ],
-        "check": "Check: 10 x 50 = 500 and 500 / 100 = 5, which is the amount we started with.",
+        "check": "Check: 10 × 50 = 500 and 500 ÷ 100 = 5, which is the number we started with.",
         "mistakes": {
           "A": "2.5 is 50% of 5, which goes the wrong way. 5 is the part, so the whole must be bigger than 5.",
           "B": "15 is 5 + 10. The 10 from 10% was added on instead of working backward.",
@@ -5553,10 +5549,10 @@
         "difficulty": "easy",
         "steps": [
           "10% is one tenth of the whole, so 9 is one tenth.",
-          "The whole is 10 tenths: 10 x 9 = 90.",
-          "So the whole number is 90."
+          "The whole is 10 tenths: 10 × 9 = 90.",
+          "So the whole is 90."
         ],
-        "check": "Check: 90 x 10 = 900 and 900 / 100 = 9, which is the amount we started with.",
+        "check": "Check: 90 × 10 = 900 and 900 ÷ 100 = 9, which is the number we started with.",
         "mistakes": {
           "A": "19 is 9 + 10. The 10 from 10% was added on instead of working backward.",
           "C": "9 is the part given in the problem, not the whole.",
@@ -5579,10 +5575,10 @@
         "difficulty": "easy",
         "steps": [
           "10% is one tenth of the whole, so 7 is one tenth.",
-          "The whole is 10 tenths: 10 x 7 = 70.",
-          "So the whole number is 70."
+          "The whole is 10 tenths: 10 × 7 = 70.",
+          "So the whole is 70."
         ],
-        "check": "Check: 70 x 10 = 700 and 700 / 100 = 7, which is the amount we started with.",
+        "check": "Check: 70 × 10 = 700 and 700 ÷ 100 = 7, which is the number we started with.",
         "mistakes": {
           "A": "17 is 7 + 10. The 10 from 10% was added on instead of working backward.",
           "B": "7 is the part given in the problem, not the whole.",
@@ -5605,10 +5601,10 @@
         "difficulty": "easy",
         "steps": [
           "50% is half of the whole, so 22 is half.",
-          "The whole is double: 2 x 22 = 44.",
-          "So the whole number is 44."
+          "The whole is double: 2 × 22 = 44.",
+          "So the whole is 44."
         ],
-        "check": "Check: 44 x 50 = 2,200 and 2,200 / 100 = 22, which is the amount we started with.",
+        "check": "Check: 44 × 50 = 2,200 and 2,200 ÷ 100 = 22, which is the number we started with.",
         "mistakes": {
           "A": "11 is 50% of 22, which goes the wrong way. 22 is the part, so the whole must be bigger than 22."
         }
@@ -5629,10 +5625,10 @@
         "difficulty": "easy",
         "steps": [
           "10% is one tenth of the whole, so 4 is one tenth.",
-          "The whole is 10 tenths: 10 x 4 = 40.",
-          "So the whole number is 40."
+          "The whole is 10 tenths: 10 × 4 = 40.",
+          "So the whole is 40."
         ],
-        "check": "Check: 40 x 10 = 400 and 400 / 100 = 4, which is the amount we started with.",
+        "check": "Check: 40 × 10 = 400 and 400 ÷ 100 = 4, which is the number we started with.",
         "mistakes": {
           "B": "14 is 4 + 10. The 10 from 10% was added on instead of working backward.",
           "C": "4 is the part given in the problem, not the whole.",
@@ -5655,10 +5651,10 @@
         "difficulty": "easy",
         "steps": [
           "50% is half of the whole, so 8 is half.",
-          "The whole is double: 2 x 8 = 16.",
-          "So the whole number is 16."
+          "The whole is double: 2 × 8 = 16.",
+          "So the whole is 16."
         ],
-        "check": "Check: 16 x 50 = 800 and 800 / 100 = 8, which is the amount we started with.",
+        "check": "Check: 16 × 50 = 800 and 800 ÷ 100 = 8, which is the number we started with.",
         "mistakes": {
           "A": "4 is 50% of 8, which goes the wrong way. 8 is the part, so the whole must be bigger than 8."
         }
@@ -5679,14 +5675,13 @@
         "difficulty": "easy",
         "steps": [
           "100% is the whole thing, so the whole is the same as the part.",
-          "The whole is 35.",
-          "So the whole number is 35."
+          "So the whole is 35."
         ],
-        "check": "Check: 35 x 100 = 3,500 and 3,500 / 100 = 35, which is the amount we started with.",
+        "check": "Check: 35 × 100 = 3,500 and 3,500 ÷ 100 = 35, which is the number we started with.",
         "mistakes": {
           "A": "3.5 divides 35 by 10. 100% is the whole, so the whole is the same as the part.",
           "B": "70 doubles 35. That would be right for 50%, not 100%.",
-          "D": "350 is 35 x 10. That would be right if 35 were 10%, but here it is 100%."
+          "D": "350 is 35 × 10. That would be right if 35 were 10%, but here it is 100%."
         }
       },
       {
@@ -5705,10 +5700,10 @@
         "difficulty": "easy",
         "steps": [
           "10% is one tenth of the whole, so 6 is one tenth.",
-          "The whole is 10 tenths: 10 x 6 = 60.",
-          "So the whole number is 60."
+          "The whole is 10 tenths: 10 × 6 = 60.",
+          "So the whole is 60."
         ],
-        "check": "Check: 60 x 10 = 600 and 600 / 100 = 6, which is the amount we started with.",
+        "check": "Check: 60 × 10 = 600 and 600 ÷ 100 = 6, which is the number we started with.",
         "mistakes": {
           "A": "16 is 6 + 10. The 10 from 10% was added on instead of working backward.",
           "B": "6 is the part given in the problem, not the whole.",
@@ -5731,10 +5726,10 @@
         "difficulty": "easy",
         "steps": [
           "50% is half of the whole, so 15 is half.",
-          "The whole is double: 2 x 15 = 30.",
-          "So the whole number is 30."
+          "The whole is double: 2 × 15 = 30.",
+          "So the whole is 30."
         ],
-        "check": "Check: 30 x 50 = 1,500 and 1,500 / 100 = 15, which is the amount we started with.",
+        "check": "Check: 30 × 50 = 1,500 and 1,500 ÷ 100 = 15, which is the number we started with.",
         "mistakes": {
           "B": "7.5 is 50% of 15, which goes the wrong way. 15 is the part, so the whole must be bigger than 15."
         }
@@ -5755,10 +5750,10 @@
         "difficulty": "easy",
         "steps": [
           "10% is one tenth of the whole, so 3 is one tenth.",
-          "The whole is 10 tenths: 10 x 3 = 30.",
-          "So the whole number is 30."
+          "The whole is 10 tenths: 10 × 3 = 30.",
+          "So the whole is 30."
         ],
-        "check": "Check: 30 x 10 = 300 and 300 / 100 = 3, which is the amount we started with.",
+        "check": "Check: 30 × 10 = 300 and 300 ÷ 100 = 3, which is the number we started with.",
         "mistakes": {
           "A": "13 is 3 + 10. The 10 from 10% was added on instead of working backward.",
           "C": "3 is the part given in the problem, not the whole.",
@@ -5781,14 +5776,13 @@
         "difficulty": "easy",
         "steps": [
           "100% is the whole thing, so the whole is the same as the part.",
-          "The whole is 20.",
-          "So the whole number is 20."
+          "So the whole is 20."
         ],
-        "check": "Check: 20 x 100 = 2,000 and 2,000 / 100 = 20, which is the amount we started with.",
+        "check": "Check: 20 × 100 = 2,000 and 2,000 ÷ 100 = 20, which is the number we started with.",
         "mistakes": {
           "B": "2 divides 20 by 10. 100% is the whole, so the whole is the same as the part.",
           "C": "40 doubles 20. That would be right for 50%, not 100%.",
-          "D": "200 is 20 x 10. That would be right if 20 were 10%, but here it is 100%."
+          "D": "200 is 20 × 10. That would be right if 20 were 10%, but here it is 100%."
         }
       },
       {
@@ -5807,10 +5801,10 @@
         "difficulty": "easy",
         "steps": [
           "50% is half of the whole, so 11 is half.",
-          "The whole is double: 2 x 11 = 22.",
-          "So the whole number is 22."
+          "The whole is double: 2 × 11 = 22.",
+          "So the whole is 22."
         ],
-        "check": "Check: 22 x 50 = 1,100 and 1,100 / 100 = 11, which is the amount we started with.",
+        "check": "Check: 22 × 50 = 1,100 and 1,100 ÷ 100 = 11, which is the number we started with.",
         "mistakes": {
           "A": "5.5 is 50% of 11, which goes the wrong way. 11 is the part, so the whole must be bigger than 11."
         }
@@ -5830,12 +5824,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "20% is 2 groups of 10%, so divide the amount by 2 to find 10%.",
-          "12 / 2 = 6, so 10% is 6.",
-          "The whole is 10 groups of 10%: 10 x 6 = 60.",
-          "So the whole number is 60."
+          "20% is 2 groups of 10%, so divide 12 by 2 to find 10%.",
+          "12 ÷ 2 = 6, so 10% is 6.",
+          "The whole is 10 groups of 10%: 10 × 6 = 60.",
+          "So the whole is 60."
         ],
-        "check": "Check: 60 x 20 = 1,200 and 1,200 / 100 = 12, which is the amount we started with.",
+        "check": "Check: 60 × 20 = 1,200 and 1,200 ÷ 100 = 12, which is the number we started with.",
         "mistakes": {
           "A": "24 multiplies 12 by 2. It should divide by 2 to find 10% and then multiply by 10."
         }
@@ -5855,12 +5849,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "20% is 2 groups of 10%, so divide the amount by 2 to find 10%.",
-          "16 / 2 = 8, so 10% is 8.",
-          "The whole is 10 groups of 10%: 10 x 8 = 80.",
-          "So the whole number is 80."
+          "20% is 2 groups of 10%, so divide 16 by 2 to find 10%.",
+          "16 ÷ 2 = 8, so 10% is 8.",
+          "The whole is 10 groups of 10%: 10 × 8 = 80.",
+          "So the whole is 80."
         ],
-        "check": "Check: 80 x 20 = 1,600 and 1,600 / 100 = 16, which is the amount we started with.",
+        "check": "Check: 80 × 20 = 1,600 and 1,600 ÷ 100 = 16, which is the number we started with.",
         "mistakes": {
           "A": "32 multiplies 16 by 2. It should divide by 2 to find 10% and then multiply by 10."
         }
@@ -5880,12 +5874,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "40% is 4 groups of 10%, so divide the amount by 4 to find 10%.",
-          "24 / 4 = 6, so 10% is 6.",
-          "The whole is 10 groups of 10%: 10 x 6 = 60.",
-          "So the whole number is 60."
+          "40% is 4 groups of 10%, so divide 24 by 4 to find 10%.",
+          "24 ÷ 4 = 6, so 10% is 6.",
+          "The whole is 10 groups of 10%: 10 × 6 = 60.",
+          "So the whole is 60."
         ],
-        "check": "Check: 60 x 40 = 2,400 and 2,400 / 100 = 24, which is the amount we started with.",
+        "check": "Check: 60 × 40 = 2,400 and 2,400 ÷ 100 = 24, which is the number we started with.",
         "mistakes": {
           "D": "96 multiplies 24 by 4. It should divide by 4 to find 10% and then multiply by 10."
         }
@@ -5905,12 +5899,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "90% is 9 groups of 10%, so divide the amount by 9 to find 10%.",
-          "45 / 9 = 5, so 10% is 5.",
-          "The whole is 10 groups of 10%: 10 x 5 = 50.",
-          "So the whole number is 50."
+          "90% is 9 groups of 10%, so divide 45 by 9 to find 10%.",
+          "45 ÷ 9 = 5, so 10% is 5.",
+          "The whole is 10 groups of 10%: 10 × 5 = 50.",
+          "So the whole is 50."
         ],
-        "check": "Check: 50 x 90 = 4,500 and 4,500 / 100 = 45, which is the amount we started with.",
+        "check": "Check: 50 × 90 = 4,500 and 4,500 ÷ 100 = 45, which is the number we started with.",
         "mistakes": {
           "B": "55 is 45 + 10. The 10 from 10% was added on instead of working backward.",
           "D": "90 is the percent number itself, not the whole."
@@ -5931,12 +5925,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "70% is 7 groups of 10%, so divide the amount by 7 to find 10%.",
-          "14 / 7 = 2, so 10% is 2.",
-          "The whole is 10 groups of 10%: 10 x 2 = 20.",
-          "So the whole number is 20."
+          "70% is 7 groups of 10%, so divide 14 by 7 to find 10%.",
+          "14 ÷ 7 = 2, so 10% is 2.",
+          "The whole is 10 groups of 10%: 10 × 2 = 20.",
+          "So the whole is 20."
         ],
-        "check": "Check: 20 x 70 = 1,400 and 1,400 / 100 = 14, which is the amount we started with."
+        "check": "Check: 20 × 70 = 1,400 and 1,400 ÷ 100 = 14, which is the number we started with."
       },
       {
         "id": "6-6-q28",
@@ -5953,12 +5947,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "30% is 3 groups of 10%, so divide the amount by 3 to find 10%.",
-          "12 / 3 = 4, so 10% is 4.",
-          "The whole is 10 groups of 10%: 10 x 4 = 40.",
-          "So the whole number is 40."
+          "30% is 3 groups of 10%, so divide 12 by 3 to find 10%.",
+          "12 ÷ 3 = 4, so 10% is 4.",
+          "The whole is 10 groups of 10%: 10 × 4 = 40.",
+          "So the whole is 40."
         ],
-        "check": "Check: 40 x 30 = 1,200 and 1,200 / 100 = 12, which is the amount we started with.",
+        "check": "Check: 40 × 30 = 1,200 and 1,200 ÷ 100 = 12, which is the number we started with.",
         "mistakes": {
           "A": "30 is the percent number itself, not the whole.",
           "C": "36 multiplies 12 by 3. It should divide by 3 to find 10% and then multiply by 10."
@@ -5979,12 +5973,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "40% is 4 groups of 10%, so divide the amount by 4 to find 10%.",
-          "20 / 4 = 5, so 10% is 5.",
-          "The whole is 10 groups of 10%: 10 x 5 = 50.",
-          "So the whole number is 50."
+          "40% is 4 groups of 10%, so divide 20 by 4 to find 10%.",
+          "20 ÷ 4 = 5, so 10% is 5.",
+          "The whole is 10 groups of 10%: 10 × 5 = 50.",
+          "So the whole is 50."
         ],
-        "check": "Check: 50 x 40 = 2,000 and 2,000 / 100 = 20, which is the amount we started with.",
+        "check": "Check: 50 × 40 = 2,000 and 2,000 ÷ 100 = 20, which is the number we started with.",
         "mistakes": {
           "B": "40 is the percent number itself, not the whole.",
           "C": "60 is 20 + 40. The percent number was added instead of working backward.",
@@ -6006,12 +6000,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "70% is 7 groups of 10%, so divide the amount by 7 to find 10%.",
-          "42 / 7 = 6, so 10% is 6.",
-          "The whole is 10 groups of 10%: 10 x 6 = 60.",
-          "So the whole number is 60."
+          "70% is 7 groups of 10%, so divide 42 by 7 to find 10%.",
+          "42 ÷ 7 = 6, so 10% is 6.",
+          "The whole is 10 groups of 10%: 10 × 6 = 60.",
+          "So the whole is 60."
         ],
-        "check": "Check: 60 x 70 = 4,200 and 4,200 / 100 = 42, which is the amount we started with.",
+        "check": "Check: 60 × 70 = 4,200 and 4,200 ÷ 100 = 42, which is the number we started with.",
         "mistakes": {
           "D": "70 is the percent number itself, not the whole."
         }
@@ -6031,12 +6025,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "90% is 9 groups of 10%, so divide the amount by 9 to find 10%.",
-          "27 / 9 = 3, so 10% is 3.",
-          "The whole is 10 groups of 10%: 10 x 3 = 30.",
-          "So the whole number is 30."
+          "90% is 9 groups of 10%, so divide 27 by 9 to find 10%.",
+          "27 ÷ 9 = 3, so 10% is 3.",
+          "The whole is 10 groups of 10%: 10 × 3 = 30.",
+          "So the whole is 30."
         ],
-        "check": "Check: 30 x 90 = 2,700 and 2,700 / 100 = 27, which is the amount we started with."
+        "check": "Check: 30 × 90 = 2,700 and 2,700 ÷ 100 = 27, which is the number we started with."
       },
       {
         "id": "6-6-q32",
@@ -6053,12 +6047,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "40% is 4 groups of 10%, so divide the amount by 4 to find 10%.",
-          "28 / 4 = 7, so 10% is 7.",
-          "The whole is 10 groups of 10%: 10 x 7 = 70.",
-          "So the whole number is 70."
+          "40% is 4 groups of 10%, so divide 28 by 4 to find 10%.",
+          "28 ÷ 4 = 7, so 10% is 7.",
+          "The whole is 10 groups of 10%: 10 × 7 = 70.",
+          "So the whole is 70."
         ],
-        "check": "Check: 70 x 40 = 2,800 and 2,800 / 100 = 28, which is the amount we started with.",
+        "check": "Check: 70 × 40 = 2,800 and 2,800 ÷ 100 = 28, which is the number we started with.",
         "mistakes": {
           "D": "112 multiplies 28 by 4. It should divide by 4 to find 10% and then multiply by 10."
         }
@@ -6078,12 +6072,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "60% is 6 groups of 10%, so divide the amount by 6 to find 10%.",
-          "36 / 6 = 6, so 10% is 6.",
-          "The whole is 10 groups of 10%: 10 x 6 = 60.",
-          "So the whole number is 60."
+          "60% is 6 groups of 10%, so divide 36 by 6 to find 10%.",
+          "36 ÷ 6 = 6, so 10% is 6.",
+          "The whole is 10 groups of 10%: 10 × 6 = 60.",
+          "So the whole is 60."
         ],
-        "check": "Check: 60 x 60 = 3,600 and 3,600 / 100 = 36, which is the amount we started with."
+        "check": "Check: 60 × 60 = 3,600 and 3,600 ÷ 100 = 36, which is the number we started with."
       },
       {
         "id": "6-6-q34",
@@ -6100,12 +6094,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
-          "60% is 6 groups of 10%, so divide the amount by 6 to find 10%.",
-          "30 / 6 = 5, so 10% is 5.",
-          "The whole is 10 groups of 10%: 10 x 5 = 50.",
-          "So the whole number is 50."
+          "60% is 6 groups of 10%, so divide 30 by 6 to find 10%.",
+          "30 ÷ 6 = 5, so 10% is 5.",
+          "The whole is 10 groups of 10%: 10 × 5 = 50.",
+          "So the whole is 50."
         ],
-        "check": "Check: 50 x 60 = 3,000 and 3,000 / 100 = 30, which is the amount we started with.",
+        "check": "Check: 50 × 60 = 3,000 and 3,000 ÷ 100 = 30, which is the number we started with.",
         "mistakes": {
           "A": "40 is 30 + 10. The 10 from 10% was added on instead of working backward."
         }
@@ -6126,10 +6120,10 @@
         "difficulty": "hard",
         "steps": [
           "25% is one quarter, so 18 is one quarter of the whole.",
-          "The whole is 4 quarters: 4 x 18 = 72.",
-          "So the whole number is 72."
+          "The whole is 4 quarters: 4 × 18 = 72.",
+          "So the whole is 72."
         ],
-        "check": "Check: 72 x 25 = 1,800 and 1,800 / 100 = 18, which is the amount we started with."
+        "check": "Check: 72 × 25 = 1,800 and 1,800 ÷ 100 = 18, which is the number we started with."
       },
       {
         "id": "6-6-q36",
@@ -6146,12 +6140,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
-          "75% is three quarters, so the amount is 3 quarters of the whole.",
-          "One quarter: 27 / 3 = 9.",
-          "The whole is 4 quarters: 4 x 9 = 36.",
-          "So the whole number is 36."
+          "75% is three quarters, so 27 is 3 quarters of the whole.",
+          "One quarter: 27 ÷ 3 = 9.",
+          "The whole is 4 quarters: 4 × 9 = 36.",
+          "So the whole is 36."
         ],
-        "check": "Check: 36 x 75 = 2,700 and 2,700 / 100 = 27, which is the amount we started with."
+        "check": "Check: 36 × 75 = 2,700 and 2,700 ÷ 100 = 27, which is the number we started with."
       },
       {
         "id": "6-6-q37",
@@ -6168,14 +6162,14 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
-          "5% is half of 10%, so 10% is double 9: 2 x 9 = 18.",
-          "The whole is 10 groups of 10%: 10 x 18 = 180.",
-          "So the whole number is 180."
+          "5% is half of 10%, so 10% is double 9: 2 × 9 = 18.",
+          "The whole is 10 groups of 10%: 10 × 18 = 180.",
+          "So the whole is 180."
         ],
-        "check": "Check: 180 x 5 = 900 and 900 / 100 = 9, which is the amount we started with.",
+        "check": "Check: 180 × 5 = 900 and 900 ÷ 100 = 9, which is the number we started with.",
         "mistakes": {
           "A": "45 multiplies 9 by the percent number 5.",
-          "B": "90 is 9 x 10. That would be right if 9 were 10%, but here it is 5%."
+          "B": "90 is 9 × 10. That would be right if 9 were 10%, but here it is 5%."
         }
       },
       {
@@ -6194,10 +6188,10 @@
         "difficulty": "hard",
         "steps": [
           "25% is one quarter, so 14 is one quarter of the whole.",
-          "The whole is 4 quarters: 4 x 14 = 56.",
-          "So the whole number is 56."
+          "The whole is 4 quarters: 4 × 14 = 56.",
+          "So the whole is 56."
         ],
-        "check": "Check: 56 x 25 = 1,400 and 1,400 / 100 = 14, which is the amount we started with."
+        "check": "Check: 56 × 25 = 1,400 and 1,400 ÷ 100 = 14, which is the number we started with."
       },
       {
         "id": "6-6-q39",
@@ -6214,12 +6208,12 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
-          "75% is three quarters, so the amount is 3 quarters of the whole.",
-          "One quarter: 21 / 3 = 7.",
-          "The whole is 4 quarters: 4 x 7 = 28.",
-          "So the whole number is 28."
+          "75% is three quarters, so 21 is 3 quarters of the whole.",
+          "One quarter: 21 ÷ 3 = 7.",
+          "The whole is 4 quarters: 4 × 7 = 28.",
+          "So the team played 28 games."
         ],
-        "check": "Check: 28 x 75 = 2,100 and 2,100 / 100 = 21, which is the amount we started with."
+        "check": "Check: 28 × 75 = 2,100 and 2,100 ÷ 100 = 21, which is the number we started with."
       },
       {
         "id": "6-6-q40",
@@ -6236,14 +6230,14 @@
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
-          "5% is half of 10%, so 10% is double 16: 2 x 16 = 32.",
-          "The whole is 10 groups of 10%: 10 x 32 = 320.",
-          "So the whole number is 320."
+          "5% is half of 10%, so 10% is double 16: 2 × 16 = 32.",
+          "The whole is 10 groups of 10%: 10 × 32 = 320.",
+          "So the whole is 320."
         ],
-        "check": "Check: 320 x 5 = 1,600 and 1,600 / 100 = 16, which is the amount we started with.",
+        "check": "Check: 320 × 5 = 1,600 and 1,600 ÷ 100 = 16, which is the number we started with.",
         "mistakes": {
           "A": "80 multiplies 16 by the percent number 5.",
-          "B": "160 is 16 x 10. That would be right if 16 were 10%, but here it is 5%."
+          "B": "160 is 16 × 10. That would be right if 16 were 10%, but here it is 5%."
         }
       }
     ]
