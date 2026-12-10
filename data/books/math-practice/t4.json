@@ -1,6 +1,6 @@
 {
   "4-1": {
-    "learn": "Worked Example 1: Is x = 9 a solution to x + 4 = 13?\nStep 1: An equation is true when both sides are equal. Substitute x = 9.\nStep 2: 9 + 4 = 13.\nStep 3: 13 = 13. Both sides match, so YES, x = 9 is a solution.\n\nWorked Example 2: Which value is the solution to 5n = 30: n = 5 or n = 6?\nStep 1: Test n = 5: 5 x 5 = 25. But 25 is not 30, so n = 5 is NOT the solution.\nStep 2: Test n = 6: 5 x 6 = 30. 30 = 30, true.\nStep 3: So n = 6 is the solution.\n\nWorked Example 3: Tell whether y = 2 makes the equation 8 - y = 5 true.\nStep 1: Substitute y = 2: 8 - 2 = 6.\nStep 2: 6 = 5? No, 6 is not equal to 5.\nStep 3: So y = 2 is NOT a solution.",
+    "learn": "Worked Example 1: Is x = 9 a solution to x + 4 = 13?\nStep 1: An equation is true when both sides are equal. Substitute x = 9.\nStep 2: 9 + 4 = 13.\nStep 3: 13 = 13. Both sides match, so YES, x = 9 is a solution.\n\nWorked Example 2: Which value is the solution to 5n = 30: n = 5 or n = 6?\nStep 1: Test n = 5: 5 × 5 = 25. But 25 is not 30, so n = 5 is NOT the solution.\nStep 2: Test n = 6: 5 × 6 = 30. 30 = 30, true.\nStep 3: So n = 6 is the solution.\n\nWorked Example 3: Tell whether y = 2 makes the equation 8 - y = 5 true.\nStep 1: Substitute y = 2: 8 - 2 = 6.\nStep 2: 6 = 5? No, 6 is not equal to 5.\nStep 3: So y = 2 is NOT a solution.",
     "questions": [
       {
         "id": "4-1-q1",
@@ -1072,7 +1072,7 @@
     ]
   },
   "4-2": {
-    "learn": "Worked Example 1: Solve x - 6 = 10 using the addition property of equality.\nStep 1: To undo subtracting 6, add 6 to BOTH sides.\nStep 2: x - 6 + 6 = 10 + 6.\nStep 3: x = 16.\nCheck: 16 - 6 = 10. True.\n\nWorked Example 2: Solve x + 9 = 15 using the subtraction property of equality.\nStep 1: To undo adding 9, subtract 9 from BOTH sides.\nStep 2: x + 9 - 9 = 15 - 9.\nStep 3: x = 6.\nCheck: 6 + 9 = 15. True.\n\nWorked Example 3: Solve 3x = 21 using the division property of equality.\nStep 1: To undo multiplying by 3, divide BOTH sides by 3.\nStep 2: 3x / 3 = 21 / 3.\nStep 3: x = 7.\nCheck: 3 x 7 = 21. True. The key rule: whatever you do to one side, do to the other to keep it balanced.",
+    "learn": "Worked Example 1: Solve x - 6 = 10 using the addition property of equality.\nStep 1: To undo subtracting 6, add 6 to BOTH sides.\nStep 2: x - 6 + 6 = 10 + 6.\nStep 3: x = 16.\nCheck: 16 - 6 = 10. True.\n\nWorked Example 2: Solve x + 9 = 15 using the subtraction property of equality.\nStep 1: To undo adding 9, subtract 9 from BOTH sides.\nStep 2: x + 9 - 9 = 15 - 9.\nStep 3: x = 6.\nCheck: 6 + 9 = 15. True.\n\nWorked Example 3: Solve 3x = 21 using the division property of equality.\nStep 1: To undo multiplying by 3, divide BOTH sides by 3.\nStep 2: 3x / 3 = 21 ÷ 3.\nStep 3: x = 7.\nCheck: 3 × 7 = 21. True. The key rule: whatever you do to one side, do to the other to keep it balanced.",
     "questions": [
       {
         "id": "4-2-q1",
@@ -3166,7 +3166,7 @@
     ]
   },
   "4-4": {
-    "learn": "Worked Example 1: Solve 4x = 20.\nStep 1: x is multiplied by 4. Do the opposite: divide both sides by 4.\nStep 2: 4x / 4 = 20 / 4.\nStep 3: x = 5.\nCheck: 4 x 5 = 20. True.\n\nWorked Example 2: Solve x / 3 = 6.\nStep 1: x is divided by 3. Do the opposite: multiply both sides by 3.\nStep 2: (x / 3) x 3 = 6 x 3.\nStep 3: x = 18.\nCheck: 18 / 3 = 6. True.\n\nWorked Example 3: Write and solve. 5 friends shared a bag of marbles equally and each got 8. How many marbles total?\nStep 1: Let m = total marbles. Equation: m / 5 = 8.\nStep 2: Multiply both sides by 5: m = 8 x 5.\nStep 3: m = 40. There were 40 marbles. Check: 40 / 5 = 8. True.",
+    "learn": "Worked Example 1: Solve 4x = 20.\nStep 1: x is multiplied by 4. Do the opposite: divide both sides by 4.\nStep 2: 4x / 4 = 20 ÷ 4.\nStep 3: x = 5.\nCheck: 4 × 5 = 20. True.\n\nWorked Example 2: Solve x / 3 = 6.\nStep 1: x is divided by 3. Do the opposite: multiply both sides by 3.\nStep 2: (x / 3) × 3 = 6 × 3.\nStep 3: x = 18.\nCheck: 18 ÷ 3 = 6. True.\n\nWorked Example 3: Write and solve. 5 friends shared a bag of marbles equally and each got 8. How many marbles total?\nStep 1: Let m = total marbles. Equation: m / 5 = 8.\nStep 2: Multiply both sides by 5: m = 8 × 5.\nStep 3: m = 40. There were 40 marbles. Check: 40 ÷ 5 = 8. True.",
     "questions": [
       {
         "id": "4-4-q1",
@@ -4188,7 +4188,7 @@
     ]
   },
   "4-5": {
-    "learn": "Worked Example 1: Solve x + 2.5 = 7.\nStep 1: Do the opposite of adding 2.5: subtract 2.5 from both sides.\nStep 2: x = 7 - 2.5.\nStep 3: x = 4.5.\nCheck: 4.5 + 2.5 = 7. True.\n\nWorked Example 2: Solve (1/2)x = 6.\nStep 1: x is multiplied by 1/2. Do the opposite: multiply both sides by 2 (or divide by 1/2).\nStep 2: x = 6 x 2.\nStep 3: x = 12.\nCheck: (1/2) x 12 = 6. True.\n\nWorked Example 3: Solve x - 3/4 = 1/4.\nStep 1: Add 3/4 to both sides.\nStep 2: x = 1/4 + 3/4.\nStep 3: x = 4/4 = 1.\nCheck: 1 - 3/4 = 1/4. True. The same balancing rules work with fractions and decimals.",
+    "learn": "Worked Example 1: Solve x + 2.5 = 7.\nStep 1: Do the opposite of adding 2.5: subtract 2.5 from both sides.\nStep 2: x = 7 - 2.5.\nStep 3: x = 4.5.\nCheck: 4.5 + 2.5 = 7. True.\n\nWorked Example 2: Solve (1/2)x = 6.\nStep 1: x is multiplied by 1/2. Do the opposite: multiply both sides by 2 (or divide by 1/2).\nStep 2: x = 6 × 2.\nStep 3: x = 12.\nCheck: (1/2) × 12 = 6. True.\n\nWorked Example 3: Solve x - 3/4 = 1/4.\nStep 1: Add 3/4 to both sides.\nStep 2: x = 1/4 + 3/4.\nStep 3: x = 4/4 = 1.\nCheck: 1 - 3/4 = 1/4. True. The same balancing rules work with fractions and decimals.",
     "questions": [
       {
         "id": "4-5-q1",

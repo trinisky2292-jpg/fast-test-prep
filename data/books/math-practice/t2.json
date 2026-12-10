@@ -1738,7 +1738,7 @@
           "D": "-2.5"
         },
         "correctAnswer": "C",
-        "explanation": "The midpoint of -1.5 and -2.5 is (-1.5 + -2.5) / 2 = -4/2 = -2.",
+        "explanation": "The midpoint of -1.5 and -2.5 is (-1.5 + -2.5) ÷ 2 = -4/2 = -2.",
         "standard": "MA.6.NSO.1.1",
         "difficulty": "hard",
         "steps": [
@@ -2724,7 +2724,7 @@
           "D": "11"
         },
         "correctAnswer": "A",
-        "explanation": "|-9| = 9 and |2| = 2. Then 9 x 2 = 18.",
+        "explanation": "|-9| = 9 and |2| = 2. Then 9 × 2 = 18.",
         "standard": "MA.6.NSO.1.3",
         "difficulty": "hard",
         "steps": [
@@ -2923,7 +2923,7 @@
           "D": "2"
         },
         "correctAnswer": "D",
-        "explanation": "|-8| = 8 and |4| = 4. Then 8 / 4 = 2.",
+        "explanation": "|-8| = 8 and |4| = 4. Then 8 ÷ 4 = 2.",
         "standard": "MA.6.NSO.1.3",
         "difficulty": "hard",
         "steps": [
@@ -5066,12 +5066,12 @@
   "2-6": {
     "title": "Multiply integers",
     "standard": "MA.6.NSO.4.2",
-    "learn": "WORKED EXAMPLE 1: Multiply two negatives.\n-4 x (-3)\n\nStep 1: Multiply the numbers: 4 x 3 = 12.\nStep 2: Two same signs (both negative) make a POSITIVE.\nANSWER: -4 x (-3) = 12\n\nWORKED EXAMPLE 2: Multiply different signs.\n-6 x 5\n\nStep 1: Multiply the numbers: 6 x 5 = 30.\nStep 2: Different signs make a NEGATIVE.\nANSWER: -6 x 5 = -30\n\nWORKED EXAMPLE 3: Multiply three numbers.\n-2 x (-3) x (-1)\n\nStep 1: Work left to right. -2 x (-3) = 6 (two negatives = positive).\nStep 2: 6 x (-1) = -6 (different signs = negative).\nANSWER: -2 x (-3) x (-1) = -6",
+    "learn": "WORKED EXAMPLE 1: Multiply two negatives.\n-4 × (-3)\n\nStep 1: Multiply the numbers: 4 × 3 = 12.\nStep 2: Two same signs (both negative) make a POSITIVE.\nANSWER: -4 × (-3) = 12\n\nWORKED EXAMPLE 2: Multiply different signs.\n-6 × 5\n\nStep 1: Multiply the numbers: 6 × 5 = 30.\nStep 2: Different signs make a NEGATIVE.\nANSWER: -6 × 5 = -30\n\nWORKED EXAMPLE 3: Multiply three numbers.\n-2 × (-3) × (-1)\n\nStep 1: Work left to right. -2 × (-3) = 6 (two negatives = positive).\nStep 2: 6 × (-1) = -6 (different signs = negative).\nANSWER: -2 × (-3) × (-1) = -6",
     "questions": [
       {
         "id": "2-6-q1",
         "section": "math",
-        "question": "What is -3 x 4?",
+        "question": "What is -3 × 4?",
         "choices": {
           "A": "12",
           "B": "-12",
@@ -5079,7 +5079,7 @@
           "D": "7"
         },
         "correctAnswer": "B",
-        "explanation": "Different signs make a negative: 3 x 4 = 12, so -12.",
+        "explanation": "Different signs make a negative: 3 × 4 = 12, so -12.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5097,7 +5097,7 @@
       {
         "id": "2-6-q2",
         "section": "math",
-        "question": "What is -5 x (-2)?",
+        "question": "What is -5 × (-2)?",
         "choices": {
           "A": "10",
           "B": "-10",
@@ -5105,7 +5105,7 @@
           "D": "7"
         },
         "correctAnswer": "A",
-        "explanation": "Two negatives make a positive: 5 x 2 = 10, so 10.",
+        "explanation": "Two negatives make a positive: 5 × 2 = 10, so 10.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5123,7 +5123,7 @@
       {
         "id": "2-6-q3",
         "section": "math",
-        "question": "What is 6 x (-3)?",
+        "question": "What is 6 × (-3)?",
         "choices": {
           "A": "18",
           "B": "-9",
@@ -5131,7 +5131,7 @@
           "D": "3"
         },
         "correctAnswer": "C",
-        "explanation": "Different signs make a negative: 6 x 3 = 18, so -18.",
+        "explanation": "Different signs make a negative: 6 × 3 = 18, so -18.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5149,7 +5149,7 @@
       {
         "id": "2-6-q4",
         "section": "math",
-        "question": "What is -7 x 0?",
+        "question": "What is -7 × 0?",
         "choices": {
           "A": "-7",
           "B": "7",
@@ -5172,7 +5172,7 @@
       {
         "id": "2-6-q5",
         "section": "math",
-        "question": "What is -8 x (-3)?",
+        "question": "What is -8 × (-3)?",
         "choices": {
           "A": "24",
           "B": "-24",
@@ -5180,7 +5180,7 @@
           "D": "11"
         },
         "correctAnswer": "A",
-        "explanation": "Two negatives make a positive: 8 x 3 = 24, so 24.",
+        "explanation": "Two negatives make a positive: 8 × 3 = 24, so 24.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5198,7 +5198,7 @@
       {
         "id": "2-6-q6",
         "section": "math",
-        "question": "What is -9 x 5?",
+        "question": "What is -9 × 5?",
         "choices": {
           "A": "45",
           "B": "-45",
@@ -5206,7 +5206,7 @@
           "D": "14"
         },
         "correctAnswer": "B",
-        "explanation": "Different signs make a negative: 9 x 5 = 45, so -45.",
+        "explanation": "Different signs make a negative: 9 × 5 = 45, so -45.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5224,7 +5224,7 @@
       {
         "id": "2-6-q7",
         "section": "math",
-        "question": "What is -2 x (-2) x (-2)?",
+        "question": "What is -2 × (-2) × (-2)?",
         "choices": {
           "A": "8",
           "B": "6",
@@ -5232,7 +5232,7 @@
           "D": "-8"
         },
         "correctAnswer": "D",
-        "explanation": "-2 x -2 = 4, then 4 x -2 = -8. Three negatives give a negative.",
+        "explanation": "-2 × -2 = 4, then 4 × -2 = -8. Three negatives give a negative.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5250,7 +5250,7 @@
       {
         "id": "2-6-q8",
         "section": "math",
-        "question": "A submarine descends 5 feet each minute. Using -5 x 4, how far has it descended after 4 minutes?",
+        "question": "A submarine descends 5 feet each minute. Using -5 × 4, how far has it descended after 4 minutes?",
         "choices": {
           "A": "20 feet up",
           "B": "-9",
@@ -5258,7 +5258,7 @@
           "D": "-1"
         },
         "correctAnswer": "C",
-        "explanation": "-5 x 4 = -20. Different signs give a negative, meaning 20 feet down.",
+        "explanation": "-5 × 4 = -20. Different signs give a negative, meaning 20 feet down.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5276,7 +5276,7 @@
       {
         "id": "2-6-q9",
         "section": "math",
-        "question": "What is -4 x (-3) x 2?",
+        "question": "What is -4 × (-3) × 2?",
         "choices": {
           "A": "24",
           "B": "-24",
@@ -5284,7 +5284,7 @@
           "D": "-14"
         },
         "correctAnswer": "A",
-        "explanation": "-4 x -3 = 12 (two negatives = positive), then 12 x 2 = 24.",
+        "explanation": "-4 × -3 = 12 (two negatives = positive), then 12 × 2 = 24.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5303,13 +5303,13 @@
         "section": "math",
         "question": "Which product is POSITIVE?",
         "choices": {
-          "A": "-6 x 2",
-          "B": "4 x (-7)",
-          "C": "-1 x 9",
-          "D": "-3 x (-5)"
+          "A": "-6 × 2",
+          "B": "4 × (-7)",
+          "C": "-1 × 9",
+          "D": "-3 × (-5)"
         },
         "correctAnswer": "D",
-        "explanation": "-3 x (-5) has two negatives, which makes a positive (15). The others all have different signs (negative).",
+        "explanation": "-3 × (-5) has two negatives, which makes a positive (15). The others all have different signs (negative).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5325,7 +5325,7 @@
       {
         "id": "2-6-q11",
         "section": "math",
-        "question": "What is -2 x 6?",
+        "question": "What is -2 × 6?",
         "choices": {
           "A": "12",
           "B": "-8",
@@ -5333,7 +5333,7 @@
           "D": "8"
         },
         "correctAnswer": "C",
-        "explanation": "Different signs make a negative: 2 x 6 = 12, so -12.",
+        "explanation": "Different signs make a negative: 2 × 6 = 12, so -12.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5351,7 +5351,7 @@
       {
         "id": "2-6-q12",
         "section": "math",
-        "question": "What is -4 x (-4)?",
+        "question": "What is -4 × (-4)?",
         "choices": {
           "A": "-16",
           "B": "16",
@@ -5359,7 +5359,7 @@
           "D": "8"
         },
         "correctAnswer": "B",
-        "explanation": "Two negatives make a positive: 4 x 4 = 16, so 16.",
+        "explanation": "Two negatives make a positive: 4 × 4 = 16, so 16.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5377,7 +5377,7 @@
       {
         "id": "2-6-q13",
         "section": "math",
-        "question": "What is 7 x (-2)?",
+        "question": "What is 7 × (-2)?",
         "choices": {
           "A": "14",
           "B": "-14",
@@ -5385,7 +5385,7 @@
           "D": "-9"
         },
         "correctAnswer": "B",
-        "explanation": "Different signs make a negative: 7 x 2 = 14, so -14.",
+        "explanation": "Different signs make a negative: 7 × 2 = 14, so -14.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5403,7 +5403,7 @@
       {
         "id": "2-6-q14",
         "section": "math",
-        "question": "What is -1 x 8?",
+        "question": "What is -1 × 8?",
         "choices": {
           "A": "-8",
           "B": "8",
@@ -5411,7 +5411,7 @@
           "D": "7"
         },
         "correctAnswer": "A",
-        "explanation": "Different signs make a negative: 1 x 8 = 8, so -8.",
+        "explanation": "Different signs make a negative: 1 × 8 = 8, so -8.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5428,7 +5428,7 @@
       {
         "id": "2-6-q15",
         "section": "math",
-        "question": "What is 0 x (-6)?",
+        "question": "What is 0 × (-6)?",
         "choices": {
           "A": "-6",
           "B": "6",
@@ -5451,7 +5451,7 @@
       {
         "id": "2-6-q16",
         "section": "math",
-        "question": "What is -3 x (-3)?",
+        "question": "What is -3 × (-3)?",
         "choices": {
           "A": "-9",
           "B": "-6",
@@ -5459,7 +5459,7 @@
           "D": "9"
         },
         "correctAnswer": "D",
-        "explanation": "Two negatives make a positive: 3 x 3 = 9, so 9.",
+        "explanation": "Two negatives make a positive: 3 × 3 = 9, so 9.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5477,7 +5477,7 @@
       {
         "id": "2-6-q17",
         "section": "math",
-        "question": "What is -1 x (-1)?",
+        "question": "What is -1 × (-1)?",
         "choices": {
           "A": "-1",
           "B": "1",
@@ -5485,7 +5485,7 @@
           "D": "-2"
         },
         "correctAnswer": "B",
-        "explanation": "Two negatives make a positive: 1 x 1 = 1, so 1.",
+        "explanation": "Two negatives make a positive: 1 × 1 = 1, so 1.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5502,7 +5502,7 @@
       {
         "id": "2-6-q18",
         "section": "math",
-        "question": "What is -10 x 3?",
+        "question": "What is -10 × 3?",
         "choices": {
           "A": "30",
           "B": "13",
@@ -5510,7 +5510,7 @@
           "D": "-7"
         },
         "correctAnswer": "C",
-        "explanation": "Different signs make a negative: 10 x 3 = 30, so -30.",
+        "explanation": "Different signs make a negative: 10 × 3 = 30, so -30.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -5528,7 +5528,7 @@
       {
         "id": "2-6-q19",
         "section": "math",
-        "question": "What is -7 x (-4)?",
+        "question": "What is -7 × (-4)?",
         "choices": {
           "A": "28",
           "B": "-28",
@@ -5536,7 +5536,7 @@
           "D": "11"
         },
         "correctAnswer": "A",
-        "explanation": "Two negatives make a positive: 7 x 4 = 28, so 28.",
+        "explanation": "Two negatives make a positive: 7 × 4 = 28, so 28.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5554,7 +5554,7 @@
       {
         "id": "2-6-q20",
         "section": "math",
-        "question": "What is -6 x 7?",
+        "question": "What is -6 × 7?",
         "choices": {
           "A": "42",
           "B": "-13",
@@ -5562,7 +5562,7 @@
           "D": "-42"
         },
         "correctAnswer": "D",
-        "explanation": "Different signs make a negative: 6 x 7 = 42, so -42.",
+        "explanation": "Different signs make a negative: 6 × 7 = 42, so -42.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5580,7 +5580,7 @@
       {
         "id": "2-6-q21",
         "section": "math",
-        "question": "What is 9 x (-9)?",
+        "question": "What is 9 × (-9)?",
         "choices": {
           "A": "81",
           "B": "18",
@@ -5588,7 +5588,7 @@
           "D": "-81"
         },
         "correctAnswer": "D",
-        "explanation": "Different signs make a negative: 9 x 9 = 81, so -81.",
+        "explanation": "Different signs make a negative: 9 × 9 = 81, so -81.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5606,7 +5606,7 @@
       {
         "id": "2-6-q22",
         "section": "math",
-        "question": "What is -12 x (-2)?",
+        "question": "What is -12 × (-2)?",
         "choices": {
           "A": "-24",
           "B": "24",
@@ -5614,7 +5614,7 @@
           "D": "14"
         },
         "correctAnswer": "B",
-        "explanation": "Two negatives make a positive: 12 x 2 = 24, so 24.",
+        "explanation": "Two negatives make a positive: 12 × 2 = 24, so 24.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5632,7 +5632,7 @@
       {
         "id": "2-6-q23",
         "section": "math",
-        "question": "What is -8 x 6?",
+        "question": "What is -8 × 6?",
         "choices": {
           "A": "48",
           "B": "-14",
@@ -5640,7 +5640,7 @@
           "D": "14"
         },
         "correctAnswer": "C",
-        "explanation": "Different signs make a negative: 8 x 6 = 48, so -48.",
+        "explanation": "Different signs make a negative: 8 × 6 = 48, so -48.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5658,7 +5658,7 @@
       {
         "id": "2-6-q24",
         "section": "math",
-        "question": "A well loses 4 inches of water each day. Using -4 x 6, how much change after 6 days?",
+        "question": "A well loses 4 inches of water each day. Using -4 × 6, how much change after 6 days?",
         "choices": {
           "A": "-24 (24 inches down)",
           "B": "24 inches up",
@@ -5666,7 +5666,7 @@
           "D": "2"
         },
         "correctAnswer": "A",
-        "explanation": "-4 x 6 = -24. Different signs give a negative, so 24 inches down.",
+        "explanation": "-4 × 6 = -24. Different signs give a negative, so 24 inches down.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5684,7 +5684,7 @@
       {
         "id": "2-6-q25",
         "section": "math",
-        "question": "What is -11 x 4?",
+        "question": "What is -11 × 4?",
         "choices": {
           "A": "44",
           "B": "-44",
@@ -5692,7 +5692,7 @@
           "D": "-15"
         },
         "correctAnswer": "B",
-        "explanation": "Different signs make a negative: 11 x 4 = 44, so -44.",
+        "explanation": "Different signs make a negative: 11 × 4 = 44, so -44.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5712,13 +5712,13 @@
         "section": "math",
         "question": "Which product equals 0?",
         "choices": {
-          "A": "-5 x 0",
-          "B": "-5 x (-1)",
-          "C": "-5 x 1",
-          "D": "-5 x 2"
+          "A": "-5 × 0",
+          "B": "-5 × (-1)",
+          "C": "-5 × 1",
+          "D": "-5 × 2"
         },
         "correctAnswer": "A",
-        "explanation": "Any number times 0 is 0. -5 x 0 = 0. The others give 5, -5, and -10.",
+        "explanation": "Any number times 0 is 0. -5 × 0 = 0. The others give 5, -5, and -10.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5737,7 +5737,7 @@
       {
         "id": "2-6-q27",
         "section": "math",
-        "question": "What is -5 x (-6)?",
+        "question": "What is -5 × (-6)?",
         "choices": {
           "A": "-30",
           "B": "-11",
@@ -5745,7 +5745,7 @@
           "D": "11"
         },
         "correctAnswer": "C",
-        "explanation": "Two negatives make a positive: 5 x 6 = 30, so 30.",
+        "explanation": "Two negatives make a positive: 5 × 6 = 30, so 30.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -5763,7 +5763,7 @@
       {
         "id": "2-6-q28",
         "section": "math",
-        "question": "What sign is the answer to (negative) x (positive)?",
+        "question": "What sign is the answer to (negative) × (positive)?",
         "choices": {
           "A": "positive",
           "B": "zero",
@@ -5788,7 +5788,7 @@
       {
         "id": "2-6-q29",
         "section": "math",
-        "question": "What is -3 x (-1) x (-2)?",
+        "question": "What is -3 × (-1) × (-2)?",
         "choices": {
           "A": "-6",
           "B": "6",
@@ -5796,7 +5796,7 @@
           "D": "-5"
         },
         "correctAnswer": "A",
-        "explanation": "-3 x -1 = 3, then 3 x -2 = -6. Three negatives give a negative.",
+        "explanation": "-3 × -1 = 3, then 3 × -2 = -6. Three negatives give a negative.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5812,7 +5812,7 @@
       {
         "id": "2-6-q30",
         "section": "math",
-        "question": "What is -2 x 3 x (-4)?",
+        "question": "What is -2 × 3 × (-4)?",
         "choices": {
           "A": "-24",
           "B": "24",
@@ -5820,7 +5820,7 @@
           "D": "-9"
         },
         "correctAnswer": "B",
-        "explanation": "-2 x 3 = -6, then -6 x -4 = 24 (two negatives = positive).",
+        "explanation": "-2 × 3 = -6, then -6 × -4 = 24 (two negatives = positive).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5838,7 +5838,7 @@
       {
         "id": "2-6-q31",
         "section": "math",
-        "question": "What is (-1) x (-1) x (-1) x (-1)?",
+        "question": "What is (-1) × (-1) × (-1) × (-1)?",
         "choices": {
           "A": "-1",
           "B": "4",
@@ -5846,7 +5846,7 @@
           "D": "1"
         },
         "correctAnswer": "D",
-        "explanation": "-1 x -1 = 1, 1 x -1 = -1, -1 x -1 = 1. An even number of negatives gives a positive: 1.",
+        "explanation": "-1 × -1 = 1, 1 × -1 = -1, -1 × -1 = 1. An even number of negatives gives a positive: 1.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5865,7 +5865,7 @@
       {
         "id": "2-6-q32",
         "section": "math",
-        "question": "What is -5 x (-2) x (-3)?",
+        "question": "What is -5 × (-2) × (-3)?",
         "choices": {
           "A": "30",
           "B": "10",
@@ -5873,7 +5873,7 @@
           "D": "-10"
         },
         "correctAnswer": "C",
-        "explanation": "-5 x -2 = 10, then 10 x -3 = -30. Three negatives give a negative.",
+        "explanation": "-5 × -2 = 10, then 10 × -3 = -30. Three negatives give a negative.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5893,13 +5893,13 @@
         "section": "math",
         "question": "Which product is NEGATIVE?",
         "choices": {
-          "A": "-2 x (-2) x (-2)",
-          "B": "-2 x (-2)",
-          "C": "2 x 2 x 2",
-          "D": "-3 x (-3)"
+          "A": "-2 × (-2) × (-2)",
+          "B": "-2 × (-2)",
+          "C": "2 × 2 × 2",
+          "D": "-3 × (-3)"
         },
         "correctAnswer": "A",
-        "explanation": "-2 x -2 x -2 has three negatives = negative (-8). The others are all positive.",
+        "explanation": "-2 × -2 × -2 has three negatives = negative (-8). The others are all positive.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5915,7 +5915,7 @@
       {
         "id": "2-6-q34",
         "section": "math",
-        "question": "A diver descends 6 ft per minute for 5 minutes. Using -6 x 5, where is the diver relative to start?",
+        "question": "A diver descends 6 ft per minute for 5 minutes. Using -6 × 5, where is the diver relative to start?",
         "choices": {
           "A": "30 ft up",
           "B": "-11",
@@ -5923,7 +5923,7 @@
           "D": "-1"
         },
         "correctAnswer": "C",
-        "explanation": "-6 x 5 = -30, meaning 30 ft below the start.",
+        "explanation": "-6 × 5 = -30, meaning 30 ft below the start.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5941,7 +5941,7 @@
       {
         "id": "2-6-q35",
         "section": "math",
-        "question": "What is -4 x (-4) x (-1)?",
+        "question": "What is -4 × (-4) × (-1)?",
         "choices": {
           "A": "16",
           "B": "9",
@@ -5949,7 +5949,7 @@
           "D": "-16"
         },
         "correctAnswer": "D",
-        "explanation": "-4 x -4 = 16, then 16 x -1 = -16.",
+        "explanation": "-4 × -4 = 16, then 16 × -1 = -16.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -5967,7 +5967,7 @@
       {
         "id": "2-6-q36",
         "section": "math",
-        "question": "If a x b is negative and a is negative, what must b be?",
+        "question": "If a × b is negative and a is negative, what must b be?",
         "choices": {
           "A": "negative",
           "B": "positive",
@@ -5993,7 +5993,7 @@
       {
         "id": "2-6-q37",
         "section": "math",
-        "question": "What is -7 x (-8)?",
+        "question": "What is -7 × (-8)?",
         "choices": {
           "A": "56",
           "B": "-56",
@@ -6001,7 +6001,7 @@
           "D": "-15"
         },
         "correctAnswer": "A",
-        "explanation": "Two negatives make a positive: 7 x 8 = 56, so 56.",
+        "explanation": "Two negatives make a positive: 7 × 8 = 56, so 56.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6019,7 +6019,7 @@
       {
         "id": "2-6-q38",
         "section": "math",
-        "question": "What is 5 x (-3) x (-2)?",
+        "question": "What is 5 × (-3) × (-2)?",
         "choices": {
           "A": "-30",
           "B": "30",
@@ -6027,7 +6027,7 @@
           "D": "-10"
         },
         "correctAnswer": "B",
-        "explanation": "5 x -3 = -15, then -15 x -2 = 30 (two negatives = positive).",
+        "explanation": "5 × -3 = -15, then -15 × -2 = 30 (two negatives = positive).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6053,7 +6053,7 @@
           "D": "-24 (24 ft down)"
         },
         "correctAnswer": "D",
-        "explanation": "-3 x 8 = -24, meaning 24 ft down total.",
+        "explanation": "-3 × 8 = -24, meaning 24 ft down total.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6073,13 +6073,13 @@
         "section": "math",
         "question": "Which product is the LARGEST?",
         "choices": {
-          "A": "-3 x 6",
-          "B": "4 x (-5)",
-          "C": "-4 x (-5)",
-          "D": "-2 x (-2)"
+          "A": "-3 × 6",
+          "B": "4 × (-5)",
+          "C": "-4 × (-5)",
+          "D": "-2 × (-2)"
         },
         "correctAnswer": "C",
-        "explanation": "-4 x -5 = 20; -3 x 6 = -18; 4 x -5 = -20; -2 x -2 = 4. The largest is 20.",
+        "explanation": "-4 × -5 = 20; -3 × 6 = -18; 4 × -5 = -20; -2 × -2 = 4. The largest is 20.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6100,12 +6100,12 @@
   "2-7": {
     "title": "Divide integers",
     "standard": "MA.6.NSO.4.2",
-    "learn": "WORKED EXAMPLE 1: Divide two negatives.\n-20 / (-5)\n\nStep 1: Divide the numbers: 20 / 5 = 4.\nStep 2: Two same signs make a POSITIVE.\nANSWER: -20 / (-5) = 4\n\nWORKED EXAMPLE 2: Divide different signs.\n-18 / 3\n\nStep 1: Divide the numbers: 18 / 3 = 6.\nStep 2: Different signs make a NEGATIVE.\nANSWER: -18 / 3 = -6\n\nWORKED EXAMPLE 3: Positive divided by a negative.\n24 / (-6)\n\nStep 1: Divide the numbers: 24 / 6 = 4.\nStep 2: Different signs make a NEGATIVE.\nANSWER: 24 / (-6) = -4",
+    "learn": "WORKED EXAMPLE 1: Divide two negatives.\n-20 ÷ (-5)\n\nStep 1: Divide the numbers: 20 ÷ 5 = 4.\nStep 2: Two same signs make a POSITIVE.\nANSWER: -20 ÷ (-5) = 4\n\nWORKED EXAMPLE 2: Divide different signs.\n-18 ÷ 3\n\nStep 1: Divide the numbers: 18 ÷ 3 = 6.\nStep 2: Different signs make a NEGATIVE.\nANSWER: -18 ÷ 3 = -6\n\nWORKED EXAMPLE 3: Positive divided by a negative.\n24 ÷ (-6)\n\nStep 1: Divide the numbers: 24 ÷ 6 = 4.\nStep 2: Different signs make a NEGATIVE.\nANSWER: 24 ÷ (-6) = -4",
     "questions": [
       {
         "id": "2-7-q1",
         "section": "math",
-        "question": "What is -12 / 4?",
+        "question": "What is -12 ÷ 4?",
         "choices": {
           "A": "3",
           "B": "-8",
@@ -6113,7 +6113,7 @@
           "D": "-3"
         },
         "correctAnswer": "D",
-        "explanation": "Different signs make a negative: 12 / 4 = 3, so -3.",
+        "explanation": "Different signs make a negative: 12 ÷ 4 = 3, so -3.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6131,7 +6131,7 @@
       {
         "id": "2-7-q2",
         "section": "math",
-        "question": "What is -15 / (-3)?",
+        "question": "What is -15 ÷ (-3)?",
         "choices": {
           "A": "5",
           "B": "-5",
@@ -6139,7 +6139,7 @@
           "D": "12"
         },
         "correctAnswer": "A",
-        "explanation": "Two negatives make a positive: 15 / 3 = 5, so 5.",
+        "explanation": "Two negatives make a positive: 15 ÷ 3 = 5, so 5.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6157,7 +6157,7 @@
       {
         "id": "2-7-q3",
         "section": "math",
-        "question": "What is 20 / (-5)?",
+        "question": "What is 20 ÷ (-5)?",
         "choices": {
           "A": "4",
           "B": "-4",
@@ -6165,7 +6165,7 @@
           "D": "15"
         },
         "correctAnswer": "B",
-        "explanation": "Different signs make a negative: 20 / 5 = 4, so -4.",
+        "explanation": "Different signs make a negative: 20 ÷ 5 = 4, so -4.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6183,7 +6183,7 @@
       {
         "id": "2-7-q4",
         "section": "math",
-        "question": "What is 0 / (-9)?",
+        "question": "What is 0 ÷ (-9)?",
         "choices": {
           "A": "-9",
           "B": "9",
@@ -6206,7 +6206,7 @@
       {
         "id": "2-7-q5",
         "section": "math",
-        "question": "What is -36 / (-6)?",
+        "question": "What is -36 ÷ (-6)?",
         "choices": {
           "A": "-6",
           "B": "6",
@@ -6214,7 +6214,7 @@
           "D": "30"
         },
         "correctAnswer": "B",
-        "explanation": "Two negatives make a positive: 36 / 6 = 6, so 6.",
+        "explanation": "Two negatives make a positive: 36 ÷ 6 = 6, so 6.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6232,7 +6232,7 @@
       {
         "id": "2-7-q6",
         "section": "math",
-        "question": "What is -42 / 7?",
+        "question": "What is -42 ÷ 7?",
         "choices": {
           "A": "6",
           "B": "-35",
@@ -6240,7 +6240,7 @@
           "D": "35"
         },
         "correctAnswer": "C",
-        "explanation": "Different signs make a negative: 42 / 7 = 6, so -6.",
+        "explanation": "Different signs make a negative: 42 ÷ 7 = 6, so -6.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6258,7 +6258,7 @@
       {
         "id": "2-7-q7",
         "section": "math",
-        "question": "What is 56 / (-8)?",
+        "question": "What is 56 ÷ (-8)?",
         "choices": {
           "A": "-7",
           "B": "7",
@@ -6266,7 +6266,7 @@
           "D": "48"
         },
         "correctAnswer": "A",
-        "explanation": "Different signs make a negative: 56 / 8 = 7, so -7.",
+        "explanation": "Different signs make a negative: 56 ÷ 8 = 7, so -7.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6292,7 +6292,7 @@
           "D": "-6 feet"
         },
         "correctAnswer": "D",
-        "explanation": "-30 / 5 = -6. Different signs give a negative, so -6 feet per minute.",
+        "explanation": "-30 ÷ 5 = -6. Different signs give a negative, so -6 feet per minute.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6312,13 +6312,13 @@
         "section": "math",
         "question": "Which quotient is NEGATIVE?",
         "choices": {
-          "A": "-10 / (-2)",
-          "B": "-18 / 3",
-          "C": "24 / 6",
-          "D": "-30 / (-5)"
+          "A": "-10 ÷ (-2)",
+          "B": "-18 ÷ 3",
+          "C": "24 ÷ 6",
+          "D": "-30 ÷ (-5)"
         },
         "correctAnswer": "B",
-        "explanation": "-18 / 3 has different signs, giving -6. The others all have same signs (positive results).",
+        "explanation": "-18 ÷ 3 has different signs, giving -6. The others all have same signs (positive results).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6334,7 +6334,7 @@
       {
         "id": "2-7-q10",
         "section": "math",
-        "question": "What is -48 / (-8) / 2?",
+        "question": "What is -48 ÷ (-8) ÷ 2?",
         "choices": {
           "A": "3",
           "B": "-3",
@@ -6342,7 +6342,7 @@
           "D": "-12"
         },
         "correctAnswer": "A",
-        "explanation": "-48 / -8 = 6 (two negatives = positive), then 6 / 2 = 3.",
+        "explanation": "-48 ÷ -8 = 6 (two negatives = positive), then 6 ÷ 2 = 3.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6359,7 +6359,7 @@
       {
         "id": "2-7-q11",
         "section": "math",
-        "question": "What is -10 / 2?",
+        "question": "What is -10 ÷ 2?",
         "choices": {
           "A": "5",
           "B": "-8",
@@ -6367,7 +6367,7 @@
           "D": "8"
         },
         "correctAnswer": "C",
-        "explanation": "Different signs make a negative: 10 / 2 = 5, so -5.",
+        "explanation": "Different signs make a negative: 10 ÷ 2 = 5, so -5.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6385,7 +6385,7 @@
       {
         "id": "2-7-q12",
         "section": "math",
-        "question": "What is -16 / (-4)?",
+        "question": "What is -16 ÷ (-4)?",
         "choices": {
           "A": "-4",
           "B": "-12",
@@ -6393,7 +6393,7 @@
           "D": "4"
         },
         "correctAnswer": "D",
-        "explanation": "Two negatives make a positive: 16 / 4 = 4, so 4.",
+        "explanation": "Two negatives make a positive: 16 ÷ 4 = 4, so 4.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6411,7 +6411,7 @@
       {
         "id": "2-7-q13",
         "section": "math",
-        "question": "What is 18 / (-3)?",
+        "question": "What is 18 ÷ (-3)?",
         "choices": {
           "A": "6",
           "B": "15",
@@ -6419,7 +6419,7 @@
           "D": "-6"
         },
         "correctAnswer": "D",
-        "explanation": "Different signs make a negative: 18 / 3 = 6, so -6.",
+        "explanation": "Different signs make a negative: 18 ÷ 3 = 6, so -6.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6437,7 +6437,7 @@
       {
         "id": "2-7-q14",
         "section": "math",
-        "question": "What is 0 / (-5)?",
+        "question": "What is 0 ÷ (-5)?",
         "choices": {
           "A": "0",
           "B": "-5",
@@ -6460,7 +6460,7 @@
       {
         "id": "2-7-q15",
         "section": "math",
-        "question": "What is -9 / (-3)?",
+        "question": "What is -9 ÷ (-3)?",
         "choices": {
           "A": "-3",
           "B": "3",
@@ -6468,7 +6468,7 @@
           "D": "6"
         },
         "correctAnswer": "B",
-        "explanation": "Two negatives make a positive: 9 / 3 = 3, so 3.",
+        "explanation": "Two negatives make a positive: 9 ÷ 3 = 3, so 3.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6486,7 +6486,7 @@
       {
         "id": "2-7-q16",
         "section": "math",
-        "question": "What is -8 / 2?",
+        "question": "What is -8 ÷ 2?",
         "choices": {
           "A": "4",
           "B": "-6",
@@ -6494,7 +6494,7 @@
           "D": "6"
         },
         "correctAnswer": "C",
-        "explanation": "Different signs make a negative: 8 / 2 = 4, so -4.",
+        "explanation": "Different signs make a negative: 8 ÷ 2 = 4, so -4.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6512,7 +6512,7 @@
       {
         "id": "2-7-q17",
         "section": "math",
-        "question": "What is -14 / (-7)?",
+        "question": "What is -14 ÷ (-7)?",
         "choices": {
           "A": "-2",
           "B": "-7",
@@ -6520,7 +6520,7 @@
           "D": "7"
         },
         "correctAnswer": "C",
-        "explanation": "Two negatives make a positive: 14 / 7 = 2, so 2.",
+        "explanation": "Two negatives make a positive: 14 ÷ 7 = 2, so 2.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6538,7 +6538,7 @@
       {
         "id": "2-7-q18",
         "section": "math",
-        "question": "What is 12 / (-6)?",
+        "question": "What is 12 ÷ (-6)?",
         "choices": {
           "A": "2",
           "B": "-2",
@@ -6546,7 +6546,7 @@
           "D": "6"
         },
         "correctAnswer": "B",
-        "explanation": "Different signs make a negative: 12 / 6 = 2, so -2.",
+        "explanation": "Different signs make a negative: 12 ÷ 6 = 2, so -2.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "easy",
         "steps": [
@@ -6564,7 +6564,7 @@
       {
         "id": "2-7-q19",
         "section": "math",
-        "question": "What is -40 / 5?",
+        "question": "What is -40 ÷ 5?",
         "choices": {
           "A": "-8",
           "B": "8",
@@ -6572,7 +6572,7 @@
           "D": "-35"
         },
         "correctAnswer": "A",
-        "explanation": "Different signs make a negative: 40 / 5 = 8, so -8.",
+        "explanation": "Different signs make a negative: 40 ÷ 5 = 8, so -8.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6590,7 +6590,7 @@
       {
         "id": "2-7-q20",
         "section": "math",
-        "question": "What is -45 / (-9)?",
+        "question": "What is -45 ÷ (-9)?",
         "choices": {
           "A": "-5",
           "B": "-36",
@@ -6598,7 +6598,7 @@
           "D": "5"
         },
         "correctAnswer": "D",
-        "explanation": "Two negatives make a positive: 45 / 9 = 5, so 5.",
+        "explanation": "Two negatives make a positive: 45 ÷ 9 = 5, so 5.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6616,7 +6616,7 @@
       {
         "id": "2-7-q21",
         "section": "math",
-        "question": "What is 63 / (-7)?",
+        "question": "What is 63 ÷ (-7)?",
         "choices": {
           "A": "9",
           "B": "-9",
@@ -6624,7 +6624,7 @@
           "D": "-56"
         },
         "correctAnswer": "B",
-        "explanation": "Different signs make a negative: 63 / 7 = 9, so -9.",
+        "explanation": "Different signs make a negative: 63 ÷ 7 = 9, so -9.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6642,7 +6642,7 @@
       {
         "id": "2-7-q22",
         "section": "math",
-        "question": "What is -54 / 6?",
+        "question": "What is -54 ÷ 6?",
         "choices": {
           "A": "9",
           "B": "48",
@@ -6650,7 +6650,7 @@
           "D": "-9"
         },
         "correctAnswer": "D",
-        "explanation": "Different signs make a negative: 54 / 6 = 9, so -9.",
+        "explanation": "Different signs make a negative: 54 ÷ 6 = 9, so -9.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6668,7 +6668,7 @@
       {
         "id": "2-7-q23",
         "section": "math",
-        "question": "What is -72 / (-8)?",
+        "question": "What is -72 ÷ (-8)?",
         "choices": {
           "A": "9",
           "B": "-9",
@@ -6676,7 +6676,7 @@
           "D": "64"
         },
         "correctAnswer": "A",
-        "explanation": "Two negatives make a positive: 72 / 8 = 9, so 9.",
+        "explanation": "Two negatives make a positive: 72 ÷ 8 = 9, so 9.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6702,7 +6702,7 @@
           "D": "-28 ft"
         },
         "correctAnswer": "C",
-        "explanation": "-24 / 4 = -6. Different signs give a negative, so -6 ft per minute.",
+        "explanation": "-24 ÷ 4 = -6. Different signs give a negative, so -6 ft per minute.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6720,7 +6720,7 @@
       {
         "id": "2-7-q25",
         "section": "math",
-        "question": "What is -100 / 10?",
+        "question": "What is -100 ÷ 10?",
         "choices": {
           "A": "10",
           "B": "-10",
@@ -6728,7 +6728,7 @@
           "D": "90"
         },
         "correctAnswer": "B",
-        "explanation": "Different signs make a negative: 100 / 10 = 10, so -10.",
+        "explanation": "Different signs make a negative: 100 ÷ 10 = 10, so -10.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6746,7 +6746,7 @@
       {
         "id": "2-7-q26",
         "section": "math",
-        "question": "What sign is the answer to (negative) / (negative)?",
+        "question": "What sign is the answer to (negative) ÷ (negative)?",
         "choices": {
           "A": "positive",
           "B": "negative",
@@ -6771,7 +6771,7 @@
       {
         "id": "2-7-q27",
         "section": "math",
-        "question": "What is 0 / 12?",
+        "question": "What is 0 ÷ 12?",
         "choices": {
           "A": "12",
           "B": "-12",
@@ -6802,7 +6802,7 @@
           "D": "-15 points"
         },
         "correctAnswer": "C",
-        "explanation": "-18 / 3 = -6 points per round.",
+        "explanation": "-18 ÷ 3 = -6 points per round.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6822,13 +6822,13 @@
         "section": "math",
         "question": "Which quotient is POSITIVE?",
         "choices": {
-          "A": "-20 / (-5)",
-          "B": "-12 / 4",
-          "C": "15 / (-3)",
-          "D": "-8 / 2"
+          "A": "-20 ÷ (-5)",
+          "B": "-12 ÷ 4",
+          "C": "15 ÷ (-3)",
+          "D": "-8 ÷ 2"
         },
         "correctAnswer": "A",
-        "explanation": "-20 / -5 = 4 (same signs = positive). The others have different signs (negative).",
+        "explanation": "-20 ÷ -5 = 4 (same signs = positive). The others have different signs (negative).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "medium",
         "steps": [
@@ -6844,7 +6844,7 @@
       {
         "id": "2-7-q30",
         "section": "math",
-        "question": "What is -64 / (-4) / 2?",
+        "question": "What is -64 ÷ (-4) ÷ 2?",
         "choices": {
           "A": "-8",
           "B": "32",
@@ -6852,7 +6852,7 @@
           "D": "8"
         },
         "correctAnswer": "D",
-        "explanation": "-64 / -4 = 16 (two negatives = positive), then 16 / 2 = 8.",
+        "explanation": "-64 ÷ -4 = 16 (two negatives = positive), then 16 ÷ 2 = 8.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6869,7 +6869,7 @@
       {
         "id": "2-7-q31",
         "section": "math",
-        "question": "What is -60 / 5 / (-2)?",
+        "question": "What is -60 ÷ 5 ÷ (-2)?",
         "choices": {
           "A": "-6",
           "B": "12",
@@ -6877,7 +6877,7 @@
           "D": "-12"
         },
         "correctAnswer": "C",
-        "explanation": "-60 / 5 = -12, then -12 / -2 = 6 (two negatives = positive).",
+        "explanation": "-60 ÷ 5 = -12, then -12 ÷ -2 = 6 (two negatives = positive).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6896,13 +6896,13 @@
         "section": "math",
         "question": "Which quotient is NEGATIVE?",
         "choices": {
-          "A": "-16 / (-2)",
-          "B": "24 / (-6)",
-          "C": "-30 / (-5)",
-          "D": "-12 / (-3)"
+          "A": "-16 ÷ (-2)",
+          "B": "24 ÷ (-6)",
+          "C": "-30 ÷ (-5)",
+          "D": "-12 ÷ (-3)"
         },
         "correctAnswer": "B",
-        "explanation": "24 / -6 = -4 (different signs). The others have same signs (positive results).",
+        "explanation": "24 ÷ -6 = -4 (different signs). The others have same signs (positive results).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6921,7 +6921,7 @@
       {
         "id": "2-7-q33",
         "section": "math",
-        "question": "A balloon's height changed -36 m over 6 minutes evenly. Using -36 / 6, what was the rate?",
+        "question": "A balloon's height changed -36 m over 6 minutes evenly. Using -36 ÷ 6, what was the rate?",
         "choices": {
           "A": "-6 m/min",
           "B": "6 m/min",
@@ -6929,7 +6929,7 @@
           "D": "-42 m/min"
         },
         "correctAnswer": "A",
-        "explanation": "-36 / 6 = -6 m/min (descending 6 meters each minute).",
+        "explanation": "-36 ÷ 6 = -6 m/min (descending 6 meters each minute).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6947,7 +6947,7 @@
       {
         "id": "2-7-q34",
         "section": "math",
-        "question": "What is -81 / (-9)?",
+        "question": "What is -81 ÷ (-9)?",
         "choices": {
           "A": "-9",
           "B": "9",
@@ -6955,7 +6955,7 @@
           "D": "72"
         },
         "correctAnswer": "B",
-        "explanation": "Two negatives make a positive: 81 / 9 = 9, so 9.",
+        "explanation": "Two negatives make a positive: 81 ÷ 9 = 9, so 9.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -6973,7 +6973,7 @@
       {
         "id": "2-7-q35",
         "section": "math",
-        "question": "What is 48 / (-6) / 2?",
+        "question": "What is 48 ÷ (-6) ÷ 2?",
         "choices": {
           "A": "4",
           "B": "8",
@@ -6981,7 +6981,7 @@
           "D": "-8"
         },
         "correctAnswer": "C",
-        "explanation": "48 / -6 = -8, then -8 / 2 = -4.",
+        "explanation": "48 ÷ -6 = -8, then -8 ÷ 2 = -4.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -7024,7 +7024,7 @@
       {
         "id": "2-7-q37",
         "section": "math",
-        "question": "What is -90 / (-10)?",
+        "question": "What is -90 ÷ (-10)?",
         "choices": {
           "A": "-9",
           "B": "-80",
@@ -7032,7 +7032,7 @@
           "D": "9"
         },
         "correctAnswer": "D",
-        "explanation": "Two negatives make a positive: 90 / 10 = 9, so 9.",
+        "explanation": "Two negatives make a positive: 90 ÷ 10 = 9, so 9.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -7050,7 +7050,7 @@
       {
         "id": "2-7-q38",
         "section": "math",
-        "question": "What is -120 / 4 / (-3)?",
+        "question": "What is -120 ÷ 4 ÷ (-3)?",
         "choices": {
           "A": "-10",
           "B": "30",
@@ -7058,7 +7058,7 @@
           "D": "10"
         },
         "correctAnswer": "D",
-        "explanation": "-120 / 4 = -30, then -30 / -3 = 10 (two negatives = positive).",
+        "explanation": "-120 ÷ 4 = -30, then -30 ÷ -3 = 10 (two negatives = positive).",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -7083,7 +7083,7 @@
           "D": "-60 ft"
         },
         "correctAnswer": "A",
-        "explanation": "-50 / 10 = -5, meaning 5 ft down each step.",
+        "explanation": "-50 ÷ 10 = -5, meaning 5 ft down each step.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [
@@ -7103,13 +7103,13 @@
         "section": "math",
         "question": "Which quotient is the SMALLEST?",
         "choices": {
-          "A": "18 / (-3)",
-          "B": "-12 / (-4)",
-          "C": "-20 / 2",
-          "D": "16 / (-8)"
+          "A": "18 ÷ (-3)",
+          "B": "-12 ÷ (-4)",
+          "C": "-20 ÷ 2",
+          "D": "16 ÷ (-8)"
         },
         "correctAnswer": "C",
-        "explanation": "-20 / 2 = -10; 18 / -3 = -6; -12 / -4 = 3; 16 / -8 = -2. The smallest is -10.",
+        "explanation": "-20 ÷ 2 = -10; 18 ÷ -3 = -6; -12 ÷ -4 = 3; 16 ÷ -8 = -2. The smallest is -10.",
         "standard": "MA.6.NSO.4.2",
         "difficulty": "hard",
         "steps": [

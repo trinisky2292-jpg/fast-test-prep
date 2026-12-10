@@ -1089,7 +1089,7 @@
     ]
   },
   "5-2": {
-    "learn": "Equivalent ratios are ratios that name the same comparison. To make one, multiply OR divide BOTH numbers by the same value. You may never multiply only one side.\n\nWORKED EXAMPLE 1: Find a ratio equivalent to 3:2 by multiplying.\nStep 1: Pick a multiplier, say 3.\nStep 2: Multiply both numbers: 3 x 3 = 9 and 2 x 3 = 6.\nStep 3: Write it: 9:6.\nAnswer: 3:2 = 9:6.\n\nWORKED EXAMPLE 2: Reduce the ratio 12:8 to simplest form.\nStep 1: Find the greatest number that divides both. 12 and 8 are both divisible by 4.\nStep 2: Divide both: 12 / 4 = 3 and 8 / 4 = 2.\nStep 3: Write it: 3:2. Since 3 and 2 share no common factor, it is simplest.\nAnswer: 12:8 = 3:2.\n\nWORKED EXAMPLE 3: Fill in the blank so the ratios are equivalent: 4:5 = ?:20.\nStep 1: Look at the part you know: 5 became 20. Ask what times 5 equals 20: 20 / 5 = 4.\nStep 2: Multiply the other number by the same 4: 4 x 4 = 16.\nStep 3: So 4:5 = 16:20.\nAnswer: 16.",
+    "learn": "Equivalent ratios are ratios that name the same comparison. To make one, multiply OR divide BOTH numbers by the same value. You may never multiply only one side.\n\nWORKED EXAMPLE 1: Find a ratio equivalent to 3:2 by multiplying.\nStep 1: Pick a multiplier, say 3.\nStep 2: Multiply both numbers: 3 × 3 = 9 and 2 × 3 = 6.\nStep 3: Write it: 9:6.\nAnswer: 3:2 = 9:6.\n\nWORKED EXAMPLE 2: Reduce the ratio 12:8 to simplest form.\nStep 1: Find the greatest number that divides both. 12 and 8 are both divisible by 4.\nStep 2: Divide both: 12 ÷ 4 = 3 and 8 ÷ 4 = 2.\nStep 3: Write it: 3:2. Since 3 and 2 share no common factor, it is simplest.\nAnswer: 12:8 = 3:2.\n\nWORKED EXAMPLE 3: Fill in the blank so the ratios are equivalent: 4:5 = ?:20.\nStep 1: Look at the part you know: 5 became 20. Ask what times 5 equals 20: 20 ÷ 5 = 4.\nStep 2: Multiply the other number by the same 4: 4 × 4 = 16.\nStep 3: So 4:5 = 16:20.\nAnswer: 16.",
     "questions": [
       {
         "id": "5-2-q1",
@@ -1102,7 +1102,7 @@
           "D": "3:2"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply both numbers of 2:3 by 3: 2 x 3 = 6 and 3 x 3 = 9, giving 6:9.",
+        "explanation": "Multiply both numbers of 2:3 by 3: 2 × 3 = 6 and 3 × 3 = 9, giving 6:9.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "easy",
         "steps": [
@@ -1129,7 +1129,7 @@
           "D": "10:15"
         },
         "correctAnswer": "B",
-        "explanation": "Both 10 and 15 are divisible by 5: 10 / 5 = 2 and 15 / 5 = 3, giving 2:3.",
+        "explanation": "Both 10 and 15 are divisible by 5: 10 ÷ 5 = 2 and 15 ÷ 5 = 3, giving 2:3.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "easy",
         "steps": [
@@ -1154,7 +1154,7 @@
           "D": "16"
         },
         "correctAnswer": "D",
-        "explanation": "3 became 12, so the multiplier is 12 / 3 = 4. Multiply 4 by 4 to get 16.",
+        "explanation": "3 became 12, so the multiplier is 12 ÷ 3 = 4. Multiply 4 by 4 to get 16.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -1208,7 +1208,7 @@
           "D": "18"
         },
         "correctAnswer": "B",
-        "explanation": "9 became 3, so divide by 3: 9 / 3 = 3. Divide 6 by 3 to get 2, so 6:9 = 2:3.",
+        "explanation": "9 became 3, so divide by 3: 9 ÷ 3 = 3. Divide 6 by 3 to get 2, so 6:9 = 2:3.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -1234,7 +1234,7 @@
           "D": "10:16"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply both numbers of 5:8 by 2: 5 x 2 = 10 and 8 x 2 = 16, giving 10:16.",
+        "explanation": "Multiply both numbers of 5:8 by 2: 5 × 2 = 10 and 8 × 2 = 16, giving 10:16.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "easy",
         "steps": [
@@ -1260,7 +1260,7 @@
           "D": "3:4"
         },
         "correctAnswer": "C",
-        "explanation": "The greatest common factor of 24 and 36 is 12: 24 / 12 = 2 and 36 / 12 = 3, giving 2:3.",
+        "explanation": "The greatest common factor of 24 and 36 is 12: 24 ÷ 12 = 2 and 36 ÷ 12 = 3, giving 2:3.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -1286,7 +1286,7 @@
           "D": "28"
         },
         "correctAnswer": "A",
-        "explanation": "Each row multiplies 2:7 by 1, 2, 3. For 6, multiplier is 3: 7 x 3 = 21.",
+        "explanation": "Each row multiplies 2:7 by 1, 2, 3. For 6, multiplier is 3: 7 × 3 = 21.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -1309,7 +1309,7 @@
           "D": "6"
         },
         "correctAnswer": "C",
-        "explanation": "8 became 2, so divide by 4: 8 / 4 = 2. Divide 12 by 4 to get 3, so 8:12 = 2:3.",
+        "explanation": "8 became 2, so divide by 4: 8 ÷ 4 = 2. Divide 12 by 4 to get 3, so 8:12 = 2:3.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -1334,7 +1334,7 @@
           "D": "8"
         },
         "correctAnswer": "D",
-        "explanation": "3 cups became 12, so multiplier is 12 / 3 = 4. Multiply eggs: 2 x 4 = 8 eggs.",
+        "explanation": "3 cups became 12, so multiplier is 12 ÷ 3 = 4. Multiply eggs: 2 × 4 = 8 eggs.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
@@ -2139,7 +2139,7 @@
     ]
   },
   "5-3": {
-    "learn": "To compare two ratios, make them easy to line up. Two good methods: (1) scale both to a common term, or (2) find the unit rate (or fraction) of each and compare those numbers.\n\nWORKED EXAMPLE 1: Which is the higher concentration of juice mix: 2:5 or 3:7 (mix to water)? Compare using a common second term.\nStep 1: Find a common second number for 5 and 7. The least common multiple is 35.\nStep 2: Scale 2:5 up by 7: 2 x 7 = 14, 5 x 7 = 35, giving 14:35.\nStep 3: Scale 3:7 up by 5: 3 x 5 = 15, 7 x 5 = 35, giving 15:35.\nStep 4: Same water (35). 15 mix is more than 14 mix, so 3:7 is stronger.\nAnswer: 3:7 has more mix per the same water.\n\nWORKED EXAMPLE 2: Two trail mixes. Mix A is 4 cups nuts to 6 cups raisins. Mix B is 6 cups nuts to 8 cups raisins. Which has more nuts per raisin? Use fractions.\nStep 1: Write each as nuts/raisins: A = 4/6, B = 6/8.\nStep 2: Simplify: 4/6 = 2/3, 6/8 = 3/4.\nStep 3: Compare 2/3 and 3/4. Common denominator 12: 2/3 = 8/12, 3/4 = 9/12.\nStep 4: 9/12 is greater, so Mix B has more nuts per raisin.\nAnswer: Mix B.\n\nWORKED EXAMPLE 3: Are the ratios 6:9 and 8:12 equal?\nStep 1: Simplify 6:9. Divide by 3: 2:3.\nStep 2: Simplify 8:12. Divide by 4: 2:3.\nStep 3: Both equal 2:3, so the ratios are equal.\nAnswer: Yes, equal.",
+    "learn": "To compare two ratios, make them easy to line up. Two good methods: (1) scale both to a common term, or (2) find the unit rate (or fraction) of each and compare those numbers.\n\nWORKED EXAMPLE 1: Which is the higher concentration of juice mix: 2:5 or 3:7 (mix to water)? Compare using a common second term.\nStep 1: Find a common second number for 5 and 7. The least common multiple is 35.\nStep 2: Scale 2:5 up by 7: 2 × 7 = 14, 5 × 7 = 35, giving 14:35.\nStep 3: Scale 3:7 up by 5: 3 × 5 = 15, 7 × 5 = 35, giving 15:35.\nStep 4: Same water (35). 15 mix is more than 14 mix, so 3:7 is stronger.\nAnswer: 3:7 has more mix per the same water.\n\nWORKED EXAMPLE 2: Two trail mixes. Mix A is 4 cups nuts to 6 cups raisins. Mix B is 6 cups nuts to 8 cups raisins. Which has more nuts per raisin? Use fractions.\nStep 1: Write each as nuts/raisins: A = 4/6, B = 6/8.\nStep 2: Simplify: 4/6 = 2/3, 6/8 = 3/4.\nStep 3: Compare 2/3 and 3/4. Common denominator 12: 2/3 = 8/12, 3/4 = 9/12.\nStep 4: 9/12 is greater, so Mix B has more nuts per raisin.\nAnswer: Mix B.\n\nWORKED EXAMPLE 3: Are the ratios 6:9 and 8:12 equal?\nStep 1: Simplify 6:9. Divide by 3: 2:3.\nStep 2: Simplify 8:12. Divide by 4: 2:3.\nStep 3: Both equal 2:3, so the ratios are equal.\nAnswer: Yes, equal.",
     "questions": [
       {
         "id": "5-3-q1",
@@ -2271,7 +2271,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "A",
-        "explanation": "Class A: 12 / 2 = 6 students per teacher. Class B: 15 / 3 = 5 students per teacher. Class A has more.",
+        "explanation": "Class A: 12 ÷ 2 = 6 students per teacher. Class B: 15 ÷ 3 = 5 students per teacher. Class A has more.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -2296,7 +2296,7 @@
           "D": "3:5"
         },
         "correctAnswer": "C",
-        "explanation": "Divide both by 3: 9 / 3 = 3 and 12 / 3 = 4, giving 3:4.",
+        "explanation": "Divide both by 3: 9 ÷ 3 = 3 and 12 ÷ 3 = 4, giving 3:4.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "easy",
         "steps": [
@@ -2321,7 +2321,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "C",
-        "explanation": "Snack A: 6 / 3 = $2 per bar. Snack B: 8 / 4 = $2 per bar. They cost the same per bar.",
+        "explanation": "Snack A: 6 ÷ 3 = $2 per bar. Snack B: 8 ÷ 4 = $2 per bar. They cost the same per bar.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -3136,7 +3136,7 @@
     ]
   },
   "5-4": {
-    "learn": "When you graph equivalent ratios as ordered pairs (x, y), the points line up in a straight line that passes through the origin (0, 0). The first number of the ratio is the x-coordinate; the second is the y-coordinate.\n\nWORKED EXAMPLE 1: Plot the ratio 1:2 and two equivalent ratios as points.\nStep 1: Start with 1:2, which is the point (1, 2).\nStep 2: Double it: 2:4 is the point (2, 4).\nStep 3: Triple the original: 3:6 is the point (3, 6).\nStep 4: Plotting (1,2), (2,4), (3,6) — they fall on one straight line through (0,0).\nAnswer: The points are (1,2), (2,4), (3,6).\n\nWORKED EXAMPLE 2: A graph shows points (2, 6) and (4, 12) on a line through the origin. What ratio do they represent (in simplest form)?\nStep 1: Take a point, say (2, 6). The ratio of x to y is 2:6.\nStep 2: Simplify 2:6 by dividing by 2: 1:3.\nStep 3: Check the other point (4, 12): 4:12 also simplifies to 1:3. It matches.\nAnswer: 1:3.\n\nWORKED EXAMPLE 3: A line through the origin passes through (3, 9). Find the y-value when x = 5.\nStep 1: Find the ratio: 3:9 simplifies to 1:3 (y is 3 times x).\nStep 2: Apply to x = 5: y = 3 x 5 = 15.\nAnswer: The point is (5, 15).",
+    "learn": "When you graph equivalent ratios as ordered pairs (x, y), the points line up in a straight line that passes through the origin (0, 0). The first number of the ratio is the x-coordinate; the second is the y-coordinate.\n\nWORKED EXAMPLE 1: Plot the ratio 1:2 and two equivalent ratios as points.\nStep 1: Start with 1:2, which is the point (1, 2).\nStep 2: Double it: 2:4 is the point (2, 4).\nStep 3: Triple the original: 3:6 is the point (3, 6).\nStep 4: Plotting (1,2), (2,4), (3,6) — they fall on one straight line through (0,0).\nAnswer: The points are (1,2), (2,4), (3,6).\n\nWORKED EXAMPLE 2: A graph shows points (2, 6) and (4, 12) on a line through the origin. What ratio do they represent (in simplest form)?\nStep 1: Take a point, say (2, 6). The ratio of x to y is 2:6.\nStep 2: Simplify 2:6 by dividing by 2: 1:3.\nStep 3: Check the other point (4, 12): 4:12 also simplifies to 1:3. It matches.\nAnswer: 1:3.\n\nWORKED EXAMPLE 3: A line through the origin passes through (3, 9). Find the y-value when x = 5.\nStep 1: Find the ratio: 3:9 simplifies to 1:3 (y is 3 times x).\nStep 2: Apply to x = 5: y = 3 × 5 = 15.\nAnswer: The point is (5, 15).",
     "questions": [
       {
         "id": "5-4-q1",
@@ -3255,7 +3255,7 @@
           "D": "4"
         },
         "correctAnswer": "C",
-        "explanation": "The ratio 1:4 means y is 4 times x. When x = 3, y = 4 x 3 = 12.",
+        "explanation": "The ratio 1:4 means y is 4 times x. When x = 3, y = 4 × 3 = 12.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -3307,7 +3307,7 @@
           "D": "15"
         },
         "correctAnswer": "D",
-        "explanation": "4:10 simplifies to 2:5, so y is 2.5 times x. When x = 6, y = 2.5 x 6 = 15. (Check: 6:15 simplifies to 2:5.)",
+        "explanation": "4:10 simplifies to 2:5, so y is 2.5 times x. When x = 6, y = 2.5 × 6 = 15. (Check: 6:15 simplifies to 2:5.)",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
@@ -3387,7 +3387,7 @@
           "D": "$50"
         },
         "correctAnswer": "C",
-        "explanation": "The ratio is 1:9, so dollars = 9 times hours. For 5 hours: 9 x 5 = $45.",
+        "explanation": "The ratio is 1:9, so dollars = 9 times hours. For 5 hours: 9 × 5 = $45.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
@@ -4183,7 +4183,7 @@
     ]
   },
   "5-5": {
-    "learn": "A rate compares two quantities measured in DIFFERENT units, such as miles and hours, or dollars and pounds. A unit rate tells the amount for exactly ONE of the second unit. To find a unit rate, divide the first quantity by the second.\n\nWORKED EXAMPLE 1: A car travels 150 miles in 3 hours. Find the unit rate in miles per hour.\nStep 1: A unit rate per hour means 'for 1 hour,' so divide miles by hours.\nStep 2: 150 / 3 = 50.\nStep 3: The unit is miles per hour.\nAnswer: 50 miles per hour.\n\nWORKED EXAMPLE 2: A store sells 4 pounds of apples for $12. Find the unit price (dollars per pound).\nStep 1: Per pound means 'for 1 pound,' so divide dollars by pounds.\nStep 2: 12 / 4 = 3.\nStep 3: The unit is dollars per pound.\nAnswer: $3 per pound.\n\nWORKED EXAMPLE 3: A printer prints 90 pages in 6 minutes. How many pages per minute?\nStep 1: Per minute means divide pages by minutes.\nStep 2: 90 / 6 = 15.\nAnswer: 15 pages per minute.",
+    "learn": "A rate compares two quantities measured in DIFFERENT units, such as miles and hours, or dollars and pounds. A unit rate tells the amount for exactly ONE of the second unit. To find a unit rate, divide the first quantity by the second.\n\nWORKED EXAMPLE 1: A car travels 150 miles in 3 hours. Find the unit rate in miles per hour.\nStep 1: A unit rate per hour means 'for 1 hour,' so divide miles by hours.\nStep 2: 150 ÷ 3 = 50.\nStep 3: The unit is miles per hour.\nAnswer: 50 miles per hour.\n\nWORKED EXAMPLE 2: A store sells 4 pounds of apples for $12. Find the unit price (dollars per pound).\nStep 1: Per pound means 'for 1 pound,' so divide dollars by pounds.\nStep 2: 12 ÷ 4 = 3.\nStep 3: The unit is dollars per pound.\nAnswer: $3 per pound.\n\nWORKED EXAMPLE 3: A printer prints 90 pages in 6 minutes. How many pages per minute?\nStep 1: Per minute means divide pages by minutes.\nStep 2: 90 ÷ 6 = 15.\nAnswer: 15 pages per minute.",
     "questions": [
       {
         "id": "5-5-q1",
@@ -4196,7 +4196,7 @@
           "D": "24 miles per hour"
         },
         "correctAnswer": "A",
-        "explanation": "Divide miles by hours: 12 / 2 = 6 miles per hour.",
+        "explanation": "Divide miles by hours: 12 ÷ 2 = 6 miles per hour.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "easy",
         "steps": [
@@ -4222,7 +4222,7 @@
           "D": "$15"
         },
         "correctAnswer": "C",
-        "explanation": "Divide dollars by notebooks: 10 / 5 = $2 per notebook.",
+        "explanation": "Divide dollars by notebooks: 10 ÷ 5 = $2 per notebook.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "easy",
         "steps": [
@@ -4273,7 +4273,7 @@
           "D": "3 gallons per minute"
         },
         "correctAnswer": "D",
-        "explanation": "Divide gallons by minutes: 24 / 8 = 3 gallons per minute.",
+        "explanation": "Divide gallons by minutes: 24 ÷ 8 = 3 gallons per minute.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "easy",
         "steps": [
@@ -4297,7 +4297,7 @@
           "D": "12 cups per loaf"
         },
         "correctAnswer": "C",
-        "explanation": "Divide cups by loaves: 18 / 6 = 3 cups per loaf.",
+        "explanation": "Divide cups by loaves: 18 ÷ 6 = 3 cups per loaf.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "easy",
         "steps": [
@@ -4322,7 +4322,7 @@
           "D": "80 words per minute"
         },
         "correctAnswer": "A",
-        "explanation": "Divide words by minutes: 240 / 4 = 60 words per minute.",
+        "explanation": "Divide words by minutes: 240 ÷ 4 = 60 words per minute.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -4344,7 +4344,7 @@
           "D": "$27 per pound"
         },
         "correctAnswer": "B",
-        "explanation": "Divide dollars by pounds: 9 / 3 = $3 per pound.",
+        "explanation": "Divide dollars by pounds: 9 ÷ 3 = $3 per pound.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "easy",
         "steps": [
@@ -4369,7 +4369,7 @@
           "D": "75 beats per minute"
         },
         "correctAnswer": "D",
-        "explanation": "Divide beats by minutes: 300 / 4 = 75 beats per minute.",
+        "explanation": "Divide beats by minutes: 300 ÷ 4 = 75 beats per minute.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -4391,7 +4391,7 @@
           "D": "40 miles per gallon"
         },
         "correctAnswer": "A",
-        "explanation": "Divide miles by gallons: 240 / 8 = 30 miles per gallon.",
+        "explanation": "Divide miles by gallons: 240 ÷ 8 = 30 miles per gallon.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -4413,7 +4413,7 @@
           "D": "$48 per hour"
         },
         "correctAnswer": "B",
-        "explanation": "Divide dollars by hours: 54 / 6 = $9 per hour.",
+        "explanation": "Divide dollars by hours: 54 ÷ 6 = $9 per hour.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "easy",
         "steps": [
@@ -5157,7 +5157,7 @@
     ]
   },
   "5-6": {
-    "learn": "To compare two unit rates, find each one first, then compare the single numbers. For prices, the LOWER cost per unit is the better deal. For speed or output, the HIGHER amount per unit is usually better.\n\nWORKED EXAMPLE 1: Which is the better buy: 6 oranges for $3, or 10 oranges for $4?\nStep 1: First deal: $3 / 6 oranges = $0.50 per orange.\nStep 2: Second deal: $4 / 10 oranges = $0.40 per orange.\nStep 3: $0.40 is lower than $0.50, so 10 for $4 is cheaper per orange.\nAnswer: 10 oranges for $4 is the better buy.\n\nWORKED EXAMPLE 2: Runner A goes 100 meters in 20 seconds. Runner B goes 150 meters in 25 seconds. Who is faster?\nStep 1: Runner A: 100 / 20 = 5 meters per second.\nStep 2: Runner B: 150 / 25 = 6 meters per second.\nStep 3: 6 is greater than 5, so Runner B covers more distance each second.\nAnswer: Runner B is faster.\n\nWORKED EXAMPLE 3: Printer X prints 80 pages in 5 minutes. Printer Y prints 120 pages in 8 minutes. Which prints faster?\nStep 1: Printer X: 80 / 5 = 16 pages per minute.\nStep 2: Printer Y: 120 / 8 = 15 pages per minute.\nStep 3: 16 is greater than 15, so Printer X is faster.\nAnswer: Printer X.",
+    "learn": "To compare two unit rates, find each one first, then compare the single numbers. For prices, the LOWER cost per unit is the better deal. For speed or output, the HIGHER amount per unit is usually better.\n\nWORKED EXAMPLE 1: Which is the better buy: 6 oranges for $3, or 10 oranges for $4?\nStep 1: First deal: $3 ÷ 6 oranges = $0.50 per orange.\nStep 2: Second deal: $4 ÷ 10 oranges = $0.40 per orange.\nStep 3: $0.40 is lower than $0.50, so 10 for $4 is cheaper per orange.\nAnswer: 10 oranges for $4 is the better buy.\n\nWORKED EXAMPLE 2: Runner A goes 100 meters in 20 seconds. Runner B goes 150 meters in 25 seconds. Who is faster?\nStep 1: Runner A: 100 ÷ 20 = 5 meters per second.\nStep 2: Runner B: 150 ÷ 25 = 6 meters per second.\nStep 3: 6 is greater than 5, so Runner B covers more distance each second.\nAnswer: Runner B is faster.\n\nWORKED EXAMPLE 3: Printer X prints 80 pages in 5 minutes. Printer Y prints 120 pages in 8 minutes. Which prints faster?\nStep 1: Printer X: 80 ÷ 5 = 16 pages per minute.\nStep 2: Printer Y: 120 ÷ 8 = 15 pages per minute.\nStep 3: 16 is greater than 15, so Printer X is faster.\nAnswer: Printer X.",
     "questions": [
       {
         "id": "5-6-q1",
@@ -5195,7 +5195,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "B",
-        "explanation": "Car A: 120 / 3 = 40 mph. Car B: 200 / 4 = 50 mph. Car B is faster.",
+        "explanation": "Car A: 120 ÷ 3 = 40 mph. Car B: 200 ÷ 4 = 50 mph. Car B is faster.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -5218,7 +5218,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "A",
-        "explanation": "8 oz: 1.60 / 8 = $0.20 per oz. 12 oz: 2.16 / 12 = $0.18 per oz. The 12 oz is cheaper per ounce.",
+        "explanation": "8 oz: 1.60 ÷ 8 = $0.20 per oz. 12 oz: 2.16 ÷ 12 = $0.18 per oz. The 12 oz is cheaper per ounce.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "hard",
         "steps": [
@@ -5243,7 +5243,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "B",
-        "explanation": "Store A: 2.50 / 5 = $0.50 per pen. Store B: 3.20 / 8 = $0.40 per pen. Store B is cheaper.",
+        "explanation": "Store A: 2.50 ÷ 5 = $0.50 per pen. Store B: 3.20 ÷ 8 = $0.40 per pen. Store B is cheaper.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -5268,7 +5268,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "C",
-        "explanation": "Worker A: 60 / 5 = 12 parts per hour. Worker B: 84 / 7 = 12 parts per hour. Same rate.",
+        "explanation": "Worker A: 60 ÷ 5 = 12 parts per hour. Worker B: 84 ÷ 7 = 12 parts per hour. Same rate.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -5292,7 +5292,7 @@
           "D": "5 lb for $14"
         },
         "correctAnswer": "D",
-        "explanation": "3 lb: 9 / 3 = $3.00 per lb. 5 lb: 14 / 5 = $2.80 per lb. The 5 lb bag is cheaper per pound.",
+        "explanation": "3 lb: 9 ÷ 3 = $3.00 per lb. 5 lb: 14 ÷ 5 = $2.80 per lb. The 5 lb bag is cheaper per pound.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -5317,7 +5317,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "A",
-        "explanation": "Train A: 180 / 3 = 60 mph. Train B: 280 / 5 = 56 mph. Train A is faster.",
+        "explanation": "Train A: 180 ÷ 3 = 60 mph. Train B: 280 ÷ 5 = 56 mph. Train A is faster.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -5342,7 +5342,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "B",
-        "explanation": "Plan A: 30 / 6 = $5 per GB. Plan B: 40 / 10 = $4 per GB. Plan B is cheaper per GB.",
+        "explanation": "Plan A: 30 ÷ 6 = $5 per GB. Plan B: 40 ÷ 10 = $4 per GB. Plan B is cheaper per GB.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -5367,7 +5367,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "C",
-        "explanation": "16 oz: 4.00 / 16 = $0.25 per oz. 24 oz: 5.40 / 24 = $0.225 per oz. The 24 oz box is cheaper per ounce.",
+        "explanation": "16 oz: 4.00 ÷ 16 = $0.25 per oz. 24 oz: 5.40 ÷ 24 = $0.225 per oz. The 24 oz box is cheaper per ounce.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "hard",
         "steps": [
@@ -5392,7 +5392,7 @@
           "D": "Cannot tell"
         },
         "correctAnswer": "B",
-        "explanation": "Hose A: 45 / 9 = 5 gallons per minute. Hose B: 60 / 10 = 6 gallons per minute. Hose B is faster.",
+        "explanation": "Hose A: 45 ÷ 9 = 5 gallons per minute. Hose B: 60 ÷ 10 = 6 gallons per minute. Hose B is faster.",
         "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
@@ -6149,7 +6149,7 @@
     ]
   },
   "5-7": {
-    "learn": "Once you know a unit rate (the amount for ONE), you can multiply to scale up to any amount. First find the unit rate by dividing, then multiply that rate by the new quantity.\n\nWORKED EXAMPLE 1: Apples cost $3 for 2 pounds. How much do 7 pounds cost?\nStep 1: Find the unit rate (price per pound): 3 / 2 = $1.50 per pound.\nStep 2: Multiply by 7 pounds: 1.50 x 7 = 10.50.\nAnswer: 7 pounds cost $10.50.\n\nWORKED EXAMPLE 2: A car travels 50 miles per hour. How far does it go in 6 hours?\nStep 1: The unit rate is already given: 50 miles per hour.\nStep 2: Multiply by 6 hours: 50 x 6 = 300.\nAnswer: 300 miles.\n\nWORKED EXAMPLE 3: A printer prints 15 pages per minute. How long to print 75 pages?\nStep 1: The unit rate is 15 pages per minute.\nStep 2: To find time, divide total pages by the rate: 75 / 15 = 5.\nAnswer: 5 minutes.",
+    "learn": "Once you know a unit rate (the amount for ONE), you can multiply to scale up to any amount. First find the unit rate by dividing, then multiply that rate by the new quantity.\n\nWORKED EXAMPLE 1: Apples cost $3 for 2 pounds. How much do 7 pounds cost?\nStep 1: Find the unit rate (price per pound): 3 ÷ 2 = $1.50 per pound.\nStep 2: Multiply by 7 pounds: 1.50 × 7 = 10.50.\nAnswer: 7 pounds cost $10.50.\n\nWORKED EXAMPLE 2: A car travels 50 miles per hour. How far does it go in 6 hours?\nStep 1: The unit rate is already given: 50 miles per hour.\nStep 2: Multiply by 6 hours: 50 × 6 = 300.\nAnswer: 300 miles.\n\nWORKED EXAMPLE 3: A printer prints 15 pages per minute. How long to print 75 pages?\nStep 1: The unit rate is 15 pages per minute.\nStep 2: To find time, divide total pages by the rate: 75 ÷ 15 = 5.\nAnswer: 5 minutes.",
     "questions": [
       {
         "id": "5-7-q1",
@@ -6162,7 +6162,7 @@
           "D": "$18"
         },
         "correctAnswer": "A",
-        "explanation": "Unit rate: 2 / 3 is about $0.667 per lb. For 9 lb, since 9 is 3 times 3, cost is 3 x $2 = $6.",
+        "explanation": "Unit rate: 2 ÷ 3 is about $0.667 per lb. For 9 lb, since 9 is 3 times 3, cost is 3 × $2 = $6.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -6186,7 +6186,7 @@
           "D": "180 miles"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply rate by time: 60 x 4 = 240 miles.",
+        "explanation": "Multiply rate by time: 60 × 4 = 240 miles.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -6211,7 +6211,7 @@
           "D": "24 cups"
         },
         "correctAnswer": "B",
-        "explanation": "Multiply rate by number of cakes: 4 x 5 = 20 cups.",
+        "explanation": "Multiply rate by number of cakes: 4 × 5 = 20 cups.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -6235,7 +6235,7 @@
           "D": "$96"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply rate by hours: 12 x 8 = $96.",
+        "explanation": "Multiply rate by hours: 12 × 8 = $96.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -6259,7 +6259,7 @@
           "D": "$7.50"
         },
         "correctAnswer": "A",
-        "explanation": "Unit rate: 1.50 / 5 = $0.30 per pencil. For 20: 0.30 x 20 = $6.00.",
+        "explanation": "Unit rate: 1.50 ÷ 5 = $0.30 per pencil. For 20: 0.30 × 20 = $6.00.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -6283,7 +6283,7 @@
           "D": "36 minutes"
         },
         "correctAnswer": "B",
-        "explanation": "Divide total by rate: 32 / 4 = 8 minutes.",
+        "explanation": "Divide total by rate: 32 ÷ 4 = 8 minutes.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -6308,7 +6308,7 @@
           "D": "160 pages"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply rate by time: 20 x 7 = 140 pages.",
+        "explanation": "Multiply rate by time: 20 × 7 = 140 pages.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -6332,7 +6332,7 @@
           "D": "$20.00"
         },
         "correctAnswer": "D",
-        "explanation": "Unit rate: 7.50 / 3 = $2.50 per lb. For 8 lb: 2.50 x 8 = $20.00.",
+        "explanation": "Unit rate: 7.50 ÷ 3 = $2.50 per lb. For 8 lb: 2.50 × 8 = $20.00.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "hard",
         "steps": [
@@ -6356,7 +6356,7 @@
           "D": "5 hours"
         },
         "correctAnswer": "D",
-        "explanation": "Divide distance by rate: 400 / 80 = 5 hours.",
+        "explanation": "Divide distance by rate: 400 ÷ 80 = 5 hours.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -6378,7 +6378,7 @@
           "D": "90 toys"
         },
         "correctAnswer": "C",
-        "explanation": "Unit rate: 6 / 2 = 3 toys per minute. For 15 minutes: 3 x 15 = 45 toys.",
+        "explanation": "Unit rate: 6 ÷ 2 = 3 toys per minute. For 15 minutes: 3 × 15 = 45 toys.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "hard",
         "steps": [
@@ -7119,7 +7119,7 @@
     ]
   },
   "5-8": {
-    "learn": "To convert customary (US) units, use a conversion ratio and multiply so the unit you don't want cancels out. Common ones: 12 inches = 1 foot, 3 feet = 1 yard, 16 ounces = 1 pound, 8 fluid ounces = 1 cup, 2 cups = 1 pint, 16 cups... (use 1 gallon = 4 quarts). Bigger to smaller: MULTIPLY. Smaller to bigger: DIVIDE.\n\nWORKED EXAMPLE 1: Convert 5 feet to inches. (12 inches = 1 foot)\nStep 1: Feet to inches goes from a bigger unit to a smaller unit, so multiply.\nStep 2: 5 feet x 12 inches per foot = 60 inches.\nAnswer: 60 inches.\n\nWORKED EXAMPLE 2: Convert 48 ounces to pounds. (16 ounces = 1 pound)\nStep 1: Ounces to pounds goes from a smaller unit to a bigger unit, so divide.\nStep 2: 48 / 16 = 3 pounds.\nAnswer: 3 pounds.\n\nWORKED EXAMPLE 3: Convert 4 yards to feet. (3 feet = 1 yard)\nStep 1: Yards to feet goes from bigger to smaller, so multiply.\nStep 2: 4 yards x 3 feet per yard = 12 feet.\nAnswer: 12 feet.",
+    "learn": "To convert customary (US) units, use a conversion ratio and multiply so the unit you don't want cancels out. Common ones: 12 inches = 1 foot, 3 feet = 1 yard, 16 ounces = 1 pound, 8 fluid ounces = 1 cup, 2 cups = 1 pint, 16 cups... (use 1 gallon = 4 quarts). Bigger to smaller: MULTIPLY. Smaller to bigger: DIVIDE.\n\nWORKED EXAMPLE 1: Convert 5 feet to inches. (12 inches = 1 foot)\nStep 1: Feet to inches goes from a bigger unit to a smaller unit, so multiply.\nStep 2: 5 feet x 12 inches per foot = 60 inches.\nAnswer: 60 inches.\n\nWORKED EXAMPLE 2: Convert 48 ounces to pounds. (16 ounces = 1 pound)\nStep 1: Ounces to pounds goes from a smaller unit to a bigger unit, so divide.\nStep 2: 48 ÷ 16 = 3 pounds.\nAnswer: 3 pounds.\n\nWORKED EXAMPLE 3: Convert 4 yards to feet. (3 feet = 1 yard)\nStep 1: Yards to feet goes from bigger to smaller, so multiply.\nStep 2: 4 yards x 3 feet per yard = 12 feet.\nAnswer: 12 feet.",
     "questions": [
       {
         "id": "5-8-q1",
@@ -7132,7 +7132,7 @@
           "D": "48 inches"
         },
         "correctAnswer": "B",
-        "explanation": "Feet to inches: multiply by 12. 3 x 12 = 36 inches.",
+        "explanation": "Feet to inches: multiply by 12. 3 × 12 = 36 inches.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -7157,7 +7157,7 @@
           "D": "16 pounds"
         },
         "correctAnswer": "C",
-        "explanation": "Ounces to pounds: divide by 16. 32 / 16 = 2 pounds.",
+        "explanation": "Ounces to pounds: divide by 16. 32 ÷ 16 = 2 pounds.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -7180,7 +7180,7 @@
           "D": "18 feet"
         },
         "correctAnswer": "D",
-        "explanation": "Yards to feet: multiply by 3. 6 x 3 = 18 feet.",
+        "explanation": "Yards to feet: multiply by 3. 6 × 3 = 18 feet.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -7205,7 +7205,7 @@
           "D": "9 cups"
         },
         "correctAnswer": "A",
-        "explanation": "Pints to cups: multiply by 2. 3 x 2 = 6 cups.",
+        "explanation": "Pints to cups: multiply by 2. 3 × 2 = 6 cups.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -7231,7 +7231,7 @@
           "D": "72 feet"
         },
         "correctAnswer": "B",
-        "explanation": "Inches to feet: divide by 12. 60 / 12 = 5 feet.",
+        "explanation": "Inches to feet: divide by 12. 60 ÷ 12 = 5 feet.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -7256,7 +7256,7 @@
           "D": "16 quarts"
         },
         "correctAnswer": "A",
-        "explanation": "Gallons to quarts: multiply by 4. 3 x 4 = 12 quarts.",
+        "explanation": "Gallons to quarts: multiply by 4. 3 × 4 = 12 quarts.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -7281,7 +7281,7 @@
           "D": "96 ounces"
         },
         "correctAnswer": "C",
-        "explanation": "Pounds to ounces: multiply by 16. 5 x 16 = 80 ounces.",
+        "explanation": "Pounds to ounces: multiply by 16. 5 × 16 = 80 ounces.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -7306,7 +7306,7 @@
           "D": "72 inches"
         },
         "correctAnswer": "D",
-        "explanation": "2 yards = 2 x 3 = 6 feet. Then 6 feet = 6 x 12 = 72 inches.",
+        "explanation": "2 yards = 2 × 3 = 6 feet. Then 6 feet = 6 × 12 = 72 inches.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "hard",
         "steps": [
@@ -7330,7 +7330,7 @@
           "D": "64 gallons"
         },
         "correctAnswer": "B",
-        "explanation": "Quarts to gallons: divide by 4. 16 / 4 = 4 gallons.",
+        "explanation": "Quarts to gallons: divide by 4. 16 ÷ 4 = 4 gallons.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -7355,7 +7355,7 @@
           "D": "4 pounds"
         },
         "correctAnswer": "C",
-        "explanation": "Ounces to pounds: divide by 16. 40 / 16 = 2.5 pounds.",
+        "explanation": "Ounces to pounds: divide by 16. 40 ÷ 16 = 2.5 pounds.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "hard",
         "steps": [
@@ -8125,7 +8125,7 @@
     ]
   },
   "5-9": {
-    "learn": "Metric units change by powers of 10, so you convert by moving the decimal point. Key facts: 1 kilometer = 1,000 meters, 1 meter = 100 centimeters, 1 centimeter = 10 millimeters, 1 kilogram = 1,000 grams, 1 liter = 1,000 milliliters. Bigger unit to smaller unit: MULTIPLY. Smaller to bigger: DIVIDE.\n\nWORKED EXAMPLE 1: Convert 3 meters to centimeters. (1 meter = 100 centimeters)\nStep 1: Meters to centimeters goes from bigger to smaller, so multiply.\nStep 2: 3 x 100 = 300 centimeters.\nAnswer: 300 centimeters.\n\nWORKED EXAMPLE 2: Convert 2,000 grams to kilograms. (1,000 grams = 1 kilogram)\nStep 1: Grams to kilograms goes from smaller to bigger, so divide.\nStep 2: 2,000 / 1,000 = 2 kilograms.\nAnswer: 2 kilograms.\n\nWORKED EXAMPLE 3: Convert 5 liters to milliliters. (1 liter = 1,000 milliliters)\nStep 1: Liters to milliliters goes from bigger to smaller, so multiply.\nStep 2: 5 x 1,000 = 5,000 milliliters.\nAnswer: 5,000 milliliters.",
+    "learn": "Metric units change by powers of 10, so you convert by moving the decimal point. Key facts: 1 kilometer = 1,000 meters, 1 meter = 100 centimeters, 1 centimeter = 10 millimeters, 1 kilogram = 1,000 grams, 1 liter = 1,000 milliliters. Bigger unit to smaller unit: MULTIPLY. Smaller to bigger: DIVIDE.\n\nWORKED EXAMPLE 1: Convert 3 meters to centimeters. (1 meter = 100 centimeters)\nStep 1: Meters to centimeters goes from bigger to smaller, so multiply.\nStep 2: 3 × 100 = 300 centimeters.\nAnswer: 300 centimeters.\n\nWORKED EXAMPLE 2: Convert 2,000 grams to kilograms. (1,000 grams = 1 kilogram)\nStep 1: Grams to kilograms goes from smaller to bigger, so divide.\nStep 2: 2,000 ÷ 1,000 = 2 kilograms.\nAnswer: 2 kilograms.\n\nWORKED EXAMPLE 3: Convert 5 liters to milliliters. (1 liter = 1,000 milliliters)\nStep 1: Liters to milliliters goes from bigger to smaller, so multiply.\nStep 2: 5 × 1,000 = 5,000 milliliters.\nAnswer: 5,000 milliliters.",
     "questions": [
       {
         "id": "5-9-q1",
@@ -8138,7 +8138,7 @@
           "D": "400 centimeters"
         },
         "correctAnswer": "D",
-        "explanation": "Meters to centimeters: multiply by 100. 4 x 100 = 400 centimeters.",
+        "explanation": "Meters to centimeters: multiply by 100. 4 × 100 = 400 centimeters.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -8165,7 +8165,7 @@
           "D": "3 meters"
         },
         "correctAnswer": "B",
-        "explanation": "Kilometers to meters: multiply by 1,000. 3 x 1,000 = 3,000 meters.",
+        "explanation": "Kilometers to meters: multiply by 1,000. 3 × 1,000 = 3,000 meters.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -8192,7 +8192,7 @@
           "D": "0.5 kilograms"
         },
         "correctAnswer": "A",
-        "explanation": "Grams to kilograms: divide by 1,000. 5,000 / 1,000 = 5 kilograms.",
+        "explanation": "Grams to kilograms: divide by 1,000. 5,000 ÷ 1,000 = 5 kilograms.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -8219,7 +8219,7 @@
           "D": "0.002 milliliters"
         },
         "correctAnswer": "C",
-        "explanation": "Liters to milliliters: multiply by 1,000. 2 x 1,000 = 2,000 milliliters.",
+        "explanation": "Liters to milliliters: multiply by 1,000. 2 × 1,000 = 2,000 milliliters.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -8246,7 +8246,7 @@
           "D": "80 millimeters"
         },
         "correctAnswer": "D",
-        "explanation": "Centimeters to millimeters: multiply by 10. 8 x 10 = 80 millimeters.",
+        "explanation": "Centimeters to millimeters: multiply by 10. 8 × 10 = 80 millimeters.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -8272,7 +8272,7 @@
           "D": "2,500 meters"
         },
         "correctAnswer": "B",
-        "explanation": "Centimeters to meters: divide by 100. 250 / 100 = 2.5 meters.",
+        "explanation": "Centimeters to meters: divide by 100. 250 ÷ 100 = 2.5 meters.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -8299,7 +8299,7 @@
           "D": "0.004 grams"
         },
         "correctAnswer": "A",
-        "explanation": "Kilograms to grams: multiply by 1,000. 4 x 1,000 = 4,000 grams.",
+        "explanation": "Kilograms to grams: multiply by 1,000. 4 × 1,000 = 4,000 grams.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
@@ -8326,7 +8326,7 @@
           "D": "350 liters"
         },
         "correctAnswer": "C",
-        "explanation": "Milliliters to liters: divide by 1,000. 3,500 / 1,000 = 3.5 liters.",
+        "explanation": "Milliliters to liters: divide by 1,000. 3,500 ÷ 1,000 = 3.5 liters.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -8353,7 +8353,7 @@
           "D": "150 centimeters"
         },
         "correctAnswer": "D",
-        "explanation": "Meters to centimeters: multiply by 100. 1.5 x 100 = 150 centimeters.",
+        "explanation": "Meters to centimeters: multiply by 100. 1.5 × 100 = 150 centimeters.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
@@ -8380,7 +8380,7 @@
           "D": "2,000,000 centimeters"
         },
         "correctAnswer": "C",
-        "explanation": "2 km = 2 x 1,000 = 2,000 meters. Then 2,000 m x 100 = 200,000 centimeters.",
+        "explanation": "2 km = 2 × 1,000 = 2,000 meters. Then 2,000 m x 100 = 200,000 centimeters.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "hard",
         "steps": [

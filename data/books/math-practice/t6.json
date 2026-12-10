@@ -3191,7 +3191,7 @@
     ]
   },
   "6-4": {
-    "learn": "Estimate to Find a Percent\n\nUse friendly percents to estimate quickly.\n- 10% of a number: move the decimal one place left (10% of 80 = 8).\n- 5% is half of 10%.\n- 20% is double 10%.\n- 1% of a number: move the decimal two places left.\nYou can combine these. For example, 15% = 10% + 5%.\n\nWorked Example 1: Estimate 10% of 70.\nStep 1: 10% means move the decimal one place left.\nStep 2: 70 becomes 7.0.\nAnswer: 10% of 70 = 7.\nCheck: 0.10 x 70 = 7. Correct.\n\nWorked Example 2: Estimate a 20% tip on a $40 meal.\nStep 1: First find 10% of 40: move the decimal one place left = 4.\nStep 2: 20% is double 10%, so double 4 = 8.\nAnswer: A 20% tip is about $8.\nCheck: 0.20 x 40 = 8. Correct.\n\nWorked Example 3: Estimate 15% of 60.\nStep 1: Find 10% of 60: move the decimal one place left = 6.\nStep 2: Find 5% of 60: 5% is half of 10%, so half of 6 = 3.\nStep 3: 15% = 10% + 5% = 6 + 3 = 9.\nAnswer: 15% of 60 = 9.\nCheck: 0.15 x 60 = 9. Correct.",
+    "learn": "Estimate to Find a Percent\n\nUse friendly percents to estimate quickly.\n- 10% of a number: move the decimal one place left (10% of 80 = 8).\n- 5% is half of 10%.\n- 20% is double 10%.\n- 1% of a number: move the decimal two places left.\nYou can combine these. For example, 15% = 10% + 5%.\n\nWorked Example 1: Estimate 10% of 70.\nStep 1: 10% means move the decimal one place left.\nStep 2: 70 becomes 7.0.\nAnswer: 10% of 70 = 7.\nCheck: 0.10 × 70 = 7. Correct.\n\nWorked Example 2: Estimate a 20% tip on a $40 meal.\nStep 1: First find 10% of 40: move the decimal one place left = 4.\nStep 2: 20% is double 10%, so double 4 = 8.\nAnswer: A 20% tip is about $8.\nCheck: 0.20 × 40 = 8. Correct.\n\nWorked Example 3: Estimate 15% of 60.\nStep 1: Find 10% of 60: move the decimal one place left = 6.\nStep 2: Find 5% of 60: 5% is half of 10%, so half of 6 = 3.\nStep 3: 15% = 10% + 5% = 6 + 3 = 9.\nAnswer: 15% of 60 = 9.\nCheck: 0.15 × 60 = 9. Correct.",
     "questions": [
       {
         "id": "6-4-q1",
@@ -3308,7 +3308,7 @@
           "D": "$15"
         },
         "correctAnswer": "C",
-        "explanation": "10% of 30 = 3. 20% is double, so 2 x 3 = $6.",
+        "explanation": "10% of 30 = 3. 20% is double, so 2 × 3 = $6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -3440,7 +3440,7 @@
           "D": "30"
         },
         "correctAnswer": "C",
-        "explanation": "10% of 50 = 5. 30% is three times that: 3 x 5 = 15.",
+        "explanation": "10% of 50 = 5. 30% is three times that: 3 × 5 = 15.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -4240,7 +4240,7 @@
     ]
   },
   "6-5": {
-    "learn": "Find the Percent of a Number\n\nTo find a percent OF a number, change the percent to a decimal and multiply.\nStep 1: Percent to decimal (move the decimal 2 places left).\nStep 2: Multiply by the number.\n\nWorked Example 1: Find 20% of 60.\nStep 1: 20% = 0.20.\nStep 2: 0.20 x 60 = 12.\nAnswer: 20% of 60 = 12.\nCheck: 10% of 60 = 6, so 20% = double = 12. Correct.\n\nWorked Example 2: Find 75% of 40.\nStep 1: 75% = 0.75.\nStep 2: 0.75 x 40 = 30.\nAnswer: 75% of 40 = 30.\nCheck: 75% = 3/4, and 3/4 of 40 = 30. Correct.\n\nWorked Example 3: A jacket costs $80. It is 25% off. How much is taken off?\nStep 1: 25% = 0.25.\nStep 2: 0.25 x 80 = 20.\nAnswer: $20 is taken off.\nCheck: 25% = 1/4, and 1/4 of 80 = 20. Correct. (The sale price would be 80 - 20 = $60.)",
+    "learn": "Find the Percent of a Number\n\nTo find a percent OF a number, change the percent to a decimal and multiply.\nStep 1: Percent to decimal (move the decimal 2 places left).\nStep 2: Multiply by the number.\n\nWorked Example 1: Find 20% of 60.\nStep 1: 20% = 0.20.\nStep 2: 0.20 × 60 = 12.\nAnswer: 20% of 60 = 12.\nCheck: 10% of 60 = 6, so 20% = double = 12. Correct.\n\nWorked Example 2: Find 75% of 40.\nStep 1: 75% = 0.75.\nStep 2: 0.75 × 40 = 30.\nAnswer: 75% of 40 = 30.\nCheck: 75% = 3/4, and 3/4 of 40 = 30. Correct.\n\nWorked Example 3: A jacket costs $80. It is 25% off. How much is taken off?\nStep 1: 25% = 0.25.\nStep 2: 0.25 × 80 = 20.\nAnswer: $20 is taken off.\nCheck: 25% = 1/4, and 1/4 of 80 = 20. Correct. (The sale price would be 80 - 20 = $60.)",
     "questions": [
       {
         "id": "6-5-q1",
@@ -4253,7 +4253,7 @@
           "D": "20"
         },
         "correctAnswer": "D",
-        "explanation": "50% = 0.5, and 0.5 x 40 = 20.",
+        "explanation": "50% = 0.5, and 0.5 × 40 = 20.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
         "steps": [
@@ -4279,7 +4279,7 @@
           "D": "90"
         },
         "correctAnswer": "C",
-        "explanation": "10% = 0.10, and 0.10 x 90 = 9.",
+        "explanation": "10% = 0.10, and 0.10 × 90 = 9.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
         "steps": [
@@ -4304,7 +4304,7 @@
           "D": "25"
         },
         "correctAnswer": "B",
-        "explanation": "25% = 0.25, and 0.25 x 60 = 15. (Also 1/4 of 60 = 15.)",
+        "explanation": "25% = 0.25, and 0.25 × 60 = 15. (Also 1/4 of 60 = 15.)",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -4328,7 +4328,7 @@
           "D": "600"
         },
         "correctAnswer": "A",
-        "explanation": "30% = 0.30, and 0.30 x 200 = 60.",
+        "explanation": "30% = 0.30, and 0.30 × 200 = 60.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -4355,7 +4355,7 @@
           "D": "40"
         },
         "correctAnswer": "B",
-        "explanation": "5% = 0.05, and 0.05 x 80 = 4.",
+        "explanation": "5% = 0.05, and 0.05 × 80 = 4.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -4380,7 +4380,7 @@
           "D": "$40"
         },
         "correctAnswer": "A",
-        "explanation": "40% = 0.40, and 0.40 x 50 = $20 off.",
+        "explanation": "40% = 0.40, and 0.40 × 50 = $20 off.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -4406,7 +4406,7 @@
           "D": "30"
         },
         "correctAnswer": "D",
-        "explanation": "15% = 0.15, and 0.15 x 200 = 30.",
+        "explanation": "15% = 0.15, and 0.15 × 200 = 30.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -4432,7 +4432,7 @@
           "D": "25"
         },
         "correctAnswer": "C",
-        "explanation": "80% = 0.80, and 0.80 x 25 = 20 students.",
+        "explanation": "80% = 0.80, and 0.80 × 25 = 20 students.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
@@ -4458,7 +4458,7 @@
           "D": "70"
         },
         "correctAnswer": "A",
-        "explanation": "100% = 1, and 1 x 35 = 35. 100% of a number is the whole number itself.",
+        "explanation": "100% = 1, and 1 × 35 = 35. 100% of a number is the whole number itself.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
         "steps": [
@@ -4482,7 +4482,7 @@
           "D": "$21.60"
         },
         "correctAnswer": "D",
-        "explanation": "18% = 0.18, and 0.18 x 120 = $21.60.",
+        "explanation": "18% = 0.18, and 0.18 × 120 = $21.60.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
@@ -5254,7 +5254,7 @@
     ]
   },
   "6-6": {
-    "learn": "Find the Whole Given the Part and the Percent\n\nSometimes you know the PART and the PERCENT, and you need the WHOLE.\nTo find the whole: divide the part by the percent (written as a decimal).\nWhole = part divided by decimal percent.\n\nWorked Example 1: 12 is 20% of what number?\nStep 1: Write the percent as a decimal: 20% = 0.20.\nStep 2: Divide the part by the decimal: 12 divided by 0.20 = 60.\nAnswer: The whole is 60.\nCheck: Plug back — 20% of 60 = 0.20 x 60 = 12. Correct.\n\nWorked Example 2: 9 is 25% of what number?\nStep 1: 25% = 0.25.\nStep 2: 9 divided by 0.25 = 36.\nAnswer: The whole is 36.\nCheck: Plug back — 25% of 36 = 0.25 x 36 = 9. Correct.\n\nWorked Example 3: A team won 15 games, which was 75% of all the games. How many games did they play?\nStep 1: 75% = 0.75.\nStep 2: 15 divided by 0.75 = 20.\nAnswer: They played 20 games.\nCheck: Plug back — 75% of 20 = 0.75 x 20 = 15. Correct.",
+    "learn": "Find the Whole Given the Part and the Percent\n\nSometimes you know the PART and the PERCENT, and you need the WHOLE.\nTo find the whole: divide the part by the percent (written as a decimal).\nWhole = part divided by decimal percent.\n\nWorked Example 1: 12 is 20% of what number?\nStep 1: Write the percent as a decimal: 20% = 0.20.\nStep 2: Divide the part by the decimal: 12 divided by 0.20 = 60.\nAnswer: The whole is 60.\nCheck: Plug back — 20% of 60 = 0.20 × 60 = 12. Correct.\n\nWorked Example 2: 9 is 25% of what number?\nStep 1: 25% = 0.25.\nStep 2: 9 divided by 0.25 = 36.\nAnswer: The whole is 36.\nCheck: Plug back — 25% of 36 = 0.25 × 36 = 9. Correct.\n\nWorked Example 3: A team won 15 games, which was 75% of all the games. How many games did they play?\nStep 1: 75% = 0.75.\nStep 2: 15 divided by 0.75 = 20.\nAnswer: They played 20 games.\nCheck: Plug back — 75% of 20 = 0.75 × 20 = 15. Correct.",
     "questions": [
       {
         "id": "6-6-q1",
@@ -5267,7 +5267,7 @@
           "D": "100"
         },
         "correctAnswer": "A",
-        "explanation": "50% = 0.5. 10 divided by 0.5 = 20. Check: 0.5 x 20 = 10.",
+        "explanation": "50% = 0.5. 10 divided by 0.5 = 20. Check: 0.5 × 20 = 10.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
         "steps": [
@@ -5292,7 +5292,7 @@
           "D": "60"
         },
         "correctAnswer": "D",
-        "explanation": "10% = 0.10. 6 divided by 0.10 = 60. Check: 0.10 x 60 = 6.",
+        "explanation": "10% = 0.10. 6 divided by 0.10 = 60. Check: 0.10 × 60 = 6.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "easy",
         "steps": [
@@ -5318,7 +5318,7 @@
           "D": "160"
         },
         "correctAnswer": "C",
-        "explanation": "20% = 0.20. 8 divided by 0.20 = 40. Check: 0.20 x 40 = 8.",
+        "explanation": "20% = 0.20. 8 divided by 0.20 = 40. Check: 0.20 × 40 = 8.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -5345,7 +5345,7 @@
           "D": "75"
         },
         "correctAnswer": "B",
-        "explanation": "25% = 0.25. 15 divided by 0.25 = 60. Check: 0.25 x 60 = 15.",
+        "explanation": "25% = 0.25. 15 divided by 0.25 = 60. Check: 0.25 × 60 = 15.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -5366,7 +5366,7 @@
           "D": "63"
         },
         "correctAnswer": "B",
-        "explanation": "75% = 0.75. 21 divided by 0.75 = 28. Check: 0.75 x 28 = 21.",
+        "explanation": "75% = 0.75. 21 divided by 0.75 = 28. Check: 0.75 × 28 = 21.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
@@ -5416,7 +5416,7 @@
           "D": "90"
         },
         "correctAnswer": "A",
-        "explanation": "30% = 0.30. 18 divided by 0.30 = 60. Check: 0.30 x 60 = 18.",
+        "explanation": "30% = 0.30. 18 divided by 0.30 = 60. Check: 0.30 × 60 = 18.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
@@ -5442,7 +5442,7 @@
           "D": "100"
         },
         "correctAnswer": "C",
-        "explanation": "5% = 0.05. 4 divided by 0.05 = 80. Check: 0.05 x 80 = 4.",
+        "explanation": "5% = 0.05. 4 divided by 0.05 = 80. Check: 0.05 × 80 = 4.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "hard",
         "steps": [
@@ -5467,7 +5467,7 @@
           "D": "90"
         },
         "correctAnswer": "C",
-        "explanation": "90% = 0.90. 45 divided by 0.90 = 50. Check: 0.90 x 50 = 45.",
+        "explanation": "90% = 0.90. 45 divided by 0.90 = 50. Check: 0.90 × 50 = 45.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
@@ -5493,7 +5493,7 @@
           "D": "24"
         },
         "correctAnswer": "A",
-        "explanation": "70% = 0.70. 14 divided by 0.70 = 20. Check: 0.70 x 20 = 14.",
+        "explanation": "70% = 0.70. 14 divided by 0.70 = 20. Check: 0.70 × 20 = 14.",
         "standard": "MA.6.AR.3.4",
         "difficulty": "medium",
         "steps": [
