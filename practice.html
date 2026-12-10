@@ -26,6 +26,7 @@
 <div class="panel notes hidden" id="notes"><h4>Notes <button data-close="notes">✕</button></h4><textarea id="notetext" placeholder="Work it out here…"></textarea></div>
 <div class="modal hidden" id="modal"><div class="in"><p id="modaltext"></p><button class="btn" id="modalok">OK</button></div></div>
 
+<script src="js/savescore.js"></script>
 <script>
 (() => {
   const P = new URLSearchParams(location.search);
@@ -38,6 +39,7 @@
   const norm = s => { const n = parseFloat(String(s).replace(/,/g, '').trim()); return isNaN(n) ? null : n; };
 
   let lesson = { title: '', standard: '', videoId: '', videoTitle: '', teach: '' };
+  let savedNote = '';
   let pool = [], qs = [], idx = 0, strikeOn = false, zoom = 1, finished = false;
   // per question: {pick, typed, checked, correct, flag, struck:Set}
   let st = [];
@@ -134,7 +136,7 @@
         <div class="yours">Your answer: ${yours}</div>${helpHtml(q, false)}</div>`;
     }).join('');
     const msg = right === qs.length ? 'Perfect score!' : right >= qs.length * 0.7 ? 'Strong work. Look over the ones you missed.' : 'Good effort. Open "How to do it" on the ones you missed, then try a new test.';
-    $('main').innerHTML = `<div class="card"><div class="score"><div class="big">${right} of ${qs.length}</div><p>${msg}</p></div>
+    $('main').innerHTML = `<div class="card"><div class="score"><div class="big">${right} of ${qs.length}</div><p>${msg}</p><p style="font-size:.85em">${savedNote}</p></div>
       <div class="actions" style="justify-content:center"><button class="btn green" id="newtest">New test</button><a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">Back to lessons</a></div>
       <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
     renderBar(); window.scrollTo(0, 0);
@@ -146,7 +148,13 @@
     if (MODE === 'test' && !answered(idx)) return ask('You must answer this question before moving to the next one.');
     if (MODE === 'learn' && !st[idx].checked) return ask(qs[idx]._type === 'type' ? 'Type your answer, then tap "Check answer".' : 'Choose an answer first.');
     if (idx < qs.length - 1) { idx++; render(); window.scrollTo(0, 0); }
-    else { if (MODE === 'test') qs.forEach((_, i) => grade(i)); finished = true; render(); }
+    else {
+      if (MODE === 'test') qs.forEach((_, i) => grade(i));
+      finished = true;
+      const saved = window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })));
+      savedNote = saved ? 'Your score is saved.' : 'Your score could not be saved on this device.';
+      render();
+    }
   }
 
   document.addEventListener('click', e => {

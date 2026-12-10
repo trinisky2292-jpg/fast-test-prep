@@ -24,6 +24,7 @@
 <div class="panel notes hidden" id="notes"><h4>Notes <button data-close="notes">✕</button></h4><textarea id="notetext" placeholder="Jot down ideas here…"></textarea></div>
 <div class="modal hidden" id="modal"><div class="in"><p id="modaltext"></p><button class="btn" id="modalok">OK</button></div></div>
 
+<script src="js/savescore.js"></script>
 <script>
 (() => {
   const P = new URLSearchParams(location.search);
@@ -33,7 +34,7 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
   let set = null, qs = [], st = [], idx = 0, strikeOn = false, zoom = 1, finished = false;
-  let curPassage = 0, proof = null; // proof = {passage, para, phrases[]}
+  let curPassage = 0, proof = null, savedNote = ''; // proof = {passage, para, phrases[]}
 
   $('modepill').textContent = MODE === 'test' ? 'Real test' : 'Learn as you go';
   $('modepill').classList.toggle('test', MODE === 'test');
@@ -148,7 +149,7 @@
     }).join('');
     const msg = right === qs.length ? 'Perfect score!' : right >= qs.length * 0.7 ? 'Strong work. Look over the ones you missed.' : 'Good effort. Open "How to find it" on the ones you missed and look back at the passage.';
     $('main').className = 'split';
-    $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score"><div class="big">${right} of ${qs.length}</div><p>${msg}</p></div>
+    $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score"><div class="big">${right} of ${qs.length}</div><p>${msg}</p><p style="font-size:.85em">${savedNote}</p></div>
       <div class="actions" style="justify-content:center"><button class="btn green" id="again">Try this passage again</button><a class="btn ghost" href="ela.html" style="text-decoration:none">Pick a new passage</a></div>
       <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
     renderBar();
@@ -161,7 +162,13 @@
     if (finished) return;
     if (!answered(idx)) return ask(MODE === 'test' ? 'You must answer this question before moving to the next one.' : 'Choose an answer first.');
     if (idx < qs.length - 1) { idx++; goPassage(); render(); }
-    else { if (MODE === 'test') qs.forEach((_, i) => grade(i)); finished = true; proof = null; render(); window.scrollTo(0, 0); }
+    else {
+      if (MODE === 'test') qs.forEach((_, i) => grade(i));
+      finished = true; proof = null;
+      const saved = window.FastSave && FastSave.save('reading', qs.map((q, i) => ({ questionId: q.id, selected: st[i].pick, correct: q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard, questionText: q.question })));
+      savedNote = saved ? 'Your score is saved.' : 'Your score could not be saved on this device.';
+      render(); window.scrollTo(0, 0);
+    }
   }
 
   document.addEventListener('click', e => {
