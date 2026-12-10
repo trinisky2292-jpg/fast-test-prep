@@ -1108,7 +1108,11 @@
         "correctAnswer": "B",
         "explanation": "12 x 12 = 144, so 144 / 12 = 12.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "144 ÷ 12 = 12, because 12 x 12 = 144."
+        ],
+        "check": "Check by multiplying back: 12 x 12 = 144."
       },
       {
         "id": "1-2-q2",
@@ -1123,7 +1127,17 @@
         "correctAnswer": "B",
         "explanation": "Move both decimals 1 place: 64 / 8 = 8.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.8 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 6.4 becomes 64 and 0.8 becomes 8.",
+          "64 ÷ 8 = 8, because 8 x 8 = 64."
+        ],
+        "check": "Check by multiplying back: 8 x 0.8 = 6.4.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q3",
@@ -1138,7 +1152,21 @@
         "correctAnswer": "B",
         "explanation": "Move both decimals 1 place: 125 / 5 = 25.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.5 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 12.5 becomes 125 and 0.5 becomes 5.",
+          "Now divide 125 by 5, one digit at a time from the left.",
+          "Start with 1. 1 is smaller than 5, so move on to the next digit.",
+          "Bring down the 2 to make 12. 5 goes into 12 2 times (5 x 2 = 10), with 2 left over.",
+          "Bring down the 5 to make 25. 5 goes into 25 5 times (5 x 5 = 25), with 0 left over.",
+          "Read the answer off the top: 25."
+        ],
+        "check": "Check by multiplying back: 25 x 0.5 = 12.5.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "This is what you get by multiplying. The question asks you to divide."
+        }
       },
       {
         "id": "1-2-q4",
@@ -1153,7 +1181,20 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 2 places: 90 / 3 = 30.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.03 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 0.9 becomes 90 and 0.03 becomes 3.",
+          "Now divide 90 by 3, one digit at a time from the left.",
+          "Start with 9. 3 goes into 9 3 times (3 x 3 = 9), with 0 left over.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Read the answer off the top: 30."
+        ],
+        "check": "Check by multiplying back: 30 x 0.03 = 0.9.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q5",
@@ -1168,7 +1209,19 @@
         "correctAnswer": "A",
         "explanation": "72 / 6 = 12, keep 1 decimal place: 1.2.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Divide 7.2 by 6, one digit at a time from the left.",
+          "Start with 7. 6 goes into 7 1 time (6 x 1 = 6), with 1 left over.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 2 to make 12. 6 goes into 12 2 times (6 x 2 = 12), with 0 left over.",
+          "Read the answer off the top: 1.2."
+        ],
+        "check": "Check by multiplying back: 1.2 x 6 = 7.2.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+        }
       },
       {
         "id": "1-2-q6",
@@ -1183,7 +1236,17 @@
         "correctAnswer": "B",
         "explanation": "4 x 62 = 248, remainder 2; 2/4 = 0.5, so 62.5.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Divide 250 by 4, one digit at a time from the left.",
+          "Start with 2. 2 is smaller than 4, so move on to the next digit.",
+          "Bring down the 5 to make 25. 4 goes into 25 6 times (4 x 6 = 24), with 1 left over.",
+          "Bring down the 0 to make 10. 4 goes into 10 2 times (4 x 2 = 8), with 2 left over.",
+          "There is still 2 left over, so put a decimal point in the answer and keep going.",
+          "Add a zero to the 2 left over to make 20. 4 goes into 20 5 times (4 x 5 = 20), with 0 left over.",
+          "Read the answer off the top: 62.5."
+        ],
+        "check": "Check by multiplying back: 62.5 x 4 = 250."
       },
       {
         "id": "1-2-q7",
@@ -1198,7 +1261,21 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 2 places: 360 / 12 = 30.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.12 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 3.6 becomes 360 and 0.12 becomes 12.",
+          "Now divide 360 by 12, one digit at a time from the left.",
+          "Start with 3. 3 is smaller than 12, so move on to the next digit.",
+          "Bring down the 6 to make 36. 12 goes into 36 3 times (12 x 3 = 36), with 0 left over.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Read the answer off the top: 30."
+        ],
+        "check": "Check by multiplying back: 30 x 0.12 = 3.6.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q8",
@@ -1213,7 +1290,23 @@
         "correctAnswer": "D",
         "explanation": "Move both decimals 2 places: 10000 / 25 = 400.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.25 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 100 becomes 10000 and 0.25 becomes 25.",
+          "Now divide 10000 by 25, one digit at a time from the left.",
+          "Start with 1. 1 is smaller than 25, so move on to the next digit.",
+          "Bring down the 0 to make 10. 10 is smaller than 25, so move on to the next digit.",
+          "Bring down the 0 to make 100. 25 goes into 100 4 times (25 x 4 = 100), with 0 left over.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Read the answer off the top: 400."
+        ],
+        "check": "Check by multiplying back: 400 x 0.25 = 100.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "This is what you get by multiplying. The question asks you to divide.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q9",
@@ -1228,7 +1321,19 @@
         "correctAnswer": "A",
         "explanation": "56 / 7 = 8, keep 1 decimal place: 0.8.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Divide 5.6 by 7, one digit at a time from the left.",
+          "Start with 5. 5 is smaller than 7, so move on to the next digit.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 6 to make 56. 7 goes into 56 8 times (7 x 8 = 56), with 0 left over.",
+          "Read the answer off the top: 0.8."
+        ],
+        "check": "Check by multiplying back: 0.8 x 7 = 5.6.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+        }
       },
       {
         "id": "1-2-q10",
@@ -1243,7 +1348,20 @@
         "correctAnswer": "B",
         "explanation": "Move both decimals 1 place: 8.4 / 4 = 2.1.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.4 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 0.84 becomes 8.4 and 0.4 becomes 4.",
+          "Now divide 8.4 by 4, one digit at a time from the left.",
+          "Start with 8. 4 goes into 8 2 times (4 x 2 = 8), with 0 left over.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 4 to make 4. 4 goes into 4 1 time (4 x 1 = 4), with 0 left over.",
+          "Read the answer off the top: 2.1."
+        ],
+        "check": "Check by multiplying back: 2.1 x 0.4 = 0.84.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q11",
@@ -1258,7 +1376,11 @@
         "correctAnswer": "C",
         "explanation": "8 x 12 = 96, so 96 / 8 = 12.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "96 ÷ 8 = 12, because 8 x 12 = 96."
+        ],
+        "check": "Check by multiplying back: 12 x 8 = 96."
       },
       {
         "id": "1-2-q12",
@@ -1273,7 +1395,11 @@
         "correctAnswer": "D",
         "explanation": "9 x 9 = 81, so 81 / 9 = 9.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "81 ÷ 9 = 9, because 9 x 9 = 81."
+        ],
+        "check": "Check by multiplying back: 9 x 9 = 81."
       },
       {
         "id": "1-2-q13",
@@ -1288,7 +1414,19 @@
         "correctAnswer": "D",
         "explanation": "48 / 6 = 8, keep 1 decimal place: 0.8.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Divide 4.8 by 6, one digit at a time from the left.",
+          "Start with 4. 4 is smaller than 6, so move on to the next digit.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 8 to make 48. 6 goes into 48 8 times (6 x 8 = 48), with 0 left over.",
+          "Read the answer off the top: 0.8."
+        ],
+        "check": "Check by multiplying back: 0.8 x 6 = 4.8.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+        }
       },
       {
         "id": "1-2-q14",
@@ -1303,7 +1441,17 @@
         "correctAnswer": "D",
         "explanation": "Move both decimals 1 place: 96 / 8 = 12.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.8 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 9.6 becomes 96 and 0.8 becomes 8.",
+          "96 ÷ 8 = 12, because 8 x 12 = 96."
+        ],
+        "check": "Check by multiplying back: 12 x 0.8 = 9.6.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q15",
@@ -1318,7 +1466,17 @@
         "correctAnswer": "A",
         "explanation": "Move both decimals 1 place: 15 / 5 = 3.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "The number you divide by must be a whole number. 0.5 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 1.5 becomes 15 and 0.5 becomes 5.",
+          "15 ÷ 5 = 3, because 5 x 3 = 15."
+        ],
+        "check": "Check by multiplying back: 3 x 0.5 = 1.5.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q16",
@@ -1333,7 +1491,11 @@
         "correctAnswer": "A",
         "explanation": "11 x 12 = 132, so 132 / 11 = 12.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "132 ÷ 11 = 12, because 11 x 12 = 132."
+        ],
+        "check": "Check by multiplying back: 12 x 11 = 132."
       },
       {
         "id": "1-2-q17",
@@ -1348,7 +1510,19 @@
         "correctAnswer": "B",
         "explanation": "45 / 9 = 5, keep 1 decimal place: 0.5.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Divide 4.5 by 9, one digit at a time from the left.",
+          "Start with 4. 4 is smaller than 9, so move on to the next digit.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 5 to make 45. 9 goes into 45 5 times (9 x 5 = 45), with 0 left over.",
+          "Read the answer off the top: 0.5."
+        ],
+        "check": "Check by multiplying back: 0.5 x 9 = 4.5.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+        }
       },
       {
         "id": "1-2-q18",
@@ -1363,7 +1537,19 @@
         "correctAnswer": "D",
         "explanation": "Move both decimals 1 place: 60 / 2 = 30.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.2 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 6 becomes 60 and 0.2 becomes 2.",
+          "Now divide 60 by 2, one digit at a time from the left.",
+          "Start with 6. 2 goes into 6 3 times (2 x 3 = 6), with 0 left over.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Read the answer off the top: 30."
+        ],
+        "check": "Check by multiplying back: 30 x 0.2 = 6.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q19",
@@ -1378,7 +1564,21 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 2 places: 240 / 6 = 40.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.06 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 2.4 becomes 240 and 0.06 becomes 6.",
+          "Now divide 240 by 6, one digit at a time from the left.",
+          "Start with 2. 2 is smaller than 6, so move on to the next digit.",
+          "Bring down the 4 to make 24. 6 goes into 24 4 times (6 x 4 = 24), with 0 left over.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Read the answer off the top: 40."
+        ],
+        "check": "Check by multiplying back: 40 x 0.06 = 2.4.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q20",
@@ -1393,7 +1593,17 @@
         "correctAnswer": "D",
         "explanation": "4 x 15 = 60, remainder 3; 3/4 = 0.75, so 15.75.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Divide 63 by 4, one digit at a time from the left.",
+          "Start with 6. 4 goes into 6 1 time (4 x 1 = 4), with 2 left over.",
+          "Bring down the 3 to make 23. 4 goes into 23 5 times (4 x 5 = 20), with 3 left over.",
+          "There is still 3 left over, so put a decimal point in the answer and keep going.",
+          "Add a zero to the 3 left over to make 30. 4 goes into 30 7 times (4 x 7 = 28), with 2 left over.",
+          "Add a zero to the 2 left over to make 20. 4 goes into 20 5 times (4 x 5 = 20), with 0 left over.",
+          "Read the answer off the top: 15.75."
+        ],
+        "check": "Check by multiplying back: 15.75 x 4 = 63."
       },
       {
         "id": "1-2-q21",
@@ -1408,7 +1618,19 @@
         "correctAnswer": "B",
         "explanation": "Move both decimals 2 places: 800 / 25 = 32.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.25 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 8 becomes 800 and 0.25 becomes 25.",
+          "Now divide 800 by 25, one digit at a time from the left.",
+          "Start with 8. 8 is smaller than 25, so move on to the next digit.",
+          "Bring down the 0 to make 80. 25 goes into 80 3 times (25 x 3 = 75), with 5 left over.",
+          "Bring down the 0 to make 50. 25 goes into 50 2 times (25 x 2 = 50), with 0 left over.",
+          "Read the answer off the top: 32."
+        ],
+        "check": "Check by multiplying back: 32 x 0.25 = 8.",
+        "mistakes": {
+          "A": "This is what you get by multiplying. The question asks you to divide."
+        }
       },
       {
         "id": "1-2-q22",
@@ -1423,7 +1645,17 @@
         "correctAnswer": "A",
         "explanation": "Move both decimals 2 places: 144 / 12 = 12.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.12 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 1.44 becomes 144 and 0.12 becomes 12.",
+          "144 ÷ 12 = 12, because 12 x 12 = 144."
+        ],
+        "check": "Check by multiplying back: 12 x 0.12 = 1.44.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q23",
@@ -1438,7 +1670,17 @@
         "correctAnswer": "D",
         "explanation": "4 x 8 = 32, remainder 3; 3/4 = 0.75, so 8.75.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Divide 35 by 4, one digit at a time from the left.",
+          "Start with 3. 3 is smaller than 4, so move on to the next digit.",
+          "Bring down the 5 to make 35. 4 goes into 35 8 times (4 x 8 = 32), with 3 left over.",
+          "There is still 3 left over, so put a decimal point in the answer and keep going.",
+          "Add a zero to the 3 left over to make 30. 4 goes into 30 7 times (4 x 7 = 28), with 2 left over.",
+          "Add a zero to the 2 left over to make 20. 4 goes into 20 5 times (4 x 5 = 20), with 0 left over.",
+          "Read the answer off the top: 8.75."
+        ],
+        "check": "Check by multiplying back: 8.75 x 4 = 35."
       },
       {
         "id": "1-2-q24",
@@ -1453,7 +1695,17 @@
         "correctAnswer": "B",
         "explanation": "Move both decimals 1 place: 6 / 2 = 3.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "The number you divide by must be a whole number. 0.2 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 0.6 becomes 6 and 0.2 becomes 2.",
+          "6 ÷ 2 = 3, because 2 x 3 = 6."
+        ],
+        "check": "Check by multiplying back: 3 x 0.2 = 0.6.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q25",
@@ -1468,7 +1720,19 @@
         "correctAnswer": "B",
         "explanation": "Move both decimals 1 place: 70 / 5 = 14.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.5 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 7 becomes 70 and 0.5 becomes 5.",
+          "Now divide 70 by 5, one digit at a time from the left.",
+          "Start with 7. 5 goes into 7 1 time (5 x 1 = 5), with 2 left over.",
+          "Bring down the 0 to make 20. 5 goes into 20 4 times (5 x 4 = 20), with 0 left over.",
+          "Read the answer off the top: 14."
+        ],
+        "check": "Check by multiplying back: 14 x 0.5 = 7.",
+        "mistakes": {
+          "A": "This is what you get by multiplying. The question asks you to divide.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q26",
@@ -1483,7 +1747,22 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 2 places: 1500 / 3 = 500.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.03 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 15 becomes 1500 and 0.03 becomes 3.",
+          "Now divide 1500 by 3, one digit at a time from the left.",
+          "Start with 1. 1 is smaller than 3, so move on to the next digit.",
+          "Bring down the 5 to make 15. 3 goes into 15 5 times (3 x 5 = 15), with 0 left over.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Read the answer off the top: 500."
+        ],
+        "check": "Check by multiplying back: 500 x 0.03 = 15.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q27",
@@ -1498,7 +1777,19 @@
         "correctAnswer": "D",
         "explanation": "42 / 7 = 6, keep 1 decimal place: 0.6.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Divide 4.2 by 7, one digit at a time from the left.",
+          "Start with 4. 4 is smaller than 7, so move on to the next digit.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 2 to make 42. 7 goes into 42 6 times (7 x 6 = 42), with 0 left over.",
+          "Read the answer off the top: 0.6."
+        ],
+        "check": "Check by multiplying back: 0.6 x 7 = 4.2.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+        }
       },
       {
         "id": "1-2-q28",
@@ -1513,7 +1804,15 @@
         "correctAnswer": "B",
         "explanation": "8 x 25 = 200, so 200 / 8 = 25.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Divide 200 by 8, one digit at a time from the left.",
+          "Start with 2. 2 is smaller than 8, so move on to the next digit.",
+          "Bring down the 0 to make 20. 8 goes into 20 2 times (8 x 2 = 16), with 4 left over.",
+          "Bring down the 0 to make 40. 8 goes into 40 5 times (8 x 5 = 40), with 0 left over.",
+          "Read the answer off the top: 25."
+        ],
+        "check": "Check by multiplying back: 25 x 8 = 200."
       },
       {
         "id": "1-2-q29",
@@ -1528,7 +1827,17 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 1 place: 36 / 4 = 9.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.4 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 3.6 becomes 36 and 0.4 becomes 4.",
+          "36 ÷ 4 = 9, because 4 x 9 = 36."
+        ],
+        "check": "Check by multiplying back: 9 x 0.4 = 3.6.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q30",
@@ -1543,7 +1852,17 @@
         "correctAnswer": "A",
         "explanation": "5 / 8 = 0.625 (8 goes into 5.000 exactly 0.625 times).",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Divide 5 by 8, one digit at a time from the left.",
+          "Start with 5. 5 is smaller than 8, so move on to the next digit.",
+          "There is still 5 left over, so put a decimal point in the answer and keep going.",
+          "Add a zero to the 5 left over to make 50. 8 goes into 50 6 times (8 x 6 = 48), with 2 left over.",
+          "Add a zero to the 2 left over to make 20. 8 goes into 20 2 times (8 x 2 = 16), with 4 left over.",
+          "Add a zero to the 4 left over to make 40. 8 goes into 40 5 times (8 x 5 = 40), with 0 left over.",
+          "Read the answer off the top: 0.625."
+        ],
+        "check": "Check by multiplying back: 0.625 x 8 = 5."
       },
       {
         "id": "1-2-q31",
@@ -1558,7 +1877,13 @@
         "correctAnswer": "A",
         "explanation": "Make the divisor whole: move both decimals 1 place to get 48 / 6 = 8.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "You cannot easily divide by a decimal, so make 0.6 a whole number first.",
+          "0.6 has one digit after the decimal point. Move the decimal point 1 place to the right in both numbers.",
+          "4.8 becomes 48 and 0.6 becomes 6.",
+          "Now divide: 48 ÷ 6 = 8."
+        ]
       },
       {
         "id": "1-2-q32",
@@ -1573,7 +1898,16 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 2 places: 100 / 25 = 4.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.25 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 1 becomes 100 and 0.25 becomes 25.",
+          "100 ÷ 25 = 4, because 25 x 4 = 100."
+        ],
+        "check": "Check by multiplying back: 4 x 0.25 = 1.",
+        "mistakes": {
+          "A": "This is what you get by multiplying. The question asks you to divide.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q33",
@@ -1588,7 +1922,19 @@
         "correctAnswer": "B",
         "explanation": "99 / 3 = 33, keep 1 decimal place: 3.3.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Divide 9.9 by 3, one digit at a time from the left.",
+          "Start with 9. 3 goes into 9 3 times (3 x 3 = 9), with 0 left over.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 9 to make 9. 3 goes into 9 3 times (3 x 3 = 9), with 0 left over.",
+          "Read the answer off the top: 3.3."
+        ],
+        "check": "Check by multiplying back: 3.3 x 3 = 9.9.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Multiply your answer back to check it."
+        }
       },
       {
         "id": "1-2-q34",
@@ -1603,7 +1949,22 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 2 places: 14.4 / 12 = 1.2.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.12 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 0.144 becomes 14.4 and 0.12 becomes 12.",
+          "Now divide 14.4 by 12, one digit at a time from the left.",
+          "Start with 1. 1 is smaller than 12, so move on to the next digit.",
+          "Bring down the 4 to make 14. 12 goes into 14 1 time (12 x 1 = 12), with 2 left over.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 4 to make 24. 12 goes into 24 2 times (12 x 2 = 24), with 0 left over.",
+          "Read the answer off the top: 1.2."
+        ],
+        "check": "Check by multiplying back: 1.2 x 0.12 = 0.144.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q35",
@@ -1618,7 +1979,11 @@
         "correctAnswer": "B",
         "explanation": "7 x 8 = 56, so 56 / 7 = 8.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "56 ÷ 7 = 8, because 7 x 8 = 56."
+        ],
+        "check": "Check by multiplying back: 8 x 7 = 56."
       },
       {
         "id": "1-2-q36",
@@ -1633,7 +1998,20 @@
         "correctAnswer": "A",
         "explanation": "Move both decimals 1 place: 120 / 4 = 30.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "The number you divide by must be a whole number. 0.4 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 12 becomes 120 and 0.4 becomes 4.",
+          "Now divide 120 by 4, one digit at a time from the left.",
+          "Start with 1. 1 is smaller than 4, so move on to the next digit.",
+          "Bring down the 2 to make 12. 4 goes into 12 3 times (4 x 3 = 12), with 0 left over.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Read the answer off the top: 30."
+        ],
+        "check": "Check by multiplying back: 30 x 0.4 = 12.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q37",
@@ -1648,7 +2026,17 @@
         "correctAnswer": "A",
         "explanation": "4 x 6 = 24, remainder 3; 3/4 = 0.75, so 6.75.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Divide 27 by 4, one digit at a time from the left.",
+          "Start with 2. 2 is smaller than 4, so move on to the next digit.",
+          "Bring down the 7 to make 27. 4 goes into 27 6 times (4 x 6 = 24), with 3 left over.",
+          "There is still 3 left over, so put a decimal point in the answer and keep going.",
+          "Add a zero to the 3 left over to make 30. 4 goes into 30 7 times (4 x 7 = 28), with 2 left over.",
+          "Add a zero to the 2 left over to make 20. 4 goes into 20 5 times (4 x 5 = 20), with 0 left over.",
+          "Read the answer off the top: 6.75."
+        ],
+        "check": "Check by multiplying back: 6.75 x 4 = 27."
       },
       {
         "id": "1-2-q38",
@@ -1663,7 +2051,21 @@
         "correctAnswer": "B",
         "explanation": "Move both decimals 1 place: 4.9 / 7 = 0.7.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "The number you divide by must be a whole number. 0.7 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 0.49 becomes 4.9 and 0.7 becomes 7.",
+          "Now divide 4.9 by 7, one digit at a time from the left.",
+          "Start with 4. 4 is smaller than 7, so move on to the next digit.",
+          "You have reached the decimal point, so put a decimal point in the answer.",
+          "Bring down the 9 to make 49. 7 goes into 49 7 times (7 x 7 = 49), with 0 left over.",
+          "Read the answer off the top: 0.7."
+        ],
+        "check": "Check by multiplying back: 0.7 x 0.7 = 0.49.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "C": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "D": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers."
+        }
       },
       {
         "id": "1-2-q39",
@@ -1678,7 +2080,17 @@
         "correctAnswer": "A",
         "explanation": "3 / 8 = 0.375 (8 into 3.000 = 0.375).",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Divide 3 by 8, one digit at a time from the left.",
+          "Start with 3. 3 is smaller than 8, so move on to the next digit.",
+          "There is still 3 left over, so put a decimal point in the answer and keep going.",
+          "Add a zero to the 3 left over to make 30. 8 goes into 30 3 times (8 x 3 = 24), with 6 left over.",
+          "Add a zero to the 6 left over to make 60. 8 goes into 60 7 times (8 x 7 = 56), with 4 left over.",
+          "Add a zero to the 4 left over to make 40. 8 goes into 40 5 times (8 x 5 = 40), with 0 left over.",
+          "Read the answer off the top: 0.375."
+        ],
+        "check": "Check by multiplying back: 0.375 x 8 = 3."
       },
       {
         "id": "1-2-q40",
@@ -1693,7 +2105,20 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 1 place: 100 / 5 = 20.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "The number you divide by must be a whole number. 0.5 has one digit after the decimal point, so move the decimal point 1 place to the right in both numbers: 10 becomes 100 and 0.5 becomes 5.",
+          "Now divide 100 by 5, one digit at a time from the left.",
+          "Start with 1. 1 is smaller than 5, so move on to the next digit.",
+          "Bring down the 0 to make 10. 5 goes into 10 2 times (5 x 2 = 10), with 0 left over.",
+          "Bring down the 0. There is nothing left to divide, so write 0 in the answer.",
+          "Read the answer off the top: 20."
+        ],
+        "check": "Check by multiplying back: 20 x 0.5 = 10.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is in the wrong place. Remember to move it the same number of places in both numbers.",
+          "B": "This is what you get by multiplying. The question asks you to divide."
+        }
       }
     ]
   },
@@ -2638,7 +3063,16 @@
         "correctAnswer": "C",
         "explanation": "Each cup holds two halves, so 4 x 2 = 8. Reciprocal: 4 x 2/1 = 8.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "This asks how many pieces of size 1/2 fit in 4. That is 4 ÷ 1/2.",
+          "Each cup holds 2 pieces of size 1/2.",
+          "There are 4 cups, so multiply: 4 x 2 = 8."
+        ],
+        "check": "Check: 8 pieces of 1/2 make 4, because 8 ÷ 2 = 4.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q2",
@@ -2653,7 +3087,13 @@
         "correctAnswer": "A",
         "explanation": "3 x 4/1 = 12. There are 12 fourths in 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/4 to get its reciprocal: 4/1, which is 4.",
+          "Multiply: 3 x 4 = 12."
+        ],
+        "check": "Check: there are 12 pieces of size 1/4 in 3."
       },
       {
         "id": "1-4-q3",
@@ -2668,7 +3108,16 @@
         "correctAnswer": "C",
         "explanation": "6 x 3/1 = 18. There are 18 thirds in 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/3 to get its reciprocal: 3/1, which is 3.",
+          "Multiply: 6 x 3 = 18."
+        ],
+        "check": "Check: there are 18 pieces of size 1/3 in 6.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q4",
@@ -2683,7 +3132,14 @@
         "correctAnswer": "B",
         "explanation": "Flip numerator and denominator: 2/5 becomes 5/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Flip the fraction so the top and the bottom trade places: 2/5 becomes 5/2."
+        ],
+        "check": "Check: 2/5 x 5/2 = 10/10, which is 1.",
+        "mistakes": {
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q5",
@@ -2698,7 +3154,13 @@
         "correctAnswer": "D",
         "explanation": "2 x 8/1 = 16. There are 16 eighths in 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/8 to get its reciprocal: 8/1, which is 8.",
+          "Multiply: 2 x 8 = 16."
+        ],
+        "check": "Check: there are 16 pieces of size 1/8 in 2."
       },
       {
         "id": "1-4-q6",
@@ -2713,7 +3175,16 @@
         "correctAnswer": "B",
         "explanation": "Each whole has four fourths, so 2 x 4 = 8.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "This asks how many pieces of size 1/4 fit in 2. That is 2 ÷ 1/4.",
+          "Each whole holds 4 pieces of size 1/4.",
+          "There are 2 wholes, so multiply: 2 x 4 = 8."
+        ],
+        "check": "Check: 8 pieces of 1/4 make 2, because 8 ÷ 4 = 2.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q7",
@@ -2728,7 +3199,16 @@
         "correctAnswer": "C",
         "explanation": "5 x 2/1 = 10. There are 10 halves in 5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/2 to get its reciprocal: 2/1, which is 2.",
+          "Multiply: 5 x 2 = 10."
+        ],
+        "check": "Check: there are 10 pieces of size 1/2 in 5.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q8",
@@ -2743,7 +3223,15 @@
         "correctAnswer": "B",
         "explanation": "Write 7 as 7/1, then flip it to get 1/7.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Write the whole number 7 as a fraction: 7/1.",
+          "Flip the fraction so the top and the bottom trade places: 7/1 becomes 1/7."
+        ],
+        "check": "Check: 7/1 x 1/7 = 7/7, which is 1.",
+        "mistakes": {
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q9",
@@ -2758,7 +3246,16 @@
         "correctAnswer": "B",
         "explanation": "1 x 6/1 = 6. There are 6 sixths in 1 whole.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/6 to get its reciprocal: 6/1, which is 6.",
+          "Multiply: 1 x 6 = 6."
+        ],
+        "check": "Check: there are 6 pieces of size 1/6 in 1.",
+        "mistakes": {
+          "A": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q10",
@@ -2773,7 +3270,13 @@
         "correctAnswer": "A",
         "explanation": "Dividing by 1/4 means multiplying by its reciprocal 4, and there are 4 small fourths in each whole, so the count grows.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Dividing asks \"how many of these fit?\"",
+          "A quarter is a small piece, and 4 of them fit in every whole.",
+          "So dividing by 1/4 is the same as multiplying by 4.",
+          "Example: 3 ÷ 1/4 = 3 x 4 = 12. Twelve quarters fit in 3 wholes."
+        ]
       },
       {
         "id": "1-4-q11",
@@ -2788,7 +3291,16 @@
         "correctAnswer": "A",
         "explanation": "Each cup holds three thirds, so 3 x 3 = 9. Reciprocal: 3 x 3/1 = 9.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "This asks how many pieces of size 1/3 fit in 3. That is 3 ÷ 1/3.",
+          "Each cup holds 3 pieces of size 1/3.",
+          "There are 3 cups, so multiply: 3 x 3 = 9."
+        ],
+        "check": "Check: 9 pieces of 1/3 make 3, because 9 ÷ 3 = 3.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q12",
@@ -2803,7 +3315,16 @@
         "correctAnswer": "C",
         "explanation": "4 x 4/1 = 16. There are 16 fourths in 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/4 to get its reciprocal: 4/1, which is 4.",
+          "Multiply: 4 x 4 = 16."
+        ],
+        "check": "Check: there are 16 pieces of size 1/4 in 4.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q13",
@@ -2818,7 +3339,14 @@
         "correctAnswer": "A",
         "explanation": "Flip numerator and denominator: 3/7 becomes 7/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Flip the fraction so the top and the bottom trade places: 3/7 becomes 7/3."
+        ],
+        "check": "Check: 3/7 x 7/3 = 21/21, which is 1.",
+        "mistakes": {
+          "B": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q14",
@@ -2833,7 +3361,16 @@
         "correctAnswer": "C",
         "explanation": "2 x 5/1 = 10. There are 10 fifths in 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/5 to get its reciprocal: 5/1, which is 5.",
+          "Multiply: 2 x 5 = 10."
+        ],
+        "check": "Check: there are 10 pieces of size 1/5 in 2.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q15",
@@ -2848,7 +3385,13 @@
         "correctAnswer": "B",
         "explanation": "Each whole has six sixths, so 3 x 6 = 18.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "This asks how many pieces of size 1/6 fit in 3. That is 3 ÷ 1/6.",
+          "Each whole holds 6 pieces of size 1/6.",
+          "There are 3 wholes, so multiply: 3 x 6 = 18."
+        ],
+        "check": "Check: 18 pieces of 1/6 make 3, because 18 ÷ 6 = 3."
       },
       {
         "id": "1-4-q16",
@@ -2863,7 +3406,15 @@
         "correctAnswer": "D",
         "explanation": "Write 5 as 5/1, then flip it to get 1/5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Write the whole number 5 as a fraction: 5/1.",
+          "Flip the fraction so the top and the bottom trade places: 5/1 becomes 1/5."
+        ],
+        "check": "Check: 5/1 x 1/5 = 5/5, which is 1.",
+        "mistakes": {
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q17",
@@ -2878,7 +3429,16 @@
         "correctAnswer": "A",
         "explanation": "7 x 2/1 = 14. There are 14 halves in 7.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/2 to get its reciprocal: 2/1, which is 2.",
+          "Multiply: 7 x 2 = 14."
+        ],
+        "check": "Check: there are 14 pieces of size 1/2 in 7.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q18",
@@ -2893,7 +3453,16 @@
         "correctAnswer": "C",
         "explanation": "4 x 3/1 = 12. There are 12 thirds in 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/3 to get its reciprocal: 3/1, which is 3.",
+          "Multiply: 4 x 3 = 12."
+        ],
+        "check": "Check: there are 12 pieces of size 1/3 in 4.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q19",
@@ -2908,7 +3477,16 @@
         "correctAnswer": "C",
         "explanation": "Each whole has eight eighths, so 1 x 8 = 8.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "This asks how many pieces of size 1/8 fit in 1. That is 1 ÷ 1/8.",
+          "Each whole holds 8 pieces of size 1/8.",
+          "There are 1 whole, so multiply: 1 x 8 = 8."
+        ],
+        "check": "Check: 8 pieces of 1/8 make 1, because 8 ÷ 8 = 1.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q20",
@@ -2923,7 +3501,15 @@
         "correctAnswer": "D",
         "explanation": "Flip 1/9 to get 9/1 = 9.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Flip the fraction so the top and the bottom trade places: 1/9 becomes 9/1.",
+          "9/1 is the same as 9."
+        ],
+        "check": "Check: 1/9 x 9/1 = 9/9, which is 1.",
+        "mistakes": {
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q21",
@@ -2938,7 +3524,16 @@
         "correctAnswer": "B",
         "explanation": "3 x 6/1 = 18. There are 18 sixths in 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/6 to get its reciprocal: 6/1, which is 6.",
+          "Multiply: 3 x 6 = 18."
+        ],
+        "check": "Check: there are 18 pieces of size 1/6 in 3.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q22",
@@ -2953,7 +3548,16 @@
         "correctAnswer": "B",
         "explanation": "5 x 4/1 = 20. There are 20 fourths in 5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/4 to get its reciprocal: 4/1, which is 4.",
+          "Multiply: 5 x 4 = 20."
+        ],
+        "check": "Check: there are 20 pieces of size 1/4 in 5.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q23",
@@ -2968,7 +3572,14 @@
         "correctAnswer": "D",
         "explanation": "Flip numerator and denominator: 4/9 becomes 9/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Flip the fraction so the top and the bottom trade places: 4/9 becomes 9/4."
+        ],
+        "check": "Check: 4/9 x 9/4 = 36/36, which is 1.",
+        "mistakes": {
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q24",
@@ -2983,7 +3594,16 @@
         "correctAnswer": "D",
         "explanation": "Each cup holds two halves, so 6 x 2 = 12.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "This asks how many pieces of size 1/2 fit in 6. That is 6 ÷ 1/2.",
+          "Each cup holds 2 pieces of size 1/2.",
+          "There are 6 cups, so multiply: 6 x 2 = 12."
+        ],
+        "check": "Check: 12 pieces of 1/2 make 6, because 12 ÷ 2 = 6.",
+        "mistakes": {
+          "B": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q25",
@@ -2998,7 +3618,16 @@
         "correctAnswer": "A",
         "explanation": "10 x 2/1 = 20. There are 20 halves in 10.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/2 to get its reciprocal: 2/1, which is 2.",
+          "Multiply: 10 x 2 = 20."
+        ],
+        "check": "Check: there are 20 pieces of size 1/2 in 10.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q26",
@@ -3013,7 +3642,15 @@
         "correctAnswer": "D",
         "explanation": "A number times its reciprocal equals 1: 2/3 x 3/2 = 1, so the answer is 3/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Two numbers that multiply to make 1 are called reciprocals. So you need the reciprocal of 2/3.",
+          "Flip the fraction so the top and the bottom trade places: 2/3 becomes 3/2."
+        ],
+        "check": "Check: 2/3 x 3/2 = 6/6, which is 1.",
+        "mistakes": {
+          "B": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q27",
@@ -3028,7 +3665,16 @@
         "correctAnswer": "B",
         "explanation": "8 x 4/1 = 32. There are 32 fourths in 8.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/4 to get its reciprocal: 4/1, which is 4.",
+          "Multiply: 8 x 4 = 32."
+        ],
+        "check": "Check: there are 32 pieces of size 1/4 in 8.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q28",
@@ -3043,7 +3689,14 @@
         "correctAnswer": "D",
         "explanation": "Flip numerator and denominator: 6/5 becomes 5/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Flip the fraction so the top and the bottom trade places: 6/5 becomes 5/6."
+        ],
+        "check": "Check: 6/5 x 5/6 = 30/30, which is 1.",
+        "mistakes": {
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q29",
@@ -3058,7 +3711,13 @@
         "correctAnswer": "A",
         "explanation": "Each whole has five fifths, so 4 x 5 = 20.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "This asks how many pieces of size 1/5 fit in 4. That is 4 ÷ 1/5.",
+          "Each whole holds 5 pieces of size 1/5.",
+          "There are 4 wholes, so multiply: 4 x 5 = 20."
+        ],
+        "check": "Check: 20 pieces of 1/5 make 4, because 20 ÷ 5 = 4."
       },
       {
         "id": "1-4-q30",
@@ -3073,7 +3732,13 @@
         "correctAnswer": "B",
         "explanation": "Dividing by 1/3 means multiplying by its reciprocal 3/1: 6 x 3 = 18.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "The reciprocal of 1/3 is 3/1.",
+          "So 6 ÷ 1/3 becomes 6 x 3/1.",
+          "6 x 3 = 18."
+        ]
       },
       {
         "id": "1-4-q31",
@@ -3088,7 +3753,16 @@
         "correctAnswer": "C",
         "explanation": "1 x 10/1 = 10. There are 10 tenths in 1 whole.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/10 to get its reciprocal: 10/1, which is 10.",
+          "Multiply: 1 x 10 = 10."
+        ],
+        "check": "Check: there are 10 pieces of size 1/10 in 1.",
+        "mistakes": {
+          "A": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q32",
@@ -3103,7 +3777,15 @@
         "correctAnswer": "B",
         "explanation": "Flip 1/12 to get 12/1 = 12.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Flip the fraction so the top and the bottom trade places: 1/12 becomes 12/1.",
+          "12/1 is the same as 12."
+        ],
+        "check": "Check: 1/12 x 12/1 = 12/12, which is 1.",
+        "mistakes": {
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q33",
@@ -3118,7 +3800,16 @@
         "correctAnswer": "D",
         "explanation": "6 x 2/1 = 12. There are 12 halves in 6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/2 to get its reciprocal: 2/1, which is 2.",
+          "Multiply: 6 x 2 = 12."
+        ],
+        "check": "Check: there are 12 pieces of size 1/2 in 6.",
+        "mistakes": {
+          "C": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q34",
@@ -3133,7 +3824,13 @@
         "correctAnswer": "B",
         "explanation": "Each whole has seven sevenths, so 2 x 7 = 14.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "This asks how many pieces of size 1/7 fit in 2. That is 2 ÷ 1/7.",
+          "Each whole holds 7 pieces of size 1/7.",
+          "There are 2 wholes, so multiply: 2 x 7 = 14."
+        ],
+        "check": "Check: 14 pieces of 1/7 make 2, because 14 ÷ 7 = 2."
       },
       {
         "id": "1-4-q35",
@@ -3148,7 +3845,16 @@
         "correctAnswer": "C",
         "explanation": "9 x 3/1 = 27. There are 27 thirds in 9.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/3 to get its reciprocal: 3/1, which is 3.",
+          "Multiply: 9 x 3 = 27."
+        ],
+        "check": "Check: there are 27 pieces of size 1/3 in 9.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q36",
@@ -3163,7 +3869,15 @@
         "correctAnswer": "A",
         "explanation": "A number times its reciprocal equals 1: 3/5 x 5/3 = 1, so the answer is 5/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "Two numbers that multiply to make 1 are called reciprocals. So you need the reciprocal of 3/5.",
+          "Flip the fraction so the top and the bottom trade places: 3/5 becomes 5/3."
+        ],
+        "check": "Check: 3/5 x 5/3 = 15/15, which is 1.",
+        "mistakes": {
+          "B": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q37",
@@ -3178,7 +3892,16 @@
         "correctAnswer": "A",
         "explanation": "12 x 2/1 = 24. There are 24 halves in 12.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/2 to get its reciprocal: 2/1, which is 2.",
+          "Multiply: 12 x 2 = 24."
+        ],
+        "check": "Check: there are 24 pieces of size 1/2 in 12.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       },
       {
         "id": "1-4-q38",
@@ -3193,7 +3916,13 @@
         "correctAnswer": "A",
         "explanation": "Each whole contains many small pieces, so dividing by 1/5 (multiplying by 5) makes the answer larger.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard"
+        "difficulty": "hard",
+        "steps": [
+          "A unit fraction such as 1/5 is a piece smaller than 1.",
+          "Many small pieces fit in each whole. Five pieces of 1/5 fit in 1.",
+          "So the answer is larger than the number you started with.",
+          "Example: 2 ÷ 1/5 = 2 x 5 = 10."
+        ]
       },
       {
         "id": "1-4-q39",
@@ -3208,7 +3937,14 @@
         "correctAnswer": "C",
         "explanation": "Flip numerator and denominator: 8/3 becomes 3/8.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy"
+        "difficulty": "easy",
+        "steps": [
+          "Flip the fraction so the top and the bottom trade places: 8/3 becomes 3/8."
+        ],
+        "check": "Check: 8/3 x 3/8 = 24/24, which is 1.",
+        "mistakes": {
+          "A": "This is the same number you started with. The reciprocal is the flipped fraction."
+        }
       },
       {
         "id": "1-4-q40",
@@ -3223,7 +3959,16 @@
         "correctAnswer": "B",
         "explanation": "5 x 5/1 = 25. There are 25 fifths in 5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium"
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a fraction is the same as multiplying by its reciprocal.",
+          "Flip 1/5 to get its reciprocal: 5/1, which is 5.",
+          "Multiply: 5 x 5 = 25."
+        ],
+        "check": "Check: there are 25 pieces of size 1/5 in 5.",
+        "mistakes": {
+          "D": "This is what you get by dividing by the bottom number. Dividing by a fraction means multiplying by its reciprocal."
+        }
       }
     ]
   },
