@@ -21,59 +21,54 @@
           "passageId": "p1",
           "question": "As used in paragraph 2, the word \"shouldered\" most nearly means",
           "choices": {
-            "A": "rested quietly",
-            "B": "pushed forcefully",
-            "C": "whispered softly",
-            "D": "drifted slowly"
+            "A": "carried on its back",
+            "B": "brushed lightly past the glass",
+            "C": "slid slowly along the wall",
+            "D": "pressed hard against"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The sentence says the wind \"shouldered against the windows as if it meant to come inside,\" describing a forceful pushing motion, like a person ramming a shoulder against a door.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. In paragraph 2 the wind \"shouldered against the windows as if it meant to come inside\", so it pushed hard like a person shoving with a shoulder. The choice about carrying fails because nothing in the sentence is being carried.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
         {
           "id": "c1-s1-q2",
           "passageId": "p1",
-          "question": "Read this sentence from paragraph 2: \"She told herself this many times, the way you press on a sore tooth to see if it still hurts.\" What does this comparison reveal about Nora?",
+          "question": "Read this sentence from paragraph 2: \"She told herself this many times, the way you press on a sore tooth to see if it still hurts.\" What does this comparison show about Nora?",
           "choices": {
-            "A": "She is bored and looking for something to do.",
-            "B": "She keeps returning to a worry she cannot soothe.",
-            "C": "She is certain her father is safe on the mainland.",
+            "A": "She has a real toothache from the cold wind.",
+            "B": "She keeps going back to a worry she cannot ease.",
+            "C": "She is sure her father is safe and is just checking.",
             "D": "She is angry that her father left her alone."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. Pressing on a sore tooth is something a person does repeatedly even though it hurts, showing that Nora keeps returning to her fear about her father rather than being reassured by it.",
+          "explanation": "Option B is correct. People press on a sore tooth again and again even though it hurts, and Nora tells herself \"this many times\" that her father is safe without feeling better (paragraph 2). The choice about anger fails because nothing in the paragraph says she is angry.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s1-q3",
           "passageId": "p1",
-          "question": "In paragraph 3, the narrator writes, \"The thought of them was a hand at her back, pushing.\" What does this figurative language suggest?",
+          "question": "In paragraph 3, the narrator writes, \"The thought of them was a hand at her back, pushing.\" What does this figurative language show?",
           "choices": {
-            "A": "Someone is physically forcing Nora up the stairs.",
-            "B": "Nora feels driven to act by her concern for the ships.",
-            "C": "Nora is afraid to be touched during the storm.",
-            "D": "Nora wishes her father would push her to be braver."
-          },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. There is no real hand; the metaphor shows that worrying about the blind, trusting ships motivates and pushes Nora to climb the stairs and light the lamp.",
-          "standard": "ELA.6.R.3.1",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c1-s1-q4",
-          "passageId": "p1",
-          "question": "Which detail from the passage BEST supports the answer to the previous question?",
-          "choices": {
-            "A": "\"Ships would be out there in the black water, blind and trusting, expecting Sparrow Island to keep its promise.\"",
-            "B": "\"Her father had rowed to the mainland that morning for supplies and had not returned.\"",
-            "C": "\"The stairs that had been a game beside her father were now a mountain alone.\"",
-            "D": "\"He did not say she had been brave.\""
+            "A": "Worry for the ships makes Nora feel she must act.",
+            "B": "A real person is pushing Nora toward the stairs from behind.",
+            "C": "Nora wishes someone would push her to be braver than she is.",
+            "D": "Nora is afraid of being touched during the storm at night."
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. The image of blind, trusting ships expecting the island to keep its promise is exactly what drives Nora to act, supporting the idea that concern for the ships pushes her forward.",
-          "standard": "ELA.6.R.1.1",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "\"Her father had rowed to the mainland that morning for supplies and had not returned.\"",
+              "B": "\"By late afternoon the sky had turned the color of a bruise, and the wind shouldered against the windows as if it meant to come inside.\"",
+              "C": "\"Ships would be out there in the black water, blind and trusting, expecting Sparrow Island to keep its promise.\"",
+              "D": "\"He did not say she had been brave.\""
+            },
+            "correctAnswer": "C"
+          },
+          "explanation": "Part A: Option A is correct. There is no real hand; the metaphor shows that \"blind and trusting\" ships out in the dark push Nora to climb (paragraph 3). Part B: Option C is correct because it names the ships that Nora feels she must help. The choice about her father fails because it only describes the situation, not what pushes her to act.",
+          "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
@@ -81,13 +76,13 @@
           "passageId": "p1",
           "question": "As used in paragraph 4, the word \"bloomed\" most nearly means",
           "choices": {
-            "A": "burst into bright light",
-            "B": "grew flowers",
-            "C": "slowly faded",
-            "D": "made a loud noise"
+            "A": "grew petals on a green stem",
+            "B": "flickered and nearly went out",
+            "C": "turned from gold to white",
+            "D": "burst into bright light"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Although \"bloom\" usually describes a flower opening, here it describes the lamp suddenly opening into full, spreading light, since the next sentence says \"Light spilled out across the waves.\"",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. \"Bloom\" usually describes a flower, but here the sentence after it says \"Light spilled out across the waves in a steady golden road\", so the lamp burst into bright light (paragraph 4). The flower choice fails because the lamp is a flame, not a plant.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
@@ -96,28 +91,24 @@
           "passageId": "p1",
           "question": "Which theme is developed in the passage?",
           "choices": {
-            "A": "Courage means doing what is needed even when you are afraid.",
-            "B": "Children should never be left alone in a storm.",
-            "C": "Living on an island is more dangerous than living in a city.",
-            "D": "Hard work is more important than family."
+            "A": "Children are safest when they stay away from danger.",
+            "B": "Courage means doing what must be done, even while you are afraid.",
+            "C": "Island life makes people stronger than city life.",
+            "D": "A good job is worth more than time with family."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Nora is frightened and alone, yet she climbs the tower and lights the lamp to protect the ships, developing the theme that courage means acting despite fear.",
-          "standard": "ELA.6.R.1.2",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c1-s1-q7",
-          "passageId": "p1",
-          "question": "Which sentence from the passage BEST supports the theme identified in the previous question?",
-          "choices": {
-            "A": "\"Nora had lived on Sparrow Island her whole life.\"",
-            "B": "\"The stairs that had been a game beside her father were now a mountain alone.\" (paragraph 4)",
-            "C": "\"But the fourth caught, and she touched it to the wick the way she had watched a hundred times.\" (paragraph 4)",
-            "D": "\"He only looked up at the burning lamp, then at her.\" (paragraph 5)"
+          "correctAnswer": "B",
+          "partB": {
+            "question": "Select TWO sentences from the passage that best support the answer to Part A.",
+            "choices": {
+              "A": "\"Her father kept the light, and so the light, in a way, kept her.\"",
+              "B": "\"The stairs that had been a game beside her father were now a mountain alone.\"",
+              "C": "\"But the fourth caught, and she touched it to the wick the way she had watched a hundred times.\"",
+              "D": "\"When darkness fell, the lighthouse stayed dark too.\"",
+              "E": "\"Her father had rowed to the mainland that morning for supplies and had not returned.\""
+            },
+            "correctAnswer": ["B", "C"]
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Despite the fear shown by the failed matches and the lonely climb, Nora succeeds in lighting the lamp, directly showing courage carried through to action.",
+          "explanation": "Part A: Option B is correct. Nora is alone and frightened, yet \"She climbed\" and lit the lamp for the ships (paragraphs 3 and 4). Part B: Options B and C are correct. One shows how hard the climb is (\"a mountain alone\") and the other shows she kept trying until the match caught. The sentences about the keeper of the light, the dark lighthouse, and the missing father are background.",
           "standard": "ELA.6.R.1.2",
           "difficulty": "hard"
         },
@@ -127,14 +118,45 @@
           "question": "Read this sentence from paragraph 5: \"He only looked up at the burning lamp, then at her, and Nora understood that some things are too large for words to carry.\" What does the phrase \"too large for words to carry\" suggest about the father's feelings?",
           "choices": {
             "A": "He is too tired from rowing to speak.",
-            "B": "His pride and relief are too deep to express in speech.",
-            "C": "He is disappointed that Nora lit the lamp without him.",
-            "D": "He does not notice that the lamp is lit."
+            "B": "He is upset that Nora lit the lamp without him.",
+            "C": "His pride and relief are too deep for words, so he just looks at her.",
+            "D": "He is unsure whether Nora was right to climb alone."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The phrase compares feelings to a load too heavy for words to hold, suggesting the father's pride and relief are so strong that ordinary words cannot express them.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. He \"did not say she had been brave\", yet he looked at the lamp and then at her, showing feelings that words cannot hold (paragraph 5). The choice about tiredness fails because the text never says he is too tired to talk.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "hard"
+        },
+        {
+          "id": "c1-s1-q9",
+          "passageId": "p1",
+          "question": "How does Nora's father affect the plot even though he is away for most of the story?",
+          "choices": {
+            "A": "His failure to return leaves Nora alone, so she must light the lamp.",
+            "B": "His shouts from the boat tell Nora to climb the stairs and light the lamp.",
+            "C": "His warning about the storm makes Nora hide in the lighthouse until dawn.",
+            "D": "His return in paragraph 5 is what saves the ships from the storm."
+          },
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. When he does not come back, Nora \"understood, with a cold clarity, that no one was coming to light the lamp\" (paragraph 3), and she climbs. The choice about his return fails because the lamp is already lit by then.",
+          "standard": "ELA.6.R.1.1",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s1-q10",
+          "passageId": "p1",
+          "question": "Select TWO phrases from paragraph 2 in which the storm is described as if it were a person.",
+          "choices": {
+            "A": "\"The storm arrived without an invitation.\"",
+            "B": "\"By late afternoon the sky had turned the color of a bruise\"",
+            "C": "\"the wind shouldered against the windows as if it meant to come inside\"",
+            "D": "\"Her father had rowed to the mainland that morning for supplies and had not returned.\"",
+            "E": "\"Nora told herself he was simply waiting out the weather in some snug harbor.\""
+          },
+          "correctAnswer": ["A", "C"],
+          "explanation": "Options A and C are correct. A storm cannot be invited and wind cannot \"come inside\", so these phrases give the weather a person's actions, which makes it feel threatening (paragraph 2). The line about the sky and a bruise compares colors, so it does not treat the sky as a person.",
+          "standard": "ELA.6.R.3.1",
+          "difficulty": "medium"
         }
       ]
     },
@@ -156,58 +178,53 @@
           "passageId": "p1",
           "question": "As used in paragraph 1, the word \"output\" most nearly means",
           "choices": {
-            "A": "the amount produced",
-            "B": "a place to exit",
-            "C": "a loud sound",
-            "D": "a kind of map"
+            "A": "the door bees leave through",
+            "B": "the noise a hive makes",
+            "C": "the amount a hive produces",
+            "D": "the number of bees in a hive"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The paragraph compares one bee's tiny drop of nectar to a hive's hundreds of pounds of honey, so \"output\" refers to the total amount the hive produces.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The paragraph compares \"a tiny drop of nectar\" to \"hundreds of pounds of honey in a season\", so \"output\" means how much the hive produces (paragraph 1). The choice about a door fails because nothing in the sentence is about leaving.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "easy"
         },
         {
           "id": "c1-s2-q2",
           "passageId": "p1",
-          "question": "In paragraph 3, the author calls the waggle dance a \"symbolic communication.\" The word \"symbolic\" contains the root \"sym-/syn-,\" meaning \"together,\" and relates to symbols that stand for something else. Based on this, what does the author mean by \"symbolic communication\"?",
+          "question": "In paragraph 3, the author calls Karl von Frisch a \"biologist.\" The root \"bio\" means \"life.\" Based on this root and the paragraph, a biologist is a person who",
           "choices": {
-            "A": "communication that uses sounds",
-            "B": "communication in which motions stand for information",
-            "C": "communication that happens only in sunlight",
-            "D": "communication that bees are born already knowing"
+            "A": "studies stars and planets",
+            "B": "writes the life stories of famous people",
+            "C": "studies old books and records",
+            "D": "studies living things"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage explains that \"the motions stand for information just as words stand for ideas,\" so symbolic communication means movements that represent, or stand for, information.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. \"Bio\" means life, and the paragraph says \"The biologist Karl von Frisch spent years observing marked bees\" (paragraph 3), so he studied living things. The life-story choice fails because he watched bees; he did not write about people.",
           "standard": "ELA.6.V.1.2",
           "difficulty": "medium"
         },
         {
           "id": "c1-s2-q3",
           "passageId": "p1",
-          "question": "How does paragraph 2 mainly contribute to the development of ideas in the passage?",
+          "question": "How does paragraph 2 mainly add to the ideas in the passage?",
           "choices": {
-            "A": "It argues that the waggle dance is impossible to understand.",
-            "B": "It explains how the dance's movements carry specific information.",
-            "C": "It describes the life cycle of a honeybee from egg to adult.",
-            "D": "It compares honeybees to other dancing insects."
+            "A": "It explains how the dance's movements carry specific information.",
+            "B": "It argues that the dance is too complicated for anyone to understand.",
+            "C": "It describes how a scout bee grows from an egg into an adult.",
+            "D": "It compares the waggle dance to the signals other insects use."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 2 explains that the direction of the run tells which way to fly and the length of the waggle tells how far, showing how the dance carries specific information.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c1-s2-q4",
-          "passageId": "p1",
-          "question": "Which detail from the passage BEST supports the answer to the previous question?",
-          "choices": {
-            "A": "\"To human eyes this looks like aimless wiggling.\"",
-            "B": "\"The direction of the straight run, measured against the position of the sun, tells the other bees which way to fly. The length of the waggle tells them how far.\"",
-            "C": "\"She runs forward in a straight line while shaking, or waggling, her body.\"",
-            "D": "\"When a scout bee discovers a rich source of food, she returns to the dark interior of the hive.\""
+          "correctAnswer": "A",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "\"She runs forward in a straight line while shaking, or waggling, her body, then loops back to repeat the run. To human eyes this looks like aimless wiggling.\"",
+              "B": "\"The direction of the straight run, measured against the position of the sun, tells the other bees which way to fly. The length of the waggle tells them how far.\"",
+              "C": "\"When a scout bee discovers a rich source of food, she returns to the dark interior of the hive and begins to move in a precise pattern across the honeycomb. She runs forward in a straight line while shaking, or waggling, her body, then loops back to repeat the run.\"",
+              "D": "\"To human eyes this looks like aimless wiggling.\""
+            },
+            "correctAnswer": "B"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence directly states what each part of the dance communicates—direction and distance—supporting the idea that the movements carry specific information.",
+          "explanation": "Part A: Option A is correct. Paragraph 2 shows that each part of the dance means something. Part B: Option B is correct because it says what the direction and the length of the waggle tell the other bees. The sentence about \"aimless wiggling\" describes how the dance looks to people, not what it carries.",
           "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
@@ -216,13 +233,13 @@
           "passageId": "p1",
           "question": "As used in paragraph 4, the word \"energetically\" most nearly means",
           "choices": {
-            "A": "with great force and liveliness",
-            "B": "very quietly and slowly",
-            "C": "in a confused way",
-            "D": "with electricity"
+            "A": "in a calm and steady manner",
+            "B": "in a confused, wandering way",
+            "C": "with great liveliness",
+            "D": "for just a short amount of time"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The passage says the richer the source, the longer and more \"energetically\" she dances, and that this attracts the most followers, so it means with great force and liveliness.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The scout with the richer find dances \"longer and more energetically\", and that attracts followers (paragraph 4), so the word means with great liveliness. The calm choice fails because a calm dancer would not draw the most followers.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
@@ -231,13 +248,13 @@
           "passageId": "p1",
           "question": "What is the central idea of the passage?",
           "choices": {
-            "A": "Karl von Frisch was the most important scientist of his time.",
-            "B": "Honeybees produce more honey than any other insect.",
-            "C": "Honeybees use the waggle dance to share precise information and make group decisions.",
-            "D": "Insects cannot solve problems without a spoken language."
+            "A": "Honeybees share exact information through the waggle dance and use it to make decisions together.",
+            "B": "Karl von Frisch proved honeybees are the smartest insects.",
+            "C": "A hive makes good honey when it has many scout bees.",
+            "D": "Bees need a large brain and a spoken language to cooperate."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. The passage explains how the waggle dance communicates direction and distance and helps the hive reach agreement, making this the central idea.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. The passage explains what the dance tells the hive in paragraph 2 and ends paragraph 4 with \"the best information attracts the most followers\". The choice about Karl von Frisch fails because he appears only in paragraph 3 as the scientist who proved the dance guides the hive.",
           "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
@@ -246,29 +263,44 @@
           "passageId": "p1",
           "question": "In paragraph 5, the author describes the hive's communication as \"a quiet conversation, carried out in the dark.\" Select TWO statements that explain why the author uses this description.",
           "choices": {
-            "A": "It emphasizes that the dance takes place inside the dark hive.",
+            "A": "It stresses that the dance takes place inside the dark hive.",
             "B": "It suggests that bees are afraid of bright light.",
-            "C": "It compares the silent dance to a form of talking, even without words.",
-            "D": "It proves that bees can speak a human language.",
-            "E": "It explains that bees only communicate at night."
+            "C": "It treats the wordless dance like people talking.",
+            "D": "It shows that bees speak a human language.",
+            "E": "It says bees can talk only after the sun goes down."
           },
           "correctAnswer": ["A", "C"],
-          "explanation": "Options A and C are correct. The phrase reminds readers that the dance happens inside the dark hive (A) and frames the wordless dance as a kind of conversation, or talking (C). The passage never says bees fear light, speak human language, or communicate only at night.",
+          "explanation": "Options A and C are correct. Paragraph 2 says the scout \"returns to the dark interior of the hive\", and calling the dance a \"conversation\" shows that movement can work like talking. Nothing in the passage says bees fear light, speak like people, or talk only at night.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "hard"
         },
         {
           "id": "c1-s2-q8",
           "passageId": "p1",
-          "question": "Based on paragraph 4, why is it accurate to say the hive reaches decisions without a leader giving orders?",
+          "question": "How does paragraph 4 help develop the central idea that honeybees work together?",
           "choices": {
-            "A": "Because the queen bee secretly chooses the food source for everyone.",
-            "B": "Because the best food source attracts the most dancers and therefore the most followers.",
-            "C": "Because all the bees fly to every food source at the same time.",
-            "D": "Because bees ignore the waggle dance when choosing food."
+            "A": "It shows that one leader bee sends the others to each food source.",
+            "B": "It shows the hive follows the dancers with the best information, not a leader's orders.",
+            "C": "It shows that scouts must test each source before the hive picks.",
+            "D": "It shows that the first scout to dance decides for the hive."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 4 states that the hive agrees \"not because one bee gives orders, but because the best information attracts the most followers,\" so the richest source draws the most dancers and followers.",
+          "explanation": "Option B is correct. Paragraph 4 says the hive reaches agreement \"not because one bee gives orders, but because the best information attracts the most followers\". The choice about a leader fails because the paragraph says no bee gives orders.",
+          "standard": "ELA.6.R.2.2",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s2-q9",
+          "passageId": "p1",
+          "question": "In paragraph 3, Karl von Frisch \"spent years observing marked bees before he convinced the scientific world that the dance truly guides the hive.\" What type of reasoning did he use?",
+          "choices": {
+            "A": "Deductive reasoning, because he started with a general rule and applied it to one bee.",
+            "B": "Abductive reasoning, because he used a pattern in a few cases to guess about all insects.",
+            "C": "A personal attack, because he said the doubters were foolish.",
+            "D": "Inductive reasoning, because many specific observations led him to a broad conclusion."
+          },
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. He \"spent years observing marked bees\" and then reached a broad conclusion about the dance (paragraph 3), which fits inductive reasoning: it starts from specific observations. The deductive choice fails because he did not start from a general rule.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "hard"
         }
@@ -296,15 +328,15 @@
         {
           "id": "c1-s3-q1",
           "passageId": "p1",
-          "question": "As used in paragraph 2 of Passage 1, the word \"washes out\" most nearly means",
+          "question": "As used in paragraph 2 of Passage 1, the phrase \"washes out\" most nearly means",
           "choices": {
-            "A": "cleans thoroughly",
+            "A": "cleans away the dirt",
             "B": "makes hard to see",
-            "C": "floods with water",
-            "D": "brightens sharply"
+            "C": "pours water over",
+            "D": "makes much brighter"
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. The sky glow \"scatters in the atmosphere and washes out the fainter stars,\" meaning it makes the faint stars hard or impossible to see, not clean or flood them.",
+          "explanation": "Option B is correct. The glow \"scatters in the atmosphere and washes out the fainter stars\", so the stars are still there but are hard to see (paragraph 2). The choice about brightness fails because the glow hides the stars; it does not make them brighter.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
@@ -313,13 +345,23 @@
           "passageId": "p2",
           "question": "In paragraph 1 of Passage 2, Dr. Okafor writes that the city glow \"looks like a curtain slowly being drawn across a window.\" What does this comparison help the reader understand?",
           "choices": {
-            "A": "Astronomers prefer to work indoors near windows.",
-            "B": "City light gradually blocks the view of the stars.",
-            "C": "The night sky is decorated like a room.",
-            "D": "Curtains can be used to protect telescopes."
+            "A": "The night sky is getting darker.",
+            "B": "Astronomers must close their windows at night.",
+            "C": "City light slowly hides the stars from view.",
+            "D": "Telescopes need to be covered with cloth."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. A curtain drawn across a window slowly blocks the view; the comparison shows that growing city light gradually hides the stars from astronomers.",
+          "correctAnswer": "C",
+          "partB": {
+            "question": "Which sentence from Passage 2 best supports the answer to Part A?",
+            "choices": {
+              "A": "\"Each year the curtain creeps a little farther, and a few more faint galaxies vanish behind it.\"",
+              "B": "\"I have spent thirty years studying the stars from mountaintop observatories, and I want to tell you what the glow of a distant city looks like to an astronomer.\"",
+              "C": "\"People sometimes ask why this matters when we have powerful telescopes and space probes.\"",
+              "D": "\"There is reason for hope.\""
+            },
+            "correctAnswer": "A"
+          },
+          "explanation": "Part A: Option C is correct. A curtain drawn across a window slowly blocks the view, so the comparison shows light hiding the stars. Part B: Option A is correct because it says the curtain creeps farther and \"a few more faint galaxies vanish behind it\" (paragraph 1). The darker-sky choice fails because the passage says the glow is growing.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
@@ -328,90 +370,104 @@
           "passageId": "p2",
           "question": "In paragraph 2 of Passage 2, the author compares a faint galaxy's signal to \"a whisper in a noisy room.\" What point does this comparison support?",
           "choices": {
-            "A": "Astronomers must stay silent while observing.",
-            "B": "A bright sky drowns out the faint light of distant galaxies.",
-            "C": "Telescopes are too weak to detect any galaxies.",
-            "D": "Distant galaxies make sounds that are hard to hear."
+            "A": "Astronomers must stay as quiet as possible while they work at night.",
+            "B": "Telescopes are too weak to find the galaxies in the night sky.",
+            "C": "Distant galaxies give off sounds that are hard to hear on Earth.",
+            "D": "A bright sky drowns out the faint light of galaxies."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Just as a whisper is lost in a noisy room, the faint light of a distant galaxy is lost against a glowing background sky, so a bright sky drowns out the faint signal.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. A whisper is lost in a noisy room just as \"the faint signal of a distant galaxy is drowned out\" by a glowing sky (paragraph 2). The choice about weak telescopes fails because she says the problem is the bright background.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s3-q4",
-          "passageId": "p2",
-          "question": "Which idea is supported by BOTH passages?",
-          "choices": {
-            "A": "Light pollution is harming sea turtle hatchlings.",
-            "B": "Light pollution can be reduced through simple actions like shielding and turning off lights.",
-            "C": "Powerful telescopes have completely solved the problem of city light.",
-            "D": "Most people in North America can still see the Milky Way."
+          "passageId": "p1",
+          "question": "Decide which passage each statement about the author matches.",
+          "table": {
+            "columns": ["Passage 1", "Passage 2", "Both"],
+            "rows": [
+              {
+                "text": "The author uses facts about sea turtles and birds to show harm.",
+                "answer": 0
+              },
+              {
+                "text": "The author writes as someone who has studied stars for thirty years.",
+                "answer": 1
+              },
+              {
+                "text": "The author says simple changes to lighting can help with the problem.",
+                "answer": 2
+              },
+              {
+                "text": "The author explains why a bright sky makes it hard for telescopes to work.",
+                "answer": 1
+              }
+            ]
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Passage 1 says shielded fixtures, dimmer bulbs, and turning off lights can bring stars back, and Passage 2 describes communities adopting downward lights, warmer bulbs, and switching lights off. Only B appears in both; the turtle detail is only in Passage 1.",
-          "standard": "ELA.6.R.2.4",
+          "explanation": "Passage 1 uses facts about sea turtles and migrating birds in paragraph 3, and Passage 2 says \"I have spent thirty years studying the stars\" (paragraph 1). Both say simple changes can help: Passage 1 mentions \"simply turning off unnecessary lights\" and Passage 2 says \"The remedy is not complicated\". Only Passage 2 says \"even our best instruments struggle against a bright sky\" (paragraph 2).",
+          "standard": "ELA.6.R.2.3",
           "difficulty": "hard"
         },
         {
           "id": "c1-s3-q5",
-          "passageId": "p1",
-          "question": "How does Passage 2 approach the topic of light pollution DIFFERENTLY than Passage 1?",
+          "passageId": "p2",
+          "question": "In paragraph 1 of Passage 2, the author writes, \"I have spent thirty years studying the stars from mountaintop observatories.\" Which appeal does this sentence mainly make?",
           "choices": {
-            "A": "Passage 2 focuses on the personal experience of an astronomer, while Passage 1 gives a broad overview of causes and effects.",
-            "B": "Passage 2 argues that light pollution cannot be fixed, while Passage 1 says it can.",
-            "C": "Passage 2 ignores science, while Passage 1 is entirely scientific.",
-            "D": "Passage 2 is about sea turtles, while Passage 1 is about telescopes."
+            "A": "Logos, because it gives a number that proves her main point about light.",
+            "B": "Pathos, because it makes readers feel sorry for her hard work on mountains.",
+            "C": "Ethos, because it shows she has long experience and can be trusted.",
+            "D": "Logos, because it explains how telescopes gather light from far away."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Passage 2 is written as a personal letter from an astronomer who shares her own memories and work, while Passage 1 broadly explains the causes and effects of light pollution. Both, however, agree it can be fixed.",
-          "standard": "ELA.6.R.2.4",
-          "difficulty": "hard"
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Naming \"thirty years\" of work at observatories shows she is an expert, which builds trust (paragraph 1). The pathos choice fails because the sentence does not try to make readers feel sad.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "medium"
         },
         {
           "id": "c1-s3-q6",
           "passageId": "p1",
-          "question": "Select TWO statements that are supported by information in BOTH Passage 1 and Passage 2.",
+          "question": "Select TWO ideas that are developed in BOTH Passage 1 and Passage 2.",
           "choices": {
-            "A": "Many people today cannot see the full Milky Way because of artificial light.",
+            "A": "Bright city lights make stars harder to see.",
             "B": "Light pollution can be reduced by aiming lights downward.",
-            "C": "Migrating birds collide with buildings because of city lights.",
-            "D": "Telescopes in space have ended the need for dark skies.",
-            "E": "Astronomers can no longer study the universe at all."
+            "C": "Light pollution confuses migrating birds and sea turtle hatchlings.",
+            "D": "Space telescopes mean that dark skies are no longer needed.",
+            "E": "Astronomers can no longer study the universe."
           },
           "correctAnswer": ["A", "B"],
-          "explanation": "Options A and B are correct. Both passages note that city light hides the Milky Way (Passage 1 paragraph 1; Passage 2 paragraph 3) and both recommend pointing lights downward as a fix (Passage 1 paragraph 4; Passage 2 paragraph 4). The bird detail appears only in Passage 1, and D and E are contradicted by the texts.",
-          "standard": "ELA.6.R.2.4",
+          "explanation": "Options A and B are correct. Both passages say city light hides the stars (\"washes out the fainter stars\" in Passage 1 paragraph 2; \"a few more faint galaxies vanish behind it\" in Passage 2 paragraph 1) and both name downward-pointing lights as a fix (\"point light downward\" in Passage 1 paragraph 4; \"lights that shine downward\" in Passage 2 paragraph 4). The animal harm appears only in Passage 1.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "hard"
         },
         {
           "id": "c1-s3-q7",
           "passageId": "p2",
-          "question": "In paragraph 3 of Passage 2, the author says seeing the Milky Way created a feeling of \"smallness and belonging at once.\" What does this phrase suggest about the experience?",
+          "question": "In paragraph 3 of Passage 2, the author says seeing the Milky Way gave her a feeling of \"smallness and belonging at once.\" As used here, this phrase most nearly means",
           "choices": {
-            "A": "It made her feel both tiny in the universe and connected to it.",
-            "B": "It made her feel crowded and uncomfortable.",
-            "C": "It convinced her to stop studying astronomy.",
-            "D": "It frightened her so badly she ran inside."
+            "A": "she felt crowded under so many stars",
+            "B": "she felt tiny in the universe but also connected to something bigger than herself",
+            "C": "she felt too small to become a scientist like her teachers",
+            "D": "she felt afraid and wanted to go back inside the house"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. \"Smallness and belonging at once\" describes feeling tiny against the vast sky yet part of it, which is why she calls it part of what makes us human.",
-          "standard": "ELA.6.R.3.1",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. She says the sight \"stopped me where I stood\" and calls the feeling part of \"what makes us human\" (paragraph 3), so it is a mix of feeling small and feeling part of something big. The fear choice fails because the paragraph describes wonder, not fright.",
+          "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
         {
           "id": "c1-s3-q8",
           "passageId": "p1",
-          "question": "Both authors end their passages on a hopeful note. Which reason for hope is shared by BOTH passages?",
+          "question": "Which statement best compares the authors' purposes in the two passages?",
           "choices": {
-            "A": "Wasted light disappears the moment lights are turned off or shielded.",
-            "B": "Scientists have invented a new type of star.",
-            "C": "Sea turtles have learned to ignore artificial light.",
-            "D": "Cities have agreed to remove all streetlights permanently."
+            "A": "Passage 1 mainly explains the causes and harms of light pollution; Passage 2 mainly tells a personal story about why dark skies matter.",
+            "B": "Passage 1 mainly tells personal memories; Passage 2 mainly lists causes and harms.",
+            "C": "Passage 1 argues that light pollution cannot be fixed; Passage 2 argues that it can be.",
+            "D": "Both passages mainly entertain readers with stories about animals."
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. Passage 1 says wasted light disappears the instant we flip a switch, and Passage 2 describes the glow stopping once communities shielded and switched off lights, so both point to the quick reversibility of light pollution as the reason for hope.",
-          "standard": "ELA.6.R.2.4",
+          "explanation": "Option A is correct. Passage 1 explains the cause in \"The cause is a kind of pollution most people never think about\" (paragraph 2) and the harm to animals, while Passage 2 says \"I do not write only as a scientist\" and shares her own memory (paragraph 3). The choice that says it cannot be fixed fails because both passages end with hope.",
+          "standard": "ELA.6.R.2.3",
           "difficulty": "hard"
         }
       ]
@@ -425,7 +481,7 @@
           "id": "p1",
           "title": "The Inventor No One Remembers",
           "author": "Lena Whitfield",
-          "text": "Paragraph 1: Some inventions are so woven into daily life that we forget they were ever invented at all. Eyeglasses are one of them. Roughly one in four people on Earth wears them, yet almost no one can name the person who first slid two curved pieces of glass before a pair of failing eyes. The strange truth is that history has misplaced the inventor of one of its most important tools.\n\nParagraph 2: We do know roughly when and where it happened. Eyeglasses appeared in northern Italy around the year 1290. A preacher named Giordano da Pisa mentioned them in a sermon in 1306, calling their invention recent and praising it as one of the most useful arts ever discovered. But Giordano did not name the inventor, and no document from the time clearly credits anyone. The breakthrough seems to have emerged quietly from the glassmaking workshops of Venice and Pisa, where craftsmen experimented endlessly with the bending of light.\n\nParagraph 3: This anonymity was not an accident. Medieval craftsmen often kept their methods secret, because a clever technique could feed a family for generations. A glassmaker who discovered how to grind a lens that sharpened blurry print had little reason to publish his name and every reason to guard the recipe. Knowledge that today would earn a patent was then a closely held treasure, whispered from master to apprentice behind workshop doors.\n\nParagraph 4: The consequences of this humble invention were enormous. Before eyeglasses, a scholar's working life often ended when his eyesight failed, usually in middle age. Suddenly, thinkers could read and write for decades longer. Some historians argue that eyeglasses helped fuel the explosion of learning that followed, by keeping experienced minds at work. A small pair of lenses, made by a forgotten hand, may have quietly extended the productive life of an entire civilization.\n\nParagraph 5: There is a lesson in this forgotten inventor. We tend to imagine progress as the work of famous geniuses whose names fill our textbooks. But much of what shapes our lives was built by anonymous people solving practical problems—craftsmen and tinkerers whose names dissolved into time, even as their inventions endured. The next time you clean a pair of glasses, you are holding the work of a stranger who changed the world and asked for no credit at all."
+          "text": "Paragraph 1: Some inventions are so woven into daily life that we forget they were ever invented at all. Eyeglasses are one of them. Millions of people wear them every day, yet almost no one can name the person who first slid two curved pieces of glass before a pair of failing eyes. The strange truth is that history has misplaced the inventor of one of its most important tools.\n\nParagraph 2: We do know roughly when and where it happened. Eyeglasses appeared in northern Italy around the year 1290. A preacher named Giordano da Pisa mentioned them in a sermon in 1306, calling their invention recent and praising it as one of the most useful arts ever discovered. But Giordano did not name the inventor, and no document from the time clearly credits anyone. The breakthrough seems to have emerged quietly from the glassmaking workshops of Venice and Pisa, where craftsmen experimented endlessly with the bending of light.\n\nParagraph 3: This anonymity was not an accident. Medieval craftsmen often kept their methods secret, because a clever technique could feed a family for generations. A glassmaker who discovered how to grind a lens that sharpened blurry print had little reason to publish his name and every reason to guard the recipe. Knowledge that today would earn a patent was then a closely held treasure, whispered from master to apprentice behind workshop doors.\n\nParagraph 4: The consequences of this humble invention were enormous. Before eyeglasses, a scholar's working life often ended when his eyesight failed, usually in middle age. Suddenly, thinkers could read and write for decades longer. Some historians argue that eyeglasses helped fuel the explosion of learning that followed, by keeping experienced minds at work. A small pair of lenses, made by a forgotten hand, may have quietly extended the productive life of an entire civilization.\n\nParagraph 5: There is a lesson in this forgotten inventor. We tend to imagine progress as the work of famous geniuses whose names fill our textbooks. But much of what shapes our lives was built by anonymous people solving practical problems—craftsmen and tinkerers whose names dissolved into time, even as their inventions endured. The next time you clean a pair of glasses, you are holding the work of a stranger who changed the world and asked for no credit at all."
         }
       ],
       "questions": [
@@ -435,27 +491,27 @@
           "question": "In paragraph 2, the author describes eyeglasses as one of the most useful \"arts ever discovered.\" As used in this sentence, the word \"arts\" most nearly means",
           "choices": {
             "A": "paintings and drawings",
-            "B": "skills or crafts",
-            "C": "schools that teach",
-            "D": "pieces of music"
+            "B": "subjects taught in school",
+            "C": "shows put on a stage",
+            "D": "skills or crafts"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. In context, \"arts\" refers to useful skills or crafts that are discovered and practiced, like glassmaking, not to paintings, schools, or music.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. The sentence is about the \"glassmaking workshops of Venice and Pisa\", so \"arts\" means skills or crafts that people discover and practice (paragraph 2). The painting choice fails because nothing in the paragraph is about pictures.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
         {
           "id": "c1-s4-q2",
           "passageId": "p1",
-          "question": "In paragraph 3, the author uses the word \"anonymity.\" The Greek root \"onym\" means \"name,\" and the prefix \"an-\" means \"without.\" Based on these word parts, what does \"anonymity\" mean?",
+          "question": "In paragraph 3, the author uses the word \"anonymity.\" The root \"nym\" means \"name,\" and the beginning \"an-\" means \"without.\" Based on these word parts and the paragraph, what does \"anonymity\" mean?",
           "choices": {
-            "A": "the state of being famous",
-            "B": "the state of having no known name",
-            "C": "the act of naming something",
-            "D": "the quality of being ancient"
+            "A": "the state of having no known name",
+            "B": "the state of using a false name",
+            "C": "the state of being named after a famous person",
+            "D": "the state of being very famous"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. With \"an-\" meaning without and \"onym\" meaning name, \"anonymity\" means the state of being without a known name, which fits the passage's point that no one knows who invented eyeglasses.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. \"An-\" (without) plus \"nym\" (name) gives having no name, and the passage says \"no document from the time clearly credits anyone\" (paragraph 2) and that craftsmen kept their methods secret (paragraph 3). The false-name choice fails because nobody is said to have used a false name; the inventor is simply unnamed.",
           "standard": "ELA.6.V.1.2",
           "difficulty": "medium"
         },
@@ -464,29 +520,24 @@
           "passageId": "p1",
           "question": "Why does the author most likely describe the inventor's knowledge in paragraph 3 as \"a closely held treasure\"?",
           "choices": {
-            "A": "To show that the inventor was very wealthy.",
-            "B": "To emphasize that the technique was valuable and kept secret on purpose.",
-            "C": "To prove that eyeglasses were made of gold and jewels.",
-            "D": "To suggest the knowledge was buried in the ground."
+            "A": "To show that the inventor grew rich selling eyeglasses across Italy.",
+            "B": "To show that the technique was valuable to the glassmakers and was kept secret on purpose.",
+            "C": "To suggest the knowledge was written down and locked in a vault.",
+            "D": "To prove that early eyeglasses were made with real gold."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. The metaphor of a treasure shows the lens-grinding technique was valuable, and the paragraph explains craftsmen guarded it as a secret, so it was deliberately kept hidden.",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "\"A glassmaker who discovered how to grind a lens that sharpened blurry print had little reason to publish his name and every reason to guard the recipe.\"",
+              "B": "\"Eyeglasses appeared in northern Italy around the year 1290.\"",
+              "C": "\"Some historians argue that eyeglasses helped fuel the explosion of learning that followed, by keeping experienced minds at work. A small pair of lenses, made by a forgotten hand, may have quietly extended the productive life of an entire civilization.\"",
+              "D": "\"Before eyeglasses, a scholar's working life often ended when his eyesight failed, usually in middle age.\""
+            },
+            "correctAnswer": "A"
+          },
+          "explanation": "Part A: Option B is correct. A treasure is something valuable that is guarded, and the paragraph says craftsmen kept methods secret. Part B: Option A is correct because it says the glassmaker had \"every reason to guard the recipe\". The sentence about 1290 gives a date, and the one about scholars tells what glasses changed later; neither explains the treasure.",
           "standard": "ELA.6.R.3.1",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c1-s4-q4",
-          "passageId": "p1",
-          "question": "Which detail from the passage BEST supports the answer to the previous question?",
-          "choices": {
-            "A": "\"Eyeglasses appeared in northern Italy around the year 1290.\"",
-            "B": "\"A glassmaker who discovered how to grind a lens that sharpened blurry print had little reason to publish his name and every reason to guard the recipe.\"",
-            "C": "\"Roughly one in four people on Earth wears them.\"",
-            "D": "\"Some historians argue that eyeglasses helped fuel the explosion of learning that followed.\""
-          },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence directly explains that the glassmaker had every reason to guard the recipe, supporting the idea that the valuable technique was deliberately kept secret.",
-          "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
         {
@@ -494,13 +545,13 @@
           "passageId": "p1",
           "question": "As used in paragraph 5, the word \"endured\" most nearly means",
           "choices": {
-            "A": "lasted over time",
-            "B": "suffered pain",
-            "C": "disappeared quickly",
-            "D": "became famous"
+            "A": "suffered great pain",
+            "B": "faded out of memory",
+            "C": "lasted over time",
+            "D": "became more famous"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The sentence contrasts names that \"dissolved into time\" with inventions that \"endured,\" so \"endured\" means lasted over time.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The sentence says the names \"dissolved into time, even as their inventions endured\", so the inventions lasted while the names were lost (paragraph 5). The fading choice fails because it describes the names, not the inventions.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
@@ -509,44 +560,60 @@
           "passageId": "p1",
           "question": "What is the central idea of the passage?",
           "choices": {
-            "A": "Eyeglasses were invented in Venice by Giordano da Pisa.",
-            "B": "Important inventions are sometimes created by anonymous people who receive no credit.",
-            "C": "Medieval craftsmen were dishonest about their work.",
-            "D": "People today wear eyeglasses more than ever before."
+            "A": "Eyeglasses were invented by a preacher named Giordano da Pisa in the year 1306.",
+            "B": "Medieval craftsmen kept their methods secret because they were dishonest.",
+            "C": "Eyeglasses are the only useful tool people have ever invented.",
+            "D": "Important inventions can come from people whose names were never recorded."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage repeatedly stresses that eyeglasses, a world-changing invention, came from a forgotten, unnamed craftsman, developing the idea that important inventions can come from anonymous people.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 1 says \"history has misplaced the inventor of one of its most important tools\", and paragraph 5 says many world-changing inventions came from \"anonymous people solving practical problems\". The Giordano choice fails because he only mentioned eyeglasses and \"did not name the inventor\".",
           "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c1-s4-q7",
           "passageId": "p1",
-          "question": "In paragraph 4, the author writes that eyeglasses \"may have quietly extended the productive life of an entire civilization.\" What does the author mean by this statement?",
+          "question": "In paragraph 4, the author writes that eyeglasses \"may have quietly extended the productive life of an entire civilization.\" What does this statement mean?",
           "choices": {
-            "A": "Eyeglasses made people live to be hundreds of years old.",
-            "B": "Eyeglasses allowed scholars to keep working and learning for many more years.",
-            "C": "Eyeglasses were worn by every person in the civilization.",
-            "D": "Eyeglasses replaced the need for books entirely."
+            "A": "Glasses made books cheaper so more people could afford to read them.",
+            "B": "Glasses made people healthy enough to live to be a hundred years old.",
+            "C": "Glasses let scholars keep reading, writing, and working for many more years.",
+            "D": "Glasses were worn by young and old people in the civilization."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The paragraph explains that before glasses a scholar's work often ended when eyesight failed, but glasses let thinkers read and write for decades longer, extending their productive working years.",
-          "standard": "ELA.6.R.2.4",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The paragraph says that before glasses \"a scholar's working life often ended when his eyesight failed\", and afterward \"thinkers could read and write for decades longer\". The cheaper-books choice fails because the paragraph never mentions the cost of books.",
+          "standard": "ELA.6.V.1.3",
           "difficulty": "hard"
         },
         {
           "id": "c1-s4-q8",
           "passageId": "p1",
-          "question": "How does paragraph 5 contribute to the author's overall purpose?",
+          "question": "How does paragraph 5 add to the passage as a whole?",
           "choices": {
-            "A": "It introduces a new invention unrelated to eyeglasses.",
-            "B": "It broadens the story of eyeglasses into a larger point about who really drives progress.",
-            "C": "It argues that famous geniuses deserve all the credit for progress.",
-            "D": "It explains exactly how a lens is ground and shaped."
+            "A": "It adds a new invention that has nothing to do with eyeglasses.",
+            "B": "It turns one example into a larger point about who drives progress.",
+            "C": "It argues that famous geniuses deserve credit for progress.",
+            "D": "It explains step by step how a glassmaker grinds and shapes each lens."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 5 moves from the single example of eyeglasses to the wider claim that much progress comes from anonymous problem-solvers, supporting the author's purpose of honoring unknown inventors.",
-          "standard": "ELA.6.R.2.3",
+          "explanation": "Option B is correct. Paragraph 5 moves from one example to a wider lesson: \"We tend to imagine progress as the work of famous geniuses\", but much was built by \"anonymous people\". The geniuses choice fails because the author says the opposite.",
+          "standard": "ELA.6.R.2.1",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s4-q9",
+          "passageId": "p1",
+          "question": "Select TWO ways the author builds the idea that the inventor of eyeglasses stayed unknown.",
+          "choices": {
+            "A": "By explaining that the sermon in 1306 praised eyeglasses but did not name the inventor",
+            "B": "By explaining that craftsmen guarded their methods as secrets",
+            "C": "By explaining how a lens is ground, step by step",
+            "D": "By comparing eyeglasses with other inventions of the same century",
+            "E": "By listing famous scholars who wore glasses"
+          },
+          "correctAnswer": ["A", "B"],
+          "explanation": "Options A and B are correct. Paragraph 2 says \"Giordano did not name the inventor\", and paragraph 3 explains that craftsmen \"kept their methods secret\". The passage never describes grinding a lens step by step or lists famous scholars.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "hard"
         }
       ]
@@ -570,12 +637,12 @@
           "question": "As used in paragraph 3, the phrase \"fierce with purpose\" most nearly describes Aisha as",
           "choices": {
             "A": "determined and full of energy",
-            "B": "frightened and unsure",
-            "C": "angry at her brother",
-            "D": "tired and ready to quit"
+            "B": "frightened and unsure of herself",
+            "C": "annoyed with her brother again",
+            "D": "tired and ready to quit for the day"
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. Aisha is \"already dragging the table outside\" to set up the stand one last time, showing she is determined and energetic, not frightened, angry, or tired.",
+          "explanation": "Option A is correct. Aisha is \"already dragging the table outside\", so she is working hard to set up the stand one more time (paragraph 3). The annoyed choice fails because she is helping Jamal, not fighting with him.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "easy"
         },
@@ -584,13 +651,13 @@
           "passageId": "p1",
           "question": "In paragraph 3, the author writes that the orange cones stood \"like a fence around something already gone.\" What does this comparison suggest about how Jamal feels?",
           "choices": {
-            "A": "He is excited about the new street being built.",
-            "B": "He feels the corner he loves is already lost to him.",
-            "C": "He is worried the cones will be stolen.",
-            "D": "He thinks the construction crew works too slowly."
+            "A": "He thinks the cones will keep customers away from the stand.",
+            "B": "He is happy that a new street is finally being built here.",
+            "C": "He feels the corner he loves is already lost, even before it is torn up.",
+            "D": "He thinks the crew is working too slowly on the street."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. A fence around \"something already gone\" suggests Jamal feels the corner is lost before it is even torn up, matching his sadness that this is the last day.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. A fence around \"something already gone\" shows that Jamal feels the corner is lost before it is torn up (paragraph 3). The choice about customers fails because the comparison is about loss, not about sales.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
@@ -599,44 +666,39 @@
           "passageId": "p1",
           "question": "What is the central theme of the passage?",
           "choices": {
-            "A": "Running a business is the best way to earn money.",
-            "B": "Cities should never tear up old streets.",
-            "C": "Younger siblings are usually braver than older ones.",
-            "D": "The value of a place often comes from the people and memories tied to it."
+            "A": "A lemonade stand is the best way for a child to earn money.",
+            "B": "A place matters because of the people and memories tied to it.",
+            "C": "Cities should never tear up old streets that people love to visit.",
+            "D": "Younger children are usually braver than older brothers and sisters."
           },
-          "correctAnswer": "D",
-          "explanation": "Option D is correct. Jamal cannot explain why the stand matters until the neighbors gather to say goodbye, and he realizes the corner mattered because of the people and memories, not the lemonade or the money.",
+          "correctAnswer": "B",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "\"The heat pressed down like a heavy blanket.\"",
+              "B": "\"He liked the way strangers slowed down when they saw the hand-painted sign\"",
+              "C": "\"You can set up somewhere else.\"",
+              "D": "\"They did not really come for the lemonade.\""
+            },
+            "correctAnswer": "D"
+          },
+          "explanation": "Part A: Option B is correct. Jamal \"could not explain why\" the stand mattered (paragraph 2), and the neighbors show it: \"They came to say goodbye to the corner, and to him\" (paragraph 4). Part B: Option D is correct because \"They did not really come for the lemonade\", so the place and the people mattered most. The sentence about the heat describes the weather, not the theme.",
           "standard": "ELA.6.R.1.2",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c1-s5-q4",
-          "passageId": "p1",
-          "question": "Which sentence from the passage BEST supports the theme identified in the previous question?",
-          "choices": {
-            "A": "\"The heat pressed down like a heavy blanket.\"",
-            "B": "\"He liked the way strangers slowed down when they saw the hand-painted sign.\"",
-            "C": "\"They did not really come for the lemonade... They came to say goodbye to the corner, and to him.\"",
-            "D": "\"You can set up somewhere else.\""
-          },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. This sentence directly states that people came for the corner and for Jamal, not the lemonade, supporting the theme that the place's value came from people and memories.",
-          "standard": "ELA.6.R.1.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s5-q5",
           "passageId": "p1",
-          "question": "From whose point of view is the story told?",
+          "question": "In paragraph 4, how does Mr. Okonkwo's arrival with his neighbors affect the events of the story?",
           "choices": {
-            "A": "Aisha's first-person point of view",
-            "B": "Mr. Okonkwo's first-person point of view",
-            "C": "A third-person narrator who reveals Jamal's thoughts and feelings",
-            "D": "A third-person narrator who knows every character's thoughts equally"
+            "A": "It makes Jamal decide to move the stand to a new corner of town.",
+            "B": "It makes the city agree to leave the corner open for one more year.",
+            "C": "It turns an empty afternoon into a busy goodbye for Jamal.",
+            "D": "It makes Jamal and Aisha argue over how to split the money they earned."
           },
           "correctAnswer": "C",
-          "explanation": "Option C is correct. The narrator uses \"he\" and \"Jamal\" rather than \"I,\" and reveals only Jamal's inner thoughts (\"Jamal could not explain why,\" \"Jamal understood that now\"), so it is third-person limited to Jamal.",
-          "standard": "ELA.6.R.1.3",
+          "explanation": "Option C is correct. After \"For an hour, no one came\" (paragraph 3), Mr. Okonkwo arrives \"with a dozen neighbors trailing behind him\", and Jamal learns \"They came to say goodbye to the corner, and to him\" (paragraph 4). The choice about the city fails because the street is still closing at the end.",
+          "standard": "ELA.6.R.1.1",
           "difficulty": "medium"
         },
         {
@@ -644,43 +706,59 @@
           "passageId": "p1",
           "question": "In paragraph 5, the author describes \"the strange, full feeling of an ending that did not feel empty.\" What does this phrase reveal about Jamal's experience of the last day?",
           "choices": {
-            "A": "He is relieved the stand is finally closing.",
-            "B": "Even though something is ending, he feels grateful rather than sad.",
-            "C": "He is confused about whether the day really happened.",
-            "D": "He wishes more strangers had come to buy lemonade."
+            "A": "He is relieved that the stand is finally closing for good.",
+            "B": "He feels confused about whether the day really happened.",
+            "C": "He wishes more strangers had come to buy lemonade that day.",
+            "D": "He feels thankful for the neighbors even while he is sad about the ending."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Calling the ending \"full\" and \"not empty\" shows Jamal feels gratitude and contentment from the gathering, even though the stand is closing for good.",
-          "standard": "ELA.6.R.1.1",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. The ending feels \"full\" and an ending that \"did not feel empty\" because of the people who came (paragraph 5), so Jamal feels thankful as well as sad. The relief choice fails because the first paragraph says the stand was \"the best part of his day\".",
+          "standard": "ELA.6.R.1.2",
           "difficulty": "hard"
         },
         {
           "id": "c1-s5-q7",
           "passageId": "p1",
-          "question": "As used in paragraph 4, the sentence \"Word had traveled... the way news does on a small street\" suggests that",
+          "question": "Read this sentence from paragraph 4: \"Word had traveled, it seemed, the way news does on a small street.\" What does it suggest?",
           "choices": {
-            "A": "the neighbors read about the stand in the newspaper",
-            "B": "people on the street quickly told one another that it was the stand's last day",
-            "C": "Jamal mailed letters to invite his customers",
-            "D": "the construction crew announced the closing on the radio"
+            "A": "The neighbors read about the stand in the local newspaper that morning.",
+            "B": "Neighbors quickly told one another that this was the last day.",
+            "C": "Jamal mailed letters to invite each of his customers to come.",
+            "D": "The construction crew announced the closing on the radio."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. \"Word had traveled\" means the news spread informally from person to person, which is why a dozen neighbors suddenly arrive to say goodbye.",
+          "explanation": "Option B is correct. \"Word had traveled\" means the news spread from person to person, which is why \"a dozen neighbors\" arrive together (paragraph 4). The newspaper choice fails because the sentence says word traveled \"on a small street\".",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
         {
           "id": "c1-s5-q8",
           "passageId": "p1",
-          "question": "How does the father's comment in paragraph 2 (\"It's just a stand... You can set up somewhere else\") function in the story?",
+          "question": "In paragraph 2, Jamal's father says, \"It's just a stand.\" How does this talk with his father affect what Jamal does next?",
           "choices": {
-            "A": "It proves the father does not love Jamal.",
-            "B": "It contrasts with Jamal's deeper feelings, highlighting that the corner means more to him than a place to sell lemonade.",
-            "C": "It convinces Jamal to move the stand the next day.",
-            "D": "It explains why the city is rebuilding the street."
+            "A": "Jamal feels no one understands why the corner matters, so he almost skips the last day.",
+            "B": "Jamal agrees with his father and plans to build a new stand in another part of town.",
+            "C": "Jamal gets so angry at his father that he closes the stand early.",
+            "D": "Jamal writes to the city asking it to leave the corner open a little longer than planned."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The father sees only a stand, but the text immediately explains that to Jamal it was not \"just a stand,\" so the comment contrasts with and emphasizes Jamal's deeper attachment to the corner.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Jamal \"could not explain why\" it was more than a stand (paragraph 2), and on the final afternoon he \"almost didn't set up at all\" (paragraph 3). The new-stand choice fails because Jamal says nothing about moving.",
+          "standard": "ELA.6.R.1.1",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s5-q9",
+          "passageId": "p1",
+          "question": "Select TWO details that show how the neighbors' visit changed the last afternoon for Jamal.",
+          "choices": {
+            "A": "They bought \"cup after cup until the pitcher ran dry.\"",
+            "B": "\"For an hour, no one came.\"",
+            "C": "\"Jamal almost didn't set up at all.\"",
+            "D": "He remembered \"Mr. Okonkwo's hand on his head.\"",
+            "E": "\"Somewhere else would not have the maple tree.\""
+          },
+          "correctAnswer": ["A", "D"],
+          "explanation": "Options A and D are correct. After the neighbors came, the pitcher \"ran dry\" and Jamal later remembers \"Mr. Okonkwo's hand on his head\" (paragraphs 4 and 5). The details about the quiet hour and almost not setting up come before the neighbors arrive.",
           "standard": "ELA.6.R.1.1",
           "difficulty": "hard"
         }
@@ -695,67 +773,67 @@
           "id": "p1",
           "title": "The Telegraph Boy of 1861",
           "author": "Cordelia Hayes",
-          "text": "Paragraph 1: Eleven-year-old Samuel had the fastest legs in the city, which was why the telegraph office hired him. All day he waited on a hard bench by the door, listening to the clicking of the brass key, until an operator tore a message from the pad and called his name. Then Samuel ran. He carried words across the cobblestones the way a soldier carries orders—folded, sealed, and not to be read. A telegram could mean a birth, a death, a fortune won or lost. Samuel never knew which, and he had learned not to wonder.\n\nParagraph 2: In the autumn of 1861, the messages changed. The country had split itself in two, and the wires now hummed with news of armies and battles. The men who gathered outside the newspaper office no longer joked. They read the posted dispatches in silence, their faces gray, and Samuel, running past, caught only fragments: a river crossed, a town held, a list of names that made women press handkerchiefs to their mouths.\n\nParagraph 3: One cold evening, the operator handed Samuel a telegram and held it a moment longer than usual. \"This one goes to the house with the blue door on Chestnut Street,\" the man said quietly. \"Knock soft.\" Samuel did not understand the warning until he was standing on the step, and a woman opened the door with a baby on her hip and hope in her eyes—hope that crumbled the instant she saw the folded paper in his hand. She knew, before she read a word, what a telegram in wartime so often meant.\n\nParagraph 4: Samuel had delivered a thousand messages, but he had never delivered grief. He wanted to run, to be anywhere but on that step. Instead he did the only thing he could think of: he took off his cap, the way he had seen grown men do, and he stood very still while the woman read. He did not speak. He simply stayed, a small witness, until she nodded that he could go.\n\nParagraph 5: Walking home through the dark streets, Samuel understood something he could not have put into words that morning. The messages he carried were never really paper. They were people's whole lives, passing through his hands for the length of a run. He had thought his job was speed. That night he learned it was something heavier and far more important: to carry what mattered most, and to carry it with care."
+          "text": "Paragraph 1: Eleven-year-old Samuel had the fastest legs in the city, which was why the telegraph office hired him. All day he waited on a hard bench by the door, listening to the clicking of the brass key, until an operator tore a message from the pad and called his name. Then Samuel ran. He carried words across the cobblestones the way a soldier carries orders—folded, sealed, and not to be read. A telegram could mean a birth, a death, a fortune won or lost. Samuel never knew which, and he had learned not to wonder.\n\nParagraph 2: In the autumn of 1861, the messages changed. The country had split itself in two, and the wires now hummed with news of armies and battles. The men who gathered outside the newspaper office no longer joked. They read the posted dispatches in silence, their faces gray, and Samuel, running past, caught only fragments: a river crossed, a town held, a list of names that made women press handkerchiefs to their mouths.\n\nParagraph 3: One cold evening, the operator handed Samuel a telegram and held it a moment longer than usual. \"This one goes to the house with the blue door on Chestnut Street,\" the man said quietly. \"Knock soft.\" Samuel did not understand the warning until he was standing on the step, and a woman opened the door with a baby on her hip and hope in her eyes—hope that crumbled the instant she saw the folded paper in his hand. She knew, before she read a word, that a telegram in wartime seldom brought good news.\n\nParagraph 4: Samuel had delivered a thousand messages, but he had never delivered grief. He wanted to run, to be anywhere but on that step. Instead he did the only thing he could think of: he took off his cap, the way he had seen grown men do, and he stood very still while the woman read. He did not speak. He simply stayed, a small witness, until she nodded that he could go.\n\nParagraph 5: Walking home through the dark streets, Samuel understood something he could not have put into words that morning. The messages he carried were never really paper. They were people's whole lives, passing through his hands for the length of a run. He had thought his job was speed. That night he learned it was something heavier and far more important: to carry what mattered most, and to carry it with care."
         }
       ],
       "questions": [
         {
           "id": "c1-s6-q1",
           "passageId": "p1",
-          "question": "As used in paragraph 1, the word \"dispatches\" (and the messages Samuel carries) most nearly means",
+          "question": "In paragraph 2, the men outside the newspaper office \"read the posted dispatches in silence.\" As used in this sentence, the word \"dispatches\" most nearly means",
           "choices": {
-            "A": "official messages or news reports",
-            "B": "small packages of food",
-            "C": "fast horses",
-            "D": "city maps"
+            "A": "letters sent from home",
+            "B": "orders for the telegraph boys",
+            "C": "official news reports",
+            "D": "maps of the battles"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Samuel carries telegrams—written messages—and in paragraph 2 men read \"posted dispatches\" of war news, so dispatches are official messages or news reports.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The men gather to read posted news, and the paragraph says the \"wires now hummed with news of armies and battles\" (paragraph 2), so \"dispatches\" are news reports. The letters choice fails because the men read posted notices, not private mail.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "easy"
         },
         {
           "id": "c1-s6-q2",
           "passageId": "p1",
-          "question": "In paragraph 1, the narrator says Samuel \"carried words across the cobblestones the way a soldier carries orders—folded, sealed, and not to be read.\" What does this comparison reveal about Samuel's job?",
+          "question": "In paragraph 1, the narrator says Samuel \"carried words across the cobblestones the way a soldier carries orders—folded, sealed, and not to be read.\" What does this comparison show about Samuel's job?",
           "choices": {
-            "A": "Samuel was secretly a soldier in the army.",
-            "B": "Samuel treated the messages as important and private, not to be opened.",
-            "C": "Samuel could not read the messages because he was too young.",
-            "D": "Samuel delivered messages only to soldiers."
+            "A": "He treated each message as private and important.",
+            "B": "He was secretly working as a soldier in the army at night.",
+            "C": "He could not read the messages because he was too young.",
+            "D": "He delivered messages to soldiers on the battlefield."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Comparing Samuel to a soldier carrying sealed orders shows he handled the telegrams as important, private messages he was not to read, which is reinforced by \"he had learned not to wonder.\"",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. A soldier carrying sealed orders does not open them, and Samuel \"had learned not to wonder\" what the telegrams said (paragraph 1). The soldier choice fails because the comparison only describes how carefully he carried the words.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s6-q3",
           "passageId": "p1",
-          "question": "How does the setting of autumn 1861, when \"the country had split itself in two,\" affect the events of the story?",
+          "question": "In paragraph 3, the operator tells Samuel, \"Knock soft.\" How does this warning affect what happens next?",
           "choices": {
-            "A": "It explains why the telegrams now often carry painful news of the war.",
-            "B": "It shows that the telegraph office was about to close.",
-            "C": "It means Samuel had to learn a new language.",
-            "D": "It causes the weather to grow warmer."
+            "A": "It makes Samuel refuse to deliver the telegram to anyone.",
+            "B": "It hints the message is bad news, which Samuel does not understand until he reaches the door.",
+            "C": "It makes Samuel read the message before he delivers it.",
+            "D": "It makes Samuel run to the house faster than he ever has."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The passage ties the split country to wires \"humming with news of armies and battles\" and to the grief Samuel delivers, so the wartime setting is what fills the telegrams with painful news.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. The operator \"held it a moment longer than usual\" and Samuel \"did not understand the warning until he was standing on the step\" (paragraph 3). The running choice fails because the warning is about being gentle, not about speed.",
           "standard": "ELA.6.R.1.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s6-q4",
           "passageId": "p1",
-          "question": "In paragraph 3, the author writes that the woman's \"hope... crumbled the instant she saw the folded paper.\" What does the word \"crumbled\" suggest about her hope?",
+          "question": "In paragraph 3, the author describes the woman's \"hope that crumbled the instant she saw the folded paper in his hand.\" What does the word \"crumbled\" suggest about her hope?",
           "choices": {
-            "A": "Her hope grew stronger when she saw Samuel.",
-            "B": "Her hope fell apart suddenly and completely.",
-            "C": "Her hope slowly returned over several days.",
-            "D": "Her hope had never existed at all."
+            "A": "It fell apart suddenly, like something breaking.",
+            "B": "It slowly grew weaker over the next several days.",
+            "C": "It grew stronger when she saw him.",
+            "D": "It stayed the same until she finally read the paper."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. \"Crumbled\" compares her hope to something breaking apart, and \"the instant she saw the folded paper\" shows it collapsed suddenly and completely when she realized what the telegram meant.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Her hope \"crumbled the instant she saw the folded paper\", like something breaking into pieces all at once (paragraph 3). The slow choice fails because the word \"instant\" shows it happened immediately.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
@@ -764,28 +842,23 @@
           "passageId": "p1",
           "question": "Why does Samuel take off his cap and stand still in paragraph 4?",
           "choices": {
-            "A": "He is hot and wants to cool down.",
-            "B": "He is waiting to be paid for the delivery.",
-            "C": "He is showing respect and quiet sympathy for the grieving woman.",
-            "D": "He is trying to read the message himself."
+            "A": "He is waiting to be paid for the delivery of the telegram.",
+            "B": "He is hot from running and wants to cool off a little.",
+            "C": "He is trying to read the message over her shoulder.",
+            "D": "He is showing respect and sympathy for the woman."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. The text says he removed his cap \"the way he had seen grown men do\" and stayed silently as \"a small witness,\" actions that show respect and sympathy rather than wanting payment or to cool off.",
-          "standard": "ELA.6.R.1.1",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c1-s6-q6",
-          "passageId": "p1",
-          "question": "Which detail from the passage BEST supports the answer to the previous question?",
-          "choices": {
-            "A": "\"Eleven-year-old Samuel had the fastest legs in the city.\"",
-            "B": "\"All day he waited on a hard bench by the door.\"",
-            "C": "\"He simply stayed, a small witness, until she nodded that he could go.\"",
-            "D": "\"The wires now hummed with news of armies and battles.\""
+          "correctAnswer": "D",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "\"Eleven-year-old Samuel had the fastest legs in the city, which was why the telegraph office hired him.\"",
+              "B": "\"He did not speak. He simply stayed, a small witness, until she nodded that he could go.\"",
+              "C": "\"All day he waited on a hard bench by the door, listening to the clicking of the brass key\"",
+              "D": "\"The men who gathered outside the newspaper office no longer joked.\""
+            },
+            "correctAnswer": "B"
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Staying as \"a small witness\" until she nodded directly shows Samuel's quiet respect and sympathy for the grieving woman.",
+          "explanation": "Part A: Option D is correct. Samuel and the woman share a hard moment, and he answers it with a gesture of respect. Part B: Option B is correct because it says he \"simply stayed, a small witness\", until she nodded. The detail about the fast legs describes his job, not his sympathy.",
           "standard": "ELA.6.R.1.1",
           "difficulty": "medium"
         },
@@ -794,30 +867,46 @@
           "passageId": "p1",
           "question": "What is the central theme developed through Samuel's experience?",
           "choices": {
-            "A": "Being fast is the most important quality in any job.",
-            "B": "True service means caring for the people behind the task, not just completing it quickly.",
-            "C": "War brings new jobs to young people.",
-            "D": "Telegrams are an outdated way to send news."
+            "A": "Being fast and never asking questions is the key to any job.",
+            "B": "War opens many new jobs for young people in the cities.",
+            "C": "Telegrams were a poor way to send news and soon went away.",
+            "D": "Doing a job well means caring about the people behind it."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Samuel thought his job was speed, but after delivering grief he learns it is \"to carry what mattered most, and to carry it with care,\" developing the theme that true service means caring about people, not just finishing the task.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Samuel \"had thought his job was speed\", but he learns it is \"to carry what mattered most, and to carry it with care\" (paragraph 5). The speed choice fails because it is the belief Samuel gives up.",
           "standard": "ELA.6.R.1.2",
           "difficulty": "hard"
         },
         {
           "id": "c1-s6-q8",
           "passageId": "p1",
-          "question": "In paragraph 5, the narrator says the messages \"were never really paper. They were people's whole lives, passing through his hands for the length of a run.\" What does this figurative language mean?",
+          "question": "In paragraph 5, the narrator says the messages \"were never really paper. They were people's whole lives, passing through his hands for the length of a run.\" Select TWO ideas this figurative language suggests.",
           "choices": {
-            "A": "The telegrams were made of a material other than paper.",
-            "B": "Each message held news that deeply affected real people's lives.",
-            "C": "Samuel was paid based on how long each run took.",
-            "D": "The messages took a very long time to deliver."
+            "A": "Each message carried news that mattered deeply to real people.",
+            "B": "Samuel has come to understand the weight of what he delivers.",
+            "C": "The telegrams were made of a heavy material instead of paper.",
+            "D": "Samuel is paid according to how long each run takes.",
+            "E": "The messages usually take a very long time to arrive."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Saying the messages \"were people's whole lives\" rather than paper means each telegram carried news—births, deaths, fortunes—that deeply shaped the lives of real people.",
+          "correctAnswer": ["A", "B"],
+          "explanation": "Options A and B are correct. Saying the messages were \"people's whole lives\" means each one carried news that changed someone's life, and Samuel now sees that his job is \"something heavier and far more important\" (paragraph 5). The material choice fails because the phrase is a comparison, not a description of paper.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "hard"
+        },
+        {
+          "id": "c1-s6-q9",
+          "passageId": "p1",
+          "question": "The telegraph office in paragraph 1 sends messages by wire. The root \"tele\" means \"far off,\" and the root \"graph\" means \"write.\" Based on these parts and the paragraph, a telegraph is a machine for",
+          "choices": {
+            "A": "writing letters by hand to a friend",
+            "B": "carrying a person's voice along a wire",
+            "C": "sending written messages over a long distance",
+            "D": "measuring how far a message has traveled"
+          },
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. \"Tele\" (far off) plus \"graph\" (write) gives writing from far away, which fits the clicking \"brass key\" and the messages sent along the wires (paragraphs 1 and 2). The voice choice fails because the office in the passage sends clicks and folded messages, not voices.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "medium"
         }
       ]
     },
@@ -829,7 +918,7 @@
         {
           "id": "p1",
           "title": "Why the Tortoise's Shell Is Cracked",
-          "author": "Adaeze Nwosu",
+          "author": "A traditional West African tale, retold",
           "text": "Paragraph 1: Long ago, when the animals still shared their feasts, Tortoise was known throughout the forest as the cleverest creature of all—and the greediest. He could talk his way into any meal and out of any chore, and he was very proud of his quick tongue. \"A clever mouth,\" he liked to say, \"is worth more than strong legs.\" The other animals shook their heads, but they let him be, for who could argue with Tortoise and win?\n\nParagraph 2: One year a terrible famine came to the land. The ground cracked, the fruit withered, and hunger crept into every burrow and nest. Then the birds received wonderful news: the people of the sky had prepared a great feast and invited all the birds to share it. Tortoise, who could not fly, listened from behind a bush and felt his empty stomach twist with longing. \"Friends,\" he called sweetly, stepping out, \"take me with you. Each of you lend me one feather, and I will fly to the feast as one of you.\"\n\nParagraph 3: The birds were kind, and though some grumbled, each gave a single feather until Tortoise wore a patchwork of borrowed wings. As they flew upward together, Tortoise spoke quickly, as he always did. \"It is the custom at such feasts,\" he announced, \"for every guest to take a new name. I have chosen mine. From now on, you must all call me All of You.\" The birds, who did not know the ways of the sky people, agreed.\n\nParagraph 4: At the feast, the sky people spread out bowls of yam and palm wine and called out grandly, \"This food is for all of you!\" At once Tortoise leaped forward. \"Did you hear?\" he cried. \"They said the food is for All of You—and that is my name! It is all mine.\" And so, while the hungry birds watched, Tortoise ate until his shell was tight, leaving them only scraps. The birds said nothing. But one by one, in silence, each took back the feather it had lent, until Tortoise stood at the edge of the sky with no wings at all.\n\nParagraph 5: \"How will I get home?\" Tortoise wailed. Parrot, the last to leave, paused. \"I will carry a message to your wife,\" she said coolly, \"if you wish.\" Desperate, Tortoise begged her to tell his wife to pile every soft thing in the house—blankets, leaves, cloth—beneath his window, so his fall would be gentle. But Parrot, remembering the stolen feast, told his wife the opposite: to lay out all the hard things instead. When Tortoise jumped, he landed not on softness but on stones, and his smooth shell shattered into pieces. He lived, for tortoises are tough, but his shell never healed smooth again. And that, the elders say, is why the tortoise's shell is cracked to this very day—a map of one greedy meal, worn for a lifetime."
         }
       ],
@@ -840,12 +929,12 @@
           "question": "As used in paragraph 2, the word \"famine\" most nearly means",
           "choices": {
             "A": "a long, severe shortage of food",
-            "B": "a celebration with lots of food",
+            "B": "a celebration with a lot of food",
             "C": "a sudden heavy rainstorm",
-            "D": "a journey to the sky"
+            "D": "a long journey to a far place"
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. The passage describes the famine with \"the ground cracked, the fruit withered, and hunger crept into every burrow,\" showing it is a severe shortage of food.",
+          "explanation": "Option A is correct. The paragraph says \"The ground cracked, the fruit withered, and hunger crept into every burrow and nest\", which describes a severe lack of food (paragraph 2). The celebration choice fails because the animals are hungry, not feasting.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "easy"
         },
@@ -854,28 +943,23 @@
           "passageId": "p1",
           "question": "Why does Tortoise tell the birds to call him \"All of You\"?",
           "choices": {
-            "A": "It is truly the custom at sky feasts to take a new name.",
-            "B": "He plans to trick the birds so he can claim all the food for himself.",
-            "C": "He wants to honor the birds who lent him feathers.",
-            "D": "He has forgotten his real name."
+            "A": "He plans to trick the birds out of the food.",
+            "B": "He believes the sky people truly require guests to take a new name.",
+            "C": "He wants to honor the birds who lent him feathers for the trip.",
+            "D": "He wants to hide his real name from the sky people at the feast."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. When the sky people say the food is \"for all of you,\" Tortoise claims that is his name and takes everything, showing he chose the name as a trick to grab all the food.",
-          "standard": "ELA.6.R.1.1",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c1-s7-q3",
-          "passageId": "p1",
-          "question": "Which detail from the passage BEST supports the answer to the previous question?",
-          "choices": {
-            "A": "\"The birds were kind, and though some grumbled, each gave a single feather.\"",
-            "B": "\"'They said the food is for All of You—and that is my name! It is all mine.'\"",
-            "C": "\"As they flew upward together, Tortoise spoke quickly, as he always did.\"",
-            "D": "\"'How will I get home?' Tortoise wailed.\""
+          "correctAnswer": "A",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "\"The birds were kind, and though some grumbled, each gave a single feather until Tortoise wore a patchwork of borrowed wings.\"",
+              "B": "\"As they flew upward together, Tortoise spoke quickly, as he always did.\"",
+              "C": "\"They said the food is for All of You—and that is my name! It is all mine.\"",
+              "D": "\"How will I get home?\""
+            },
+            "correctAnswer": "C"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Tortoise's cry that the food is \"all mine\" because of his chosen name directly proves he invented the name to claim the entire feast.",
+          "explanation": "Part A: Option A is correct. Tortoise chooses the name before the feast, then uses it to take everything. Part B: Option C is correct because he says the food is \"all mine\" because of his name. The choice about a custom fails because Tortoise invents it to fool the birds, who \"did not know the ways of the sky people\".",
           "standard": "ELA.6.R.1.1",
           "difficulty": "medium"
         },
@@ -884,58 +968,58 @@
           "passageId": "p1",
           "question": "What is the lesson, or moral, of this folktale?",
           "choices": {
-            "A": "Birds are not very intelligent.",
-            "B": "It is impossible for slow animals to reach the sky.",
-            "C": "Greed and trickery eventually bring harm to the one who practices them.",
-            "D": "Famines are caused by greedy animals."
+            "A": "Birds are cleverer than any other animal in the forest.",
+            "B": "Slow animals should never try to reach the sky with borrowed wings.",
+            "C": "A famine in the land comes from the greed of animals.",
+            "D": "Greed and trickery can bring harm to the trickster."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Tortoise's greedy trick leaves him stranded and shatters his shell, teaching that greed and trickery eventually bring harm to the trickster.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Tortoise tricks the birds, eats until \"his shell was tight\", and ends with a shell that \"never healed smooth again\" (paragraphs 4 and 5). The choice about slow animals fails because the story punishes his greed, not his speed.",
           "standard": "ELA.6.R.1.2",
           "difficulty": "medium"
         },
         {
           "id": "c1-s7-q5",
           "passageId": "p1",
-          "question": "In paragraph 5, Parrot tells Tortoise's wife to lay out \"all the hard things\" instead of soft ones. What does this action reveal about how the birds feel?",
+          "question": "In paragraph 5, Parrot tells Tortoise's wife to lay out \"all the hard things\" instead of soft ones. What does this action show about how the birds feel?",
           "choices": {
-            "A": "The birds want to reward Tortoise for sharing.",
-            "B": "The birds are repaying Tortoise's greed by causing his hard fall.",
-            "C": "The birds did not understand Tortoise's message.",
-            "D": "The birds are afraid of Tortoise's wife."
+            "A": "They want to reward Tortoise for sharing.",
+            "B": "They are paying Tortoise back for his greed and the feast he took.",
+            "C": "They did not understand his request.",
+            "D": "They are afraid of Tortoise's wife."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. The text says Parrot acted \"remembering the stolen feast,\" so reversing the message to make Tortoise land on stones is the birds' way of repaying his greed.",
+          "explanation": "Option B is correct. Parrot acts \"remembering the stolen feast\", and the hard stones are the result of that anger (paragraph 5). The misunderstanding choice fails because Parrot knows exactly what Tortoise wants and does the opposite.",
           "standard": "ELA.6.R.1.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s7-q6",
           "passageId": "p1",
-          "question": "The folktale explains \"why the tortoise's shell is cracked.\" Stories that explain how something in nature came to be are called",
+          "question": "In paragraph 2, the narrator writes that \"hunger crept into every burrow and nest.\" Which choice names the device and tells what it shows?",
           "choices": {
-            "A": "biographies",
-            "B": "news reports",
-            "C": "instruction manuals",
-            "D": "origin (or \"pourquoi\") tales"
+            "A": "Simile; it shows hunger is as small as a burrow.",
+            "B": "Hyperbole; it shows that the animals ate everything in the forest.",
+            "C": "Personification; it shows hunger quietly reaching the animals.",
+            "D": "Alliteration; it shows the animals were hungry for the same reason."
           },
-          "correctAnswer": "D",
-          "explanation": "Option D is correct. A story that explains how a natural feature—like the tortoise's cracked shell—came to be is an origin tale, sometimes called a \"pourquoi\" (why) tale.",
-          "standard": "ELA.6.R.3.4",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Hunger cannot creep, so the author gives it a living thing's action to show how it spread to \"every burrow and nest\" (paragraph 2). The simile choice fails because the sentence has no \"like\" or \"as\" comparison.",
+          "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s7-q7",
           "passageId": "p1",
-          "question": "At the start of the tale, Tortoise says, \"A clever mouth is worth more than strong legs.\" How do the events of the story respond to this belief?",
+          "question": "In paragraph 1, the narrator writes, \"A clever mouth,\" he liked to say, \"is worth more than strong legs.\" How do the events of the story respond to this belief?",
           "choices": {
-            "A": "They prove Tortoise completely right.",
-            "B": "They show that his clever mouth eventually leads to his downfall, challenging his belief.",
-            "C": "They show that Tortoise gives up speaking forever.",
-            "D": "They prove that strong legs are useless."
+            "A": "They prove that Tortoise was always right.",
+            "B": "They show that strong legs would have been useless in the sky.",
+            "C": "They show that Tortoise stops speaking after the fall.",
+            "D": "They show that his clever talk leads to his downfall."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Tortoise's clever talk wins him a place at the feast but then strands him and breaks his shell, so the story challenges his boast that a clever mouth is always best.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. His clever talk wins him a place at the feast, but it ends with him stranded and \"his smooth shell shattered into pieces\" (paragraph 5), so the story challenges his boast. The choice that says he was right fails because his talk brings him harm.",
           "standard": "ELA.6.R.1.2",
           "difficulty": "hard"
         },
@@ -944,14 +1028,30 @@
           "passageId": "p1",
           "question": "In the final sentence, the elders call the cracked shell \"a map of one greedy meal, worn for a lifetime.\" What does this figurative phrase mean?",
           "choices": {
-            "A": "The lasting cracks are a permanent reminder of his single act of greed.",
-            "B": "Tortoise carries an actual paper map on his back.",
-            "C": "Tortoise travels for a lifetime to find the feast again.",
-            "D": "The shell shows directions to the sky people's home."
+            "A": "The cracks show Tortoise the way back to the sky feast.",
+            "B": "The cracks are a lasting reminder of one greedy act that Tortoise carries for life.",
+            "C": "The cracks mark where Tortoise hid food for later.",
+            "D": "The cracks make a drawing of the sky people's home."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Calling the cracks \"a map... worn for a lifetime\" means the permanent damage is a lasting reminder of the one greedy meal that caused his fall.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. The elders say the shell is cracked \"to this very day\", so the cracks keep the story of the greedy meal visible (paragraph 5). The choice about finding the feast fails because a map here stands for a record, not for directions.",
           "standard": "ELA.6.R.3.1",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s7-q9",
+          "passageId": "p1",
+          "question": "Select TWO actions by the birds that show how they respond to Tortoise's trick.",
+          "choices": {
+            "A": "Each bird took back the feather it had lent.",
+            "B": "Each bird gave Tortoise a single feather.",
+            "C": "Parrot told Tortoise's wife to lay out the hard things.",
+            "D": "The birds agreed to call him All of You.",
+            "E": "The birds flew upward together."
+          },
+          "correctAnswer": ["A", "C"],
+          "explanation": "Options A and C are correct. After the feast, \"each took back the feather it had lent\" (paragraph 4), and Parrot sends the opposite message to Tortoise's wife (paragraph 5). Giving feathers and agreeing to the name happen before the trick is clear.",
+          "standard": "ELA.6.R.1.1",
           "difficulty": "hard"
         }
       ]
@@ -965,82 +1065,82 @@
           "id": "p1",
           "title": "The Old Oak Speaks",
           "author": "Imani Brooks",
-          "text": "Paragraph 1: Stanza 1\nI have stood here longer than the road,\nlonger than the houses, longer than your name.\nI was a green and trembling thing\nwhen this whole hill was just the same.\n\nParagraph 2: Stanza 2\nThe storms have come to teach me bending;\nthe lightning signed its name in black.\nI lost an arm one howling winter\nand never grew the old one back.\n\nParagraph 3: Stanza 3\nYet every spring I try again—\nI push out leaves like small green flags,\nas if the cold had never happened,\nas if I wore no broken tags.\n\nParagraph 4: Stanza 4\nChildren have carved their hopes inside me;\nI hold their letters in my skin.\nThe boy who climbed me forty summers\nnow brings his own small daughter in.\n\nParagraph 5: Stanza 5\nSo when you pass and think me silent,\nremember: patience is my art.\nI keep the seasons, keep the secrets,\nand carry storms inside my heart."
+          "text": "I have stood here longer than the road,\nlonger than the houses, longer than your name.\nI was a green and trembling thing\nwhen this whole hill was just the same.\n\nThe storms have come to teach me bending;\nthe lightning signed its name in black.\nI lost an arm one howling winter\nand never grew the old one back.\n\nYet every spring I try again—\nI push out leaves like small green flags,\nas if the cold had never happened,\nas if I wore no broken tags.\n\nChildren have carved their hopes inside me;\nI hold their letters in my skin.\nThe boy who climbed me forty summers\nnow brings his own small daughter in.\n\nSo when you pass and think me silent,\nremember: patience is my art.\nI keep the seasons, keep the secrets,\nand carry storms inside my heart."
         }
       ],
       "questions": [
         {
           "id": "c1-s8-q1",
           "passageId": "p1",
-          "question": "Who is the speaker of the poem?",
+          "question": "The whole poem is spoken by the oak, using the word \"I.\" How does this choice affect the poem?",
           "choices": {
-            "A": "A child climbing the tree",
-            "B": "The old oak tree itself",
-            "C": "A storm passing over the hill",
-            "D": "A road builder"
+            "A": "It makes the tree seem like a patient, wise person.",
+            "B": "It turns the poem into a science report on how oaks grow.",
+            "C": "It shows that the tree is angry at the people it has watched.",
+            "D": "It proves that the tree is afraid of every storm."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The speaker says \"I have stood here longer than the road\" and \"I push out leaves,\" describing the experiences of a long-living tree, so the speaker is the old oak itself.",
-          "standard": "ELA.6.R.1.3",
-          "difficulty": "easy"
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. The poem begins \"I have stood here longer than the road\", so the tree speaks with memories and feelings like a person (stanza 1). The science choice fails because the speaker talks about feelings and memories, not facts about oaks.",
+          "standard": "ELA.6.R.3.1",
+          "difficulty": "medium"
         },
         {
           "id": "c1-s8-q2",
           "passageId": "p1",
-          "question": "In Stanza 2, the line \"the lightning signed its name in black\" is an example of",
+          "question": "In stanza 2, the poem says \"the lightning signed its name in black.\" What does this personification help the reader picture?",
           "choices": {
-            "A": "personification, giving the lightning a human action",
-            "B": "a simile comparing lightning to a pen",
-            "C": "an exaggeration about the weather",
-            "D": "a rhyme between two stanzas"
+            "A": "A message written on the tree by a child with a knife.",
+            "B": "A black storm cloud that hides the tree from view.",
+            "C": "A dark scar left on the tree, like a signature.",
+            "D": "A painted sign nailed to the trunk of the old tree."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Lightning cannot really \"sign its name,\" so giving it the human action of signing is personification, describing the black scorch mark it left on the tree.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Lightning cannot sign anything, so \"signed its name in black\" gives it a person's action and shows a dark mark burned into the oak (stanza 2). The cloud choice fails because the line is about a mark left on the tree.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s8-q3",
           "passageId": "p1",
-          "question": "In Stanza 3, the oak says it pushes out \"leaves like small green flags.\" What does this simile suggest about the tree each spring?",
+          "question": "In stanza 3, the oak says it pushes out \"leaves like small green flags.\" What does this simile suggest about the tree each spring?",
           "choices": {
-            "A": "The tree is surrendering to the weather.",
-            "B": "The tree is decorated for a holiday.",
-            "C": "The tree shows a brave, hopeful new start despite past injuries.",
-            "D": "The tree is warning people to stay away."
+            "A": "It gives up and lets the cold win again.",
+            "B": "It is decorated for a spring holiday like a house.",
+            "C": "It warns people to stay away from its branches.",
+            "D": "It makes a brave, hopeful new start each spring."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Comparing new leaves to flags, raised \"as if the cold had never happened,\" suggests the tree's brave, hopeful renewal each spring despite its old wounds.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. The leaves come \"as if the cold had never happened\", and flags are raised to show a fresh start (stanza 3). The surrender choice fails because a flag raised in spring suggests the opposite.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s8-q4",
           "passageId": "p1",
-          "question": "As used in Stanza 3, the phrase \"no broken tags\" most nearly suggests that the tree acts as if it has",
+          "question": "In stanza 3, the oak says \"as if I wore no broken tags.\" Here the phrase \"broken tags\" most nearly stands for",
           "choices": {
-            "A": "no past injuries or damage",
-            "B": "no leaves at all",
-            "C": "no name written on it",
-            "D": "no children nearby"
+            "A": "the damage and hard times the tree has suffered",
+            "B": "the names carved by children",
+            "C": "the leaves lost last autumn",
+            "D": "the signs by the road"
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. The tree pushes out leaves \"as if the cold had never happened, as if I wore no broken tags,\" so \"broken tags\" stands for the damage and injuries it has suffered, like the lost arm in Stanza 2.",
+          "explanation": "Option A is correct. The tree acts \"as if the cold had never happened\", so the \"broken tags\" are the marks of its hard times, like the lost arm in stanza 2. The carved-names choice fails because the carving is in stanza 4, not stanza 3.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "hard"
         },
         {
           "id": "c1-s8-q5",
           "passageId": "p1",
-          "question": "What does Stanza 4 mainly add to the poem?",
+          "question": "What does stanza 4 mainly add to the poem?",
           "choices": {
-            "A": "It shows the tree connecting generations of people over time.",
-            "B": "It explains how to plant an oak tree.",
-            "C": "It describes a storm destroying the tree.",
-            "D": "It lists the names of every child in the town."
+            "A": "It explains how to plant an oak tree in a good spot.",
+            "B": "It shows the tree linking a father's childhood to his daughter's visit.",
+            "C": "It describes a storm that nearly destroys the tree.",
+            "D": "It lists the names of the children who visited the tree."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Stanza 4 shows the boy who climbed the tree \"forty summers\" ago now bringing his own daughter, illustrating how the oak links generations of people across time.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. The boy who climbed it \"forty summers\" ago now brings \"his own small daughter\", so the oak ties together people across time (stanza 4). The storm choice fails because the storm is in stanza 2.",
           "standard": "ELA.6.R.1.2",
           "difficulty": "medium"
         },
@@ -1049,44 +1149,55 @@
           "passageId": "p1",
           "question": "What is the central theme of the poem?",
           "choices": {
-            "A": "Trees are dangerous during storms.",
-            "B": "Endurance and patience allow one to survive hardship and keep giving over time.",
-            "C": "Children should not carve letters into trees.",
-            "D": "Roads are older than the things around them."
-          },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The oak survives storms and lightning, renews itself each spring, and shelters generations, with the closing line \"patience is my art,\" developing the theme of endurance and patience.",
-          "standard": "ELA.6.R.1.2",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c1-s8-q7",
-          "passageId": "p1",
-          "question": "Which line BEST supports the theme identified in the previous question?",
-          "choices": {
-            "A": "\"I was a green and trembling thing\"",
-            "B": "\"longer than the houses, longer than your name.\"",
-            "C": "\"Children have carved their hopes inside me.\"",
-            "D": "\"So when you pass and think me silent, / remember: patience is my art.\""
+            "A": "Trees are too dangerous to climb during storms.",
+            "B": "Roads were here long before the houses and the hills.",
+            "C": "Children should never carve their letters into old trees.",
+            "D": "Patience helps a living thing survive hard times."
           },
           "correctAnswer": "D",
-          "explanation": "Option D is correct. The line \"patience is my art\" directly names patience and endurance as the tree's defining quality, best supporting the poem's theme.",
+          "partB": {
+            "question": "Which line from the poem best supports the answer to Part A?",
+            "choices": {
+              "A": "\"I have stood here longer than the road,\"",
+              "B": "\"remember: patience is my art.\"",
+              "C": "\"I was a green and trembling thing\"",
+              "D": "\"Children have carved their hopes inside me;\""
+            },
+            "correctAnswer": "B"
+          },
+          "explanation": "Part A: Option D is correct. The oak survives storms and lightning, grows again each spring, and shelters children across the years. Part B: Option B is correct because \"patience is my art\" names the quality that carries the oak through. The line about the road shows how old the tree is, not how it survives.",
           "standard": "ELA.6.R.1.2",
           "difficulty": "hard"
         },
         {
           "id": "c1-s8-q8",
           "passageId": "p1",
-          "question": "In the final line, the oak says it carries \"storms inside my heart.\" What does this phrase most likely mean?",
+          "question": "In the last line, the oak says it carries \"storms inside my heart.\" What does this phrase most likely mean?",
           "choices": {
-            "A": "There is bad weather trapped inside the tree.",
-            "B": "The tree holds the memory and marks of everything it has survived.",
-            "C": "The tree is afraid of every storm that comes.",
-            "D": "The tree wishes it could create storms."
+            "A": "The tree is afraid of the next storm to come.",
+            "B": "Bad weather is trapped inside the trunk of the tree.",
+            "C": "The tree holds the marks of what it has survived.",
+            "D": "The tree wishes it could make storms of its own."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Carrying \"storms inside my heart\" is figurative: the oak holds the lasting memories and marks—like its lost arm and lightning scar—of the storms it has lived through.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The poem has described lightning and a lost arm, and the oak says \"keep the seasons, keep the secrets\" (stanza 5), so the storms stay with it as memory. The fear choice fails because the speaker sounds proud and patient.",
           "standard": "ELA.6.R.3.1",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s8-q9",
+          "passageId": "p1",
+          "question": "Select TWO lines from the poem that show the oak keeps going after it has been hurt.",
+          "choices": {
+            "A": "Yet every spring I try again—",
+            "B": "I have stood here longer than the road,",
+            "C": "I lost an arm one howling winter",
+            "D": "as if the cold had never happened,",
+            "E": "Children have carved their hopes inside me;"
+          },
+          "correctAnswer": ["A", "D"],
+          "explanation": "Options A and D are correct. \"Yet every spring I try again\" and \"as if the cold had never happened\" (stanza 3) both show the tree growing leaves again after its injuries. The line about losing an arm shows the hurt itself, not the recovery.",
+          "standard": "ELA.6.R.1.2",
           "difficulty": "hard"
         }
       ]
@@ -1104,9 +1215,9 @@
         },
         {
           "id": "p2",
-          "title": "Passage 2: The Boy Who Watched Birds",
+          "title": "Passage 2: The Man Who Watched Birds",
           "author": "Renata Coleman",
-          "text": "Paragraph 1: Hundreds of years before any rocket, a boy in Italy spent his afternoons lying in the grass, watching birds. While other children played, young Leonardo da Vinci studied the way a hawk tilted its wings to ride the wind, the way a swallow folded itself to turn. He filled notebooks with drawings of feathers and flight, asking a question almost no one else dared to ask: if a bird can fly, why not a person?\n\nParagraph 2: Leonardo never built a flying machine that truly worked. The materials of his time were too heavy, and no one yet understood the science that would one day lift an airplane. But he refused to believe that flight was impossible. He sketched machines with flapping wings, a kind of spinning rotor, and even an early parachute. He was guessing, often wrongly, but he was guessing in the right direction, centuries ahead of the tools that could prove him right.\n\nParagraph 3: For a long time, Leonardo's flying designs were dismissed as the daydreams of an artist. Yet his real gift was not in finishing the machine—it was in believing the question was worth asking. He looked at the sky the way few people of his age did: not as a ceiling, but as a place a human being might someday go. The engineers who finally built working aircraft stood, in a sense, on the shoulders of a boy who once lay in the grass and refused to look away from the birds."
+          "text": "Paragraph 1: Hundreds of years before any rocket, a man in Italy spent his free hours watching birds. Leonardo da Vinci studied the way a hawk tilted its wings to ride the wind, the way a swallow folded itself to turn. In notebooks filled with drawings of feathers and flight, he asked a question almost no one else dared to ask: if a bird can fly, why not a person?\n\nParagraph 2: Leonardo never built a flying machine that truly worked. The materials of his time were too heavy, and no one yet understood the science that would one day lift an airplane. But he refused to believe that flight was impossible. He sketched machines with flapping wings, a kind of spinning rotor, and even an early parachute. He was guessing, often wrongly, but he was guessing in the right direction, centuries ahead of the tools that could prove him right.\n\nParagraph 3: For a long time, Leonardo's flying designs were dismissed as the daydreams of an artist. Yet his real gift was not in finishing the machine—it was in believing the question was worth asking. He looked at the sky the way few people of his age did: not as a ceiling, but as a place a human being might someday go. The engineers who finally built working aircraft stood, in a sense, on the shoulders of a man who refused to look away from the birds."
         }
       ],
       "questions": [
@@ -1115,13 +1226,13 @@
           "passageId": "p1",
           "question": "As used in paragraph 2 of Passage 1, the word \"computer\" most nearly means",
           "choices": {
-            "A": "an electronic machine",
-            "B": "a person hired to do difficult calculations",
-            "C": "a type of telescope",
-            "D": "a kind of spacecraft"
+            "A": "an electronic machine on a desk in an office",
+            "B": "a person hired to do careful calculations",
+            "C": "a tool for looking at stars far away",
+            "D": "a worker who builds spacecraft for the space program"
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage explains the word directly: \"a 'computer'—not a machine, but a person hired to perform the long, careful calculations that science required.\"",
+          "explanation": "Option B is correct. The passage explains the word itself: \"not a machine, but a person hired to perform the long, careful calculations that science required\" (paragraph 2). The machine choice fails because the author says it was not a machine.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "easy"
         },
@@ -1130,59 +1241,59 @@
           "passageId": "p1",
           "question": "In paragraph 1 of Passage 1, the author writes that for Katherine, numbers \"were a kind of music, and she could not stop hearing them.\" What does this comparison suggest?",
           "choices": {
-            "A": "Katherine could only do math while listening to music.",
-            "B": "Katherine found math beautiful and was naturally, deeply drawn to it.",
-            "C": "Katherine was better at music than at math.",
-            "D": "Katherine disliked the sound of numbers."
+            "A": "Katherine could do math best while she listened to music.",
+            "B": "Katherine found math beautiful and was drawn to it.",
+            "C": "Katherine liked music much more than she liked doing math.",
+            "D": "Katherine was bothered by the sound of numbers around her."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. Comparing numbers to music she \"could not stop hearing\" shows that Katherine found math beautiful and was naturally, deeply drawn to it, not that she needed music or disliked numbers.",
+          "explanation": "Option B is correct. Music is something people love to hear, and \"Numbers were not a chore to her\" (paragraph 1), so she found them beautiful. The music-only choice fails because the comparison is about how she felt, not about what she needed to work.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s9-q3",
           "passageId": "p2",
-          "question": "In Passage 2, why does the author say Leonardo \"was guessing in the right direction\"?",
+          "question": "In paragraph 2 of Passage 2, why does the author say Leonardo \"was guessing in the right direction\"?",
           "choices": {
-            "A": "Because all of his flying machines worked perfectly.",
-            "B": "Because he copied designs from later airplanes.",
-            "C": "Because his ideas pointed toward flight even though the tools to achieve it did not yet exist.",
-            "D": "Because he gave up on the idea of flight."
+            "A": "His flapping-wing machines flew a short distance before they broke apart.",
+            "B": "He copied his designs from airplanes built much later.",
+            "C": "His ideas pointed toward flight before the tools to build it existed.",
+            "D": "He proved that people could never learn to fly."
           },
           "correctAnswer": "C",
-          "explanation": "Option C is correct. The passage says Leonardo never built a machine that truly worked, yet he sketched wings, a rotor, and a parachute \"centuries ahead of the tools that could prove him right,\" so his guesses pointed toward real flight.",
-          "standard": "ELA.6.R.2.1",
+          "explanation": "Option C is correct. He sketched wings, a rotor, and a parachute \"centuries ahead of the tools that could prove him right\" (paragraph 2). The first choice fails because the paragraph says he \"never built a flying machine that truly worked\".",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c1-s9-q4",
           "passageId": "p2",
-          "question": "In paragraph 3 of Passage 2, the author says later engineers \"stood, in a sense, on the shoulders of a boy who once lay in the grass.\" What does this figurative phrase mean?",
+          "question": "In paragraph 3 of Passage 2, the author says later engineers \"stood, in a sense, on the shoulders of a man who refused to look away from the birds.\" What does this figurative phrase mean?",
           "choices": {
-            "A": "Later inventors built on Leonardo's early ideas and curiosity about flight.",
-            "B": "Engineers literally climbed onto Leonardo's shoulders.",
-            "C": "Leonardo was much taller than the engineers.",
-            "D": "Engineers refused to use any of Leonardo's ideas."
+            "A": "Later inventors built on Leonardo's early ideas.",
+            "B": "Leonardo was taller than the engineers.",
+            "C": "Engineers climbed onto his statue for a better view.",
+            "D": "Engineers refused to use any of his ideas."
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. \"Standing on the shoulders\" of someone is figurative for building on their earlier work, meaning later inventors built on Leonardo's pioneering ideas and curiosity about flight.",
+          "explanation": "Option A is correct. Standing on someone's shoulders means building on what that person did first, and the author adds that the real gift was \"believing the question was worth asking\" (paragraph 3). The refusal choice fails because the sentence says the engineers stood on his work.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
         {
           "id": "c1-s9-q5",
           "passageId": "p1",
-          "question": "Which idea is shared by BOTH passages?",
+          "question": "Which idea appears in Passage 2 but NOT in Passage 1?",
           "choices": {
-            "A": "A person's early curiosity and talent can lead to important contributions to flight or space travel.",
-            "B": "Electronic computers are more reliable than human calculations.",
-            "C": "Both Katherine Johnson and Leonardo da Vinci built working airplanes.",
-            "D": "Italy was the center of the space program."
+            "A": "The person's calculations helped send an astronaut around the Earth.",
+            "B": "The person was fascinated by counting and numbers from a young age.",
+            "C": "The person's work was trusted by an astronaut before a famous flight.",
+            "D": "The person's ideas were far ahead of the tools of that time."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Both passages show a person whose early curiosity and talent—Katherine's love of numbers, Leonardo's fascination with birds—led to important contributions to flight or space travel. The other options are false or appear in only one passage.",
-          "standard": "ELA.6.R.3.4",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Passage 2 says Leonardo's guesses came \"centuries ahead of the tools that could prove him right\" (paragraph 2). The other three ideas come only from Passage 1, where Katherine's numbers, her childhood counting, and Glenn's trust in her are described (paragraphs 1 and 3).",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "hard"
         },
         {
@@ -1190,44 +1301,55 @@
           "passageId": "p1",
           "question": "How do the contributions of Katherine Johnson and Leonardo da Vinci DIFFER, according to the passages?",
           "choices": {
-            "A": "Katherine's exact calculations helped a real flight succeed, while Leonardo's designs never actually worked but inspired later inventors.",
-            "B": "Leonardo's machines flew, while Katherine's calculations failed.",
-            "C": "Neither one made any contribution to flight.",
-            "D": "Both worked at the same space research center."
+            "A": "Leonardo's machines flew over Italy, while Katherine's calculations failed to help.",
+            "B": "Katherine worked alone, while Leonardo led a large team of builders.",
+            "C": "Katherine's numbers helped a real flight succeed, while Leonardo's designs never flew but inspired others.",
+            "D": "Katherine's work was famous at once, while Leonardo's was praised in his own time."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Passage 1 shows Katherine's exact hand calculations helped John Glenn's orbit succeed, while Passage 2 says Leonardo \"never built a flying machine that truly worked\" but inspired later inventors, so their contributions differ in this way.",
-          "standard": "ELA.6.R.3.4",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Passage 1 says \"the flight succeeded\" after Katherine checked the numbers (paragraph 3), and Passage 2 says Leonardo \"never built a flying machine that truly worked\" (paragraph 2). The fame choice fails because both passages say their work went unrecognized for a long time.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "hard"
         },
         {
           "id": "c1-s9-q7",
           "passageId": "p1",
-          "question": "Which detail from Passage 1 BEST shows that Katherine's careful mathematics was trusted and important?",
+          "question": "What does paragraph 3 of Passage 1 show about Katherine's mathematics?",
           "choices": {
-            "A": "\"She counted the steps to the church, the dishes she washed.\"",
-            "B": "\"'Get the girl to check the numbers,' he said... He would not fly... until she had confirmed the calculations by hand.\"",
-            "C": "\"Her family moved more than a hundred miles so she could keep learning.\"",
-            "D": "\"Numbers were not a chore to her; they were a kind of music.\""
+            "A": "It was trusted to be correct, even more than the new electronic computers.",
+            "B": "It was so simple that the new machines no longer needed her.",
+            "C": "It was kept a secret from the public until after the flight.",
+            "D": "It was used to check the work of other women at the center."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. John Glenn refusing to fly until Katherine confirmed the numbers by hand directly shows that her careful mathematics was trusted and important to the mission's success.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": "A",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "\"She counted the steps to the church, the dishes she washed, the stars she could see from her porch.\"",
+              "B": "\"her family moved more than a hundred miles so she could keep learning.\"",
+              "C": "\"Numbers were not a chore to her; they were a kind of music, and she could not stop hearing them.\"",
+              "D": "\"He would not fly, he insisted, until she had confirmed the calculations by hand.\""
+            },
+            "correctAnswer": "D"
+          },
+          "explanation": "Part A: Option A is correct. Glenn \"did not fully trust the machines\", so he would not fly until she \"had confirmed the calculations by hand\" (paragraph 3). Part B: Option D is correct because it quotes that demand. The detail about her family moving shows her love of learning, not trust in her work.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c1-s9-q8",
           "passageId": "p2",
-          "question": "Both passages suggest that great achievements often begin with a particular quality. Which quality is emphasized in BOTH texts?",
+          "question": "Select TWO ideas supported by BOTH passages.",
           "choices": {
-            "A": "wealth and fame",
-            "B": "luck rather than effort",
-            "C": "a deep curiosity that begins in childhood",
-            "D": "a fear of failure"
+            "A": "Recognition for their work came slowly, if it came at all.",
+            "B": "Their work helped others reach the sky later on.",
+            "C": "Their machines carried people safely into the air.",
+            "D": "Electronic computers replaced both of them.",
+            "E": "The public praised them as soon as they finished."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Both passages open with childhood curiosity—Katherine counting everything from a young age and Leonardo watching birds as a boy—emphasizing that a deep, early curiosity led to their achievements.",
-          "standard": "ELA.6.R.3.4",
+          "correctAnswer": ["A", "B"],
+          "explanation": "Options A and B are correct. Passage 1 says \"For decades few people knew her name\" and Passage 2 says his designs were \"dismissed as the daydreams of an artist\"; both also helped later flights (a man sent \"up to meet them\" and \"working aircraft\"). Neither passage says their own machines carried people.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "hard"
         }
       ]
@@ -1241,7 +1363,7 @@
           "id": "p1",
           "title": "Passage 1: Let Us Sleep",
           "author": "Marcus Bell",
-          "text": "Paragraph 1: Every school morning, millions of students drag themselves out of bed before the sun is fully up, splash water on their faces, and stumble toward a bus stop while their brains are still half asleep. We are told to be alert, to be ready, to learn—at an hour when our bodies are begging for rest. As a thirteen-year-old who has fallen asleep in more than one first-period class, I believe it is time to ask a simple question: why do middle and high schools start so early?\n\nParagraph 2: The science is surprisingly clear. During the teenage years, the body's internal clock naturally shifts later. Most teens are not wired to fall asleep until around eleven at night, no matter how early they climb into bed. Yet many schools ring the first bell before eight in the morning, which means students are losing hours of the sleep their growing brains need. Researchers have linked this lost sleep to lower grades, worse moods, and even more car accidents among teen drivers.\n\nParagraph 3: Some adults argue that starting later would just make teens stay up later, but studies in towns that pushed back start times found the opposite: students used the extra time to sleep, not to waste. Attendance improved. Grades rose. Even the number of crashes involving teen drivers went down. A later start is not about being lazy. It is about matching the school day to the way our bodies actually work, so we can arrive ready to think instead of ready to nap.\n\nParagraph 4: No one is asking to sleep until noon. A shift of even thirty or sixty minutes could make a real difference. We trust science when it tells us how to build bridges and cure diseases. I am asking that we trust it here, too, and give students a schedule that helps us learn rather than one that fights against us every single morning."
+          "text": "Paragraph 1: Every weekday my phone buzzes at 6:10, and every weekday I would give almost anything to toss it across the room. I am thirteen, and I have nodded off at my desk in first period more than once. I am not telling you this to complain. I am telling you because I think the problem is bigger than me. Why do so many middle and high schools start the day while our bodies still think it is the middle of the night?\n\nParagraph 2: Scientists have a reason. As children grow into teenagers, their brains begin to release melatonin, the chemical that makes us sleepy, later in the evening than before. This shift is built into growing up; it is not a bad habit. A teen who is told to be in bed by nine may simply lie awake in the dark, because the signal to feel tired has not arrived yet. Then the alarm rings before sunrise, and the missing sleep is never made up.\n\nParagraph 3: Some adults say the fix is easy: teenagers should just go to bed earlier. But that advice runs into biology. Seattle tried something different. In 2016 nearly all of its public middle and high schools moved the first bell from 7:50 to 8:45 in the morning. Researchers who followed one group of high school students found that they slept an extra 34 minutes a night, and their grades in biology rose about 4.5 percent. Nobody had to nag them into bed. The school day simply moved closer to the way teenage bodies work.\n\nParagraph 4: I know a bell schedule is hard to change, and buses, sports, and jobs all depend on it. But less than an hour made a measurable difference in Seattle, and that is a small price for healthier, more alert students. A change like that, planned well, could help every school in our town. We would never ask a runner to race on an empty stomach. We should not ask students to learn on an empty night of sleep."
         },
         {
           "id": "p2",
@@ -1254,60 +1376,60 @@
         {
           "id": "c1-s10-q1",
           "passageId": "p1",
-          "question": "As used in paragraph 2 of Passage 1, the phrase \"internal clock\" most nearly means",
+          "question": "As used in paragraph 1 of Passage 1, the phrase \"nodded off\" most nearly means",
           "choices": {
-            "A": "a clock students wear on their wrists",
-            "B": "the body's natural sense of when to sleep and wake",
-            "C": "the bell schedule at school",
-            "D": "an alarm on a phone"
+            "A": "bowed my head to show respect to a teacher",
+            "B": "stared out the window at the buses",
+            "C": "fallen asleep for a short time",
+            "D": "agreed with the teacher out loud"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage says the \"internal clock naturally shifts later\" so teens are \"not wired to fall asleep until around eleven,\" showing it means the body's natural sense of when to sleep and wake.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The author says he is tired and \"nodded off at my desk in first period\", so he briefly fell asleep (paragraph 1). The agreeing choice fails because nothing in the sentence is about answering a teacher.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "easy"
         },
         {
           "id": "c1-s10-q2",
           "passageId": "p1",
-          "question": "What is the main claim, or central argument, of Passage 1?",
+          "question": "What is the main claim of Passage 1?",
           "choices": {
-            "A": "Teen drivers cause too many car accidents.",
-            "B": "Students should go to bed earlier each night.",
-            "C": "Science cannot be trusted on questions about sleep.",
-            "D": "Schools should start later to match teenagers' natural sleep needs."
+            "A": "Schools should start later to fit teenagers' body clocks.",
+            "B": "Teenagers should be sent to bed much earlier.",
+            "C": "Students should get less homework so they can sleep more.",
+            "D": "Schools should give students a nap during the first period."
           },
-          "correctAnswer": "D",
-          "explanation": "Option D is correct. The author repeatedly argues that early start times fight teens' biology and that \"matching the school day to the way our bodies actually work\" through a later start would help students learn.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. The author argues that \"The school day simply moved closer to the way teenage bodies work\" in Seattle and asks for the same change elsewhere (paragraphs 3 and 4). The earlier-bedtime choice fails because paragraph 3 says that advice \"runs into biology\".",
           "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c1-s10-q3",
           "passageId": "p1",
-          "question": "In paragraph 3 of Passage 1, the author answers the argument that \"starting later would just make teens stay up later.\" How does the author respond to this argument?",
+          "question": "In paragraph 3 of Passage 1, some adults say, \"teenagers should just go to bed earlier.\" How does the author answer this?",
           "choices": {
-            "A": "By agreeing that teens would stay up later.",
-            "B": "By citing studies showing students used the extra time to sleep, with better attendance and grades.",
-            "C": "By ignoring the argument entirely.",
-            "D": "By saying teens should not drive cars."
+            "A": "By agreeing and telling students to set their alarms much earlier.",
+            "B": "By describing what happened when Seattle schools started later in the morning.",
+            "C": "By saying that adults do not understand how science works.",
+            "D": "By saying teenagers really need very little sleep."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. The author counters the objection by pointing to studies in towns that pushed back start times, where \"students used the extra time to sleep, not to waste,\" and attendance and grades improved.",
+          "explanation": "Option B is correct. The author says \"that advice runs into biology\" and gives the Seattle study, where students \"slept an extra 34 minutes a night\" (paragraph 3). The agreeing choice fails because he rejects the advice.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c1-s10-q4",
           "passageId": "p2",
-          "question": "In paragraph 1 of Passage 2, the author describes her children shuffling to the table \"like sleepy ghosts.\" What does this simile help show?",
+          "question": "In paragraph 1 of Passage 2, the author describes her children shuffling to the table \"like sleepy ghosts.\" What does this simile show?",
           "choices": {
-            "A": "That her children are afraid in the morning.",
-            "B": "That her children believe in ghosts.",
-            "C": "That she agrees teenagers are genuinely tired and need more sleep.",
-            "D": "That mornings are her favorite time of day."
+            "A": "Her children are afraid of the dark mornings at school.",
+            "B": "Her children believe in ghosts and tell scary stories.",
+            "C": "She agrees that teenagers are truly tired.",
+            "D": "She thinks her children are pretending to be tired."
           },
           "correctAnswer": "C",
-          "explanation": "Option C is correct. Comparing her tired children to \"sleepy ghosts\" supports her opening statement, \"I agree that teenagers need more sleep,\" showing she accepts that teens are genuinely exhausted.",
+          "explanation": "Option C is correct. The comparison backs up her opening sentence, \"I agree that teenagers need more sleep\" (paragraph 1). The pretending choice fails because she says she watched her own children and agrees with the problem.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "medium"
         },
@@ -1316,60 +1438,479 @@
           "passageId": "p2",
           "question": "Which idea do BOTH authors agree on?",
           "choices": {
-            "A": "Teenagers need more sleep than they currently get.",
-            "B": "School start times should never be changed.",
-            "C": "Bus schedules are more important than student health.",
-            "D": "Science should be ignored when making school decisions."
+            "A": "A later start would solve the problems schools face.",
+            "B": "Parents, not schools, should decide when students wake up.",
+            "C": "Schools that tried later starts gave them up.",
+            "D": "Teenagers need more sleep than many of them get."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Passage 1 argues teens are losing needed sleep, and Passage 2 opens with \"I agree that teenagers need more sleep,\" so both authors agree teens need more sleep, even if they differ on the solution.",
-          "standard": "ELA.6.R.3.4",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Passage 1 says \"the missing sleep is never made up\" (paragraph 2), and Passage 2 begins, \"I agree that teenagers need more sleep\". The choice that a later start would solve schools' problems fails because Passage 2 warns that a change brings new problems.",
+          "standard": "ELA.6.R.2.3",
           "difficulty": "medium"
         },
         {
           "id": "c1-s10-q6",
           "passageId": "p2",
-          "question": "How does Passage 2's position DIFFER from Passage 1's position?",
+          "question": "Select TWO ideas that Passage 2 stresses much more than Passage 1.",
           "choices": {
-            "A": "Passage 2 denies that teens need sleep, while Passage 1 says they do.",
-            "B": "Passage 2 stresses the practical challenges of changing start times, while Passage 1 mainly urges that the change be made.",
-            "C": "Passage 2 wants schools to start even earlier.",
-            "D": "Passage 2 ignores science completely, while Passage 1 relies on it."
+            "A": "Passage 2 stresses practical problems such as buses and sports schedules.",
+            "B": "Passage 2 asks for careful planning before any change is made.",
+            "C": "Passage 2 says teenagers do not need more sleep.",
+            "D": "Passage 2 ignores science while Passage 1 depends on it.",
+            "E": "Passage 2 wants school to start earlier."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Passage 1 mainly argues for making the change, while Passage 2 agrees teens need sleep but stresses practical challenges—buses, sports, working parents—that must be planned for first.",
-          "standard": "ELA.6.R.3.4",
+          "correctAnswer": ["A", "B"],
+          "explanation": "Options A and B are correct. Passage 2 says \"Consider transportation\" and \"A change this large requires planning\" (paragraphs 2 and 3), while Passage 1 mentions the schedule in one sentence (\"buses, sports, and jobs all depend on it\", paragraph 4). The science choice fails because Passage 2 also says \"let us take the sleep science seriously\" (paragraph 4).",
+          "standard": "ELA.6.R.2.3",
           "difficulty": "hard"
         },
         {
           "id": "c1-s10-q7",
           "passageId": "p2",
-          "question": "Which detail from Passage 2 BEST supports the idea that changing start times affects more than just students?",
+          "question": "Which reason does the author of Passage 2 give for being careful about changing start times?",
           "choices": {
-            "A": "\"I agree that teenagers need more sleep.\"",
-            "B": "\"Some districts have made later start times work beautifully.\"",
-            "C": "\"Consider working parents who rely on older students to watch younger siblings after school.\"",
-            "D": "\"Good intentions are not enough.\""
+            "A": "It would affect buses, sports, and working families too.",
+            "B": "Teenagers do not need any more sleep than before.",
+            "C": "Later start times have never been tried in any school district.",
+            "D": "The science about sleep cannot be trusted at all."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. The detail about working parents relying on older students shows that a change ripples beyond students to families and the wider community, supporting that idea.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": "A",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "\"I agree that teenagers need more sleep.\"",
+              "B": "\"Consider working parents who rely on older students to watch younger siblings after school.\"",
+              "C": "\"Some districts have made later start times work beautifully.\"",
+              "D": "\"A change this large requires planning: surveys of families, new bus routes, conversations with coaches and employers.\""
+            },
+            "correctAnswer": "B"
+          },
+          "explanation": "Part A: Option A is correct. The author says the change \"sends ripples through an entire community\". Part B: Option B is correct because it shows the change reaching working parents, not only students. The sentence about later start times working beautifully is a point in favor of the change, and the one about planning says what to do, not why to be careful.",
+          "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c1-s10-q8",
           "passageId": "p2",
-          "question": "Based on both passages, which statement BEST describes the relationship between the two authors' views?",
+          "question": "In paragraph 1 of Passage 2, the author writes, \"As a parent and a school board member, I have watched my own children shuffle to the breakfast table like sleepy ghosts.\" Which appeal does she mainly use here?",
           "choices": {
-            "A": "They completely disagree about whether teens need more sleep.",
-            "B": "Neither author offers any evidence for his or her view.",
-            "C": "They share the same goal of helping students but emphasize different concerns about how to reach it.",
-            "D": "Both authors argue that schools should start earlier."
+            "A": "Logos, because she gives numbers to prove her point to readers.",
+            "B": "Pathos, because she describes a sad event to upset readers deeply.",
+            "C": "Logos, because she explains a rule of science to the reader.",
+            "D": "Ethos, because her roles as a parent and board member make her seem trustworthy."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Both authors want to help tired students, but Passage 1 emphasizes acting on the sleep science while Passage 2 emphasizes careful planning so a change does not harm others, so they share a goal but stress different concerns.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Naming herself \"a parent and a school board member\" shows she knows the subject firsthand, which builds trust (paragraph 1). The logos choice fails because the sentence gives no numbers or study.",
           "standard": "ELA.6.R.3.4",
           "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "c1-s11",
+      "title": "Two Accounts of the Titanic's Last Night",
+      "genre": "paired passages",
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Passage 1: A Passenger's Account (1912)",
+          "author": "Lawrence Beesley",
+          "text": "Paragraph 1: And then, as I read in the quietness of the night, broken only by the muffled sound that came to me through the ventilators of stewards talking and moving along the corridors, when nearly all the passengers were in their cabins, some asleep in bed, others undressing, and others only just down from the smoking-room and still discussing many things, there came what seemed to me nothing more than an extra heave of the engines and a more than usually obvious dancing motion of the mattress on which I sat. Nothing more than that--no sound of a crash or of anything else: no sense of shock, no jar that felt like one heavy body meeting another. And presently the same thing repeated with about the same intensity. The thought came to me that they must have still further increased the speed. And all this time the Titanic was being cut open by the iceberg and water was pouring in her side, and yet no evidence that would indicate such a disaster had been presented to us. It fills me with astonishment now to think of it. Consider the question of list alone. Here was this enormous vessel running starboard-side on to an iceberg, and a passenger sitting quietly in bed, reading, felt no motion or list to the opposite or port side, and this must have been felt had it been more than the usual roll of the ship--never very much in the calm weather we had all the way. Again, my bunk was fixed to the wall on the starboard side, and any list to port would have tended to fling me out on the floor: I am sure I should have noted it had there been any. And yet the explanation is simple enough: the Titanic struck the berg with a force of impact of over a million foot-tons; her plates were less than an inch thick, and they must have been cut through as a knife cuts paper: there would be no need to list; it would have been better if she had listed and thrown us out on the floor, for it would have been an indication that our plates were strong enough to offer, at any rate, some resistance to the blow, and we might all have been safe to-day.\n> Words to know: \"list\" means to lean to one side. \"Starboard\" is the right side of a ship, and \"port\" is the left side. A \"berg\" is an iceberg. \"Foot-tons\" is a unit used to measure the force of a crash.\nParagraph 2: And so, with no thought of anything serious having happened to the ship, I continued my reading; and still the murmur from the stewards and from adjoining cabins, and no other sound: no cry in the night; no alarm given; no one afraid--there was then nothing which could cause fear to the most timid person. But in a few moments I felt the engines slow and stop; the dancing motion and the vibration ceased suddenly after being part of our very existence for four days, and that was the first hint that anything out of the ordinary had happened."
+        },
+        {
+          "id": "p2",
+          "title": "Passage 2: The Night the Titanic Sank",
+          "author": "Elena Brandt",
+          "text": "Paragraph 1: The Titanic set out from Southampton, England, on April 10, 1912, on her first voyage across the Atlantic Ocean. About 2,200 passengers and crew were aboard, and the ship was headed for New York. Four days later, on the night of April 14, the largest ship of her time met a mountain of ice.\nParagraph 2: A lookout spotted an iceberg straight ahead and sent a warning to the officers on the bridge. They ordered the engines reversed, and the ship turned sharply. To the lookouts, the Titanic seemed only to graze the side of the iceberg, and they felt relieved. They could not see that a jagged spur of ice under the water was opening a line of narrow splits in the hull plates below the waterline.\n> Caption: A diagram of the damage. The iceberg did not punch one big hole. It opened a row of narrow splits along the side, below the waterline, and five of the ship's watertight compartments began to fill with seawater.\nParagraph 3: Inside the ship, many people noticed very little. Lawrence Beesley, a science teacher traveling in Second Class, was reading in bed. He later wrote that he felt \"no sense of shock.\" His book, The Loss of the S. S. Titanic, came out in June 1912, only nine weeks after the sinking. Beesley's pages tell us what it felt like to be there. Investigators and divers have told us what he could not see.\n## Not Enough Time, Not Enough Boats\nParagraph 4: The ship's designer, Thomas Andrews, studied the damage and guessed that the Titanic would float for about an hour and a half. He had misjudged the time. In fact the Titanic floated for nearly three hours, but even that was not enough. The Titanic carried only 16 lifeboats and four folding boats called collapsibles. Together they could hold 1,178 people, about one-third of the number the ship was designed to carry. The first boat lowered was built for 65 people, but it left with only 28.\nParagraph 5: The ocean was brutally cold, at minus 2 degrees Celsius (28 degrees Fahrenheit). Survivors in the open lifeboats shivered through the freezing night, and some were in danger of hypothermia. The Titanic sank at about 2:20 a.m. on April 15, and more than 1,500 people died. The ship Carpathia rescued more than 700 survivors.\nParagraph 6: The disaster changed ship safety. In 1914, nations agreed to the International Convention for the Safety of Life at Sea, which still guides maritime safety today. In 1985, a joint U.S.-French team found the wreck about 370 miles southeast of Newfoundland. Together, Beesley's memories and today's research show a night that was calm on the surface and deadly underneath."
+        }
+      ],
+      "questions": [
+        {
+          "id": "c1-s11-q1",
+          "passageId": "p1",
+          "question": "Each statement below tells a purpose. Choose whether it fits Passage 1, Passage 2, or both passages.",
+          "table": {
+            "columns": ["Passage 1", "Passage 2", "Both"],
+            "rows": [
+              {
+                "text": "To record what one passenger noticed and did while it was happening",
+                "answer": 0
+              },
+              {
+                "text": "To give facts that no one on board could see that night",
+                "answer": 1
+              },
+              {
+                "text": "To show readers that the first signs of trouble were easy to miss",
+                "answer": 2
+              },
+              {
+                "text": "To show how a passenger explained the strange events to himself at the time",
+                "answer": 0
+              }
+            ]
+          },
+          "explanation": "Passage 1 records one passenger's view: he felt \"no sense of shock\" and guessed that \"they must have still further increased the speed\". Passage 2 adds facts no one on board could see. Both show that signs of trouble were hard to notice, because Passage 2 says \"many people noticed very little.\" The tempting mistake is to give the third row to Passage 1 only, but Passage 2 shows it too.",
+          "standard": "ELA.6.R.2.3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s11-q2",
+          "passageId": "p1",
+          "question": "How do the two authors approach the night the Titanic sank?",
+          "choices": {
+            "A": "Both authors tell the night from inside one cabin, but Passage 2 shares many more of the writer's own feelings.",
+            "B": "Passage 1 explains the reasons the ship sank, while Passage 2 mostly describes how one passenger felt about it.",
+            "C": "Passage 1 tells the night as one passenger lived it, while Passage 2 adds facts passengers could not see.",
+            "D": "Passage 1 gives many numbers about the ship and its crew, while Passage 2 gives only one person's memories."
+          },
+          "correctAnswer": "C",
+          "partB": {
+            "question": "Which sentence from Passage 2 best shows that it adds facts the people on the ship could not see?",
+            "choices": {
+              "A": "Lawrence Beesley, a science teacher traveling in Second Class, was reading in bed.",
+              "B": "They could not see that a jagged spur of ice under the water was opening a line of narrow splits in the hull plates below the waterline.",
+              "C": "About 2,200 passengers and crew were aboard, and the ship was headed for New York.",
+              "D": "Beesley's pages tell us what it felt like to be there."
+            },
+            "correctAnswer": "B"
+          },
+          "explanation": "Part A: Option C is correct. Beesley writes what he felt (\"no sense of shock\"), and Passage 2 adds what no passenger saw. Part B: Option B is correct, because \"They could not see that a jagged spur of ice under the water was opening a line of narrow splits in the hull plates below the waterline.\" is a fact added by Passage 2 in paragraph 2. Option A fails because it is about Beesley's own experience, not an added fact.",
+          "standard": "ELA.6.R.2.3",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s11-q3",
+          "passageId": "p2",
+          "question": "In paragraph 3 of Passage 2, the author quotes Beesley's words \"no sense of shock.\" Why?",
+          "choices": {
+            "A": "To show that a person on board felt almost nothing even though the ship was badly damaged",
+            "B": "To prove that Beesley was mistaken about what really happened to the ship on that cold, dark night",
+            "C": "To explain why Beesley decided to write a whole book about the sinking a few weeks afterward",
+            "D": "To show that the officers never told the passengers that an iceberg was somewhere ahead of them"
+          },
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Paragraph 2 says the iceberg was \"opening a line of narrow splits\" in the hull, yet paragraph 3 says \"many people noticed very little.\" The quote shows the calm inside the ship. Option B is tempting, but Beesley is not wrong: he describes honestly what he felt.",
+          "standard": "ELA.6.R.2.3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s11-q4",
+          "passageId": "p1",
+          "question": "Read this sentence from paragraph 1 of Passage 1: \"And all this time the Titanic was being cut open by the iceberg and water was pouring in her side, and yet no evidence that would indicate such a disaster had been presented to us.\" What is Beesley's purpose in writing it?",
+          "choices": {
+            "A": "To admit that the passengers had been careless about the ice warnings they were given",
+            "B": "To argue that the ship was not really damaged until some time after the crash",
+            "C": "To make readers laugh at how foolish and unaware all of the passengers were",
+            "D": "To show readers how little warning the passengers had that anything was wrong"
+          },
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Beesley says the ship was being cut open and \"no evidence\" of it reached the passengers, and he adds \"It fills me with astonishment now to think of it.\" He wants readers to understand how quiet the night felt. Option B fails because he says water \"was pouring in her side\" at that very time.",
+          "standard": "ELA.6.R.2.3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s11-q5",
+          "passageId": "p1",
+          "question": "Passage 1 was written in 1912, soon after the sinking. Passage 2 was written today. How does the time each was written affect what each author can tell readers?",
+          "choices": {
+            "A": "Beesley can give exact numbers about all of the damage, but the modern writer can give only opinions.",
+            "B": "Beesley can tell only what he saw and felt, while the modern writer can use research done later.",
+            "C": "Beesley can describe the exact lifeboat count, but the modern writer cannot because the ship is gone now.",
+            "D": "Both authors can tell the very same facts, because nothing new was learned about the ship after 1912."
+          },
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. Beesley tells what he lived through, and Passage 2 says \"Investigators and divers have told us what he could not see.\" It also reports that a team \"found the wreck about 370 miles southeast of Newfoundland\" in 1985, which no one in 1912 could know. Option D fails because Passage 2 uses facts learned after 1912.",
+          "standard": "ELA.6.R.3.3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s11-q6",
+          "passageId": "p1",
+          "question": "Select TWO ways Passage 1 and Passage 2 treat the sinking differently.",
+          "choices": {
+            "A": "Passage 1 says the ship was never damaged, but Passage 2 says it was.",
+            "B": "Passage 1 uses \"I\" and shares the writer's wonder, while Passage 2 speaks as an outside reporter of facts.",
+            "C": "Passage 1 gives the number of people who died, while Passage 2 does not.",
+            "D": "Passage 2 gives counts of people and lifeboat seats, while Passage 1 gives none.",
+            "E": "Passage 2 is written by someone who was on the ship, but Passage 1 is not."
+          },
+          "correctAnswer": ["B", "D"],
+          "explanation": "Options B and D are correct. Passage 1 is first person (\"It fills me with astonishment now to think of it.\"), while Passage 2 gives counts such as \"Together they could hold 1,178 people.\" Option C is tempting but reversed: Passage 2 gives the number who died, and Passage 1 does not.",
+          "standard": "ELA.6.R.3.3",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s11-q7",
+          "passageId": "p1",
+          "question": "Which choice best compares the tone of Passage 1 with the tone of Passage 2?",
+          "choices": {
+            "A": "Passage 1 is calm and amused, while Passage 2 is shocked and angry at the ship's owners.",
+            "B": "Passage 1 is frightened and rushed, while Passage 2 is calm and cheerful about the story.",
+            "C": "Passage 1 is sad and hopeless, while Passage 2 is proud and excited about the ship.",
+            "D": "Passage 1 is thoughtful and amazed, while Passage 2 is factual and serious."
+          },
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Beesley looks back with wonder: \"It fills me with astonishment now to think of it.\" Passage 2 reports facts in a steady voice, such as \"more than 1,500 people died.\" Option B fails because Beesley says there was \"no one afraid.\"",
+          "standard": "ELA.6.R.3.3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s11-q8",
+          "passageId": "p1",
+          "question": "In paragraph 2 of Passage 1, Beesley says that when the engines stopped, \"that was the first hint that anything out of the ordinary had happened.\" Which fact from Passage 2 explains what the stopped engines really meant?",
+          "choices": {
+            "A": "The Titanic had left Southampton, England, on April 10, 1912, heading for New York.",
+            "B": "The lifeboats could hold only about one-third of the people who were on board that night.",
+            "C": "The iceberg had already split the hull below the waterline, and compartments were filling with seawater.",
+            "D": "The ship had sped up, just as Beesley first guessed at the time."
+          },
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Paragraph 2 of Passage 2 says the iceberg was \"opening a line of narrow splits\" in the hull, and the caption says compartments \"began to fill with seawater.\" That is the real reason for the stop. Option D is tempting because Beesley guessed \"they must have still further increased the speed\", but Passage 2 never says that happened.",
+          "standard": "ELA.6.R.3.3",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s11-q9",
+          "passageId": "p2",
+          "question": "In paragraph 4 of Passage 2, the author writes that the lifeboats \"could hold 1,178 people, about one-third of the number the ship was designed to carry.\" Which appeal is this mainly?",
+          "choices": {
+            "A": "Logos, because it gives numbers as proof that there were too few lifeboats",
+            "B": "Pathos, because it makes readers feel very sorry for the people who were on the ship",
+            "C": "Ethos, because it shows the author is an expert who has sailed on many large ships",
+            "D": "None, because it is only the author's own opinion and has no facts in it at all"
+          },
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. The author uses numbers, \"1,178 people\" and \"one-third,\" as evidence, and evidence is an appeal to logic (logos). Option B is tempting because the topic is sad, but this sentence gives counts, not strong feeling words.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "easy"
+        },
+        {
+          "id": "c1-s11-q10",
+          "passageId": "p2",
+          "question": "In paragraph 5 of Passage 2, the author says some survivors were \"in danger of hypothermia.\" The root hypo- means \"under,\" and the root therm means \"heat.\" What does hypothermia most likely mean?",
+          "choices": {
+            "A": "Having too much heat built up in the body",
+            "B": "Having body heat that falls too low",
+            "C": "Having a fear of cold water",
+            "D": "Having a very fast heartbeat and breathing"
+          },
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. Hypo- means under and therm means heat, so the word points to body heat that is too low. Paragraph 5 says survivors \"shivered through the freezing night.\" Option A fails because the roots mean under, not over.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s11-q11",
+          "passageId": "p2",
+          "question": "In paragraph 4 of Passage 2, the author says Thomas Andrews \"had misjudged the time.\" The prefix mis- means \"wrongly,\" and the root jud means \"judge.\" What does misjudged mean here?",
+          "choices": {
+            "A": "He judged the time twice over.",
+            "B": "He refused to judge the time at all.",
+            "C": "He judged the time wrongly.",
+            "D": "He judged the time much too quickly."
+          },
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Mis- means wrongly and jud means judge, and the paragraph says he guessed \"an hour and a half\" while the ship \"floated for nearly three hours\". Option D is tempting because a guess can be quick, but mis- is about being wrong, not being fast.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "c1-s12",
+      "title": "Should Sixth Graders Get a Daily Recess?",
+      "genre": "paired passages",
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Passage 1: Twenty Minutes to Move",
+          "author": "Teresa Valdivia",
+          "text": "Paragraph 1: Picture sitting in a chair for almost six hours with only a short lunch to stretch your legs. By the last bell, your eyes are heavy and your mind is somewhere else. Our school board is deciding whether to add a twenty-minute recess to every sixth-grade day. I have taught physical education for fourteen years, and I urge the board to say yes.\nParagraph 2: The Centers for Disease Control and Prevention says that children and teens ages 6 to 17 need at least 60 minutes of physical activity every day. Sixth graders are eleven and twelve years old. That means every sixth grader needs at least 60 minutes of activity each day. In our school, gym class meets only two days a week, so on the other days many students get no planned activity at all.\nParagraph 3: Movement also helps students think. The CDC reports that physical activity improves thinking in children ages 6 to 13 right after they are active. A student who runs, jumps, or plays a game for twenty minutes is more ready to learn when the bell rings again.\nParagraph 4: I have seen this with my own eyes. In fourteen years of teaching, I have watched every class I have taught settle down faster after an active lesson. Students who move before a hard task focus better during it. Because I have seen the same result year after year, I am sure a daily recess would help every sixth grader.\nParagraph 5: Ask anyone in the hallway, and you will hear the same answer. Nearly every student wants recess, and most of their parents do, too. When that many people want something, it must be the right choice for our school.\nParagraph 6: Twenty minutes is a small price for students who can think clearly and feel good about coming to school. Give our sixth graders a chance to run, laugh, and breathe. Please vote yes. Our students deserve a school day that treats them like growing kids, not like machines that can sit still all day."
+        },
+        {
+          "id": "p2",
+          "title": "Passage 2: Protect Every Minute of Class",
+          "author": "Gordon Pruitt",
+          "text": "Paragraph 1: I have been a school principal for nine years, and I care about students' health as much as anyone. But the plan to add a twenty-minute recess to every sixth-grade day would be counterproductive, and I ask the board to vote no.\nParagraph 2: Start with simple math. The school day has a fixed number of minutes, and each one is already given to a class, to lunch, or to walking between rooms. A new recess needs twenty minutes from somewhere. So adding recess must take time away from a class. Twenty minutes a day is one hundred minutes a week. Over a school year of 180 days, that adds up to 3,600 minutes, or 60 full hours.\nParagraph 3: I also know what happens when schools try it. My cousin teaches in another city. Her school added a daily recess last year, and its reading scores dropped. That proves recess lowers test scores.\nParagraph 4: And it will not stop at twenty minutes. If we give sixth graders recess, seventh graders will demand it next, then parents will ask for thirty minutes, then forty. Before long, math and science will be squeezed into a few hours, and our school will become a playground instead of a place to learn.\nParagraph 5: Think about a student who is already behind in reading. Every lost minute is a minute she can never get back. She walks into the state test with a pounding heart, knowing her teacher ran out of time to review. No child should have to feel that fear because of a game of tag.\nParagraph 6: Students can still move without losing class time. Teachers can add a two-minute stretch break in the middle of a lesson, and gym class can stay as it is. Recess sounds like a gift, but it would take time from the very learning it is meant to support. Please vote no. Let us protect the learning our students came here to get, and find other ways to keep them moving."
+        }
+      ],
+      "questions": [
+        {
+          "id": "c1-s12-q1",
+          "passageId": "p1",
+          "question": "Read paragraph 2 of Passage 1. Which type of reasoning does the author use?",
+          "choices": {
+            "A": "Inductive reasoning, because it begins with one observation and reaches a broad conclusion",
+            "B": "Deductive reasoning, because it begins with the general and moves to the specific",
+            "C": "Abductive reasoning, because it begins with a trend and uses it to extrapolate more",
+            "D": "Circular reasoning, because the conclusion is used again as its own proof"
+          },
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. The paragraph begins with a general fact, \"children and teens ages 6 to 17 need at least 60 minutes of physical activity every day,\" and applies it to sixth graders. Going from the general to the specific is deductive reasoning, and no trend is being extended. Option A fails because it moves the other way, from examples to a rule.",
+          "standard": "ELA.6.R.2.4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s12-q2",
+          "passageId": "p1",
+          "question": "Read paragraph 4 of Passage 1. Which type of reasoning does the author use?",
+          "choices": {
+            "A": "Deductive reasoning, because it begins with the general and moves to the specific",
+            "B": "Ad populum, because it says that many people agree with her claim",
+            "C": "Circular reasoning, because the conclusion is used again as its own proof for the claim",
+            "D": "Inductive reasoning, because it begins with specific cases and reaches a broad claim"
+          },
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. The author begins with specific observations, \"every class I have taught settle down faster after an active lesson,\" and ends with a broad claim: \"a daily recess would help every sixth grader.\" That is inductive reasoning. Option A is tempting because the conclusion sounds sure, but she does not start from a general fact.",
+          "standard": "ELA.6.R.2.4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s12-q3",
+          "passageId": "p1",
+          "question": "Which fallacy does the author of Passage 1 use in paragraph 5?",
+          "choices": {
+            "A": "Bandwagon (ad populum): saying it is right because many people want it",
+            "B": "Ad hominem: attacking a person instead of answering the idea that was raised",
+            "C": "Red herring: changing the subject to distract readers from the real issue",
+            "D": "Slippery slope: claiming one step will lead to a long chain of extreme results"
+          },
+          "correctAnswer": "A",
+          "partB": {
+            "question": "Which sentence from Passage 1 best shows this fallacy?",
+            "choices": {
+              "A": "Ask anyone in the hallway, and you will hear the same answer.",
+              "B": "Nearly every student wants recess, and most of their parents do, too.",
+              "C": "When that many people want something, it must be the right choice for our school.",
+              "D": "Twenty minutes is a small price for students who can think clearly and feel good about coming to school."
+            },
+            "correctAnswer": "C"
+          },
+          "explanation": "Part A: Option A is correct. The author says \"Nearly every student wants recess\" and then treats popularity as proof. Part B: Option C is correct, because \"When that many people want something, it must be the right choice for our school.\" turns popularity into the reason. Option B is tempting because it reports how many want recess, but that sentence is only the evidence, not the faulty conclusion.",
+          "standard": "ELA.6.R.2.4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s12-q4",
+          "passageId": "p2",
+          "question": "Read this sentence from paragraph 4 of Passage 2: \"If we give sixth graders recess, seventh graders will demand it next, then parents will ask for thirty minutes, then forty.\" Which fallacy does the author use in this paragraph?",
+          "choices": {
+            "A": "Hasty generalization: reaching a big conclusion from too little evidence",
+            "B": "Ad hominem: attacking the person instead of the idea",
+            "C": "Slippery slope: claiming one small step will lead to a chain of extreme results",
+            "D": "Circular reasoning: using the conclusion as its own proof"
+          },
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The author builds a chain of events, \"then parents will ask for thirty minutes, then forty,\" that ends in a school that is \"a playground instead of a place to learn.\" Option A names a different fallacy; it appears in paragraph 3, where one school's scores are used to say recess lowers scores everywhere.",
+          "standard": "ELA.6.R.2.4",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s12-q5",
+          "passageId": "p1",
+          "question": "In paragraph 1 of Passage 1, the author says, \"I have taught physical education for fourteen years,\" before she asks the board to vote yes. Which appeal is she using?",
+          "choices": {
+            "A": "Ethos, because it shows her experience, so readers may trust her",
+            "B": "Logos, because it gives numbers that are meant to prove recess works",
+            "C": "Pathos, because it makes readers feel sorry for students who sit all day",
+            "D": "None, because it has nothing at all to do with her argument"
+          },
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Telling readers she has taught \"for fourteen years\" builds her credibility, which is ethos. Option B is tempting because fourteen is a number, but the number is her years of work, not proof about recess.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "easy"
+        },
+        {
+          "id": "c1-s12-q6",
+          "passageId": "p1",
+          "question": "In paragraph 3 of Passage 1, the author writes, \"The CDC reports that physical activity improves thinking in children ages 6 to 13 right after they are active.\" Which appeal is this?",
+          "choices": {
+            "A": "Ethos, because it shows the author has taught sixth graders for many years",
+            "B": "Pathos, because it makes readers worry about students who sit still too long",
+            "C": "Kairos, because it tells readers that they must act now before it is too late",
+            "D": "Logos, because it uses a research finding as proof for the claim"
+          },
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. The sentence cites a finding from a health agency as evidence that recess helps thinking, and evidence is an appeal to logic (logos). Option B is tempting because paragraph 1 does try to stir feelings, but this sentence reports a fact.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s12-q7",
+          "passageId": "p2",
+          "question": "Which sentence from Passage 2 mainly appeals to the reader's feelings (pathos)?",
+          "choices": {
+            "A": "Start with simple math.",
+            "B": "No child should have to feel that fear because of a game of tag.",
+            "C": "Over a school year of 180 days, that adds up to 3,600 minutes, or 60 full hours.",
+            "D": "I have been a school principal for nine years, and I care about students' health as much as anyone."
+          },
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. In paragraph 5 the author describes a student with \"a pounding heart\" and ends with a line meant to make readers feel her fear. Option D is tempting because it says \"I care,\" but its main job is to show the author's experience (ethos).",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s12-q8",
+          "passageId": "p2",
+          "question": "Select TWO sentences from Passage 2 that appeal to logic (logos).",
+          "choices": {
+            "A": "Twenty minutes a day is one hundred minutes a week.",
+            "B": "I have been a school principal for nine years, and I care about students' health as much as anyone.",
+            "C": "Think about a student who is already behind in reading.",
+            "D": "Over a school year of 180 days, that adds up to 3,600 minutes, or 60 full hours.",
+            "E": "Before long, math and science will be squeezed into a few hours, and our school will become a playground instead of a place to learn."
+          },
+          "correctAnswer": ["A", "D"],
+          "explanation": "Options A and D are correct. Both turn the twenty minutes into numbers: \"one hundred minutes a week\" and \"3,600 minutes, or 60 full hours.\" Option E is tempting because it sounds serious, but it paints a scary picture instead of giving proof.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s12-q9",
+          "passageId": "p1",
+          "question": "How do the purposes of the two authors differ?",
+          "choices": {
+            "A": "Passage 1 wants to explain how recess works at schools, while Passage 2 wants to describe a typical school day.",
+            "B": "Passage 1 wants to stop recess at the school, while Passage 2 wants to start it for sixth graders.",
+            "C": "Passage 1 wants the board to add recess for health and focus, while Passage 2 wants the board to keep class time as it is.",
+            "D": "Passage 1 wants to entertain students with a story, while Passage 2 wants to warn teachers about a risk."
+          },
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Passage 1 ends \"Please vote yes\" after arguing recess helps students think, and Passage 2 ends \"Please vote no\" after arguing it takes time from class. Option B is tempting because the authors disagree, but it swaps their sides.",
+          "standard": "ELA.6.R.2.3",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c1-s12-q10",
+          "passageId": "p1",
+          "question": "Both authors write about the twenty minutes of recess. How does each author treat that amount of time?",
+          "choices": {
+            "A": "Passage 1 says it is too short to matter at all, while Passage 2 says that it is just the right amount.",
+            "B": "Passage 1 calls it a small cost for a big gain, while Passage 2 adds it up to show a big cost.",
+            "C": "Passage 1 says it will keep growing longer, while Passage 2 says that it will shrink over time.",
+            "D": "Both passages treat it as time that would be taken only from gym class."
+          },
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. Passage 1 says \"Twenty minutes is a small price,\" while Passage 2 adds it up to \"60 full hours\" in a school year. Option D fails because Passage 2 says the time would come from classes such as math and reading, not gym.",
+          "standard": "ELA.6.R.2.3",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c1-s12-q11",
+          "passageId": "p2",
+          "question": "In paragraph 1 of Passage 2, the author calls the recess plan \"counterproductive.\" The word part counter- means \"against\" or \"opposite.\" What does counterproductive most likely mean?",
+          "choices": {
+            "A": "Producing far more results than anyone expected",
+            "B": "Easy to count and measure at the end",
+            "C": "Made by a group of school counselors",
+            "D": "Working against its own goal"
+          },
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Counter- means against, so the author is saying the plan works against its goal. Paragraph 6 says recess \"would take time from the very learning it is meant to support.\" Option A fails because it reverses the prefix.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "medium"
         }
       ]
     }
