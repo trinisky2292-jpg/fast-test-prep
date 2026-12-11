@@ -125,6 +125,18 @@
     });
   }
 
+  // Top of the learning pages: the child's weak points, worst first, each with a button to start on it.
+  function start(section, el) {
+    if (!el) return;
+    index().then(function (idx) {
+      var list = sessions(section); if (!list.length || !idx) { el.innerHTML = ''; return; }
+      var weak = skills(list, idx).filter(function (g) { return g.level === 'weak' || g.level === 'mid'; }).sort(worst);
+      if (!weak.length) { el.innerHTML = '<div class="st-box st-start"><h3>🌟 No weak points right now</h3><p class="st-note">Every skill you have tried is at 75% or better. Pick any lesson below, or take a test to keep them strong.</p></div>'; return; }
+      el.innerHTML = '<div class="st-box st-start"><h3>Start here: your weak points</h3><p class="st-note">From your tests. The first one needs the most help. Tap its button to work on it.</p>' + rows(weak, idx, 5) +
+        '<p class="st-more">' + (weak.length > 5 ? (weak.length - 5) + ' more. ' : '') + '<a href="progress.html">See all my progress →</a></p></div>';
+    });
+  }
+
   function page(el) {
     index().then(function (idx) {
       var all = sessions();
@@ -153,5 +165,5 @@
       el.innerHTML = html;
     });
   }
-  global.FastStats = { tone: tone, stars: stars, _reward: reward, mini: mini, page: page, _sessions: sessions, _skills: skills, _gain: gain, _index: index };
+  global.FastStats = { start: start, tone: tone, stars: stars, _reward: reward, mini: mini, page: page, _sessions: sessions, _skills: skills, _gain: gain, _index: index };
 })(window);

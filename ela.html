@@ -34,6 +34,7 @@
     </style>
     <script src="js/grade.js"></script>
     <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/stats.css">
 </head>
 <body>
     <div class="container">
@@ -47,6 +48,9 @@
             <p>The whole grade in one test, in the same mix as the state test. Every test is different.</p>
             <div class="go"><a class="start" href="reading.html?test=full&mode=test">Real test (timed) →</a><a class="start alt" href="reading.html?test=full">Learn as you go →</a><a class="start alt" href="past.html">Past tests</a></div>
         </div>
+        <div id="weak" class="st-scope"></div>
+        <script src="js/stats.js"></script>
+        <script>FastStats.start('reading', document.getElementById('weak'));</script>
         <div id="cats"><div class="empty">Loading…</div></div>
     </div>
 
