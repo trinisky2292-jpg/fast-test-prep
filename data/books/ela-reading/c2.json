@@ -714,10 +714,10 @@
             "B": "\"the sun climbs up the garden wall\" (stanza 3)",
             "C": "\"I used to sleep through mornings,\" (stanza 4)",
             "D": "\"I used to miss them all—\" (stanza 4)",
-            "E": "\"I'll meet it at the window\" (stanza 5)"
+            "E": "\"before I am alone.\" (stanza 2)"
           },
           "correctAnswer": ["A", "B"],
-          "explanation": "Options A and B are correct. A kettle cannot truly whisper and the sun cannot truly climb, so \"The kettle starts to whisper\" and \"the sun climbs up the garden wall\" give human actions to nonhuman things. The other three lines tell what the speaker used to do or will do.",
+          "explanation": "Options A and B are correct. A kettle cannot truly whisper and the sun cannot truly climb, so \"The kettle starts to whisper\" and \"the sun climbs up the garden wall\" give human actions to nonhuman things. The other three lines are about the speaker, not about a thing acting like a person.",
           "standard": "ELA.6.R.3.1",
           "difficulty": "hard"
         },
@@ -1686,7 +1686,7 @@
           "question": "Select TWO ways the poem and the article treat the statue in a similar way.",
           "choices": {
             "A": "Both connect the statue with a welcome for newcomers.",
-            "B": "Both give the statue a voice of her own.",
+            "B": "Both quote words that the statue says.",
             "C": "Both show that the statue means more than metal and stone.",
             "D": "Both describe the day the statue was dedicated.",
             "E": "Both give the exact year the statue was built."

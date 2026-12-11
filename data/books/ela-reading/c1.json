@@ -676,7 +676,7 @@
             "question": "Which sentence from the passage best supports the answer to Part A?",
             "choices": {
               "A": "\"The heat pressed down like a heavy blanket.\"",
-              "B": "\"He liked the way strangers slowed down when they saw the hand-painted sign\"",
+              "B": "\"the city had announced that Maple Street would be torn up and rebuilt\"",
               "C": "\"You can set up somewhere else.\"",
               "D": "\"They did not really come for the lemonade.\""
             },
@@ -1481,11 +1481,11 @@
               "A": "\"I agree that teenagers need more sleep.\"",
               "B": "\"Consider working parents who rely on older students to watch younger siblings after school.\"",
               "C": "\"Some districts have made later start times work beautifully.\"",
-              "D": "\"A change this large requires planning: surveys of families, new bus routes, conversations with coaches and employers.\""
+              "D": "\"I am not arguing that we should do nothing.\""
             },
             "correctAnswer": "B"
           },
-          "explanation": "Part A: Option A is correct. The author says the change \"sends ripples through an entire community\". Part B: Option B is correct because it shows the change reaching working parents, not only students. The sentence about later start times working beautifully is a point in favor of the change, and the one about planning says what to do, not why to be careful.",
+          "explanation": "Part A: Option A is correct. The author says the change \"sends ripples through an entire community\". Part B: Option B is correct because it shows the change reaching working parents, not only students. The sentence about later start times working beautifully is a point in favor of the change, and \"I am not arguing that we should do nothing\" tells what the author is not saying, not why to be careful.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },

@@ -374,7 +374,7 @@
                 mainContent.innerHTML = `
                     <div class="reading-layout">
                         <div class="passage-panel">
-                            <h3>${passage.title}</h3>
+                            <h3>${passage.title}</h3>${passage.author ? `<div style="color:#555;font-style:italic;margin:-4px 0 8px">by ${String(passage.author).replace(/[<>&]/g, '')}</div>` : ''}
                             <div class="passage-text">${passage.text}</div>
                         </div>
                         <div class="question-panel">
