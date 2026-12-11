@@ -609,7 +609,7 @@
           "A": "2 to 5",
           "B": "2/5",
           "C": "5/2",
-          "D": "5 − 2"
+          "D": "5 - 2"
         },
         "correctAnswer": "C",
         "explanation": "The ratio 5:2 can be written as the fraction 5/2 or as \"5 to 2\". Reversed forms change the order.",
@@ -636,7 +636,7 @@
           "A": "4 to 7",
           "B": "7/4",
           "C": "4/7",
-          "D": "7 − 4"
+          "D": "7 - 4"
         },
         "correctAnswer": "B",
         "explanation": "The ratio 7:4 can be written as the fraction 7/4 or as \"7 to 4\". Reversed forms change the order.",
@@ -662,7 +662,7 @@
         "choices": {
           "A": "5 to 9",
           "B": "5/9",
-          "C": "9 − 5",
+          "C": "9 - 5",
           "D": "9/5"
         },
         "correctAnswer": "D",
@@ -690,7 +690,7 @@
           "A": "6/1",
           "B": "1 to 6",
           "C": "1/6",
-          "D": "6 − 1"
+          "D": "6 - 1"
         },
         "correctAnswer": "A",
         "explanation": "The ratio 6:1 can be written as the fraction 6/1 or as \"6 to 1\". Reversed forms change the order.",
@@ -2201,7 +2201,7 @@
         },
         "correctAnswer": "B",
         "explanation": "Both use 6 cups water. B has 3 cups mix versus A's 2 cups, so B has more mix per the same water.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
           "Both have the same second number, 6, so compare the first numbers.",
@@ -2248,7 +2248,7 @@
         },
         "correctAnswer": "C",
         "explanation": "4:10 simplifies to 2:5, which equals Mix B exactly. They are the same shade.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
           "Find the red per white for each by dividing the first number by the second.",
@@ -2272,7 +2272,7 @@
         },
         "correctAnswer": "A",
         "explanation": "Class A: 12 ÷ 2 = 6 students per teacher. Class B: 15 ÷ 3 = 5 students per teacher. Class A has more.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
           "Find the students per teacher for each by dividing the first number by the second.",
@@ -2322,7 +2322,7 @@
         },
         "correctAnswer": "C",
         "explanation": "Snack A: 6 ÷ 3 = $2 per bar. Snack B: 8 ÷ 4 = $2 per bar. They cost the same per bar.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
           "Find the price of one bar for each by dividing the price by the amount.",
@@ -2600,7 +2600,7 @@
         },
         "correctAnswer": "A",
         "explanation": "Class A: 18 ÷ 3 = 6. Class B: 20 ÷ 5 = 4. Class A has more.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
           "Find the students per teacher for each by dividing the first number by the second.",
@@ -2625,7 +2625,7 @@
         },
         "correctAnswer": "D",
         "explanation": "Class A: 24 ÷ 4 = 6. Class B: 30 ÷ 6 = 5. Class A has more.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
           "Find the students per teacher for each by dividing the first number by the second.",
@@ -2650,7 +2650,7 @@
         },
         "correctAnswer": "A",
         "explanation": "Both use 8 cups water. Drink B has more mix (5 vs 3), so it is stronger.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
           "Both have the same second number, 8, so compare the first numbers.",
@@ -2672,7 +2672,7 @@
         },
         "correctAnswer": "B",
         "explanation": "Both use 9 cups water. Drink B has more mix (4 vs 2), so it is stronger.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "easy",
         "steps": [
           "Both have the same second number, 9, so compare the first numbers.",
@@ -2748,7 +2748,7 @@
         },
         "correctAnswer": "C",
         "explanation": "Deal A: 6 ÷ 3 = $2 per bar. Deal B: 10 ÷ 5 = $2 per bar. Same cost.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
           "Find the price of one bar for each by dividing the price by the amount.",
@@ -2772,7 +2772,7 @@
         },
         "correctAnswer": "A",
         "explanation": "Deal A: 8 ÷ 2 = $4 per pack. Deal B: 12 ÷ 4 = $3 per pack. Deal B is cheaper.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.2",
         "difficulty": "medium",
         "steps": [
           "Find the price of one pack for each by dividing the price by the amount.",
@@ -2870,7 +2870,7 @@
         },
         "correctAnswer": "A",
         "explanation": "6:15 simplifies to 2:5 and 4:10 also simplifies to 2:5. They are the same shade.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
           "Find the red per white for each by dividing the first number by the second.",
@@ -2894,7 +2894,7 @@
         },
         "correctAnswer": "A",
         "explanation": "4:6 simplifies to 2:3 (÷2) and 6:9 simplifies to 2:3 (÷3). The ratios are equal.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
           "Simplify the first ratio: 4:6, divide both numbers by 2, is 2:3.",
@@ -3095,7 +3095,7 @@
         },
         "correctAnswer": "B",
         "explanation": "Class A: 12 ÷ 2 = 6. Class B: 15 ÷ 3 = 5. Class A has more.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
           "Find the students per teacher for each by dividing the first number by the second.",
@@ -3120,7 +3120,7 @@
         },
         "correctAnswer": "D",
         "explanation": "Class A: 40 ÷ 5 = 8. Class B: 36 ÷ 4 = 9. Class B has more.",
-        "standard": "MA.6.AR.3.3",
+        "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
           "Find the students per teacher for each by dividing the first number by the second.",
@@ -3136,7 +3136,7 @@
     ]
   },
   "5-4": {
-    "learn": "When you graph equivalent ratios as ordered pairs (x, y), the points line up in a straight line that passes through the origin (0, 0). The first number of the ratio is the x-coordinate; the second is the y-coordinate.\n\nWORKED EXAMPLE 1: Plot the ratio 1:2 and two equivalent ratios as points.\nStep 1: Start with 1:2, which is the point (1, 2).\nStep 2: Double it: 2:4 is the point (2, 4).\nStep 3: Triple the original: 3:6 is the point (3, 6).\nStep 4: Plotting (1,2), (2,4), (3,6) — they fall on one straight line through (0,0).\nAnswer: The points are (1,2), (2,4), (3,6).\n\nWORKED EXAMPLE 2: A graph shows points (2, 6) and (4, 12) on a line through the origin. What ratio do they represent (in simplest form)?\nStep 1: Take a point, say (2, 6). The ratio of x to y is 2:6.\nStep 2: Simplify 2:6 by dividing by 2: 1:3.\nStep 3: Check the other point (4, 12): 4:12 also simplifies to 1:3. It matches.\nAnswer: 1:3.\n\nWORKED EXAMPLE 3: A line through the origin passes through (3, 9). Find the y-value when x = 5.\nStep 1: Find the ratio: 3:9 simplifies to 1:3 (y is 3 times x).\nStep 2: Apply to x = 5: y = 3 × 5 = 15.\nAnswer: The point is (5, 15).",
+    "learn": "A ratio table lists equivalent ratios in rows. Every row is the first row multiplied (or divided) by the same number. A table with three columns shows two parts and the whole, and the whole is always the two parts added together. Each row can also be written as an ordered pair (x, y).\n\nWORKED EXAMPLE 1: A table shows cups of juice and cups of water. Row 1: juice 2, water 5. Row 2: juice 6, water ?. Find the missing number.\nStep 1: Compare the juice numbers: 2 became 6.\nStep 2: Find the multiplier: 6 ÷ 2 = 3.\nStep 3: Multiply the water number by the same 3: 5 × 3 = 15.\nAnswer: 15 cups of water.\n\nWORKED EXAMPLE 2: Green paint mixes yellow and blue in the ratio 3:4. A table has columns for yellow, blue and green (the whole). One row has 28 ounces of green. How many ounces are yellow?\nStep 1: Find the whole in the first row: 3 + 4 = 7.\nStep 2: Find the multiplier from 7 to 28: 28 ÷ 7 = 4.\nStep 3: Multiply the yellow part by 4: 3 × 4 = 12.\nAnswer: 12 ounces of yellow (and 4 × 4 = 16 ounces of blue, and 12 + 16 = 28).\n\nWORKED EXAMPLE 3: Which row does not belong in a table for the ratio 2:3? Rows: 4 and 6, 10 and 15, 8 and 11.\nStep 1: Find each multiplier from the first number: 4 ÷ 2 = 2, 10 ÷ 2 = 5, 8 ÷ 2 = 4.\nStep 2: Check the second number with the same multiplier: 3 × 2 = 6, 3 × 5 = 15, 3 × 4 = 12.\nStep 3: The third row has 11 where 12 is needed.\nAnswer: The row 8 and 11 does not belong.",
     "questions": [
       {
         "id": "5-4-q1",
@@ -3167,237 +3167,240 @@
       {
         "id": "5-4-q2",
         "section": "math",
-        "question": "Equivalent ratios graphed as points always form a line that passes through which point?",
+        "question": "A conversion chart shows 1 yard = 3 feet, 2 yards = 6 feet and 3 yards = 9 feet. Following the same pattern, how many feet are in 8 yards?",
         "choices": {
-          "A": "(0, 0)",
-          "B": "(1, 1)",
-          "C": "(2, 2)",
-          "D": "(5, 5)"
+          "A": "24 feet",
+          "B": "240 feet",
+          "C": "11 feet",
+          "D": "27 feet"
         },
         "correctAnswer": "A",
-        "explanation": "A set of equivalent ratios graphs as a straight line through the origin, the point (0, 0).",
+        "explanation": "Each yard is 3 feet, so 8 yards is 8 × 3 = 24 feet.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "easy",
         "steps": [
-          "Zero of one amount always goes with zero of the other amount in a ratio.",
-          "That is x = 0 and y = 0, the point (0, 0), which is the origin.",
-          "So every line of equivalent ratios passes through (0, 0)."
+          "The chart shows that 1 yard = 3 feet, so each yard is worth 3 feet.",
+          "Going to the smaller unit gives more of them, so multiply.",
+          "8 × 3 = 24.",
+          "So there are 24 feet."
         ],
-        "check": "Check: take the ratio 2:3. Multiply both numbers by 0 and you get 0:0, the point (0, 0), on the line.",
+        "check": "Check: divide back. 24 ÷ 3 = 8.",
         "mistakes": {
-          "B": "(1, 1) has x = y = 1. It is on the line only for the ratio 1:1, not for every ratio.",
-          "C": "(2, 2) has x = y = 2. It is on the line only for the ratio 1:1, not for every ratio.",
-          "D": "(5, 5) has x = y = 5. It is on the line only for the ratio 1:1, not for every ratio."
+          "B": "That has an extra zero. 8 × 3 = 24.",
+          "C": "That adds 3 to 8. Each yard is worth 3 feet, so multiply."
         }
       },
       {
         "id": "5-4-q3",
         "section": "math",
-        "question": "A line through the origin passes through (2, 6). What ratio (x to y) does it represent, in simplest form?",
+        "question": "A bread dough table shows equivalent amounts. Row 1: flour 6 cups, water 5 cups. Row 2: flour 18 cups, water ? cups. What number replaces the ? in Row 2?",
         "choices": {
-          "A": "2:6",
-          "B": "1:3",
-          "C": "3:1",
-          "D": "6:2"
+          "A": "17 cups",
+          "B": "15 cups",
+          "C": "16 cups",
+          "D": "18 cups"
         },
         "correctAnswer": "B",
-        "explanation": "The point (2, 6) gives the ratio 2:6, which simplifies to 1:3.",
+        "explanation": "Every number in Row 1 is multiplied by 3, so the water number is 5 × 3 = 15.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "The point (2, 6) has x = 2 and y = 6, so the ratio of x to y is 2:6.",
-          "Find the biggest number that divides both 2 and 6. That number is 2.",
-          "Divide both numbers by 2: 2 ÷ 2 = 1 and 6 ÷ 2 = 3.",
-          "Only 1 divides both 1 and 3, so 1:3 is in simplest form.",
-          "So 2:6 in simplest form is 1:3."
+          "Look at the flour numbers in Row 1 and Row 2: 6 and 18.",
+          "6 × 3 = 18, so every number in the row is multiplied by 3.",
+          "Do the same to the water number: 5 × 3 = 15.",
+          "So the missing number is 15 cups."
         ],
-        "check": "Check: multiply 1:3 back by 2. 1 × 2 = 2 and 3 × 2 = 6.",
+        "check": "Check: multiply across. 6 × 15 = 90 and 5 × 18 = 90, which match.",
         "mistakes": {
-          "A": "2:6 is the ratio we started with. Both numbers can still be divided by 2.",
-          "C": "3:1 has the numbers in the reverse order. 2:6 simplifies to 1:3.",
-          "D": "6:2 has the numbers in the reverse order. 2:6 simplifies to 1:3."
+          "A": "That adds 12 to the water number because 12 was added to the flour number. A ratio table multiplies or divides instead.",
+          "D": "18 is the number already written in Row 2. The blank is in the other column."
         }
       },
       {
         "id": "5-4-q4",
         "section": "math",
-        "question": "The ratio 5:2 (x to y) represents the points on a line. Which point is on that line?",
+        "question": "A paint mixing table has three columns: yellow paint, blue paint and new color. Row 1: yellow paint 3 ounces, blue paint 2 ounces, new color 5 ounces. Row 2: yellow paint 9 ounces, blue paint ? ounces, new color 15 ounces. What number replaces the ?",
         "choices": {
-          "A": "(2, 5)",
-          "B": "(4, 10)",
-          "C": "(5, 5)",
-          "D": "(10, 4)"
+          "A": "9 ounces",
+          "B": "15 ounces",
+          "C": "8 ounces",
+          "D": "6 ounces"
         },
         "correctAnswer": "D",
-        "explanation": "5:2 means x:y. Doubling gives 10:4, which is the point (10, 4).",
+        "explanation": "Every number in Row 1 is multiplied by 3, so blue paint is 2 × 3 = 6.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "A point (x, y) on the line has x : y equal to 5:2.",
-          "Multiply both numbers of 5:2 by the same number, here 2: 5 × 2 = 10 and 2 × 2 = 4.",
-          "That gives the point (10, 4).",
-          "So (10, 4) is on the line."
+          "In Row 1 the whole is the two parts added: 3 + 2 = 5.",
+          "3 × 3 = 9, so every number in the row is multiplied by 3.",
+          "Do the same to the blue paint number: 2 × 3 = 6.",
+          "So the missing number is 6 ounces."
         ],
-        "check": "Check: divide x and y by 2. 10 ÷ 2 = 5 and 4 ÷ 2 = 2, which is 5:2 again.",
+        "check": "Check: in Row 2 the two parts must add up to the whole. 9 + 6 = 15.",
         "mistakes": {
-          "A": "(2, 5) has the numbers in the reverse order. The first number of the ratio is the x-value, so it goes first.",
-          "B": "(4, 10) has the numbers in the reverse order. The first number of the ratio is the x-value, so it goes first."
+          "A": "9 is the number already given in Row 2. The question asks about blue paint.",
+          "B": "That is the new color amount for Row 2. The question asks for blue paint.",
+          "C": "That adds 6 to the blue paint number because 6 was added to the yellow paint number. A ratio table multiplies or divides instead."
         }
       },
       {
         "id": "5-4-q5",
         "section": "math",
-        "question": "A line through the origin passes through (1, 4). What is the y-value when x = 3?",
+        "question": "A bread dough table shows equivalent amounts. Row 1: flour 4 cups, water 9 cups. Row 2: flour 20 cups, water 45 cups. By what number was every amount in Row 1 multiplied to get Row 2?",
         "choices": {
-          "A": "7",
-          "B": "9",
-          "C": "12",
-          "D": "4"
+          "A": "16",
+          "B": "36",
+          "C": "5",
+          "D": "20"
         },
         "correctAnswer": "C",
-        "explanation": "The ratio 1:4 means y is 4 times x. When x = 3, y = 4 × 3 = 12.",
+        "explanation": "20 ÷ 4 = 5, and 9 × 5 = 45, so the multiplier is 5.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 4), y ÷ x = 4 ÷ 1 = 4.",
-          "So y is 4 times x.",
-          "When x = 3: y = 3 × 4 = 12.",
-          "So y = 12 when x = 3."
+          "Pick one column. The flour amount goes from 4 to 20.",
+          "Find the number that turns 4 into 20: 20 ÷ 4 = 5.",
+          "The water column should agree: 9 × 5 = 45.",
+          "So every amount was multiplied by 5."
         ],
-        "check": "Check: y ÷ x = 12 ÷ 3 = 4, the same as at (1, 4).",
+        "check": "Check: multiply Row 1 by 5. 4 × 5 = 20 and 9 × 5 = 45.",
         "mistakes": {
-          "A": "7 is 4 + 3. A line through the origin multiplies, it does not add."
+          "A": "That is how much the flour amount went up (20 - 4). A ratio table grows by multiplying, not adding.",
+          "B": "That is how much the water amount went up (45 - 9). A ratio table grows by multiplying, not adding.",
+          "D": "20 is the flour amount in Row 2 itself, not the number it was multiplied by."
         }
       },
       {
         "id": "5-4-q6",
         "section": "math",
-        "question": "Which set of points lies on a single straight line through the origin?",
+        "question": "A teacher wrote three-row lists. Which list of rows is a ratio table, with every row equivalent to the others?",
         "choices": {
-          "A": "(1, 2), (2, 3), (3, 4)",
-          "B": "(1, 2), (2, 4), (3, 6)",
-          "C": "(1, 1), (2, 4), (3, 9)",
-          "D": "(2, 1), (4, 3), (6, 5)"
+          "A": "3:4, 6:7, 9:10",
+          "B": "3:4, 9:12, 15:20",
+          "C": "3:4, 9:12, 15:21",
+          "D": "3:4, 6:8, 9:11"
         },
         "correctAnswer": "B",
-        "explanation": "All three points (1,2),(2,4),(3,6) have the same ratio x:y = 1:2, so they form a line through the origin.",
+        "explanation": "Every row in 3:4, 9:12, 15:20 is the same ratio as the first row, 3:4.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
-          "Points on one line through the origin all have the same y ÷ x.",
-          "Test (1, 2), (2, 4), (3, 6): 2 ÷ 1 = 2, 4 ÷ 2 = 2, 6 ÷ 3 = 2. All the same, so these points are on one line through the origin.",
-          "Test (1, 2), (2, 3), (3, 4): 2 ÷ 1 = 2, 3 ÷ 2 = 1.5, 4 ÷ 3 = 4/3. These are not all the same, so this set is not one.",
-          "So the answer is (1, 2), (2, 4), (3, 6)."
+          "In a ratio table every row simplifies to the same ratio.",
+          "Test the list 3:4, 9:12, 15:20: 9:12 simplifies to 3:4 and 15:20 simplifies to 3:4, the same as the first row.",
+          "In each other list, at least one row simplifies to a different ratio.",
+          "So the ratio table is 3:4, 9:12, 15:20."
         ],
-        "check": "Check: y is always 2 times x in (1, 2), (2, 4), (3, 6).",
+        "check": "Check: 9:12 is 3 times 3:4, 15:20 is 5 times 3:4.",
         "mistakes": {
-          "A": "(1, 2), (2, 3), (3, 4) does not stay on one line through the origin: y ÷ x is 2, 1.5, 4/3, which changes.",
-          "C": "(1, 1), (2, 4), (3, 9) does not stay on one line through the origin: y ÷ x is 1, 2, 3, which changes.",
-          "D": "(2, 1), (4, 3), (6, 5) does not stay on one line through the origin: y ÷ x is 0.5, 0.75, 5/6, which changes."
+          "A": "These rows add 3 to both numbers each time. Ratio rows multiply, so the rows are not equivalent.",
+          "C": "15:21 does not match 3:4. 15 is 5 times 3, so the second number should be 20.",
+          "D": "9:11 does not match 3:4. 9 is 3 times 3, so the second number should be 12."
         }
       },
       {
         "id": "5-4-q7",
         "section": "math",
-        "question": "A line through the origin passes through (4, 10). What is the y-value when x = 6?",
+        "question": "A paint table shows equivalent amounts. Row 1: blue paint 2.5 ounces, white paint 4 ounces. Row 2: blue paint 10 ounces, white paint ? ounces. What number replaces the ? in Row 2?",
         "choices": {
-          "A": "12",
-          "B": "16",
-          "C": "20",
-          "D": "15"
+          "A": "32 ounces",
+          "B": "17 ounces",
+          "C": "10 ounces",
+          "D": "16 ounces"
         },
         "correctAnswer": "D",
-        "explanation": "4:10 simplifies to 2:5, so y is 2.5 times x. When x = 6, y = 2.5 × 6 = 15. (Check: 6:15 simplifies to 2:5.)",
+        "explanation": "Every number in Row 1 is multiplied by 4, so the white paint number is 4 × 4 = 16.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (4, 10), y ÷ x = 10 ÷ 4 = 2.5.",
-          "So y is 2.5 times x.",
-          "When x = 6: y = 6 × 2.5 = 15.",
-          "So y = 15 when x = 6."
+          "Look at the blue paint numbers in Row 1 and Row 2: 2.5 and 10.",
+          "2.5 × 4 = 10, so every number in the row is multiplied by 4.",
+          "Do the same to the white paint number: 4 × 4 = 16.",
+          "So the missing number is 16 ounces."
         ],
-        "check": "Check: y ÷ x = 15 ÷ 6 = 2.5, the same as at (4, 10).",
+        "check": "Check: multiply across. 2.5 × 16 = 40 and 4 × 10 = 40, which match.",
         "mistakes": {
-          "A": "12 adds the same amount to both numbers: 4 + 2 = 6, so 10 + 2 = 12. A line through the origin multiplies, it does not add.",
-          "B": "16 is 10 + 6. A line through the origin multiplies, it does not add."
+          "C": "10 is the number already written in Row 2. The blank is in the other column."
         }
       },
       {
         "id": "5-4-q8",
         "section": "math",
-        "question": "The point (0, 0) is on the graph of any set of equivalent ratios. What does this point represent?",
+        "question": "A conversion chart shows 2 cups = 1 pint, 4 cups = 2 pints and 6 cups = 3 pints. Following the same pattern, how many pints are in 14 cups?",
         "choices": {
-          "A": "Zero of one thing and zero of the other",
-          "B": "The largest ratio",
-          "C": "A ratio of 1:1",
-          "D": "An error in the graph"
+          "A": "7 pints",
+          "B": "12 pints",
+          "C": "70 pints",
+          "D": "28 pints"
         },
         "correctAnswer": "A",
-        "explanation": "The origin means none of either quantity — 0 of x and 0 of y, which fits every equivalent-ratio line.",
+        "explanation": "Each pint is 2 cups, so 14 cups is 14 ÷ 2 = 7 pints.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "The point (0, 0) means x = 0 and y = 0.",
-          "That is zero of one amount together with zero of the other amount.",
-          "So the answer is: Zero of one thing and zero of the other."
+          "The chart shows that 2 cups = 1 pint, so 2 cups make one pint.",
+          "Going to the bigger unit gives fewer of them, so divide.",
+          "14 ÷ 2 = 7.",
+          "So there are 7 pints."
         ],
-        "check": "Check: a ratio table can start at 0 and 0, such as 0 cups of mix with 0 cups of water.",
+        "check": "Check: multiply back. 7 × 2 = 14.",
         "mistakes": {
-          "B": "0 is the smallest amount on the graph, not the largest ratio.",
-          "C": "A 1:1 ratio is the point (1, 1), one of each. The point (0, 0) is none of each."
+          "B": "That subtracts 2 from 14. Each pint is worth 2 cups, so divide.",
+          "C": "That has an extra zero. 14 ÷ 2 = 7.",
+          "D": "That multiplies 14 by 2. Going to the bigger unit gives a smaller number, so divide."
         }
       },
       {
         "id": "5-4-q9",
         "section": "math",
-        "question": "Which point does NOT belong on the line for the ratio 2:3?",
+        "question": "A student built a ratio table. These rows should all be equivalent ratios: 4:6, 10:15, 14:21 and 18:28. Which row does NOT fit the pattern?",
         "choices": {
-          "A": "(2, 3)",
-          "B": "(4, 6)",
-          "C": "(6, 9)",
-          "D": "(6, 8)"
+          "A": "10:15",
+          "B": "14:21",
+          "C": "4:6",
+          "D": "18:28"
         },
         "correctAnswer": "D",
-        "explanation": "2:3 scales to 4:6 and 6:9. But 6:8 simplifies to 3:4, not 2:3, so (6, 8) does not belong.",
+        "explanation": "Every other row is a multiple of 2:3. 18:28 would need to be 18:27 to fit.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
-          "A point on the line has x : y equal to 2:3, so both numbers are 2:3 times the same number.",
-          "(2, 3): 2 × 1 = 2 and 3 × 1 = 3. It is on the line.",
-          "(4, 6): 2 × 2 = 4 and 3 × 2 = 6. It is on the line.",
-          "(6, 9): 2 × 3 = 6 and 3 × 3 = 9. It is on the line.",
-          "(6, 8): 2 × 3 = 6 but 3 × 3 = 9, not 8. It is NOT on the line.",
-          "So the point that does NOT belong is (6, 8)."
+          "Simplify each row. The fitting rows all simplify to 2:3.",
+          "4:6 simplifies to 2:3.",
+          "18:28 simplifies to 9:14, which is different.",
+          "So the row that does not fit is 18:28."
         ],
-        "check": "Check: multiply across for 2:3 and 6:8. 2 × 8 = 16 and 3 × 6 = 18, which are not equal.",
+        "check": "Check: 18 ÷ 2 = 9 when it is built from 2:3, so the match for 18 would be 27, not 28.",
         "mistakes": {
-          "A": "(2, 3) is on the line: both numbers of 2:3 are multiplied by 1. It is not the odd one out.",
-          "B": "(4, 6) is on the line: both numbers of 2:3 are multiplied by 2. It is not the odd one out.",
-          "C": "(6, 9) is on the line: both numbers of 2:3 are multiplied by 3. It is not the odd one out."
+          "A": "10:15 simplifies to 2:3, the same as the other fitting rows.",
+          "B": "14:21 simplifies to 2:3, the same as the other fitting rows.",
+          "C": "4:6 simplifies to 2:3, the same as the other fitting rows."
         }
       },
       {
         "id": "5-4-q10",
         "section": "math",
-        "question": "A graph shows the ratio of hours worked to dollars earned as a line through (1, 9) and (2, 18). How much is earned in 5 hours?",
+        "question": "Fruit punch is made by mixing juice and soda in the ratio 3:2. One batch has 40 cups in all. How many cups of juice are in the batch?",
         "choices": {
-          "A": "$27",
-          "B": "$36",
-          "C": "$45",
-          "D": "$50"
+          "A": "25 cups",
+          "B": "8 cups",
+          "C": "24 cups",
+          "D": "16 cups"
         },
         "correctAnswer": "C",
-        "explanation": "The ratio is 1:9, so dollars = 9 times hours. For 5 hours: 9 × 5 = $45.",
+        "explanation": "The batch is 5 equal parts, so one part is 8 cups and juice is 3 × 8 = 24 cups.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 9), y ÷ x = 9 ÷ 1 = 9.",
-          "So y is 9 times x.",
-          "When x = 5: y = 5 × 9 = 45.",
-          "So y = 45 when x = 5."
+          "Add the parts to find the total number of parts: 3 + 2 = 5.",
+          "Find the size of one part: 40 ÷ 5 = 8 cups.",
+          "Juice has 3 parts: 3 × 8 = 24.",
+          "So the batch has 24 cups of juice."
         ],
-        "check": "Check: y ÷ x = 45 ÷ 5 = 9, the same as at (1, 9).",
-        "mistakes": {}
+        "check": "Check: the two amounts must add to the whole. 24 + 16 = 40.",
+        "mistakes": {
+          "B": "8 cups is the size of just one part. Juice takes 3 parts.",
+          "D": "That is the amount of soda, not juice."
+        }
       },
       {
         "id": "5-4-q11",
@@ -3506,480 +3509,479 @@
       {
         "id": "5-4-q15",
         "section": "math",
-        "question": "A line through the origin passes through (2, 8). What ratio (x to y) does it represent, in simplest form?",
+        "question": "A pink paint table has three columns: red paint, white paint and pink paint. Row 1: red paint 2 ounces, white paint 3 ounces, pink paint 5 ounces. Row 2 has white paint 12 ounces. How many ounces of pink paint are in Row 2?",
         "choices": {
-          "A": "1:4",
-          "B": "2:8",
-          "C": "4:1",
-          "D": "8:2"
+          "A": "20 ounces",
+          "B": "8 ounces",
+          "C": "14 ounces",
+          "D": "12 ounces"
         },
         "correctAnswer": "A",
-        "explanation": "The point (2, 8) gives the ratio 2:8, which simplifies to 1:4 (÷2).",
+        "explanation": "Every number in Row 1 is multiplied by 4, so pink paint is 5 × 4 = 20.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
-          "The point (2, 8) has x = 2 and y = 8, so the ratio of x to y is 2:8.",
-          "Find the biggest number that divides both 2 and 8. That number is 2.",
-          "Divide both numbers by 2: 2 ÷ 2 = 1 and 8 ÷ 2 = 4.",
-          "Only 1 divides both 1 and 4, so 1:4 is in simplest form.",
-          "So 2:8 in simplest form is 1:4."
+          "In Row 1 the whole is the two parts added: 2 + 3 = 5.",
+          "3 × 4 = 12, so every number in the row is multiplied by 4.",
+          "Do the same to the pink paint number: 5 × 4 = 20.",
+          "So the missing number is 20 ounces."
         ],
-        "check": "Check: multiply 1:4 back by 2. 1 × 2 = 2 and 4 × 2 = 8.",
+        "check": "Check: in Row 2 the two parts must add up to the whole. 8 + 12 = 20.",
         "mistakes": {
-          "B": "2:8 is the ratio we started with. Both numbers can still be divided by 2.",
-          "C": "4:1 has the numbers in the reverse order. 2:8 simplifies to 1:4.",
-          "D": "8:2 has the numbers in the reverse order. 2:8 simplifies to 1:4."
+          "B": "That is the red paint amount for Row 2. The question asks for pink paint.",
+          "C": "That adds 9 to the pink paint number because 9 was added to the white paint number. A ratio table multiplies or divides instead.",
+          "D": "12 is the number already given in Row 2. The question asks about pink paint."
         }
       },
       {
         "id": "5-4-q16",
         "section": "math",
-        "question": "A line through the origin passes through (3, 12). What ratio (x to y) does it represent, in simplest form?",
+        "question": "A trail mix table shows equivalent amounts. Row 1: nuts 5 cups, raisins 3 cups. Row 2: nuts 10 cups, raisins 6 cups. Row 3: nuts ? cups, raisins 12 cups. What number replaces the ? in Row 3?",
         "choices": {
-          "A": "3:12",
-          "B": "4:1",
-          "C": "12:3",
-          "D": "1:4"
+          "A": "21 cups",
+          "B": "14 cups",
+          "C": "12 cups",
+          "D": "20 cups"
         },
         "correctAnswer": "D",
-        "explanation": "The point (3, 12) gives the ratio 3:12, which simplifies to 1:4 (÷3).",
+        "explanation": "Every number in Row 1 is multiplied by 4, so the nuts number is 5 × 4 = 20.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
-          "The point (3, 12) has x = 3 and y = 12, so the ratio of x to y is 3:12.",
-          "Find the biggest number that divides both 3 and 12. That number is 3.",
-          "Divide both numbers by 3: 3 ÷ 3 = 1 and 12 ÷ 3 = 4.",
-          "Only 1 divides both 1 and 4, so 1:4 is in simplest form.",
-          "So 3:12 in simplest form is 1:4."
+          "Look at the raisins numbers in Row 1 and Row 3: 3 and 12.",
+          "3 × 4 = 12, so every number in the row is multiplied by 4.",
+          "Do the same to the nuts number: 5 × 4 = 20.",
+          "So the missing number is 20 cups."
         ],
-        "check": "Check: multiply 1:4 back by 3. 1 × 3 = 3 and 4 × 3 = 12.",
+        "check": "Check: multiply across. 5 × 12 = 60 and 3 × 20 = 60, which match.",
         "mistakes": {
-          "A": "3:12 is the ratio we started with. Both numbers can still be divided by 3.",
-          "B": "4:1 has the numbers in the reverse order. 3:12 simplifies to 1:4.",
-          "C": "12:3 has the numbers in the reverse order. 3:12 simplifies to 1:4."
+          "B": "That adds 9 to the nuts number because 9 was added to the raisins number. A ratio table multiplies or divides instead.",
+          "C": "12 is the number already written in Row 3. The blank is in the other column."
         }
       },
       {
         "id": "5-4-q17",
         "section": "math",
-        "question": "A line through the origin passes through (4, 6). What ratio (x to y) does it represent, in simplest form?",
+        "question": "A bread dough table shows equivalent amounts. Row 1: flour 4 cups, water 6 cups. Row 2: flour 12 cups, water ? cups. Row 3: flour ? cups, water 30 cups. What numbers replace the two ?, in the order Row 2 then Row 3?",
         "choices": {
-          "A": "4:6",
-          "B": "3:2",
-          "C": "2:3",
-          "D": "6:4"
+          "A": "18 and 28",
+          "B": "14 and 20",
+          "C": "18 and 20",
+          "D": "20 and 18"
         },
         "correctAnswer": "C",
-        "explanation": "The point (4, 6) gives the ratio 4:6, which simplifies to 2:3 (÷2).",
+        "explanation": "Row 2 follows the rule of Row 1, so it has 18 of water. Row 3 follows it too, so it has 20 of flour.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "The point (4, 6) has x = 4 and y = 6, so the ratio of x to y is 4:6.",
-          "Find the biggest number that divides both 4 and 6. That number is 2.",
-          "Divide both numbers by 2: 4 ÷ 2 = 2 and 6 ÷ 2 = 3.",
-          "Only 1 divides both 2 and 3, so 2:3 is in simplest form.",
-          "So 4:6 in simplest form is 2:3."
+          "Row 2: 4 × 3 = 12, so every number in the row is multiplied by 3.",
+          "6 × 3 = 18, so Row 2 has 18 cups of water.",
+          "Row 3: 6 × 5 = 30, so every number in the row is multiplied by 5.",
+          "4 × 5 = 20, so Row 3 has 20 cups of flour.",
+          "So the numbers are 18 and 20."
         ],
-        "check": "Check: multiply 2:3 back by 2. 2 × 2 = 4 and 3 × 2 = 6.",
+        "check": "Check: multiply across. 4 × 18 = 72 and 6 × 12 = 72. Also 20 × 6 = 120 and 4 × 30 = 120.",
         "mistakes": {
-          "A": "4:6 is the ratio we started with. Both numbers can still be divided by 2.",
-          "B": "3:2 has the numbers in the reverse order. 4:6 simplifies to 2:3.",
-          "D": "6:4 has the numbers in the reverse order. 4:6 simplifies to 2:3."
+          "A": "The second number comes from adding 24 to 4 instead of multiplying. The first number is right.",
+          "B": "The first number comes from adding 8 to 6 instead of multiplying. The second number is right.",
+          "D": "The two numbers are right, but they are in the wrong order. Row 2 comes first."
         }
       },
       {
         "id": "5-4-q18",
         "section": "math",
-        "question": "A line through the origin passes through (6, 15). What ratio (x to y) does it represent, in simplest form?",
+        "question": "A ratio table has the rows 3:7, 6:14. Which pair could also be a row of this table?",
         "choices": {
-          "A": "6:15",
-          "B": "2:5",
-          "C": "5:2",
-          "D": "15:6"
+          "A": "9:17",
+          "B": "9:21",
+          "C": "9:14",
+          "D": "21:9"
         },
         "correctAnswer": "B",
-        "explanation": "The point (6, 15) gives the ratio 6:15, which simplifies to 2:5 (÷3).",
+        "explanation": "Multiplying both numbers of 3:7 by 3 gives 9:21, which is in the table.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "The point (6, 15) has x = 6 and y = 15, so the ratio of x to y is 6:15.",
-          "Find the biggest number that divides both 6 and 15. That number is 3.",
-          "Divide both numbers by 3: 6 ÷ 3 = 2 and 15 ÷ 3 = 5.",
-          "Only 1 divides both 2 and 5, so 2:5 is in simplest form.",
-          "So 6:15 in simplest form is 2:5."
+          "Find the ratio in simplest form from the first row: 3:7 is already in simplest form.",
+          "A row of the table is 3:7 multiplied by the same number on both sides.",
+          "Multiply by 3: 3 × 3 = 9 and 7 × 3 = 21.",
+          "So the pair that fits is 9:21."
         ],
-        "check": "Check: multiply 2:5 back by 3. 2 × 3 = 6 and 5 × 3 = 15.",
+        "check": "Check: divide 9:21 by 3. 9 ÷ 3 = 3 and 21 ÷ 3 = 7.",
         "mistakes": {
-          "A": "6:15 is the ratio we started with. Both numbers can still be divided by 3.",
-          "C": "5:2 has the numbers in the reverse order. 6:15 simplifies to 2:5.",
-          "D": "15:6 has the numbers in the reverse order. 6:15 simplifies to 2:5."
+          "A": "That adds 3 to both numbers of the last row. A ratio table multiplies, so the ratio changes.",
+          "C": "Only the first number was changed. The second number must change by the same multiplier.",
+          "D": "The numbers are in the wrong order. The first number of each row stays the smaller one."
         }
       },
       {
         "id": "5-4-q19",
         "section": "math",
-        "question": "A line through the origin passes through (1, 3). What is the y-value when x = 5?",
+        "question": "A conversion chart shows 1 liter = 1,000 milliliters, 2 liters = 2,000 milliliters and 3 liters = 3,000 milliliters. Following the same pattern, how many milliliters are in 6 liters?",
         "choices": {
-          "A": "15",
-          "B": "12",
-          "C": "17",
-          "D": "5"
+          "A": "6,000 milliliters",
+          "B": "1,006 milliliters",
+          "C": "7,000 milliliters",
+          "D": "60,000 milliliters"
         },
         "correctAnswer": "A",
-        "explanation": "The ratio 1:3 means y is 3 times x. When x = 5, y = 3 × 5 = 15.",
+        "explanation": "Each liter is 1,000 milliliters, so 6 liters is 6 × 1,000 = 6,000 milliliters.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 3), y ÷ x = 3 ÷ 1 = 3.",
-          "So y is 3 times x.",
-          "When x = 5: y = 5 × 3 = 15.",
-          "So y = 15 when x = 5."
+          "The chart shows that 1 liter = 1,000 milliliters, so each liter is worth 1,000 milliliters.",
+          "Going to the smaller unit gives more of them, so multiply.",
+          "6 × 1,000 = 6,000.",
+          "So there are 6,000 milliliters."
         ],
-        "check": "Check: y ÷ x = 15 ÷ 5 = 3, the same as at (1, 3).",
+        "check": "Check: divide back. 6,000 ÷ 1,000 = 6.",
         "mistakes": {
-          "D": "5 is just the x-value. The y-value comes from multiplying x by 3."
+          "B": "That adds 1,000 to 6. Each liter is worth 1,000 milliliters, so multiply.",
+          "D": "That has an extra zero. 6 × 1,000 = 6,000."
         }
       },
       {
         "id": "5-4-q20",
         "section": "math",
-        "question": "A line through the origin passes through (1, 6). What is the y-value when x = 4?",
+        "question": "A recipe for pink paint uses 3 ounces of red paint for every 5 ounces of white paint. Ruth uses 21 ounces of red paint. How many ounces of white paint does Ruth need?",
         "choices": {
-          "A": "21",
-          "B": "26",
-          "C": "4",
-          "D": "24"
+          "A": "23 ounces",
+          "B": "105 ounces",
+          "C": "36 ounces",
+          "D": "35 ounces"
         },
         "correctAnswer": "D",
-        "explanation": "The ratio 1:6 means y is 6 times x. When x = 4, y = 6 × 4 = 24.",
+        "explanation": "21 is 7 times 3, so white paint is 5 × 7 = 35 ounces.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 6), y ÷ x = 6 ÷ 1 = 6.",
-          "So y is 6 times x.",
-          "When x = 4: y = 4 × 6 = 24.",
-          "So y = 24 when x = 4."
+          "The recipe uses 3 ounces of red paint for 5 ounces of white paint.",
+          "Find how many times bigger 21 is than 3: 21 ÷ 3 = 7.",
+          "Multiply the white paint by the same number: 5 × 7 = 35.",
+          "So Ruth needs 35 ounces of white paint."
         ],
-        "check": "Check: y ÷ x = 24 ÷ 4 = 6, the same as at (1, 6).",
+        "check": "Check: the ratio should stay the same. 3 × 35 = 5 × 21, because both are 105.",
         "mistakes": {
-          "C": "4 is just the x-value. The y-value comes from multiplying x by 6."
+          "A": "That adds the gap between 5 and 3 to 21. A recipe scales by multiplying, not adding.",
+          "B": "That multiplies 21 by 5 but forgets to divide by 3."
         }
       },
       {
         "id": "5-4-q21",
         "section": "math",
-        "question": "A line through the origin passes through (2, 6). What is the y-value when x = 5?",
+        "question": "A punch table has three columns: juice, soda and punch. Row 1: juice 4 cups, soda 3 cups, punch 7 cups. Row 2 has punch 21 cups. How many cups of juice are in Row 2?",
         "choices": {
-          "A": "12",
-          "B": "17",
-          "C": "15",
-          "D": "5"
+          "A": "21 cups",
+          "B": "18 cups",
+          "C": "12 cups",
+          "D": "9 cups"
         },
         "correctAnswer": "C",
-        "explanation": "The ratio 2:6 means y is 3 times x. When x = 5, y = 3 × 5 = 15.",
+        "explanation": "Every number in Row 1 is multiplied by 3, so juice is 4 × 3 = 12.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (2, 6), y ÷ x = 6 ÷ 2 = 3.",
-          "So y is 3 times x.",
-          "When x = 5: y = 5 × 3 = 15.",
-          "So y = 15 when x = 5."
+          "In Row 1 the whole is the two parts added: 4 + 3 = 7.",
+          "7 × 3 = 21, so every number in the row is multiplied by 3.",
+          "Do the same to the juice number: 4 × 3 = 12.",
+          "So the missing number is 12 cups."
         ],
-        "check": "Check: y ÷ x = 15 ÷ 5 = 3, the same as at (2, 6).",
+        "check": "Check: in Row 2 the two parts must add up to the whole. 12 + 9 = 21.",
         "mistakes": {
-          "D": "5 is just the x-value. The y-value comes from multiplying x by 3."
+          "A": "21 is the number already given in Row 2. The question asks about juice.",
+          "B": "That adds 14 to the juice number because 14 was added to the punch number. A ratio table multiplies or divides instead.",
+          "D": "That is the soda amount for Row 2. The question asks for juice."
         }
       },
       {
         "id": "5-4-q22",
         "section": "math",
-        "question": "A line through the origin passes through (1, 7). What is the y-value when x = 3?",
+        "question": "A lemonade table shows equivalent amounts. Row 1: lemon juice 2 cups, water 7 cups. Row 2: lemon juice 8 cups, water ? cups. What number replaces the ? in Row 2?",
         "choices": {
-          "A": "21",
-          "B": "18",
-          "C": "23",
-          "D": "3"
+          "A": "28 cups",
+          "B": "29 cups",
+          "C": "13 cups",
+          "D": "8 cups"
         },
         "correctAnswer": "A",
-        "explanation": "The ratio 1:7 means y is 7 times x. When x = 3, y = 7 × 3 = 21.",
+        "explanation": "Every number in Row 1 is multiplied by 4, so the water number is 7 × 4 = 28.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "easy",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 7), y ÷ x = 7 ÷ 1 = 7.",
-          "So y is 7 times x.",
-          "When x = 3: y = 3 × 7 = 21.",
-          "So y = 21 when x = 3."
+          "Look at the lemon juice numbers in Row 1 and Row 2: 2 and 8.",
+          "2 × 4 = 8, so every number in the row is multiplied by 4.",
+          "Do the same to the water number: 7 × 4 = 28.",
+          "So the missing number is 28 cups."
         ],
-        "check": "Check: y ÷ x = 21 ÷ 3 = 7, the same as at (1, 7).",
+        "check": "Check: multiply across. 2 × 28 = 56 and 7 × 8 = 56, which match.",
         "mistakes": {
-          "D": "3 is just the x-value. The y-value comes from multiplying x by 7."
+          "C": "That adds 6 to the water number because 6 was added to the lemon juice number. A ratio table multiplies or divides instead.",
+          "D": "8 is the number already written in Row 2. The blank is in the other column."
         }
       },
       {
         "id": "5-4-q23",
         "section": "math",
-        "question": "The ratio 3:2 (x to y) describes a line through the origin. Which point is on that line?",
+        "question": "A paint table shows equivalent amounts. Row 1: blue paint 2.5 ounces, white paint 3 ounces. Row 2: blue paint 10 ounces, white paint 12 ounces. By what number was every amount in Row 1 multiplied to get Row 2?",
         "choices": {
-          "A": "(2, 3)",
-          "B": "(6, 2)",
-          "C": "(3, 4)",
-          "D": "(6, 4)"
+          "A": "5",
+          "B": "9",
+          "C": "10",
+          "D": "4"
         },
         "correctAnswer": "D",
-        "explanation": "3:2 doubles to 6:4, the point (6, 4).",
+        "explanation": "10 ÷ 2.5 = 4, and 3 × 4 = 12, so the multiplier is 4.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
-          "A point (x, y) on the line has x : y equal to 3:2.",
-          "Multiply both numbers of 3:2 by the same number, here 2: 3 × 2 = 6 and 2 × 2 = 4.",
-          "That gives the point (6, 4).",
-          "So (6, 4) is on the line."
+          "Pick one column. The blue paint amount goes from 2.5 to 10.",
+          "Find the number that turns 2.5 into 10: 10 ÷ 2.5 = 4.",
+          "The white paint column should agree: 3 × 4 = 12.",
+          "So every amount was multiplied by 4."
         ],
-        "check": "Check: divide x and y by 2. 6 ÷ 2 = 3 and 4 ÷ 2 = 2, which is 3:2 again.",
+        "check": "Check: multiply Row 1 by 4. 2.5 × 4 = 10 and 3 × 4 = 12.",
         "mistakes": {
-          "A": "(2, 3) has the numbers in the reverse order. The first number of the ratio is the x-value, so it goes first.",
-          "B": "(6, 2) multiplies only the first number, 3 × 2 = 6. Both numbers must be multiplied by 2.",
-          "C": "(3, 4) multiplies only the second number, 2 × 2 = 4. Both numbers must be multiplied by 2."
+          "B": "That is how much the white paint amount went up (12 - 3). A ratio table grows by multiplying, not adding.",
+          "C": "10 is the blue paint amount in Row 2 itself, not the number it was multiplied by."
         }
       },
       {
         "id": "5-4-q24",
         "section": "math",
-        "question": "The ratio 2:7 (x to y) describes a line through the origin. Which point is on that line?",
+        "question": "Concrete mix is made by mixing sand and cement in the ratio 4:1. One batch has 35 buckets in all. How many buckets of cement are in the batch?",
         "choices": {
-          "A": "(7, 2)",
-          "B": "(4, 14)",
-          "C": "(4, 7)",
-          "D": "(2, 14)"
+          "A": "28 buckets",
+          "B": "7 buckets",
+          "C": "8 buckets",
+          "D": "35 buckets"
         },
         "correctAnswer": "B",
-        "explanation": "2:7 doubles to 4:14, the point (4, 14).",
+        "explanation": "The batch is 5 equal parts, so one part is 7 buckets and cement is 1 × 7 = 7 buckets.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "A point (x, y) on the line has x : y equal to 2:7.",
-          "Multiply both numbers of 2:7 by the same number, here 2: 2 × 2 = 4 and 7 × 2 = 14.",
-          "That gives the point (4, 14).",
-          "So (4, 14) is on the line."
+          "Add the parts to find the total number of parts: 4 + 1 = 5.",
+          "Find the size of one part: 35 ÷ 5 = 7 buckets.",
+          "Cement has 1 part: 1 × 7 = 7.",
+          "So the batch has 7 buckets of cement."
         ],
-        "check": "Check: divide x and y by 2. 4 ÷ 2 = 2 and 14 ÷ 2 = 7, which is 2:7 again.",
+        "check": "Check: the two amounts must add to the whole. 7 + 28 = 35.",
         "mistakes": {
-          "A": "(7, 2) has the numbers in the reverse order. The first number of the ratio is the x-value, so it goes first.",
-          "C": "(4, 7) multiplies only the first number, 2 × 2 = 4. Both numbers must be multiplied by 2.",
-          "D": "(2, 14) multiplies only the second number, 7 × 2 = 14. Both numbers must be multiplied by 2."
+          "A": "That is the amount of sand, not cement.",
+          "D": "That divides the whole batch by only the 1 part of cement. The batch is 4 + 1 = 5 parts."
         }
       },
       {
         "id": "5-4-q25",
         "section": "math",
-        "question": "The ratio 5:3 (x to y) describes a line through the origin. Which point is on that line?",
+        "question": "A pay table for a car wash job shows equivalent amounts. Row 1: time 3 hours, pay 42 dollars. Row 2: time 12 hours, pay ? dollars. What number replaces the ? in Row 2?",
         "choices": {
-          "A": "(3, 5)",
-          "B": "(10, 6)",
-          "C": "(10, 3)",
-          "D": "(5, 6)"
+          "A": "51 dollars",
+          "B": "168 dollars",
+          "C": "12 dollars",
+          "D": "169 dollars"
         },
         "correctAnswer": "B",
-        "explanation": "5:3 doubles to 10:6, the point (10, 6).",
+        "explanation": "Every number in Row 1 is multiplied by 4, so the pay number is 42 × 4 = 168.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "A point (x, y) on the line has x : y equal to 5:3.",
-          "Multiply both numbers of 5:3 by the same number, here 2: 5 × 2 = 10 and 3 × 2 = 6.",
-          "That gives the point (10, 6).",
-          "So (10, 6) is on the line."
+          "Look at the time numbers in Row 1 and Row 2: 3 and 12.",
+          "3 × 4 = 12, so every number in the row is multiplied by 4.",
+          "Do the same to the pay number: 42 × 4 = 168.",
+          "So the missing number is 168 dollars."
         ],
-        "check": "Check: divide x and y by 2. 10 ÷ 2 = 5 and 6 ÷ 2 = 3, which is 5:3 again.",
+        "check": "Check: multiply across. 3 × 168 = 504 and 42 × 12 = 504, which match.",
         "mistakes": {
-          "A": "(3, 5) has the numbers in the reverse order. The first number of the ratio is the x-value, so it goes first.",
-          "C": "(10, 3) multiplies only the first number, 5 × 2 = 10. Both numbers must be multiplied by 2.",
-          "D": "(5, 6) multiplies only the second number, 3 × 2 = 6. Both numbers must be multiplied by 2."
+          "A": "That adds 9 to the pay number because 9 was added to the time number. A ratio table multiplies or divides instead.",
+          "C": "12 is the number already written in Row 2. The blank is in the other column."
         }
       },
       {
         "id": "5-4-q26",
         "section": "math",
-        "question": "Which point does NOT belong on the line for the ratio 2:5?",
+        "question": "A recipe table has three columns. The rows list part, part and whole: (4, 6, 10), (6, 9, 15), (10, 15, 26) and (12, 18, 30). Which row does NOT fit?",
         "choices": {
-          "A": "(2, 5)",
-          "B": "(4, 10)",
-          "C": "(6, 14)",
-          "D": "(8, 20)"
+          "A": "4, 6, 10",
+          "B": "12, 18, 30",
+          "C": "10, 15, 26",
+          "D": "6, 9, 15"
         },
         "correctAnswer": "C",
-        "explanation": "2:5 scales to (4,10) and (8,20). But (6, 14) gives 6:14, not 2:5, so it does not belong.",
+        "explanation": "The parts of that row add to 25, but the whole is 26.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
-          "A point on the line has x : y equal to 2:5, so both numbers are 2:5 times the same number.",
-          "(2, 5): 2 × 1 = 2 and 5 × 1 = 5. It is on the line.",
-          "(4, 10): 2 × 2 = 4 and 5 × 2 = 10. It is on the line.",
-          "(6, 14): 2 × 3 = 6 but 5 × 3 = 15, not 14. It is NOT on the line.",
-          "(8, 20): 2 × 4 = 8 and 5 × 4 = 20. It is on the line.",
-          "So the point that does NOT belong is (6, 14)."
+          "In each row the two parts must add up to the whole.",
+          "4 + 6 = 10, so that row passes.",
+          "10 + 15 = 25, but the whole says 26.",
+          "So the row that does not fit is 10, 15, 26."
         ],
-        "check": "Check: multiply across for 2:5 and 6:14. 2 × 14 = 28 and 5 × 6 = 30, which are not equal.",
+        "check": "Check: if the whole were 25 the row would fit, because 10 + 15 = 25.",
         "mistakes": {
-          "A": "(2, 5) is on the line: both numbers of 2:5 are multiplied by 1. It is not the odd one out.",
-          "B": "(4, 10) is on the line: both numbers of 2:5 are multiplied by 2. It is not the odd one out.",
-          "D": "(8, 20) is on the line: both numbers of 2:5 are multiplied by 4. It is not the odd one out."
+          "A": "4 + 6 = 10, and the parts match the pattern of the other fitting rows, so this row fits.",
+          "B": "12 + 18 = 30, and the parts match the pattern of the other fitting rows, so this row fits.",
+          "D": "6 + 9 = 15, and the parts match the pattern of the other fitting rows, so this row fits."
         }
       },
       {
         "id": "5-4-q27",
         "section": "math",
-        "question": "Which point does NOT belong on the line for the ratio 3:4?",
+        "question": "A ratio table has the rows 5:4, 15:12. Which pair could also be a row of this table?",
         "choices": {
-          "A": "(9, 11)",
-          "B": "(3, 4)",
-          "C": "(6, 8)",
-          "D": "(12, 16)"
+          "A": "25:20",
+          "B": "25:12",
+          "C": "20:25",
+          "D": "20:17"
         },
         "correctAnswer": "A",
-        "explanation": "3:4 scales to (6,8) and (12,16). But (9, 11) gives 9:11, not 3:4, so it does not belong.",
+        "explanation": "Multiplying both numbers of 5:4 by 5 gives 25:20, which is in the table.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
-          "A point on the line has x : y equal to 3:4, so both numbers are 3:4 times the same number.",
-          "(3, 4): 3 × 1 = 3 and 4 × 1 = 4. It is on the line.",
-          "(6, 8): 3 × 2 = 6 and 4 × 2 = 8. It is on the line.",
-          "(12, 16): 3 × 4 = 12 and 4 × 4 = 16. It is on the line.",
-          "(9, 11): 3 × 3 = 9 but 4 × 3 = 12, not 11. It is NOT on the line.",
-          "So the point that does NOT belong is (9, 11)."
+          "Find the ratio in simplest form from the first row: 5:4 is already in simplest form.",
+          "A row of the table is 5:4 multiplied by the same number on both sides.",
+          "Multiply by 5: 5 × 5 = 25 and 4 × 5 = 20.",
+          "So the pair that fits is 25:20."
         ],
-        "check": "Check: multiply across for 3:4 and 9:11. 3 × 11 = 33 and 4 × 9 = 36, which are not equal.",
+        "check": "Check: divide 25:20 by 5. 25 ÷ 5 = 5 and 20 ÷ 5 = 4.",
         "mistakes": {
-          "B": "(3, 4) is on the line: both numbers of 3:4 are multiplied by 1. It is not the odd one out.",
-          "C": "(6, 8) is on the line: both numbers of 3:4 are multiplied by 2. It is not the odd one out.",
-          "D": "(12, 16) is on the line: both numbers of 3:4 are multiplied by 4. It is not the odd one out."
+          "B": "Only the first number was changed. The second number must change by the same multiplier.",
+          "C": "The numbers are in the wrong order. The first number of each row stays the bigger one.",
+          "D": "That adds 5 to both numbers of the last row. A ratio table multiplies, so the ratio changes."
         }
       },
       {
         "id": "5-4-q28",
         "section": "math",
-        "question": "Which set of points lies on a single straight line through the origin?",
+        "question": "A conversion chart shows 1 foot = 12 inches, 2 feet = 24 inches and 3 feet = 36 inches. Following the same pattern, how many inches are in 3.5 feet?",
         "choices": {
-          "A": "(1, 3), (2, 5), (3, 7)",
-          "B": "(1, 1), (2, 4), (3, 9)",
-          "C": "(3, 1), (5, 3), (7, 5)",
-          "D": "(1, 3), (2, 6), (3, 9)"
+          "A": "420 inches",
+          "B": "30 inches",
+          "C": "54 inches",
+          "D": "42 inches"
         },
         "correctAnswer": "D",
-        "explanation": "All three points (1,3),(2,6),(3,9) share the ratio x:y = 1:3, so they form one line through the origin.",
+        "explanation": "Each foot is 12 inches, so 3.5 feet is 3.5 × 12 = 42 inches.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
-          "Points on one line through the origin all have the same y ÷ x.",
-          "Test (1, 3), (2, 6), (3, 9): 3 ÷ 1 = 3, 6 ÷ 2 = 3, 9 ÷ 3 = 3. All the same, so these points are on one line through the origin.",
-          "Test (1, 3), (2, 5), (3, 7): 3 ÷ 1 = 3, 5 ÷ 2 = 2.5, 7 ÷ 3 = 7/3. These are not all the same, so this set is not one.",
-          "So the answer is (1, 3), (2, 6), (3, 9)."
+          "The chart shows that 1 foot = 12 inches, so each foot is worth 12 inches.",
+          "Going to the smaller unit gives more of them, so multiply.",
+          "3.5 × 12 = 42.",
+          "So there are 42 inches."
         ],
-        "check": "Check: y is always 3 times x in (1, 3), (2, 6), (3, 9).",
+        "check": "Check: divide back. 42 ÷ 12 = 3.5.",
         "mistakes": {
-          "A": "(1, 3), (2, 5), (3, 7) does not stay on one line through the origin: y ÷ x is 3, 2.5, 7/3, which changes.",
-          "B": "(1, 1), (2, 4), (3, 9) does not stay on one line through the origin: y ÷ x is 1, 2, 3, which changes.",
-          "C": "(3, 1), (5, 3), (7, 5) does not stay on one line through the origin: y ÷ x is 1/3, 0.6, 5/7, which changes."
+          "A": "That has an extra zero. 3.5 × 12 = 42."
         }
       },
       {
         "id": "5-4-q29",
         "section": "math",
-        "question": "Equivalent ratios graphed as points always form a line through which point?",
+        "question": "A coach listed three-row tables. Which list of rows is a ratio table, with every row equivalent to the others?",
         "choices": {
-          "A": "(0, 0)",
-          "B": "(1, 1)",
-          "C": "(2, 2)",
-          "D": "(10, 10)"
+          "A": "5:2, 10:4, 20:8",
+          "B": "5:2, 10:4, 20:6",
+          "C": "5:2, 10:5, 15:6",
+          "D": "5:2, 7:4, 9:6"
         },
         "correctAnswer": "A",
-        "explanation": "Equivalent ratios graph as a straight line that passes through the origin, the point (0, 0).",
+        "explanation": "Every row in 5:2, 10:4, 20:8 is the same ratio as the first row, 5:2.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
-          "Zero of one amount always goes with zero of the other amount in a ratio.",
-          "That is x = 0 and y = 0, the point (0, 0), which is the origin.",
-          "So every line of equivalent ratios passes through (0, 0)."
+          "In a ratio table every row simplifies to the same ratio.",
+          "Test the list 5:2, 10:4, 20:8: 10:4 simplifies to 5:2 and 20:8 simplifies to 5:2, the same as the first row.",
+          "In each other list, at least one row simplifies to a different ratio.",
+          "So the ratio table is 5:2, 10:4, 20:8."
         ],
-        "check": "Check: take the ratio 2:3. Multiply both numbers by 0 and you get 0:0, the point (0, 0), on the line.",
+        "check": "Check: 10:4 is 2 times 5:2, 20:8 is 4 times 5:2.",
         "mistakes": {
-          "B": "(1, 1) has x = y = 1. It is on the line only for the ratio 1:1, not for every ratio.",
-          "C": "(2, 2) has x = y = 2. It is on the line only for the ratio 1:1, not for every ratio.",
-          "D": "(10, 10) has x = y = 10. It is on the line only for the ratio 1:1, not for every ratio."
+          "B": "20:6 does not match 5:2. 20 is 4 times 5, so the second number should be 8.",
+          "C": "10:5 does not match 5:2. 10 is 2 times 5, so the second number should be 4.",
+          "D": "These rows add 2 to both numbers each time. Ratio rows multiply, so the rows are not equivalent."
         }
       },
       {
         "id": "5-4-q30",
         "section": "math",
-        "question": "A graph of dollars earned per hour worked is a line through the origin and (1, 8). What is the value at 5 hours?",
+        "question": "A punch table has three columns: juice, soda and punch. Row 1: juice 5 cups, soda 4 cups, punch 9 cups. Row 2 has punch 36 cups. How many cups of juice are in Row 2?",
         "choices": {
-          "A": "$32",
-          "B": "$48",
-          "C": "$40",
-          "D": "$5"
+          "A": "32 cups",
+          "B": "16 cups",
+          "C": "20 cups",
+          "D": "36 cups"
         },
         "correctAnswer": "C",
-        "explanation": "The ratio 1:8 means the value is 8 times the hours. At 5 hours: 8 × 5 = $40.",
+        "explanation": "Every number in Row 1 is multiplied by 4, so juice is 5 × 4 = 20.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 8), y ÷ x = 8 ÷ 1 = 8.",
-          "So y is 8 times x.",
-          "When x = 5: y = 5 × 8 = 40.",
-          "So y = 40 when x = 5."
+          "In Row 1 the whole is the two parts added: 5 + 4 = 9.",
+          "9 × 4 = 36, so every number in the row is multiplied by 4.",
+          "Do the same to the juice number: 5 × 4 = 20.",
+          "So the missing number is 20 cups."
         ],
-        "check": "Check: y ÷ x = 40 ÷ 5 = 8, the same as at (1, 8).",
+        "check": "Check: in Row 2 the two parts must add up to the whole. 20 + 16 = 36.",
         "mistakes": {
-          "D": "5 is just the x-value. The y-value comes from multiplying x by 8."
+          "A": "That adds 27 to the juice number because 27 was added to the punch number. A ratio table multiplies or divides instead.",
+          "B": "That is the soda amount for Row 2. The question asks for juice.",
+          "D": "36 is the number already given in Row 2. The question asks about juice."
         }
       },
       {
         "id": "5-4-q31",
         "section": "math",
-        "question": "A graph of miles driven per gallon is a line through the origin and (1, 12). What is the value at 4 gallons?",
+        "question": "A recipe for trail mix uses 2 cups of nuts for every 3 cups of raisins. Jada uses 10 cups of nuts. How many cups of trail mix will Jada make?",
         "choices": {
-          "A": "36",
-          "B": "48",
-          "C": "60",
-          "D": "4"
+          "A": "15 cups",
+          "B": "25 cups",
+          "C": "26 cups",
+          "D": "50 cups"
         },
         "correctAnswer": "B",
-        "explanation": "The ratio 1:12 means the value is 12 times the gallons. At 4 gallons: 12 × 4 = 48.",
+        "explanation": "10 is 5 times 2, so the whole is 5 × 5 = 25 cups.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 12), y ÷ x = 12 ÷ 1 = 12.",
-          "So y is 12 times x.",
-          "When x = 4: y = 4 × 12 = 48.",
-          "So y = 48 when x = 4."
+          "One set of the recipe is 2 + 3 = 5 cups in all.",
+          "Find how many times bigger 10 is than 2: 10 ÷ 2 = 5.",
+          "Multiply the whole set by that number: 5 × 5 = 25.",
+          "So Jada makes 25 cups of trail mix."
         ],
-        "check": "Check: y ÷ x = 48 ÷ 4 = 12, the same as at (1, 12).",
+        "check": "Check: the two amounts must add to the whole. 10 + 15 = 25.",
         "mistakes": {
-          "D": "4 is just the x-value. The y-value comes from multiplying x by 12."
+          "A": "That is only the amount of raisins. The question asks for all of the trail mix.",
+          "D": "That multiplies 10 by 5 but forgets to divide by 2."
         }
       },
       {
         "id": "5-4-q32",
         "section": "math",
-        "question": "Why does the origin (0, 0) lie on every equivalent-ratio line?",
+        "question": "A paint table shows equivalent amounts. Row 1: blue paint 6 ounces, white paint 10 ounces. Row 2: blue paint 3 ounces, white paint ? ounces. Row 3: blue paint ? ounces, white paint 40 ounces. What numbers replace the two ?, in the order Row 2 then Row 3?",
         "choices": {
-          "A": "It represents the largest ratio",
-          "B": "It is a ratio of 1:1",
-          "C": "It is a graphing error",
-          "D": "Zero of one quantity matches zero of the other"
+          "A": "24 and 5",
+          "B": "7 and 24",
+          "C": "5 and 36",
+          "D": "5 and 24"
         },
         "correctAnswer": "D",
-        "explanation": "At the origin there is 0 of x and 0 of y, which fits any equivalent-ratio relationship, so the line passes through (0, 0).",
+        "explanation": "Row 2 follows the rule of Row 1, so it has 5 of white paint. Row 3 follows it too, so it has 24 of blue paint.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
-          "The point (0, 0) means x = 0 and y = 0.",
-          "That is zero of one amount together with zero of the other amount.",
-          "So the answer is: Zero of one quantity matches zero of the other."
+          "Row 2: 6 ÷ 2 = 3, so every number in the row is divided by 2.",
+          "10 ÷ 2 = 5, so Row 2 has 5 ounces of white paint.",
+          "Row 3: 10 × 4 = 40, so every number in the row is multiplied by 4.",
+          "6 × 4 = 24, so Row 3 has 24 ounces of blue paint.",
+          "So the numbers are 5 and 24."
         ],
-        "check": "Check: a ratio table can start at 0 and 0, such as 0 cups of mix with 0 cups of water.",
+        "check": "Check: multiply across. 6 × 5 = 30 and 10 × 3 = 30. Also 24 × 10 = 240 and 6 × 40 = 240.",
         "mistakes": {
-          "A": "0 is the smallest amount on the graph, not the largest ratio.",
-          "B": "A 1:1 ratio is the point (1, 1), one of each. The point (0, 0) is none of each."
+          "A": "The two numbers are right, but they are in the wrong order. Row 2 comes first.",
+          "B": "The first number comes from adding 3 to 10 instead of dividing. The second number is right.",
+          "C": "The second number comes from adding 30 to 6 instead of multiplying. The first number is right."
         }
       },
       {
@@ -4033,151 +4035,483 @@
       {
         "id": "5-4-q35",
         "section": "math",
-        "question": "Two lines through the origin: line P passes through (1, 2), line Q through (1, 5). Which line is steeper?",
+        "question": "A snack table has three columns: nuts, raisins and trail mix. Row 1: nuts 3 cups, raisins 5 cups, trail mix 8 cups. Row 2 has raisins 15 cups. How many cups of trail mix are in Row 2?",
         "choices": {
-          "A": "Line Q",
-          "B": "Line P",
-          "C": "Same steepness",
-          "D": "Cannot tell"
+          "A": "24 cups",
+          "B": "9 cups",
+          "C": "18 cups",
+          "D": "15 cups"
         },
         "correctAnswer": "A",
-        "explanation": "At x = 1, line Q reaches y = 5 while line P reaches y = 2. The larger y-per-x (5 > 2) makes line Q steeper.",
+        "explanation": "Every number in Row 1 is multiplied by 3, so trail mix is 8 × 3 = 24.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
-          "The steeper line goes up more for each 1 step to the right.",
-          "Line P passes through (1, 2), so y rises 2 for each 1 of x.",
-          "Line Q passes through (1, 5), so y rises 5 for each 1 of x.",
-          "5 is more than 2, so Line Q is steeper."
+          "In Row 1 the whole is the two parts added: 3 + 5 = 8.",
+          "5 × 3 = 15, so every number in the row is multiplied by 3.",
+          "Do the same to the trail mix number: 8 × 3 = 24.",
+          "So the missing number is 24 cups."
         ],
-        "check": "Check: at x = 1 line Q is at y = 5 and line P is at y = 2, so Q is higher.",
-        "mistakes": {}
+        "check": "Check: in Row 2 the two parts must add up to the whole. 9 + 15 = 24.",
+        "mistakes": {
+          "B": "That is the nuts amount for Row 2. The question asks for trail mix.",
+          "C": "That adds 10 to the trail mix number because 10 was added to the raisins number. A ratio table multiplies or divides instead.",
+          "D": "15 is the number already given in Row 2. The question asks about trail mix."
+        }
       },
       {
         "id": "5-4-q36",
         "section": "math",
-        "question": "A line through the origin passes through (2, 10). How many units does y rise for each 1 unit of x?",
+        "question": "A tape diagram shows a cleaning mix. It has 2 equal boxes for cleaner and 5 equal boxes for water. All the boxes together hold 56 liters. How many liters does one box hold?",
         "choices": {
-          "A": "2",
-          "B": "8",
-          "C": "10",
-          "D": "5"
+          "A": "9 liters",
+          "B": "7 liters",
+          "C": "28 liters",
+          "D": "8 liters"
         },
         "correctAnswer": "D",
-        "explanation": "2:10 simplifies to 1:5, so y rises 5 for each 1 unit of x (10 ÷ 2 = 5).",
+        "explanation": "There are 7 equal boxes, so one box is 56 ÷ 7 = 8 liters.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "The line passes through (2, 10), so y is 10 when x is 2.",
-          "For each 1 unit of x, y rises 10 ÷ 2 = 5.",
-          "So y rises 5 for each 1 unit of x."
+          "Count all the equal boxes: 2 + 5 = 7.",
+          "The 7 boxes share 56 liters equally.",
+          "56 ÷ 7 = 8.",
+          "So one box holds 8 liters."
         ],
-        "check": "Check: 5 × 2 = 10, which is the y-value at x = 2.",
+        "check": "Check: 7 boxes × 8 liters = 56 liters.",
         "mistakes": {
-          "A": "2 is the x-value of the point, not the rise for 1 unit of x.",
-          "B": "8 is 10 - 2. The rise per 1 unit is found by dividing, not subtracting.",
-          "C": "10 is the y-value of the point. That is the rise for 2 units of x, not for 1."
+          "B": "7 is the number of boxes. The question asks how much one box holds.",
+          "C": "That shares 56 among only the 2 cleaner boxes. All 7 boxes hold the 56 liters."
         }
       },
       {
         "id": "5-4-q37",
         "section": "math",
-        "question": "A line through the origin passes through (4, 6). What is the y-value when x = 10?",
+        "question": "A concrete table shows equivalent amounts. Row 1: sand 3 buckets, cement 2 buckets. Row 2: sand ? buckets, cement 14 buckets. What number replaces the ? in Row 2?",
         "choices": {
-          "A": "12",
-          "B": "15",
-          "C": "16",
-          "D": "18"
+          "A": "22 buckets",
+          "B": "21 buckets",
+          "C": "15 buckets",
+          "D": "14 buckets"
         },
         "correctAnswer": "B",
-        "explanation": "4:6 simplifies to 2:3, so y = 1.5 × x. When x = 10, y = 1.5 × 10 = 15. (Check: 10:15 simplifies to 2:3.)",
+        "explanation": "Every number in Row 1 is multiplied by 7, so the sand number is 3 × 7 = 21.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (4, 6), y ÷ x = 6 ÷ 4 = 1.5.",
-          "So y is 1.5 times x.",
-          "When x = 10: y = 10 × 1.5 = 15.",
-          "So y = 15 when x = 10."
+          "Look at the cement numbers in Row 1 and Row 2: 2 and 14.",
+          "2 × 7 = 14, so every number in the row is multiplied by 7.",
+          "Do the same to the sand number: 3 × 7 = 21.",
+          "So the missing number is 21 buckets."
         ],
-        "check": "Check: y ÷ x = 15 ÷ 10 = 1.5, the same as at (4, 6).",
+        "check": "Check: multiply across. 3 × 14 = 42 and 2 × 21 = 42, which match.",
         "mistakes": {
-          "A": "12 adds the same amount to both numbers: 4 + 6 = 10, so 6 + 6 = 12. A line through the origin multiplies, it does not add.",
-          "C": "16 is 6 + 10. A line through the origin multiplies, it does not add."
+          "C": "That adds 12 to the sand number because 12 was added to the cement number. A ratio table multiplies or divides instead.",
+          "D": "14 is the number already written in Row 2. The blank is in the other column."
         }
       },
       {
         "id": "5-4-q38",
         "section": "math",
-        "question": "A line through the origin passes through (1, 4). Find y when x = 6.",
+        "question": "A conversion chart shows 100 centimeters = 1 meter, 200 centimeters = 2 meters and 300 centimeters = 3 meters. Following the same pattern, how many meters are in 450 centimeters?",
         "choices": {
-          "A": "23",
-          "B": "28",
-          "C": "24",
-          "D": "6"
+          "A": "45,000 meters",
+          "B": "45 meters",
+          "C": "4.5 meters",
+          "D": "350 meters"
         },
         "correctAnswer": "C",
-        "explanation": "The ratio 1:4 means y = 4 × x. At x = 6: 4 × 6 = 24.",
+        "explanation": "Each meter is 100 centimeters, so 450 centimeters is 450 ÷ 100 = 4.5 meters.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "medium",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 4), y ÷ x = 4 ÷ 1 = 4.",
-          "So y is 4 times x.",
-          "When x = 6: y = 6 × 4 = 24.",
-          "So y = 24 when x = 6."
+          "The chart shows that 100 centimeters = 1 meter, so 100 centimeters make one meter.",
+          "Going to the bigger unit gives fewer of them, so divide.",
+          "450 ÷ 100 = 4.5.",
+          "So there are 4.5 meters."
         ],
-        "check": "Check: y ÷ x = 24 ÷ 6 = 4, the same as at (1, 4).",
+        "check": "Check: multiply back. 4.5 × 100 = 450.",
         "mistakes": {
-          "D": "6 is just the x-value. The y-value comes from multiplying x by 4."
+          "A": "That multiplies 450 by 100. Going to the bigger unit gives a smaller number, so divide.",
+          "B": "That has an extra zero. 450 ÷ 100 = 4.5.",
+          "D": "That subtracts 100 from 450. Each meter is worth 100 centimeters, so divide."
         }
       },
       {
         "id": "5-4-q39",
         "section": "math",
-        "question": "A line through the origin passes through (1, 5). Find y when x = 3.",
+        "question": "A garden table shows equivalent amounts. Row 1: tomato 3 plants, basil 8 plants. Row 2: tomato 12 plants, basil 32 plants. By what number was every amount in Row 1 multiplied to get Row 2?",
         "choices": {
-          "A": "15",
-          "B": "14",
-          "C": "20",
-          "D": "3"
+          "A": "4",
+          "B": "9",
+          "C": "12",
+          "D": "24"
         },
         "correctAnswer": "A",
-        "explanation": "The ratio 1:5 means y = 5 × x. At x = 3: 5 × 3 = 15.",
+        "explanation": "12 ÷ 3 = 4, and 8 × 4 = 32, so the multiplier is 4.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "easy",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (1, 5), y ÷ x = 5 ÷ 1 = 5.",
-          "So y is 5 times x.",
-          "When x = 3: y = 3 × 5 = 15.",
-          "So y = 15 when x = 3."
+          "Pick one column. The tomato amount goes from 3 to 12.",
+          "Find the number that turns 3 into 12: 12 ÷ 3 = 4.",
+          "The basil column should agree: 8 × 4 = 32.",
+          "So every amount was multiplied by 4."
         ],
-        "check": "Check: y ÷ x = 15 ÷ 3 = 5, the same as at (1, 5).",
+        "check": "Check: multiply Row 1 by 4. 3 × 4 = 12 and 8 × 4 = 32.",
         "mistakes": {
-          "D": "3 is just the x-value. The y-value comes from multiplying x by 5."
+          "B": "That is how much the tomato amount went up (12 - 3). A ratio table grows by multiplying, not adding.",
+          "C": "12 is the tomato amount in Row 2 itself, not the number it was multiplied by.",
+          "D": "That is how much the basil amount went up (32 - 8). A ratio table grows by multiplying, not adding."
         }
       },
       {
         "id": "5-4-q40",
         "section": "math",
-        "question": "A line through the origin passes through (3, 2). Find y when x = 4.",
+        "question": "A recipe for lemonade uses 2 cups of lemon juice for every 7 cups of water. Omar uses 28 cups of water. How many cups of lemon juice does Omar need?",
         "choices": {
-          "A": "1 2/3",
-          "B": "3 1/3",
-          "C": "4",
-          "D": "2 2/3"
+          "A": "56 cups",
+          "B": "98 cups",
+          "C": "23 cups",
+          "D": "8 cups"
         },
         "correctAnswer": "D",
-        "explanation": "The ratio 3:2 means y = 2/3 × x. At x = 4: 2/3 × 4 = 8/3, which is 2 2/3.",
+        "explanation": "28 is 4 times 7, so lemon juice is 2 × 4 = 8 cups.",
         "standard": "MA.6.AR.3.3",
         "difficulty": "hard",
         "steps": [
-          "A line through the origin keeps y ÷ x the same at every point. At (3, 2), y ÷ x = 2 ÷ 3 = 2/3.",
-          "So y is 2/3 of x.",
-          "When x = 4: y = 4 × 2/3 = 8/3, which is 2 2/3.",
-          "So y = 2 2/3 when x = 4."
+          "The recipe uses 7 cups of water for 2 cups of lemon juice.",
+          "Find how many times bigger 28 is than 7: 28 ÷ 7 = 4.",
+          "Multiply the lemon juice by the same number: 2 × 4 = 8.",
+          "So Omar needs 8 cups of lemon juice."
         ],
-        "check": "Check: 2/3 of 3 is 2, which matches the point (3, 2), so 2/3 is the right multiplier.",
+        "check": "Check: the ratio should stay the same. 7 × 8 = 2 × 28, because both are 56.",
         "mistakes": {
-          "C": "4 is just the x-value. The y-value comes from multiplying x by 2/3."
+          "A": "That multiplies 28 by 2 but forgets to divide by 7.",
+          "B": "That uses the ratio upside down. It finds water for 28 cups of lemon juice.",
+          "C": "That adds the gap between 2 and 7 to 28. A recipe scales by multiplying, not adding."
+        }
+      },
+      {
+        "id": "5-4-q41",
+        "section": "math",
+        "question": "A paint mixing table has three columns: yellow paint, blue paint and new color. Row 1: yellow paint 2 ounces, blue paint 3 ounces, new color 5 ounces. Row 2: yellow paint ? ounces, blue paint 9 ounces, new color 15 ounces. What number replaces the ?",
+        "choices": {
+          "A": "8 ounces",
+          "B": "9 ounces",
+          "C": "6 ounces",
+          "D": "15 ounces"
+        },
+        "correctAnswer": "C",
+        "explanation": "Every number in Row 1 is multiplied by 3, so yellow paint is 2 × 3 = 6.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "In Row 1 the whole is the two parts added: 2 + 3 = 5.",
+          "3 × 3 = 9, so every number in the row is multiplied by 3.",
+          "Do the same to the yellow paint number: 2 × 3 = 6.",
+          "So the missing number is 6 ounces."
+        ],
+        "check": "Check: in Row 2 the two parts must add up to the whole. 6 + 9 = 15.",
+        "mistakes": {
+          "A": "That adds 6 to the yellow paint number because 6 was added to the blue paint number. A ratio table multiplies or divides instead.",
+          "B": "9 is the number already given in Row 2. The question asks about yellow paint.",
+          "D": "That is the new color amount for Row 2. The question asks for yellow paint."
+        }
+      },
+      {
+        "id": "5-4-q42",
+        "section": "math",
+        "question": "A punch table has three columns: juice, soda and punch. Row 1: juice 3 cups, soda 2 cups, punch 5 cups. Row 2: juice 18 cups, soda 12 cups, punch ? cups. What number replaces the ?",
+        "choices": {
+          "A": "30 cups",
+          "B": "12 cups",
+          "C": "20 cups",
+          "D": "18 cups"
+        },
+        "correctAnswer": "A",
+        "explanation": "Every number in Row 1 is multiplied by 6, so punch is 5 × 6 = 30.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "In Row 1 the whole is the two parts added: 3 + 2 = 5.",
+          "3 × 6 = 18, so every number in the row is multiplied by 6.",
+          "Do the same to the punch number: 5 × 6 = 30.",
+          "So the missing number is 30 cups."
+        ],
+        "check": "Check: in Row 2 the two parts must add up to the whole. 18 + 12 = 30.",
+        "mistakes": {
+          "B": "That is the soda amount for Row 2. The question asks for punch.",
+          "C": "That adds 15 to the punch number because 15 was added to the juice number. A ratio table multiplies or divides instead.",
+          "D": "18 is the number already given in Row 2. The question asks about punch."
+        }
+      },
+      {
+        "id": "5-4-q43",
+        "section": "math",
+        "question": "A concrete table has three columns: sand, cement and concrete mix. Row 1: sand 2 buckets, cement 5 buckets, concrete mix 7 buckets. Row 2: sand ? buckets, cement 20 buckets, concrete mix 28 buckets. What number replaces the ?",
+        "choices": {
+          "A": "28 buckets",
+          "B": "8 buckets",
+          "C": "23 buckets",
+          "D": "20 buckets"
+        },
+        "correctAnswer": "B",
+        "explanation": "Every number in Row 1 is multiplied by 4, so sand is 2 × 4 = 8.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "In Row 1 the whole is the two parts added: 2 + 5 = 7.",
+          "7 × 4 = 28, so every number in the row is multiplied by 4.",
+          "Do the same to the sand number: 2 × 4 = 8.",
+          "So the missing number is 8 buckets."
+        ],
+        "check": "Check: in Row 2 the two parts must add up to the whole. 8 + 20 = 28.",
+        "mistakes": {
+          "A": "28 is the number already given in Row 2. The question asks about sand.",
+          "C": "That adds 21 to the sand number because 21 was added to the concrete mix number. A ratio table multiplies or divides instead.",
+          "D": "That is the cement amount for Row 2. The question asks for sand."
+        }
+      },
+      {
+        "id": "5-4-q44",
+        "section": "math",
+        "question": "A snack table has three columns: nuts, raisins and trail mix. Row 1: nuts 4 cups, raisins 3 cups, trail mix 7 cups. Row 2 has raisins 18 cups. How many cups of nuts are in Row 2?",
+        "choices": {
+          "A": "42 cups",
+          "B": "24 cups",
+          "C": "18 cups",
+          "D": "19 cups"
+        },
+        "correctAnswer": "B",
+        "explanation": "Every number in Row 1 is multiplied by 6, so nuts is 4 × 6 = 24.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "In Row 1 the whole is the two parts added: 4 + 3 = 7.",
+          "3 × 6 = 18, so every number in the row is multiplied by 6.",
+          "Do the same to the nuts number: 4 × 6 = 24.",
+          "So the missing number is 24 cups."
+        ],
+        "check": "Check: in Row 2 the two parts must add up to the whole. 24 + 18 = 42.",
+        "mistakes": {
+          "A": "That is the trail mix amount for Row 2. The question asks for nuts.",
+          "C": "18 is the number already given in Row 2. The question asks about nuts.",
+          "D": "That adds 15 to the nuts number because 15 was added to the raisins number. A ratio table multiplies or divides instead."
+        }
+      },
+      {
+        "id": "5-4-q45",
+        "section": "math",
+        "question": "A cleaning table has three columns: cleaner, water and finished solution. Row 1: cleaner 1 liter, water 4 liters, finished solution 5 liters. Row 2 has finished solution 35 liters. How many liters of cleaner are in Row 2?",
+        "choices": {
+          "A": "7 liters",
+          "B": "28 liters",
+          "C": "35 liters",
+          "D": "31 liters"
+        },
+        "correctAnswer": "A",
+        "explanation": "Every number in Row 1 is multiplied by 7, so cleaner is 1 × 7 = 7.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "In Row 1 the whole is the two parts added: 1 + 4 = 5.",
+          "5 × 7 = 35, so every number in the row is multiplied by 7.",
+          "Do the same to the cleaner number: 1 × 7 = 7.",
+          "So the missing number is 7 liters."
+        ],
+        "check": "Check: in Row 2 the two parts must add up to the whole. 7 + 28 = 35.",
+        "mistakes": {
+          "B": "That is the water amount for Row 2. The question asks for cleaner.",
+          "C": "35 is the number already given in Row 2. The question asks about cleaner.",
+          "D": "That adds 30 to the cleaner number because 30 was added to the finished solution number. A ratio table multiplies or divides instead."
+        }
+      },
+      {
+        "id": "5-4-q46",
+        "section": "math",
+        "question": "A paint mixing table has three columns: yellow paint, blue paint and new color. Row 1: yellow paint 2.5 ounces, blue paint 1.5 ounces, new color 4 ounces. Row 2: yellow paint 10 ounces, blue paint ? ounces, new color 16 ounces. What number replaces the ?",
+        "choices": {
+          "A": "16 ounces",
+          "B": "10 ounces",
+          "C": "9 ounces",
+          "D": "6 ounces"
+        },
+        "correctAnswer": "D",
+        "explanation": "Every number in Row 1 is multiplied by 4, so blue paint is 1.5 × 4 = 6.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "In Row 1 the whole is the two parts added: 2.5 + 1.5 = 4.",
+          "2.5 × 4 = 10, so every number in the row is multiplied by 4.",
+          "Do the same to the blue paint number: 1.5 × 4 = 6.",
+          "So the missing number is 6 ounces."
+        ],
+        "check": "Check: in Row 2 the two parts must add up to the whole. 10 + 6 = 16.",
+        "mistakes": {
+          "A": "That is the new color amount for Row 2. The question asks for blue paint.",
+          "B": "10 is the number already given in Row 2. The question asks about blue paint.",
+          "C": "That adds 7.5 to the blue paint number because 7.5 was added to the yellow paint number. A ratio table multiplies or divides instead."
+        }
+      },
+      {
+        "id": "5-4-q47",
+        "section": "math",
+        "question": "Pink paint is made by mixing red paint and white paint in the ratio 3:5. One batch has 48 ounces in all. How many ounces of red paint are in the batch?",
+        "choices": {
+          "A": "16 ounces",
+          "B": "30 ounces",
+          "C": "18 ounces",
+          "D": "6 ounces"
+        },
+        "correctAnswer": "C",
+        "explanation": "The batch is 8 equal parts, so one part is 6 ounces and red paint is 3 × 6 = 18 ounces.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "Add the parts to find the total number of parts: 3 + 5 = 8.",
+          "Find the size of one part: 48 ÷ 8 = 6 ounces.",
+          "Red paint has 3 parts: 3 × 6 = 18.",
+          "So the batch has 18 ounces of red paint."
+        ],
+        "check": "Check: the two amounts must add to the whole. 18 + 30 = 48.",
+        "mistakes": {
+          "A": "That divides the whole batch by only the 3 parts of red paint. The batch is 3 + 5 = 8 parts.",
+          "B": "That is the amount of white paint, not red paint.",
+          "D": "6 ounces is the size of just one part. Red paint takes 3 parts."
+        }
+      },
+      {
+        "id": "5-4-q48",
+        "section": "math",
+        "question": "Fruit punch is made by mixing juice and soda in the ratio 2:3. One batch has 35 cups in all. How many cups of soda are in the batch?",
+        "choices": {
+          "A": "21 cups",
+          "B": "14 cups",
+          "C": "7 cups",
+          "D": "22 cups"
+        },
+        "correctAnswer": "A",
+        "explanation": "The batch is 5 equal parts, so one part is 7 cups and soda is 3 × 7 = 21 cups.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "Add the parts to find the total number of parts: 2 + 3 = 5.",
+          "Find the size of one part: 35 ÷ 5 = 7 cups.",
+          "Soda has 3 parts: 3 × 7 = 21.",
+          "So the batch has 21 cups of soda."
+        ],
+        "check": "Check: the two amounts must add to the whole. 21 + 14 = 35.",
+        "mistakes": {
+          "B": "That is the amount of juice, not soda.",
+          "C": "7 cups is the size of just one part. Soda takes 3 parts."
+        }
+      },
+      {
+        "id": "5-4-q49",
+        "section": "math",
+        "question": "A cook made a part-part-whole table. The rows list part, part and whole: (6, 8, 14), (9, 12, 21), (15, 20, 34) and (12, 16, 28). Which row does NOT fit?",
+        "choices": {
+          "A": "6, 8, 14",
+          "B": "15, 20, 34",
+          "C": "12, 16, 28",
+          "D": "9, 12, 21"
+        },
+        "correctAnswer": "B",
+        "explanation": "The parts of that row add to 35, but the whole is 34.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "In each row the two parts must add up to the whole.",
+          "6 + 8 = 14, so that row passes.",
+          "15 + 20 = 35, but the whole says 34.",
+          "So the row that does not fit is 15, 20, 34."
+        ],
+        "check": "Check: if the whole were 35 the row would fit, because 15 + 20 = 35.",
+        "mistakes": {
+          "A": "6 + 8 = 14, and the parts match the pattern of the other fitting rows, so this row fits.",
+          "C": "12 + 16 = 28, and the parts match the pattern of the other fitting rows, so this row fits.",
+          "D": "9 + 12 = 21, and the parts match the pattern of the other fitting rows, so this row fits."
+        }
+      },
+      {
+        "id": "5-4-q50",
+        "section": "math",
+        "question": "A builder made a part-part-whole table. The rows list part, part and whole: (4, 10, 14), (6, 15, 21), (8, 18, 26) and (10, 25, 35). Which row does NOT fit?",
+        "choices": {
+          "A": "4, 10, 14",
+          "B": "6, 15, 21",
+          "C": "10, 25, 35",
+          "D": "8, 18, 26"
+        },
+        "correctAnswer": "D",
+        "explanation": "The first number is 2 times 4, so the second should be 20, not 18.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "Compare each row with the first fitting row 4, 10, 14.",
+          "In the row 8, 18, 26 the first number is 2 times 4.",
+          "So the second number should be 10 × 2 = 20, but it is 18.",
+          "So the row that does not fit is 8, 18, 26."
+        ],
+        "check": "Check: 8, 20, 28 would fit. The second number 18 is different.",
+        "mistakes": {
+          "A": "4 + 10 = 14, and the parts match the pattern of the other fitting rows, so this row fits.",
+          "B": "6 + 15 = 21, and the parts match the pattern of the other fitting rows, so this row fits.",
+          "C": "10 + 25 = 35, and the parts match the pattern of the other fitting rows, so this row fits."
+        }
+      },
+      {
+        "id": "5-4-q51",
+        "section": "math",
+        "question": "Garden soil is made with compost and topsoil in the ratio 3:5. A batch has 56 bags in all. How many more bags of topsoil than compost are in the batch?",
+        "choices": {
+          "A": "2 bags",
+          "B": "35 bags",
+          "C": "14 bags",
+          "D": "7 bags"
+        },
+        "correctAnswer": "C",
+        "explanation": "One part is 7 bags and the amounts differ by 2 parts, so the difference is 2 × 7 = 14 bags.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "Add the parts: 3 + 5 = 8 parts in all.",
+          "One part is 56 ÷ 8 = 7 bags.",
+          "Topsoil has 5 parts and compost has 3 parts, a gap of 2 parts.",
+          "2 × 7 = 14.",
+          "So there are 14 bags more of topsoil."
+        ],
+        "check": "Check: 5 × 7 = 35 and 3 × 7 = 21. 35 - 21 = 14.",
+        "mistakes": {
+          "A": "2 is the difference between the parts. Each part is worth 7 bags.",
+          "B": "That is the amount of topsoil, not how many more than compost.",
+          "D": "7 bags is the size of one part. The gap is 2 parts."
+        }
+      },
+      {
+        "id": "5-4-q52",
+        "section": "math",
+        "question": "A pink paint table has three columns: red paint, white paint and pink paint. Row 1: red paint 2 ounces, white paint 3 ounces, pink paint 5 ounces. Row 2 has pink paint 30 ounces. By what number was every amount in Row 1 multiplied to get Row 2?",
+        "choices": {
+          "A": "7",
+          "B": "25",
+          "C": "30",
+          "D": "6"
+        },
+        "correctAnswer": "D",
+        "explanation": "30 ÷ 5 = 6, so every amount in Row 1 was multiplied by 6.",
+        "standard": "MA.6.AR.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "Row 1 shows pink paint as 5 ounces. Row 2 shows 30 ounces.",
+          "5 × ? = 30, so divide: 30 ÷ 5 = 6.",
+          "So every amount was multiplied by 6."
+        ],
+        "check": "Check: multiply back. 5 × 6 = 30.",
+        "mistakes": {
+          "B": "That is how much the pink paint amount went up. A ratio table grows by multiplying, not adding.",
+          "C": "30 is the pink paint amount in Row 2 itself, not the number it was multiplied by."
         }
       }
     ]
@@ -6927,25 +7261,26 @@
       {
         "id": "5-7-q33",
         "section": "math",
-        "question": "A typist types 20 words per second. How many words in 6 seconds?",
+        "question": "A typist types 45 words per minute. How many words does the typist type in 6 minutes?",
         "choices": {
-          "A": "100 words",
-          "B": "140 words",
-          "C": "120 words",
-          "D": "26 words"
+          "A": "225 words",
+          "B": "51 words",
+          "C": "270 words",
+          "D": "540 words"
         },
         "correctAnswer": "C",
-        "explanation": "Multiply rate by amount: 20 × 6 = 120 words.",
+        "explanation": "45 words each minute for 6 minutes is 45 × 6 = 270 words.",
         "standard": "MA.6.AR.3.5",
         "difficulty": "medium",
         "steps": [
-          "The rate is 20 words for every 1 second.",
-          "For the amount in the problem, multiply the rate by 6: 20 × 6 = 120.",
-          "So the answer is 120 words."
+          "The rate is 45 words for each minute.",
+          "For 6 minutes, multiply the rate by the time.",
+          "45 × 6 = 270.",
+          "So the answer is 270 words."
         ],
-        "check": "Check: 120 ÷ 6 = 20, the rate we started with.",
+        "check": "Check: divide back. 270 ÷ 6 = 45.",
         "mistakes": {
-          "D": "26 is 20 + 6. A rate is scaled by multiplying, not adding."
+          "B": "That adds 45 and 6. The rate is for each minute, so multiply by the number of minutes."
         }
       },
       {
@@ -7114,6 +7449,660 @@
         "check": "Check: 14 × 8 = 112, the total in the problem.",
         "mistakes": {
           "C": "98 is 112 - 14. Finding how long it takes needs dividing, not subtracting."
+        }
+      },
+      {
+        "id": "5-7-q41",
+        "section": "math",
+        "question": "Floor cleaner is made by mixing cleaner and water in the ratio 2:7. One batch has 45 liters in all. How many liters of cleaner are in the batch?",
+        "choices": {
+          "A": "11 liters",
+          "B": "35 liters",
+          "C": "5 liters",
+          "D": "10 liters"
+        },
+        "correctAnswer": "D",
+        "explanation": "The batch is 9 equal parts, so one part is 5 liters and cleaner is 2 × 5 = 10 liters.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Add the parts to find the total number of parts: 2 + 7 = 9.",
+          "Find the size of one part: 45 ÷ 9 = 5 liters.",
+          "Cleaner has 2 parts: 2 × 5 = 10.",
+          "So the batch has 10 liters of cleaner."
+        ],
+        "check": "Check: the two amounts must add to the whole. 10 + 35 = 45.",
+        "mistakes": {
+          "B": "That is the amount of water, not cleaner.",
+          "C": "5 liters is the size of just one part. Cleaner takes 2 parts."
+        }
+      },
+      {
+        "id": "5-7-q42",
+        "section": "math",
+        "question": "A recipe for lemonade uses 2 cups of lemon juice for every 5 cups of water. Maya uses 8 cups of lemon juice. How many cups of water does Maya need?",
+        "choices": {
+          "A": "21 cups",
+          "B": "20 cups",
+          "C": "40 cups",
+          "D": "11 cups"
+        },
+        "correctAnswer": "B",
+        "explanation": "8 is 4 times 2, so water is 5 × 4 = 20 cups.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "The recipe uses 2 cups of lemon juice for 5 cups of water.",
+          "Find how many times bigger 8 is than 2: 8 ÷ 2 = 4.",
+          "Multiply the water by the same number: 5 × 4 = 20.",
+          "So Maya needs 20 cups of water."
+        ],
+        "check": "Check: the ratio should stay the same. 2 × 20 = 5 × 8, because both are 40.",
+        "mistakes": {
+          "C": "That multiplies 8 by 5 but forgets to divide by 2.",
+          "D": "That adds the gap between 5 and 2 to 8. A recipe scales by multiplying, not adding."
+        }
+      },
+      {
+        "id": "5-7-q43",
+        "section": "math",
+        "question": "A recipe for path mix uses 5 buckets of gravel for every 2 buckets of sand. Leo uses 8 buckets of sand. How many buckets of path mix will Leo make?",
+        "choices": {
+          "A": "15 buckets",
+          "B": "20 buckets",
+          "C": "28 buckets",
+          "D": "56 buckets"
+        },
+        "correctAnswer": "C",
+        "explanation": "8 is 4 times 2, so the whole is 7 × 4 = 28 buckets.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "One set of the recipe is 5 + 2 = 7 buckets in all.",
+          "Find how many times bigger 8 is than 2: 8 ÷ 2 = 4.",
+          "Multiply the whole set by that number: 7 × 4 = 28.",
+          "So Leo makes 28 buckets of path mix."
+        ],
+        "check": "Check: the two amounts must add to the whole. 8 + 20 = 28.",
+        "mistakes": {
+          "A": "That adds 7 to 8. A recipe scales by multiplying, not adding.",
+          "B": "That is only the amount of gravel. The question asks for all of the path mix.",
+          "D": "That multiplies 8 by 7 but forgets to divide by 2."
+        }
+      },
+      {
+        "id": "5-7-q44",
+        "section": "math",
+        "question": "A sports drink is made with powder and water in the ratio 3:7. A batch has 60 cups in all. How many more cups of water than powder are in the batch?",
+        "choices": {
+          "A": "4 cups",
+          "B": "24 cups",
+          "C": "6 cups",
+          "D": "42 cups"
+        },
+        "correctAnswer": "B",
+        "explanation": "One part is 6 cups and the amounts differ by 4 parts, so the difference is 4 × 6 = 24 cups.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "Add the parts: 3 + 7 = 10 parts in all.",
+          "One part is 60 ÷ 10 = 6 cups.",
+          "Water has 7 parts and powder has 3 parts, a gap of 4 parts.",
+          "4 × 6 = 24.",
+          "So there are 24 cups more of water."
+        ],
+        "check": "Check: 7 × 6 = 42 and 3 × 6 = 18. 42 - 18 = 24.",
+        "mistakes": {
+          "A": "4 is the difference between the parts. Each part is worth 6 cups.",
+          "C": "6 cups is the size of one part. The gap is 4 parts.",
+          "D": "That is the amount of water, not how many more than powder."
+        }
+      },
+      {
+        "id": "5-7-q45",
+        "section": "math",
+        "question": "Garden soil is made by mixing compost and soil in the ratio 3:4. One batch has 56 bags in all. How many bags of soil are in the batch?",
+        "choices": {
+          "A": "32 bags",
+          "B": "24 bags",
+          "C": "8 bags",
+          "D": "14 bags"
+        },
+        "correctAnswer": "A",
+        "explanation": "The batch is 7 equal parts, so one part is 8 bags and soil is 4 × 8 = 32 bags.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Add the parts to find the total number of parts: 3 + 4 = 7.",
+          "Find the size of one part: 56 ÷ 7 = 8 bags.",
+          "Soil has 4 parts: 4 × 8 = 32.",
+          "So the batch has 32 bags of soil."
+        ],
+        "check": "Check: the two amounts must add to the whole. 32 + 24 = 56.",
+        "mistakes": {
+          "B": "That is the amount of compost, not soil.",
+          "C": "8 bags is the size of just one part. Soil takes 4 parts.",
+          "D": "That divides the whole batch by only the 4 parts of soil. The batch is 3 + 4 = 7 parts."
+        }
+      },
+      {
+        "id": "5-7-q46",
+        "section": "math",
+        "question": "A recipe for green paint uses 3 ounces of blue paint for every 4 ounces of yellow paint. Kim uses 28 ounces of yellow paint. How many ounces of blue paint does Kim need?",
+        "choices": {
+          "A": "84 ounces",
+          "B": "22 ounces",
+          "C": "27 ounces",
+          "D": "21 ounces"
+        },
+        "correctAnswer": "D",
+        "explanation": "28 is 7 times 4, so blue paint is 3 × 7 = 21 ounces.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "The recipe uses 4 ounces of yellow paint for 3 ounces of blue paint.",
+          "Find how many times bigger 28 is than 4: 28 ÷ 4 = 7.",
+          "Multiply the blue paint by the same number: 3 × 7 = 21.",
+          "So Kim needs 21 ounces of blue paint."
+        ],
+        "check": "Check: the ratio should stay the same. 4 × 21 = 3 × 28, because both are 84.",
+        "mistakes": {
+          "A": "That multiplies 28 by 3 but forgets to divide by 4.",
+          "C": "That adds the gap between 3 and 4 to 28. A recipe scales by multiplying, not adding."
+        }
+      },
+      {
+        "id": "5-7-q47",
+        "section": "math",
+        "question": "A tape diagram shows a drink mix. It has 2 equal boxes for syrup and 7 equal boxes for water. All the boxes together hold 63 cups. How many cups does one box hold?",
+        "choices": {
+          "A": "8 cups",
+          "B": "7 cups",
+          "C": "14 cups",
+          "D": "9 cups"
+        },
+        "correctAnswer": "B",
+        "explanation": "There are 9 equal boxes, so one box is 63 ÷ 9 = 7 cups.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Count all the equal boxes: 2 + 7 = 9.",
+          "The 9 boxes share 63 cups equally.",
+          "63 ÷ 9 = 7.",
+          "So one box holds 7 cups."
+        ],
+        "check": "Check: 9 boxes × 7 cups = 63 cups.",
+        "mistakes": {
+          "D": "That shares 63 among only the 7 water boxes. All 9 boxes hold the 63 cups."
+        }
+      },
+      {
+        "id": "5-7-q48",
+        "section": "math",
+        "question": "A snack table has three columns: nuts, raisins and trail mix. Row 1: nuts 5 cups, raisins 3 cups, trail mix 8 cups. Row 2 has trail mix 40 cups. How many cups of raisins are in Row 2?",
+        "choices": {
+          "A": "35 cups",
+          "B": "25 cups",
+          "C": "15 cups",
+          "D": "40 cups"
+        },
+        "correctAnswer": "C",
+        "explanation": "Every number in Row 1 is multiplied by 5, so raisins is 3 × 5 = 15.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "In Row 1 the whole is the two parts added: 5 + 3 = 8.",
+          "8 × 5 = 40, so every number in the row is multiplied by 5.",
+          "Do the same to the raisins number: 3 × 5 = 15.",
+          "So the missing number is 15 cups."
+        ],
+        "check": "Check: in Row 2 the two parts must add up to the whole. 25 + 15 = 40.",
+        "mistakes": {
+          "A": "That adds 32 to the raisins number because 32 was added to the trail mix number. A ratio table multiplies or divides instead.",
+          "B": "That is the nuts amount for Row 2. The question asks for raisins.",
+          "D": "40 is the number already given in Row 2. The question asks about raisins."
+        }
+      },
+      {
+        "id": "5-7-q49",
+        "section": "math",
+        "question": "A recipe for smoothie mix uses 2 cups of strawberries for every 3 cups of yogurt. Dana uses 12 cups of strawberries. How many cups of smoothie mix will Dana make?",
+        "choices": {
+          "A": "18 cups",
+          "B": "60 cups",
+          "C": "17 cups",
+          "D": "30 cups"
+        },
+        "correctAnswer": "D",
+        "explanation": "12 is 6 times 2, so the whole is 5 × 6 = 30 cups.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "One set of the recipe is 2 + 3 = 5 cups in all.",
+          "Find how many times bigger 12 is than 2: 12 ÷ 2 = 6.",
+          "Multiply the whole set by that number: 5 × 6 = 30.",
+          "So Dana makes 30 cups of smoothie mix."
+        ],
+        "check": "Check: the two amounts must add to the whole. 12 + 18 = 30.",
+        "mistakes": {
+          "A": "That is only the amount of yogurt. The question asks for all of the smoothie mix.",
+          "B": "That multiplies 12 by 5 but forgets to divide by 2.",
+          "C": "That adds 5 to 12. A recipe scales by multiplying, not adding."
+        }
+      },
+      {
+        "id": "5-7-q50",
+        "section": "math",
+        "question": "A rope is 15 feet long and a pole is 9 feet long. What is the ratio of the rope length to the pole length in simplest form?",
+        "choices": {
+          "A": "3:5",
+          "B": "6:3",
+          "C": "15:9",
+          "D": "5:3"
+        },
+        "correctAnswer": "D",
+        "explanation": "In the same unit the lengths are 15 and 9, and 15:9 simplifies to 5:3.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Write the ratio with both lengths in the same unit: 15:9.",
+          "Divide both numbers by their biggest common factor, 3: 15 ÷ 3 = 5 and 9 ÷ 3 = 3.",
+          "So the ratio is 5:3."
+        ],
+        "check": "Check: multiply 5:3 back by 3. 5 × 3 = 15 and 3 × 3 = 9.",
+        "mistakes": {
+          "A": "The numbers are in the wrong order. The ratio asked for starts with the first length mentioned.",
+          "C": "15:9 is not in simplest form. Both numbers can be divided by 3."
+        }
+      },
+      {
+        "id": "5-7-q51",
+        "section": "math",
+        "question": "A shelf is 18 inches wide and 2 feet long. What is the ratio of its width to its length in simplest form?",
+        "choices": {
+          "A": "4:3",
+          "B": "9:1",
+          "C": "3:4",
+          "D": "18:24"
+        },
+        "correctAnswer": "C",
+        "explanation": "In the same unit the lengths are 18 and 24, and 18:24 simplifies to 3:4.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "The width is in inches and the length is in feet, so change feet to inches: 2 × 12 = 24.",
+          "Write the ratio with both lengths in the same unit: 18:24.",
+          "Divide both numbers by their biggest common factor, 6: 18 ÷ 6 = 3 and 24 ÷ 6 = 4.",
+          "So the ratio is 3:4."
+        ],
+        "check": "Check: multiply 3:4 back by 6. 3 × 6 = 18 and 4 × 6 = 24.",
+        "mistakes": {
+          "A": "The numbers are in the wrong order. The ratio asked for starts with the first length mentioned.",
+          "B": "9:1 compares 18 inches with 2 feet without changing them to the same unit.",
+          "D": "18:24 is not in simplest form. Both numbers can be divided by 6."
+        }
+      },
+      {
+        "id": "5-7-q52",
+        "section": "math",
+        "question": "A ribbon is 3 meters long and a strip of tape is 450 centimeters long. What is the ratio of the ribbon length to the tape length in simplest form?",
+        "choices": {
+          "A": "3:2",
+          "B": "2:3",
+          "C": "300:450",
+          "D": "1:150"
+        },
+        "correctAnswer": "B",
+        "explanation": "In the same unit the lengths are 300 and 450, and 300:450 simplifies to 2:3.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "The ribbon is in meters and the tape is in centimeters, so change meters to centimeters: 3 × 100 = 300.",
+          "Write the ratio with both lengths in the same unit: 300:450.",
+          "Divide both numbers by their biggest common factor, 150: 300 ÷ 150 = 2 and 450 ÷ 150 = 3.",
+          "So the ratio is 2:3."
+        ],
+        "check": "Check: multiply 2:3 back by 150. 2 × 150 = 300 and 3 × 150 = 450.",
+        "mistakes": {
+          "A": "The numbers are in the wrong order. The ratio asked for starts with the first length mentioned.",
+          "C": "300:450 is not in simplest form. Both numbers can be divided by 150.",
+          "D": "1:150 compares 3 meters with 450 centimeters without changing them to the same unit."
+        }
+      },
+      {
+        "id": "5-7-q53",
+        "section": "math",
+        "question": "A palm tree is 36 feet tall and a shrub is 9 feet tall. The palm tree is how many times as tall as the shrub?",
+        "choices": {
+          "A": "5 times",
+          "B": "4 times",
+          "C": "45 times",
+          "D": "27 times"
+        },
+        "correctAnswer": "B",
+        "explanation": "36 ÷ 9 = 4, so the longer one is 4 times as long.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "To find how many times as long, divide the longer length by the shorter one.",
+          "36 ÷ 9 = 4.",
+          "So the answer is 4 times."
+        ],
+        "check": "Check: multiply back. 9 × 4 = 36.",
+        "mistakes": {
+          "C": "That adds the two lengths. To find how many times as long, divide.",
+          "D": "27 is how much longer one is than the other (36 - 9). The question asks how many times as long."
+        }
+      },
+      {
+        "id": "5-7-q54",
+        "section": "math",
+        "question": "The shorter side and the longer side of a picture frame are in the ratio 3:4. The longer side is 20 inches. How long is the shorter side?",
+        "choices": {
+          "A": "16 inches",
+          "B": "20 inches",
+          "C": "15 inches",
+          "D": "19 inches"
+        },
+        "correctAnswer": "C",
+        "explanation": "One part is 5 inches, so the shorter length is 3 × 5 = 15 inches.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "The ratio 3:4 matches the shorter length to the longer length.",
+          "The longer length is 20 inches, which is 4 parts. One part is 20 ÷ 4 = 5 inches.",
+          "The shorter length is 3 parts: 3 × 5 = 15.",
+          "So the shorter length is 15 inches."
+        ],
+        "check": "Check: the lengths should be in the ratio 3:4. 15 ÷ 5 = 3 and 20 ÷ 5 = 4.",
+        "mistakes": {
+          "B": "20 inches is the length already given. The question asks for the other side.",
+          "D": "That takes the gap between 3 and 4 from 20. A ratio scales by multiplying and dividing, not adding and subtracting."
+        }
+      },
+      {
+        "id": "5-7-q55",
+        "section": "math",
+        "question": "A 42-inch ribbon is cut into two pieces in the ratio 3:4. How long is the longer piece?",
+        "choices": {
+          "A": "6 inches",
+          "B": "24 inches",
+          "C": "18 inches",
+          "D": "25 inches"
+        },
+        "correctAnswer": "B",
+        "explanation": "The whole is 7 equal parts of 6 inches, so the longer piece is 4 × 6 = 24 inches.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Add the parts: 3 + 4 = 7 parts in all.",
+          "One part is 42 ÷ 7 = 6 inches.",
+          "The longer piece is 4 parts: 4 × 6 = 24.",
+          "So the longer piece is 24 inches long."
+        ],
+        "check": "Check: the two pieces must add to the whole. 24 + 18 = 42.",
+        "mistakes": {
+          "A": "6 inches is the length of just one part. The longer piece is 4 parts.",
+          "C": "That is the shorter piece, not the longer one."
+        }
+      },
+      {
+        "id": "5-7-q56",
+        "section": "math",
+        "question": "A 54-centimeter wire is cut into two pieces in the ratio 2:7. How long is the shorter piece?",
+        "choices": {
+          "A": "42 centimeters",
+          "B": "6 centimeters",
+          "C": "27 centimeters",
+          "D": "12 centimeters"
+        },
+        "correctAnswer": "D",
+        "explanation": "The whole is 9 equal parts of 6 centimeters, so the shorter piece is 2 × 6 = 12 centimeters.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "Add the parts: 2 + 7 = 9 parts in all.",
+          "One part is 54 ÷ 9 = 6 centimeters.",
+          "The shorter piece is 2 parts: 2 × 6 = 12.",
+          "So the shorter piece is 12 centimeters long."
+        ],
+        "check": "Check: the two pieces must add to the whole. 12 + 42 = 54.",
+        "mistakes": {
+          "A": "That is the longer piece, not the shorter one.",
+          "B": "6 centimeters is the length of just one part. The shorter piece is 2 parts.",
+          "C": "That divides the whole length by only 2 parts. The whole is 2 + 7 = 9 parts."
+        }
+      },
+      {
+        "id": "5-7-q57",
+        "section": "math",
+        "question": "One board is 30 inches long. Another board is 5 feet long. What is the ratio of the first board's length to the second board's length in simplest form?",
+        "choices": {
+          "A": "1:2",
+          "B": "6:1",
+          "C": "30:60",
+          "D": "2:1"
+        },
+        "correctAnswer": "A",
+        "explanation": "In the same unit the lengths are 30 and 60, and 30:60 simplifies to 1:2.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "The first board is in inches and the second is in feet, so change feet to inches: 5 × 12 = 60.",
+          "Write the ratio with both lengths in the same unit: 30:60.",
+          "Divide both numbers by their biggest common factor, 30: 30 ÷ 30 = 1 and 60 ÷ 30 = 2.",
+          "So the ratio is 1:2."
+        ],
+        "check": "Check: multiply 1:2 back by 30. 1 × 30 = 30 and 2 × 30 = 60.",
+        "mistakes": {
+          "B": "6:1 compares 30 inches with 5 feet without changing them to the same unit.",
+          "C": "30:60 is not in simplest form. Both numbers can be divided by 30.",
+          "D": "The numbers are in the wrong order. The ratio asked for starts with the first length mentioned."
+        }
+      },
+      {
+        "id": "5-7-q58",
+        "section": "math",
+        "question": "Ana made 12 of her 16 free throws. Ben made 15 of his 25 free throws. Who made the greater share of the free throws he or she tried?",
+        "choices": {
+          "A": "Ana",
+          "B": "Ben",
+          "C": "Cannot tell",
+          "D": "They made the same share"
+        },
+        "correctAnswer": "A",
+        "explanation": "Ana made 12 ÷ 16 = 0.75 of her tries and Ben made 15 ÷ 25 = 0.6 of his, so Ana's share is greater.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Ana: 12 ÷ 16 = 0.75 free throws made for each try.",
+          "Ben: 15 ÷ 25 = 0.6 free throws made for each try.",
+          "Compare the rates: 0.75 is the greatest.",
+          "So the answer is: Ana."
+        ],
+        "check": "Check: out of 100 tries, Ana's rate (0.75 × 100) means 75 made, and Ben's rate (0.6 × 100) means 60 made. 75 is more than 60.",
+        "mistakes": {
+          "B": "The rate for this choice is 0.6 free throws made for each try. That is less than 0.75, so it is not the greatest rate."
+        }
+      },
+      {
+        "id": "5-7-q59",
+        "section": "math",
+        "question": "Ana types 42 words in 3 minutes. Ben types 90 words in 5 minutes. How many more words per minute does the faster typist type?",
+        "choices": {
+          "A": "4 words per minute",
+          "B": "5 words per minute",
+          "C": "2 words per minute",
+          "D": "48 words per minute"
+        },
+        "correctAnswer": "A",
+        "explanation": "The rates are 14 and 18 words per minute, so they differ by 4.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Ana: 42 ÷ 3 = 14 words per minute.",
+          "Ben: 90 ÷ 5 = 18 words per minute.",
+          "Subtract the smaller rate from the bigger: 18 - 14 = 4.",
+          "So the answer is 4 words per minute."
+        ],
+        "check": "Check: add back. 14 + 4 = 18.",
+        "mistakes": {
+          "C": "That is the difference in the number of minutes (5 - 3). The question asks for the difference in the rates.",
+          "D": "That is how many more words Ben typed in all (90 - 42). The question asks about words in one minute."
+        }
+      },
+      {
+        "id": "5-7-q60",
+        "section": "math",
+        "question": "Store X sells 3 pens for $12. Store Y sells 5 pens for $15. How much less does Store Y charge for each pen than Store X?",
+        "choices": {
+          "A": "$1 less for each pen",
+          "B": "$3 less for each pen",
+          "C": "$2 less for each pen",
+          "D": "$5 less for each pen"
+        },
+        "correctAnswer": "A",
+        "explanation": "The rates are 4 and 3 dollars per pen, so they differ by 1.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Store X: 12 ÷ 3 = 4 dollars per pen.",
+          "Store Y: 15 ÷ 5 = 3 dollars per pen.",
+          "Subtract the smaller rate from the bigger: 4 - 3 = 1.",
+          "So the answer is $1 less for each pen."
+        ],
+        "check": "Check: add back. 3 + 1 = 4.",
+        "mistakes": {
+          "B": "That is how much more Store Y charges in all ($15 - $12). The question asks about the price of one pen.",
+          "C": "That is how many more pens Store Y sells (5 - 3). The question asks about the price of one pen."
+        }
+      },
+      {
+        "id": "5-7-q61",
+        "section": "math",
+        "question": "Pitcher 1 has 5 cups of concentrate and 8 cups of water. Pitcher 2 has 7 cups of concentrate and 10 cups of water. Which pitcher tastes stronger, meaning more concentrate for each cup of water?",
+        "choices": {
+          "A": "Cannot tell",
+          "B": "Pitcher 1",
+          "C": "Pitcher 2",
+          "D": "They taste equally strong"
+        },
+        "correctAnswer": "C",
+        "explanation": "Pitcher 1 has 5 ÷ 8 = 0.625 and Pitcher 2 has 7 ÷ 10 = 0.7 cups of concentrate for each cup of water, so Pitcher 2 is stronger.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "Pitcher 1: 5 ÷ 8 = 0.625 cups of concentrate for each cup of water.",
+          "Pitcher 2: 7 ÷ 10 = 0.7 cups of concentrate for each cup of water.",
+          "Compare the rates: 0.7 is the greatest.",
+          "So the answer is: Pitcher 2."
+        ],
+        "check": "Check: multiply each rate by 40 cups of water. Pitcher 1 gives 0.625 × 40 = 25 cups and Pitcher 2 gives 0.7 × 40 = 28 cups. 28 is more.",
+        "mistakes": {
+          "B": "The rate for this choice is 0.625 cups of concentrate for each cup of water. That is less than 0.7, so it is not the greatest rate."
+        }
+      },
+      {
+        "id": "5-7-q62",
+        "section": "math",
+        "question": "A store sells juice three ways: 12 ounces for $2.40, 20 ounces for $3.40, or 32 ounces for $5.76. Which size has the lowest price per ounce?",
+        "choices": {
+          "A": "12 ounces for $2.40",
+          "B": "20 ounces for $3.40",
+          "C": "Cannot tell",
+          "D": "32 ounces for $5.76"
+        },
+        "correctAnswer": "B",
+        "explanation": "The prices per ounce are $0.20, $0.17 and $0.18, so the 20-ounce size is the cheapest per ounce.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "12 ounces for $2.40: 2.4 ÷ 12 = 0.2 dollars per ounce.",
+          "20 ounces for $3.40: 3.4 ÷ 20 = 0.17 dollars per ounce.",
+          "32 ounces for $5.76: 5.76 ÷ 32 = 0.18 dollars per ounce.",
+          "Compare the rates: 0.17 is the least.",
+          "So the answer is: 20 ounces for $3.40."
+        ],
+        "check": "Check: buy 160 ounces each way. At 0.2 that costs $32, at 0.17 it costs $27.20 and at 0.18 it costs $28.80. $27.20 is the least.",
+        "mistakes": {
+          "A": "The rate for this choice is 0.2 dollars per ounce. That is more than 0.17, so it is not the least rate.",
+          "D": "The rate for this choice is 0.18 dollars per ounce. That is more than 0.17, so it is not the least rate."
+        }
+      },
+      {
+        "id": "5-7-q63",
+        "section": "math",
+        "question": "Ana bikes 12 miles in 1.5 hours. Ben bikes 18 miles in 2 hours. Who bikes faster?",
+        "choices": {
+          "A": "They bike at the same speed",
+          "B": "Cannot tell",
+          "C": "Ana",
+          "D": "Ben"
+        },
+        "correctAnswer": "D",
+        "explanation": "Ana bikes 12 ÷ 1.5 = 8 miles per hour and Ben bikes 18 ÷ 2 = 9 miles per hour, so Ben is faster.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Ana: 12 ÷ 1.5 = 8 miles per hour.",
+          "Ben: 18 ÷ 2 = 9 miles per hour.",
+          "Compare the rates: 9 is the greatest.",
+          "So the answer is: Ben."
+        ],
+        "check": "Check: in 6 hours Ana would go 8 × 6 = 48 miles and Ben would go 9 × 6 = 54 miles. 54 is more.",
+        "mistakes": {
+          "C": "The rate for this choice is 8 miles per hour. That is less than 9, so it is not the greatest rate."
+        }
+      },
+      {
+        "id": "5-7-q64",
+        "section": "math",
+        "question": "Class 1 has 7 boys for every 5 girls. Class 2 has 9 boys for every 6 girls. Which class has more boys for each girl?",
+        "choices": {
+          "A": "Class 2",
+          "B": "Class 1",
+          "C": "The classes are the same",
+          "D": "Cannot tell"
+        },
+        "correctAnswer": "A",
+        "explanation": "Class 1 has 7 ÷ 5 = 1.4 boys for each girl and Class 2 has 9 ÷ 6 = 1.5, so Class 2 has more.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Class 1: 7 ÷ 5 = 1.4 boys for each girl.",
+          "Class 2: 9 ÷ 6 = 1.5 boys for each girl.",
+          "Compare the rates: 1.5 is the greatest.",
+          "So the answer is: Class 2."
+        ],
+        "check": "Check: take 30 girls in each class. Class 1 has 1.4 × 30 = 42 boys and Class 2 has 1.5 × 30 = 45 boys. 45 is more.",
+        "mistakes": {
+          "B": "The rate for this choice is 1.4 boys for each girl. That is less than 1.5, so it is not the greatest rate."
+        }
+      },
+      {
+        "id": "5-7-q65",
+        "section": "math",
+        "question": "Pump 1 moves 36 gallons in 3 minutes. Pump 2 moves 8 gallons in 2 minutes. Pump 1 is how many times as fast as Pump 2?",
+        "choices": {
+          "A": "6 times",
+          "B": "4 times",
+          "C": "3 times",
+          "D": "8 times"
+        },
+        "correctAnswer": "C",
+        "explanation": "The rates are 12 and 4 gallons per minute, and 12 ÷ 4 = 3.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "Pump 1: 36 ÷ 3 = 12 gallons per minute.",
+          "Pump 2: 8 ÷ 2 = 4 gallons per minute.",
+          "Divide the bigger rate by the smaller: 12 ÷ 4 = 3.",
+          "So the answer is 3 times."
+        ],
+        "check": "Check: multiply back. 4 × 3 = 12.",
+        "mistakes": {
+          "B": "4 gallons per minute is the rate of Pump 2 itself. The question asks how many times as fast Pump 1 is.",
+          "D": "That is how many more gallons per minute Pump 1 moves (12 - 4). The question asks how many times as fast, so divide."
         }
       }
     ]
@@ -8120,6 +9109,222 @@
         "check": "Check: 8 × 2 = 16, the number we started with.",
         "mistakes": {
           "D": "16 is the number we started with. It still has to be converted to pints."
+        }
+      },
+      {
+        "id": "5-8-q41",
+        "section": "math",
+        "question": "Which is longer: 2 yards or 70 inches? (1 yard = 36 inches)",
+        "choices": {
+          "A": "2 yards",
+          "B": "They are equal",
+          "C": "Cannot tell",
+          "D": "70 inches"
+        },
+        "correctAnswer": "A",
+        "explanation": "In inches, 2 yards is 72 and 70 inches is 70, so 2 yards is more.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Change both to the same unit. Use inches.",
+          "2 yards = 2 × 36 = 72 inches.",
+          "The other amount is already in inches: 70 inches.",
+          "Compare 72 and 70: the greater is 72 inches.",
+          "So the answer is 2 yards."
+        ],
+        "check": "Check: 2 yards is 72 inches, and 72 ÷ 36 = 2.",
+        "mistakes": {
+          "B": "They are not equal. In inches, 2 yards is 72 and 70 inches is 70.",
+          "D": "70 inches is less: 70 inches against 72 inches."
+        }
+      },
+      {
+        "id": "5-8-q42",
+        "section": "math",
+        "question": "Which weighs more: 3 pounds or 50 ounces? (1 pound = 16 ounces)",
+        "choices": {
+          "A": "3 pounds",
+          "B": "50 ounces",
+          "C": "Cannot tell",
+          "D": "They are equal"
+        },
+        "correctAnswer": "B",
+        "explanation": "In ounces, 3 pounds is 48 and 50 ounces is 50, so 50 ounces is more.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Change both to the same unit. Use ounces.",
+          "3 pounds = 3 × 16 = 48 ounces.",
+          "The other amount is already in ounces: 50 ounces.",
+          "Compare 48 and 50: the greater is 50 ounces.",
+          "So the answer is 50 ounces."
+        ],
+        "check": "Check: 3 pounds is 48 ounces, and 48 ÷ 16 = 3.",
+        "mistakes": {
+          "A": "3 pounds is less: 48 ounces against 50 ounces.",
+          "D": "They are not equal. In ounces, 3 pounds is 48 and 50 ounces is 50."
+        }
+      },
+      {
+        "id": "5-8-q43",
+        "section": "math",
+        "question": "Which holds more: 3 quarts or 11 cups? (1 quart = 4 cups)",
+        "choices": {
+          "A": "Cannot tell",
+          "B": "They are equal",
+          "C": "3 quarts",
+          "D": "11 cups"
+        },
+        "correctAnswer": "C",
+        "explanation": "In cups, 3 quarts is 12 and 11 cups is 11, so 3 quarts is more.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Change both to the same unit. Use cups.",
+          "3 quarts = 3 × 4 = 12 cups.",
+          "The other amount is already in cups: 11 cups.",
+          "Compare 12 and 11: the greater is 12 cups.",
+          "So the answer is 3 quarts."
+        ],
+        "check": "Check: 3 quarts is 12 cups, and 12 ÷ 4 = 3.",
+        "mistakes": {
+          "B": "They are not equal. In cups, 3 quarts is 12 and 11 cups is 11.",
+          "D": "11 cups is less: 11 cups against 12 cups."
+        }
+      },
+      {
+        "id": "5-8-q44",
+        "section": "math",
+        "question": "A board is 5 feet long. A second board is 56 inches long. How many inches longer is the 5-foot board? (1 foot = 12 inches)",
+        "choices": {
+          "A": "60 inches",
+          "B": "116 inches",
+          "C": "4 inches",
+          "D": "51 inches"
+        },
+        "correctAnswer": "C",
+        "explanation": "5 feet is 60 inches, and the difference in length is 60 - 56 = 4 inches.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "Change 5 feet into inches: 5 × 12 = 60 inches.",
+          "The other amount is already in inches: 56 inches.",
+          "Subtract: 60 - 56 = 4.",
+          "So the answer is 4 inches."
+        ],
+        "check": "Check: add back. 56 + 4 = 60.",
+        "mistakes": {
+          "A": "60 inches is the whole 5 feet. The question asks for the difference in length.",
+          "B": "That adds the two amounts. The question asks for the difference in length, so subtract.",
+          "D": "That subtracts 5 from 56 without changing feet into inches first."
+        }
+      },
+      {
+        "id": "5-8-q45",
+        "section": "math",
+        "question": "A recipe needs 2 pounds of flour. Marco has 30 ounces of flour. How many more ounces of flour does he need? (1 pound = 16 ounces)",
+        "choices": {
+          "A": "32 ounces",
+          "B": "62 ounces",
+          "C": "28 ounces",
+          "D": "2 ounces"
+        },
+        "correctAnswer": "D",
+        "explanation": "2 pounds is 32 ounces, and the amount he still needs is 32 - 30 = 2 ounces.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "Change 2 pounds into ounces: 2 × 16 = 32 ounces.",
+          "The other amount is already in ounces: 30 ounces.",
+          "Subtract: 32 - 30 = 2.",
+          "So the answer is 2 ounces."
+        ],
+        "check": "Check: add back. 30 + 2 = 32.",
+        "mistakes": {
+          "A": "32 ounces is the whole 2 pounds. The question asks for the amount he still needs.",
+          "B": "That adds the two amounts. The question asks for the amount he still needs, so subtract.",
+          "C": "That subtracts 2 from 30 without changing pounds into ounces first."
+        }
+      },
+      {
+        "id": "5-8-q46",
+        "section": "math",
+        "question": "A jug holds 1 gallon of water. Lia pours out 14 cups. How many cups are left in the jug? (1 gallon = 16 cups)",
+        "choices": {
+          "A": "16 cups",
+          "B": "30 cups",
+          "C": "13 cups",
+          "D": "2 cups"
+        },
+        "correctAnswer": "D",
+        "explanation": "1 gallon is 16 cups, and the amount left is 16 - 14 = 2 cups.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Change 1 gallon into cups: 1 × 16 = 16 cups.",
+          "The other amount is already in cups: 14 cups.",
+          "Subtract: 16 - 14 = 2.",
+          "So the answer is 2 cups."
+        ],
+        "check": "Check: add back. 14 + 2 = 16.",
+        "mistakes": {
+          "A": "16 cups is the whole 1 gallon. The question asks for the amount left.",
+          "B": "That adds the two amounts. The question asks for the amount left, so subtract.",
+          "C": "That subtracts 1 from 14 without changing gallon into cups first."
+        }
+      },
+      {
+        "id": "5-8-q47",
+        "section": "math",
+        "question": "Which holds less: 5 pints or 2 quarts? (1 quart = 2 pints)",
+        "choices": {
+          "A": "Cannot tell",
+          "B": "2 quarts",
+          "C": "5 pints",
+          "D": "They are equal"
+        },
+        "correctAnswer": "B",
+        "explanation": "In pints, 2 quarts is 4 and 5 pints is 5, so 2 quarts is less.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "medium",
+        "steps": [
+          "Change both to the same unit. Use pints.",
+          "2 quarts = 2 × 2 = 4 pints.",
+          "The other amount is already in pints: 5 pints.",
+          "Compare 4 and 5: the lesser is 4 pints.",
+          "So the answer is 2 quarts."
+        ],
+        "check": "Check: 2 quarts is 4 pints, and 4 ÷ 2 = 2.",
+        "mistakes": {
+          "C": "5 pints is more: 5 pints against 4 pints.",
+          "D": "They are not equal. In pints, 2 quarts is 4 and 5 pints is 5."
+        }
+      },
+      {
+        "id": "5-8-q48",
+        "section": "math",
+        "question": "Maya's ribbon is 4 feet long. Jon's ribbon is 55 inches long. How many inches longer is Jon's ribbon than Maya's? (1 foot = 12 inches)",
+        "choices": {
+          "A": "7 inches",
+          "B": "48 inches",
+          "C": "51 inches",
+          "D": "103 inches"
+        },
+        "correctAnswer": "A",
+        "explanation": "4 feet is 48 inches, and the difference in length is 55 - 48 = 7 inches.",
+        "standard": "MA.6.AR.3.5",
+        "difficulty": "hard",
+        "steps": [
+          "Change 4 feet into inches: 4 × 12 = 48 inches.",
+          "The other amount is already in inches: 55 inches.",
+          "Subtract: 55 - 48 = 7.",
+          "So the answer is 7 inches."
+        ],
+        "check": "Check: add back. 48 + 7 = 55.",
+        "mistakes": {
+          "B": "48 inches is the whole 4 feet. The question asks for the difference in length.",
+          "C": "That subtracts 4 from 55 without changing feet into inches first.",
+          "D": "That adds the two amounts. The question asks for the difference in length, so subtract."
         }
       }
     ]
