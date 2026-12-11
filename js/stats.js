@@ -134,9 +134,10 @@
         if (nxt) out.push(btn('lesson.html?subject=math&lesson=' + encodeURIComponent(nxt), 'Go on to the next lesson: ' + idx.math[nxt].title, !other));
         if (!nxt) out.push(btn('practice.html?lesson=full', 'You reached the last lesson. Take the full practice test', !other));
       } else {
-        head = p >= WEAK ? 'Almost there on this lesson. One more push?' : 'This lesson needs more work. Start with the lesson, then quiz again.';
+        head = p >= WEAK ? 'Almost there on this lesson. One more push?' : 'This lesson needs more work. Do the lesson and come back, or retry right now.';
         out.push(btn('lesson.html?subject=math&lesson=' + encodeURIComponent(lesson), p >= WEAK ? 'Look at the lesson again' : 'Do the lesson first', p < WEAK));
-        out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson), 'Quiz on this lesson again', p >= WEAK));
+        out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson) + '&again=1', 'Retry the same questions', p >= WEAK));
+        out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson), 'Quiz with new questions', false));
       }
       out.push(btn('book.html?subject=math', 'All math lessons', false));
     } else {

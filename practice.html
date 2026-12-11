@@ -127,7 +127,12 @@
     return shuffle(out);
   }
   function build() {
-    qs = FULL ? buildFull() : buildLesson();
+    // "Retry the same questions": ?again=1 brings back the questions of the last quiz on this lesson, same order.
+    const KEEP = 'fast-last-qs-' + lessonCode;
+    let same = null;
+    if (!FULL && P.get('again') === '1') { try { const ids = JSON.parse(sessionStorage.getItem(KEEP) || localStorage.getItem(KEEP) || '[]'); const got = ids.map(id => pool.find(q => q.id === id)).filter(Boolean); if (got.length === ids.length && got.length) same = got; } catch (e) {} }
+    qs = FULL ? buildFull() : same || buildLesson();
+    if (!FULL) { try { localStorage.setItem(KEEP, JSON.stringify(qs.map(q => q.id))); } catch (e) {} }
     let numericSeen = 0;
     qs.forEach(q => {
       // Some number questions become type-in answers, as on the state test.
