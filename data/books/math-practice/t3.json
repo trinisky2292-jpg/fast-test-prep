@@ -7409,28 +7409,28 @@
       {
         "id": "3-8-q7",
         "section": "math",
-        "question": "A gym has 20 red cones and 35 blue cones. They are set out in equal rows of 5 cones. Which expression shows all the cones in rows of 5?",
+        "question": "Which number can NOT be taken out of both 12 and 18 as a common factor?",
         "choices": {
-          "A": "5 + (4 + 7)",
-          "B": "5 × (4 + 35)",
-          "C": "5 × (4 + 7)",
-          "D": "5 × (4 × 7)"
+          "A": "2",
+          "B": "3",
+          "C": "4",
+          "D": "6"
         },
         "correctAnswer": "C",
-        "explanation": "20 ÷ 5 = 4 and 35 ÷ 5 = 7, so the total is 5 × (4 + 7).",
+        "explanation": "4 divides 12 (12 ÷ 4 = 3), but 18 ÷ 4 leaves 2 over, so 4 is not a common factor of 12 and 18.",
         "standard": "MA.6.NSO.3.2",
         "difficulty": "easy",
         "steps": [
-          "Rows of 5: divide each group by 5.",
-          "20 ÷ 5 = 4 rows and 35 ÷ 5 = 7 rows.",
-          "All the rows: 4 + 7. Each row has 5, so multiply by 5.",
-          "The expression is 5 × (4 + 7)."
+          "A common factor must divide both numbers with nothing left over.",
+          "Test 2, 3 and 6: 12 ÷ 2 = 6 and 18 ÷ 2 = 9; 12 ÷ 3 = 4 and 18 ÷ 3 = 6; 12 ÷ 6 = 2 and 18 ÷ 6 = 3.",
+          "Test 4: 12 ÷ 4 = 3, but 18 ÷ 4 = 4 with 2 left over.",
+          "So 4 is the number that can not be taken out of both."
         ],
-        "check": "Check: 5 × 11 = 55, and 20 + 35 = 55.",
+        "check": "Check: 4 × 3 = 12, but 4 × 4 = 16 and 4 × 5 = 20, so counting by 4s skips over 18.",
         "mistakes": {
-          "A": "5 is the number in each row. It multiplies the rows; it is not added.",
-          "B": "Only the first group was divided into rows of 5. The second group must be too.",
-          "D": "The two groups are added together, so the rows are added inside the parentheses."
+          "A": "2 does divide both (12 ÷ 2 = 6 and 18 ÷ 2 = 9), so it can be taken out. The question asks for the one that cannot.",
+          "B": "3 does divide both (12 ÷ 3 = 4 and 18 ÷ 3 = 6), so it can be taken out. The question asks for the one that cannot.",
+          "D": "6 does divide both (12 ÷ 6 = 2 and 18 ÷ 6 = 3), so it can be taken out. The question asks for the one that cannot."
         }
       },
       {
@@ -7462,28 +7462,28 @@
       {
         "id": "3-8-q9",
         "section": "math",
-        "question": "A hall has 32 blue chairs and 48 green chairs. The chairs are set out in rows of 8. Which expression shows all the chairs in rows of 8?",
+        "question": "Which sum has 8 as a common factor?",
         "choices": {
-          "A": "8 × (4 + 48)",
-          "B": "8 × (32 + 48)",
-          "C": "8 + (4 + 6)",
-          "D": "8 × (4 + 6)"
+          "A": "32 + 44",
+          "B": "28 + 48",
+          "C": "36 + 40",
+          "D": "56 + 72"
         },
         "correctAnswer": "D",
-        "explanation": "32 ÷ 8 = 4 and 48 ÷ 8 = 6, so the total is 8 × (4 + 6).",
+        "explanation": "56 ÷ 8 = 7 and 72 ÷ 8 = 9, so 8 divides both numbers: 56 + 72 = 8 × (7 + 9).",
         "standard": "MA.6.NSO.3.2",
         "difficulty": "easy",
         "steps": [
-          "Rows of 8: divide each group by 8.",
-          "32 ÷ 8 = 4 rows and 48 ÷ 8 = 6 rows.",
-          "All the rows: 4 + 6. Each row has 8, so multiply by 8.",
-          "The expression is 8 × (4 + 6)."
+          "A common factor must divide both numbers in the sum with nothing left over.",
+          "In 32 + 44, 28 + 48 and 36 + 40, one number leaves 4 over: 44 ÷ 8, 28 ÷ 8 and 36 ÷ 8 each leave 4.",
+          "In 56 + 72, 56 ÷ 8 = 7 and 72 ÷ 8 = 9, with nothing left over.",
+          "So the sum is 56 + 72."
         ],
-        "check": "Check: 8 × 10 = 80, and 32 + 48 = 80.",
+        "check": "Check: 8 × 7 = 56 and 8 × 9 = 72, so 56 + 72 = 8 × (7 + 9).",
         "mistakes": {
-          "A": "Only the first group was divided into rows of 8. The second group must be too.",
-          "B": "The numbers inside should be the number of rows, 4 and 6, not 32 and 48.",
-          "C": "8 is the number in each row. It multiplies the rows; it is not added."
+          "A": "8 divides 32 (32 ÷ 8 = 4), but 44 ÷ 8 leaves 4 over. A common factor must divide both numbers.",
+          "B": "8 divides 48 (48 ÷ 8 = 6), but 28 ÷ 8 leaves 4 over. A common factor must divide both numbers.",
+          "C": "8 divides 40 (40 ÷ 8 = 5), but 36 ÷ 8 leaves 4 over. A common factor must divide both numbers."
         }
       },
       {
@@ -7570,28 +7570,28 @@
       {
         "id": "3-8-q13",
         "section": "math",
-        "question": "A shop sold 21 bottles on Monday and 35 bottles on Tuesday. The bottles come in 7-packs. Which expression shows all the bottles sold, using packs of 7?",
+        "question": "Kim wrote 21 + 35 = 7 × (3 + 35). Which sentence explains her mistake?",
         "choices": {
-          "A": "7 × (21 + 35)",
-          "B": "7 + 3 + 5",
-          "C": "7 × (3 + 5)",
-          "D": "7 × (3 + 35)"
+          "A": "7 is not a common factor of 21 and 35.",
+          "B": "She should have added 7 to the sum inside the parentheses.",
+          "C": "She divided 21 by 7 but forgot to divide 35 by 7.",
+          "D": "She should have multiplied 3 and 35 inside the parentheses."
         },
         "correctAnswer": "C",
-        "explanation": "21 ÷ 7 = 3 packs and 35 ÷ 7 = 5 packs, so the total is 7 × (3 + 5).",
+        "explanation": "21 ÷ 7 = 3, but 35 ÷ 7 = 5, not 35. The correct sentence is 21 + 35 = 7 × (3 + 5).",
         "standard": "MA.6.NSO.3.2",
         "difficulty": "medium",
         "steps": [
-          "Change each amount to packs: 21 ÷ 7 = 3 packs and 35 ÷ 7 = 5 packs.",
-          "All the packs: 3 + 5.",
-          "Each pack holds 7, so multiply the packs by 7.",
-          "The expression is 7 × (3 + 5)."
+          "The 7 outside multiplies each number inside, so each number in the sum must first be divided by 7.",
+          "21 ÷ 7 = 3, so the 3 is right.",
+          "35 ÷ 7 = 5, but Kim left the 35 as it was.",
+          "So the explanation is: She divided 21 by 7 but forgot to divide 35 by 7."
         ],
-        "check": "Check: 7 × 8 = 56, and 21 + 35 = 56.",
+        "check": "Check: 7 × (3 + 35) = 7 × 38 = 266, but 21 + 35 = 56. With a 5 in place of the 35, 7 × (3 + 5) = 56.",
         "mistakes": {
-          "A": "The numbers inside should be the number of packs, 3 and 5.",
-          "B": "7 is the number in one pack. It multiplies the packs; it is not added.",
-          "D": "Only the first amount was changed to packs. 35 must be divided by 7 too."
+          "A": "7 × 3 = 21 and 7 × 5 = 35, so 7 is a common factor of 21 and 35.",
+          "B": "Nothing is added to the 7. The 7 multiplies the sum inside the parentheses.",
+          "D": "The original is a sum, so the numbers inside the parentheses are added, not multiplied."
         }
       },
       {
@@ -8003,20 +8003,20 @@
           "D": "8"
         },
         "correctAnswer": "C",
-        "explanation": "40 + 56 = 8 × (5 + 7). The sum in the parentheses, 5 + 7 = 12, is the number of packs.",
+        "explanation": "40 + 56 = 8 × (5 + 7). The sum in the parentheses, 5 + 7 = 12, is the number of boxes.",
         "standard": "MA.6.NSO.3.2",
         "difficulty": "medium",
         "steps": [
           "Write the total as a common factor times a sum: 40 + 56 = 8 × (5 + 7).",
-          "The number outside, 8, is the size of one pack.",
-          "The sum inside is the number of packs: 5 + 7 = 12.",
-          "So the total is 12 packs."
+          "The number outside, 8, is the size of one box.",
+          "The sum inside is the number of boxes: 5 + 7 = 12.",
+          "So the total is 12 boxes."
         ],
-        "check": "Check: 12 packs × 8 in each pack = 96, and 40 + 56 = 96.",
+        "check": "Check: 12 boxes × 8 in each box = 96, and 40 + 56 = 96.",
         "mistakes": {
-          "A": "7 is only the second group. The first group needs packs too.",
-          "B": "96 is the total number of items, not the number of packs.",
-          "D": "8 is the number in one pack, not the number of packs."
+          "A": "7 is only the second group. The first group needs boxes too.",
+          "B": "96 is the total number of items, not the number of boxes.",
+          "D": "8 is the number in one box, not the number of boxes."
         }
       },
       {
@@ -8103,28 +8103,29 @@
       {
         "id": "3-8-q33",
         "section": "math",
-        "question": "Which expression equals 24 + 36 when the common factor 6 is taken out?",
+        "question": "Which expression is NOT equal to 24 + 36?",
         "choices": {
-          "A": "12 × (2 + 3)",
-          "B": "6 × (4 × 6)",
-          "C": "6 × (4 + 36)",
-          "D": "6 × (4 + 6)"
+          "A": "2 × (12 + 18)",
+          "B": "3 × (8 + 12)",
+          "C": "12 × (2 + 3)",
+          "D": "6 × (4 + 10)"
         },
         "correctAnswer": "D",
-        "explanation": "The question names the factor 6. 24 ÷ 6 = 4 and 36 ÷ 6 = 6, so 24 + 36 = 6 × (4 + 6).",
+        "explanation": "24 + 36 = 60, and 6 × (4 + 10) = 6 × 14 = 84. The other three expressions equal 60.",
         "standard": "MA.6.NSO.3.2",
         "difficulty": "hard",
         "steps": [
-          "6 is a common factor, because 6 divides 24 and 6 divides 36.",
-          "Divide each number by 6: 24 ÷ 6 = 4 and 36 ÷ 6 = 6.",
-          "Put 6 outside and add the two answers inside parentheses.",
-          "So 24 + 36 = 6 × (4 + 6)."
+          "24 + 36 = 60, so look for the expression that does not equal 60.",
+          "2 × (12 + 18) = 2 × 30 = 60.",
+          "3 × (8 + 12) = 3 × 20 = 60, and 12 × (2 + 3) = 12 × 5 = 60.",
+          "6 × (4 + 10) = 6 × 14 = 84, not 60.",
+          "So the expression that is not equal to 24 + 36 is 6 × (4 + 10)."
         ],
-        "check": "Check: 6 × (4 + 6) = 6 × 10 = 60, and 24 + 36 = 60.",
+        "check": "Check: 24 ÷ 6 = 4 and 36 ÷ 6 = 6, so taking out 6 gives 6 × (4 + 6), not 6 × (4 + 10).",
         "mistakes": {
-          "A": "12 is also a common factor, and this is equal to 24 + 36. But the question says to use 6.",
-          "B": "Inside the parentheses the numbers are added, not multiplied.",
-          "C": "Only 24 was divided by 6. 36 must be divided by 6 too."
+          "A": "2 × 12 = 24 and 2 × 18 = 36, so this one does equal 24 + 36. The question asks for the one that does not.",
+          "B": "3 × 8 = 24 and 3 × 12 = 36, so this one does equal 24 + 36. The question asks for the one that does not.",
+          "C": "12 × 2 = 24 and 12 × 3 = 36, so this one does equal 24 + 36. The question asks for the one that does not."
         }
       },
       {
@@ -8238,28 +8239,29 @@
       {
         "id": "3-8-q38",
         "section": "math",
-        "question": "Which expression equals 18 + 30 when the greatest common factor is taken out?",
+        "question": "Tom wrote 18 + 30 = 3 × (6 + 10). Ana wrote 18 + 30 = 6 × (3 + 5). Which sentence is true?",
         "choices": {
-          "A": "2 × (9 + 15)",
-          "B": "6 × (3 × 5)",
-          "C": "6 × (3 + 5)",
-          "D": "6 × (3 + 30)"
+          "A": "Only Tom is right.",
+          "B": "Only Ana is right.",
+          "C": "Both are right, but only Ana used the greatest common factor.",
+          "D": "Both are right, and both used the greatest common factor."
         },
         "correctAnswer": "C",
-        "explanation": "The GCF of 18 and 30 is 6. 18 ÷ 6 = 3 and 30 ÷ 6 = 5, so 18 + 30 = 6 × (3 + 5).",
+        "explanation": "3 × 16 = 48 and 6 × 8 = 48, so both equal 18 + 30. The greatest common factor of 18 and 30 is 6, and only Ana used it.",
         "standard": "MA.6.NSO.3.2",
         "difficulty": "hard",
         "steps": [
-          "Find the GCF of 18 and 30. The biggest number that divides both is 6.",
-          "Divide each number by 6: 18 ÷ 6 = 3 and 30 ÷ 6 = 5.",
-          "Write the GCF outside and the two answers added inside parentheses.",
-          "So 18 + 30 = 6 × (3 + 5)."
+          "First find the sum: 18 + 30 = 48.",
+          "Tom: 3 × (6 + 10) = 3 × 16 = 48, so Tom is right.",
+          "Ana: 6 × (3 + 5) = 6 × 8 = 48, so Ana is right.",
+          "The greatest common factor of 18 and 30 is 6. Tom used 3, which is smaller, and Ana used 6.",
+          "So the true sentence is: Both are right, but only Ana used the greatest common factor."
         ],
-        "check": "Check: 6 × (3 + 5) = 6 × 8 = 48, and 18 + 30 = 48.",
+        "check": "Check: 18 ÷ 6 = 3 and 30 ÷ 6 = 5. A bigger number such as 9 does not divide 30 (30 ÷ 9 leaves 3 over).",
         "mistakes": {
-          "A": "2 is a common factor, so this equals 18 + 30, but 2 is not the greatest common factor. The GCF is 6.",
-          "B": "Inside the parentheses the numbers are added, not multiplied. 6 × (3 × 5) = 90, not 48.",
-          "D": "Only 18 was divided by 6. 30 must be divided by 6 too."
+          "A": "Ana is right too: 6 × (3 + 5) = 6 × 8 = 48, the same as 18 + 30.",
+          "B": "Tom is right too: 3 × (6 + 10) = 3 × 16 = 48, the same as 18 + 30.",
+          "D": "3 is a common factor, but the greatest common factor of 18 and 30 is 6, so Tom did not use it."
         }
       },
       {
@@ -8340,7 +8342,7 @@
           "In 2^6 × 3, the prime 2 has exponent 6.",
           "So 2 appears 6 times."
         ],
-        "check": "Check: 192 → 96 → 48 → 24 → 12 → 6 → 3 divides by 2 exactly 6 times, and 3 is odd.",
+        "check": "Check: 192 → 96 → 48 → 24 → 12 → 6 → 3 takes 6 divisions by 2, and 3 cannot be divided by 2 again.",
         "mistakes": {
           "A": "64 is the value of 2^6. The question asks how many 2s are multiplied.",
           "B": "2 counts the different primes (2, 3), not how many 2s there are.",
@@ -8393,7 +8395,7 @@
           "The other three choices use only prime numbers.",
           "So 4 × 3^2 is NOT a prime factorization."
         ],
-        "check": "Check: divide 4 by a small prime. It divides evenly, so 4 can be broken into smaller factors.",
+        "check": "Check: 4 ÷ 2 = 2, so 4 is not prime. Every other choice uses only 2, 3, 5, 7 or 11.",
         "mistakes": {
           "A": "Every factor in 2^2 × 5 is prime, so this one is a prime factorization.",
           "C": "Every factor in 3 × 5 × 7 is prime, so this one is a prime factorization.",
@@ -8471,7 +8473,7 @@
           "In 2^3 × 11, the prime 2 has exponent 3.",
           "So 2 appears 3 times."
         ],
-        "check": "Check: 88 → 44 → 22 → 11 divides by 2 exactly 3 times, and 11 is odd.",
+        "check": "Check: 88 → 44 → 22 → 11 takes 3 divisions by 2, and 11 cannot be divided by 2 again.",
         "mistakes": {
           "A": "2 counts the different primes (2, 11), not how many 2s there are.",
           "B": "8 is the value of 2^3. The question asks how many 2s are multiplied.",
@@ -8549,7 +8551,7 @@
           "In 2^3 × 7, the prime 2 has exponent 3.",
           "So 2 appears 3 times."
         ],
-        "check": "Check: 56 → 28 → 14 → 7 divides by 2 exactly 3 times, and 7 is odd.",
+        "check": "Check: 56 → 28 → 14 → 7 takes 3 divisions by 2, and 7 cannot be divided by 2 again.",
         "mistakes": {
           "B": "4 counts every prime factor, not only the 2s.",
           "C": "8 is the value of 2^3. The question asks how many 2s are multiplied.",
@@ -8629,7 +8631,7 @@
           "In 2^4 × 3 × 5, the prime 2 has exponent 4.",
           "So 2 appears 4 times."
         ],
-        "check": "Check: 240 → 120 → 60 → 30 → 15 divides by 2 exactly 4 times, and 15 is odd.",
+        "check": "Check: 240 → 120 → 60 → 30 → 15 takes 4 divisions by 2, and 15 cannot be divided by 2 again.",
         "mistakes": {
           "B": "3 counts the different primes (2, 3, 5), not how many 2s there are.",
           "C": "6 counts every prime factor, not only the 2s.",
@@ -8684,7 +8686,7 @@
         "check": "Check: 2^3 × 5^2 = 8 × 25 = 200.",
         "mistakes": {
           "A": "The exponents are in the wrong places. This equals 500, not 200.",
-          "C": "This equals 400, not 200.",
+          "C": "This has four 2s, but 200 has only three. It equals 400, not 200.",
           "D": "8 is not prime, because 8 = 2^3. This is not a prime factorization."
         }
       },
@@ -8710,7 +8712,7 @@
         "check": "Check: 2^2 × 3^3 = 4 × 27 = 108.",
         "mistakes": {
           "A": "The exponents are in the wrong places. This equals 72, not 108.",
-          "B": "This equals 216, not 108.",
+          "B": "This has three 2s, but 108 has only two. It equals 216, not 108.",
           "D": "4 is not prime, because 4 = 2^2. This is not a prime factorization."
         }
       },
@@ -8763,7 +8765,7 @@
         "mistakes": {
           "A": "The exponents are in the wrong places. This equals 324, not 144.",
           "C": "16 is not prime, because 16 = 2^4. This is not a prime factorization.",
-          "D": "This equals 288, not 144."
+          "D": "This has five 2s, but 144 has only four. It equals 288, not 144."
         }
       },
       {
@@ -8815,8 +8817,8 @@
         "check": "Check: 2^2 × 3^2 = 4 × 9 = 36.",
         "mistakes": {
           "B": "4 is not prime, because 4 = 2^2. This is not a prime factorization.",
-          "C": "2^2 means 2 × 2, not 2 × 2. This product is 24, not 36.",
-          "D": "This equals 72, not 36."
+          "C": "3^2 means 3 × 3, not 3 × 2. This product is 24, not 36.",
+          "D": "This has three 2s, but 36 has only two. It equals 72, not 36."
         }
       },
       {
@@ -8842,7 +8844,7 @@
         "mistakes": {
           "A": "8 is not prime, because 8 = 2^3. This is not a prime factorization.",
           "C": "The exponents are in the wrong places. This equals 108, not 72.",
-          "D": "2^3 means 2 × 2 × 2, not 2 × 3. This product is 36, not 72."
+          "D": "This lists only two 2s, but 72 has three (72 ÷ 2 ÷ 2 ÷ 2 = 9). 2 × 3 × 3 × 2 = 36, not 72."
         }
       },
       {
@@ -8865,7 +8867,7 @@
           "The other three choices use only prime numbers.",
           "So 2^3 × 10 is NOT a prime factorization."
         ],
-        "check": "Check: divide 10 by a small prime. It divides evenly, so 10 can be broken into smaller factors.",
+        "check": "Check: 10 ÷ 2 = 5, so 10 is not prime. Every other choice uses only 2, 3, 5, 7, 11 or 13.",
         "mistakes": {
           "A": "Every factor in 3^3 × 5 is prime, so this one is a prime factorization.",
           "B": "Every factor in 2^2 × 7 × 13 is prime, so this one is a prime factorization.",
@@ -8875,28 +8877,29 @@
       {
         "id": "3-9-q22",
         "section": "math",
-        "question": "Which expression is NOT a prime factorization?",
+        "question": "Sam wrote 350 = 2 × 25 × 7. Which step finishes his prime factorization?",
         "choices": {
-          "A": "2 × 9 × 5",
-          "B": "2^4 × 3",
-          "C": "5^2 × 7",
-          "D": "2 × 3 × 13"
+          "A": "Break 25 into 5 × 5",
+          "B": "Break 2 into 1 × 2",
+          "C": "Break 7 into 1 × 7",
+          "D": "Multiply 2 × 25 to get 50 × 7"
         },
         "correctAnswer": "A",
-        "explanation": "9 is not prime, so 2 × 9 × 5 still has a factor that can be broken down.",
+        "explanation": "25 is not prime, because 25 = 5 × 5. Breaking it down gives 2 × 5 × 5 × 7 = 2 × 5^2 × 7.",
         "standard": "MA.6.NSO.3.4",
         "difficulty": "medium",
         "steps": [
-          "A prime factorization uses only prime numbers: 2, 3, 5, 7, 11, 13, and so on.",
-          "Look for a factor that is not prime. In 2 × 9 × 5, the number 9 is not prime because 9 = 3 × 3.",
-          "The other three choices use only prime numbers.",
-          "So 2 × 9 × 5 is NOT a prime factorization."
+          "A prime factorization uses only prime numbers, so check each factor in 2 × 25 × 7.",
+          "2 and 7 are prime.",
+          "25 is not prime, because 25 = 5 × 5.",
+          "Replace 25 with 5 × 5 to get 2 × 5 × 5 × 7, which is 2 × 5^2 × 7.",
+          "Break 25 into 5 × 5 to finish the prime factorization."
         ],
-        "check": "Check: divide 9 by a small prime. It divides evenly, so 9 can be broken into smaller factors.",
+        "check": "Check: 2 × 5 × 5 × 7 = 350, and 2, 5 and 7 are all prime.",
         "mistakes": {
-          "B": "Every factor in 2^4 × 3 is prime, so this one is a prime factorization.",
-          "C": "Every factor in 5^2 × 7 is prime, so this one is a prime factorization.",
-          "D": "Every factor in 2 × 3 × 13 is prime, so this one is a prime factorization."
+          "B": "1 is not a prime number, and 2 is already prime, so there is nothing to break down.",
+          "C": "1 is not a prime number, and 7 is already prime, so there is nothing to break down.",
+          "D": "Joining factors goes the wrong way. 50 is not prime, so 50 × 7 is not a prime factorization."
         }
       },
       {
@@ -8955,28 +8958,28 @@
       {
         "id": "3-9-q25",
         "section": "math",
-        "question": "Which expression is NOT a prime factorization?",
+        "question": "In the product 3 × 15 × 2, which factor is NOT a prime number?",
         "choices": {
-          "A": "3 × 15 × 2",
-          "B": "2^5 × 3",
-          "C": "5 × 7 × 11",
-          "D": "2^2 × 3^2 × 7"
+          "A": "15",
+          "B": "3",
+          "C": "2",
+          "D": "90"
         },
         "correctAnswer": "A",
-        "explanation": "15 is not prime, so 3 × 15 × 2 still has a factor that can be broken down.",
+        "explanation": "15 = 3 × 5, so 15 is not prime. The factors 3 and 2 are prime.",
         "standard": "MA.6.NSO.3.4",
         "difficulty": "medium",
         "steps": [
-          "A prime factorization uses only prime numbers: 2, 3, 5, 7, 11, 13, and so on.",
-          "Look for a factor that is not prime. In 3 × 15 × 2, the number 15 is not prime because 15 = 3 × 5.",
-          "The other three choices use only prime numbers.",
-          "So 3 × 15 × 2 is NOT a prime factorization."
+          "A prime number has only two factors, 1 and itself.",
+          "3 is prime, and 2 is prime.",
+          "15 is not prime, because 15 = 3 × 5.",
+          "So the factor that is not prime is 15."
         ],
-        "check": "Check: divide 15 by a small prime. It divides evenly, so 15 can be broken into smaller factors.",
+        "check": "Check: 15 ÷ 3 = 5, so 15 has a factor other than 1 and itself.",
         "mistakes": {
-          "B": "Every factor in 2^5 × 3 is prime, so this one is a prime factorization.",
-          "C": "Every factor in 5 × 7 × 11 is prime, so this one is a prime factorization.",
-          "D": "Every factor in 2^2 × 3^2 × 7 is prime, so this one is a prime factorization."
+          "B": "3 is prime. Only 1 and 3 divide it evenly.",
+          "C": "2 is prime. Only 1 and 2 divide it evenly.",
+          "D": "90 is the product of all three numbers, not one of the factors."
         }
       },
       {
@@ -9060,28 +9063,29 @@
       {
         "id": "3-9-q29",
         "section": "math",
-        "question": "Which expression is NOT a prime factorization?",
+        "question": "Dee wrote 294 as 6 × 7^2. Which statement is true?",
         "choices": {
-          "A": "2^3 × 3^2",
-          "B": "3 × 7^2",
-          "C": "6 × 5^2",
-          "D": "2 × 5 × 11"
+          "A": "It is a prime factorization, because 6 × 49 = 294.",
+          "B": "It is wrong, because 7^2 should be 7 × 2.",
+          "C": "It is not finished, because 6 is not prime.",
+          "D": "It is wrong, because exponents are not allowed."
         },
         "correctAnswer": "C",
-        "explanation": "6 is not prime, so 6 × 5^2 still has a factor that can be broken down.",
+        "explanation": "6 = 2 × 3, so 6 is not prime and 6 × 7^2 can still be broken down. The finished form is 2 × 3 × 7^2.",
         "standard": "MA.6.NSO.3.4",
         "difficulty": "medium",
         "steps": [
-          "A prime factorization uses only prime numbers: 2, 3, 5, 7, 11, 13, and so on.",
-          "Look for a factor that is not prime. In 6 × 5^2, the number 6 is not prime because 6 = 2 × 3.",
-          "The other three choices use only prime numbers.",
-          "So 6 × 5^2 is NOT a prime factorization."
+          "Work out the value: 7^2 = 49, and 6 × 49 = 294, so the value is right.",
+          "A prime factorization must use only prime numbers.",
+          "7 is prime, but 6 is not, because 6 = 2 × 3.",
+          "Replace 6 with 2 × 3 to get 2 × 3 × 7^2.",
+          "So the true statement is: It is not finished, because 6 is not prime."
         ],
-        "check": "Check: divide 6 by a small prime. It divides evenly, so 6 can be broken into smaller factors.",
+        "check": "Check: 2 × 3 × 7^2 = 2 × 3 × 49 = 294, and 2, 3 and 7 are all prime.",
         "mistakes": {
-          "A": "Every factor in 2^3 × 3^2 is prime, so this one is a prime factorization.",
-          "B": "Every factor in 3 × 7^2 is prime, so this one is a prime factorization.",
-          "D": "Every factor in 2 × 5 × 11 is prime, so this one is a prime factorization."
+          "A": "The value is right, but a prime factorization must use only primes, and 6 is not prime.",
+          "B": "7^2 means 7 × 7 = 49, not 7 × 2.",
+          "D": "Exponents are allowed. They show a prime that repeats, like 7^2 = 7 × 7."
         }
       },
       {
@@ -9133,7 +9137,7 @@
         "mistakes": {
           "A": "4 is not prime, because 4 = 2^2. This is not a prime factorization.",
           "C": "The exponents are in the wrong places. This equals 200, not 500.",
-          "D": "2^2 means 2 × 2, not 2 × 2. This product is 60, not 500."
+          "D": "5^3 means 5 × 5 × 5, not 5 × 3. This product is 60, not 500."
         }
       },
       {
@@ -9160,7 +9164,7 @@
         "mistakes": {
           "A": "The exponents are in the wrong places. This equals 450, not 180.",
           "B": "4 is not prime, because 4 = 2^2. This is not a prime factorization.",
-          "D": "This equals 360, not 180."
+          "D": "This has three 2s, but 180 has only two. It equals 360, not 180."
         }
       },
       {
@@ -9186,7 +9190,7 @@
         "mistakes": {
           "B": "5^2 means 5 × 5, not 5 × 2. This product is 130, not 325.",
           "C": "25 is not prime, because 25 = 5^2. This is not a prime factorization.",
-          "D": "This equals 1625, not 325."
+          "D": "This has three 5s, but 325 has only two. It equals 1625, not 325."
         }
       },
       {
@@ -9211,9 +9215,9 @@
         ],
         "check": "Check: 2^3 × 3^2 × 5 = 8 × 9 × 5 = 360.",
         "mistakes": {
-          "A": "2^3 means 2 × 2 × 2, not 2 × 3. This product is 180, not 360.",
+          "A": "This lists only two 2s, but 360 has three (360 ÷ 2 ÷ 2 ÷ 2 = 45). 2 × 3 × 3 × 2 × 5 = 180, not 360.",
           "C": "8 is not prime, because 8 = 2^3. This is not a prime factorization.",
-          "D": "This equals 720, not 360."
+          "D": "This has four 2s, but 360 has only three. It equals 720, not 360."
         }
       },
       {
@@ -9238,7 +9242,7 @@
         ],
         "check": "Check: 2 × 3^3 × 5 = 2 × 27 × 5 = 270.",
         "mistakes": {
-          "A": "This equals 540, not 270.",
+          "A": "This has two 2s, but 270 has only one. It equals 540, not 270.",
           "C": "27 is not prime, because 27 = 3^3. This is not a prime factorization.",
           "D": "3^3 means 3 × 3 × 3, not 3 × 3. This product is 90, not 270."
         }
@@ -9267,7 +9271,7 @@
         "mistakes": {
           "A": "8 is not prime, because 8 = 2^3. This is not a prime factorization.",
           "B": "2^3 means 2 × 2 × 2, not 2 × 3. This product is 126, not 168.",
-          "D": "This equals 336, not 168."
+          "D": "This has four 2s, but 168 has only three. It equals 336, not 168."
         }
       },
       {
@@ -9293,8 +9297,8 @@
         "check": "Check: 2^2 × 3 × 5^2 = 4 × 3 × 25 = 300.",
         "mistakes": {
           "A": "4 is not prime, because 4 = 2^2. This is not a prime factorization.",
-          "B": "2^2 means 2 × 2, not 2 × 2. This product is 120, not 300.",
-          "C": "This equals 600, not 300."
+          "B": "5^2 means 5 × 5, not 5 × 2. This product is 120, not 300.",
+          "C": "This has three 2s, but 300 has only two. It equals 600, not 300."
         }
       },
       {
@@ -9319,7 +9323,7 @@
         ],
         "check": "Check: 2 × 3^2 × 5 = 2 × 9 × 5 = 90.",
         "mistakes": {
-          "A": "This equals 180, not 90.",
+          "A": "This has two 2s, but 90 has only one. It equals 180, not 90.",
           "B": "3^2 means 3 × 3, not 3 × 2. This product is 60, not 90.",
           "C": "9 is not prime, because 9 = 3^2. This is not a prime factorization."
         }
@@ -9346,7 +9350,7 @@
         ],
         "check": "Check: 2^3 × 3 × 11 = 8 × 3 × 11 = 264.",
         "mistakes": {
-          "A": "This equals 528, not 264.",
+          "A": "This has four 2s, but 264 has only three. It equals 528, not 264.",
           "C": "The exponents are in the wrong places. This equals 7986, not 264.",
           "D": "2^3 means 2 × 2 × 2, not 2 × 3. This product is 198, not 264."
         }
@@ -9375,7 +9379,7 @@
         "mistakes": {
           "A": "5^2 means 5 × 5, not 5 × 2. This product is 60, not 150.",
           "B": "25 is not prime, because 25 = 5^2. This is not a prime factorization.",
-          "C": "This equals 300, not 150."
+          "C": "This has two 2s, but 150 has only one. It equals 300, not 150."
         }
       }
     ]
@@ -9386,28 +9390,29 @@
       {
         "id": "3-10-q1",
         "section": "math",
-        "question": "Find the LCM of 4 and 20.",
+        "question": "Rosa puts a flag on every 3rd cupcake in a long row. Her brother puts a star on every 12th cupcake. Which cupcake is the first to get both a flag and a star?",
         "choices": {
-          "A": "8",
-          "B": "80",
-          "C": "20",
-          "D": "4"
+          "A": "The 6th cupcake",
+          "B": "The 36th cupcake",
+          "C": "The 12th cupcake",
+          "D": "The 3rd cupcake"
         },
         "correctAnswer": "C",
-        "explanation": "The first number that is a multiple of both 4 and 20 is 20.",
+        "explanation": "The first cupcake with both is the first number that is a multiple of 3 and of 12. That is the LCM, 12.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "easy",
         "steps": [
-          "List multiples of the bigger number, 20: 20.",
-          "Test each one by dividing by 4: 20 yes.",
-          "20 is the first multiple of 20 that 4 divides evenly.",
-          "So the LCM of 4 and 20 is 20."
+          "A cupcake gets both when its number is a multiple of 3 and of 12, so find the least common multiple (LCM).",
+          "List multiples of the bigger number, 12: 12.",
+          "Test each one by dividing by 3: 12 yes.",
+          "12 is the first multiple of 12 that 3 divides evenly.",
+          "The 12th cupcake is the first one with both a flag and a star."
         ],
-        "check": "Check: 20 ÷ 4 = 5 and 20 ÷ 20 = 1, both whole numbers. No smaller multiple of 20 is also a multiple of 4.",
+        "check": "Check: 12 ÷ 3 = 4 and 12 ÷ 12 = 1, both whole numbers. No smaller multiple of 12 is also a multiple of 3.",
         "mistakes": {
-          "A": "8 is a multiple of 4, but not of 20.",
-          "B": "4 × 20 = 80 is a common multiple, but not the least one. 20 comes first.",
-          "D": "4 is the greatest common factor, a different idea. A common multiple must be a multiple of both 4 and 20."
+          "A": "6 is a multiple of 3, but not of 12.",
+          "B": "3 × 12 = 36 is a common multiple, but not the least one. 12 comes first.",
+          "D": "3 is the greatest common factor, a different idea. A common multiple must be a multiple of both 3 and 12."
         }
       },
       {
@@ -9440,22 +9445,23 @@
       {
         "id": "3-10-q3",
         "section": "math",
-        "question": "What is the least common multiple of 4 and 6?",
+        "question": "Two drummers start together. One hits a cymbal every 4 beats. The other hits a cowbell every 6 beats. After how many beats do they hit together again?",
         "choices": {
-          "A": "24",
-          "B": "2",
-          "C": "12",
-          "D": "8"
+          "A": "24 beats",
+          "B": "2 beats",
+          "C": "12 beats",
+          "D": "8 beats"
         },
         "correctAnswer": "C",
-        "explanation": "The first number that is a multiple of both 4 and 6 is 12.",
+        "explanation": "They hit together at the first number that is a multiple of 4 and of 6. That is the LCM, 12.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "easy",
         "steps": [
+          "They hit together at a beat that is a multiple of 4 and of 6, so find the least common multiple (LCM).",
           "List multiples of the bigger number, 6: 6, 12.",
           "Test each one by dividing by 4: 6 no, 12 yes.",
           "12 is the first multiple of 6 that 4 divides evenly.",
-          "So the LCM of 4 and 6 is 12."
+          "So the answer is 12 beats."
         ],
         "check": "Check: 12 ÷ 4 = 3 and 12 ÷ 6 = 2, both whole numbers. No smaller multiple of 6 is also a multiple of 4.",
         "mistakes": {
@@ -9467,22 +9473,23 @@
       {
         "id": "3-10-q4",
         "section": "math",
-        "question": "Find the LCM of 8 and 12.",
+        "question": "A coach can split the players into teams of 8, or into teams of 12, with none left over. What is the smallest number of players that works both ways?",
         "choices": {
-          "A": "12",
-          "B": "24",
-          "C": "96",
-          "D": "20"
+          "A": "12 players",
+          "B": "24 players",
+          "C": "96 players",
+          "D": "20 players"
         },
         "correctAnswer": "B",
-        "explanation": "The first number that is a multiple of both 8 and 12 is 24.",
+        "explanation": "The smallest number that is a multiple of both 8 and 12 is the LCM, 24.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "easy",
         "steps": [
+          "The number of players must be a multiple of 8 and of 12, so find the least common multiple (LCM).",
           "List multiples of the bigger number, 12: 12, 24.",
           "Test each one by dividing by 8: 12 no, 24 yes.",
           "24 is the first multiple of 12 that 8 divides evenly.",
-          "So the LCM of 8 and 12 is 24."
+          "So the answer is 24 players."
         ],
         "check": "Check: 24 ÷ 8 = 3 and 24 ÷ 12 = 2, both whole numbers. No smaller multiple of 12 is also a multiple of 8.",
         "mistakes": {
@@ -9548,22 +9555,23 @@
       {
         "id": "3-10-q7",
         "section": "math",
-        "question": "Find the LCM of 4 and 9.",
+        "question": "A radio station plays a jingle after every 4th song and a weather report after every 9th song. After which song do they first play together?",
         "choices": {
-          "A": "36",
-          "B": "8",
-          "C": "9",
-          "D": "72"
+          "A": "The 36th song",
+          "B": "The 8th song",
+          "C": "The 9th song",
+          "D": "The 72nd song"
         },
         "correctAnswer": "A",
-        "explanation": "The first number that is a multiple of both 4 and 9 is 36.",
+        "explanation": "The first song that is a multiple of 4 and of 9 is the LCM, 36.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "easy",
         "steps": [
+          "The song number must be a multiple of 4 and of 9, so find the least common multiple (LCM).",
           "List multiples of the bigger number, 9: 9, 18, 27, 36.",
           "Test each one by dividing by 4: 9 no, 18 no, 27 no, 36 yes.",
           "36 is the first multiple of 9 that 4 divides evenly.",
-          "So the LCM of 4 and 9 is 36."
+          "The 36th song is the first with both a jingle and a weather report."
         ],
         "check": "Check: 36 ÷ 4 = 9 and 36 ÷ 9 = 4, both whole numbers. No smaller multiple of 9 is also a multiple of 4.",
         "mistakes": {
@@ -9602,22 +9610,23 @@
       {
         "id": "3-10-q9",
         "section": "math",
-        "question": "Find the LCM of 10 and 15.",
+        "question": "A fence has posts numbered 1, 2, 3 and so on. Every 10th post has a red cap and every 15th post has a blue cap. Which post is the first to have both caps?",
         "choices": {
-          "A": "20",
-          "B": "30",
-          "C": "150",
-          "D": "5"
+          "A": "The 20th post",
+          "B": "The 30th post",
+          "C": "The 150th post",
+          "D": "The 5th post"
         },
         "correctAnswer": "B",
-        "explanation": "The first number that is a multiple of both 10 and 15 is 30.",
+        "explanation": "The first post number that is a multiple of 10 and of 15 is the LCM, 30.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "easy",
         "steps": [
+          "The post number must be a multiple of 10 and of 15, so find the least common multiple (LCM).",
           "List multiples of the bigger number, 15: 15, 30.",
           "Test each one by dividing by 10: 15 no, 30 yes.",
           "30 is the first multiple of 15 that 10 divides evenly.",
-          "So the LCM of 10 and 15 is 30."
+          "The 30th post is the first with both caps."
         ],
         "check": "Check: 30 ÷ 10 = 3 and 30 ÷ 15 = 2, both whole numbers. No smaller multiple of 15 is also a multiple of 10.",
         "mistakes": {
@@ -9629,22 +9638,23 @@
       {
         "id": "3-10-q10",
         "section": "math",
-        "question": "What is the least common multiple of 5 and 7?",
+        "question": "A school gym can set out its chairs in rows of 5, or in rows of 7, with none left over. What is the smallest number of chairs that works both ways?",
         "choices": {
-          "A": "1",
-          "B": "7",
-          "C": "35",
-          "D": "12"
+          "A": "1 chair",
+          "B": "7 chairs",
+          "C": "35 chairs",
+          "D": "12 chairs"
         },
         "correctAnswer": "C",
-        "explanation": "The first number that is a multiple of both 5 and 7 is 35.",
+        "explanation": "The smallest number that is a multiple of both 5 and 7 is the LCM, 35.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "easy",
         "steps": [
+          "The number of chairs must be a multiple of 5 and of 7, so find the least common multiple (LCM).",
           "List multiples of the bigger number, 7: 7, 14, 21, 28, 35.",
           "Test each one by dividing by 5: 7 no, 14 no, 21 no, 28 no, 35 yes.",
           "35 is the first multiple of 7 that 5 divides evenly.",
-          "So the LCM of 5 and 7 is 35."
+          "So the answer is 35 chairs."
         ],
         "check": "Check: 35 ÷ 5 = 7 and 35 ÷ 7 = 5, both whole numbers. No smaller multiple of 7 is also a multiple of 5.",
         "mistakes": {
@@ -9713,7 +9723,7 @@
         "question": "A bell rings every 8 minutes and a horn sounds every 3 minutes. They sound together at noon. After how many minutes will they sound together again?",
         "choices": {
           "A": "24 minutes",
-          "B": "1 minutes",
+          "B": "1 minute",
           "C": "48 minutes",
           "D": "16 minutes"
         },
@@ -9764,22 +9774,23 @@
       {
         "id": "3-10-q15",
         "section": "math",
-        "question": "What is the least common multiple of 9 and 12?",
+        "question": "Two gears turn together. The small gear has 9 teeth and the big gear has 12 teeth. A red dot on each gear starts at the point where they touch. After how many teeth have passed that point will both dots be back there together?",
         "choices": {
-          "A": "36",
-          "B": "3",
-          "C": "18",
-          "D": "12"
+          "A": "36 teeth",
+          "B": "3 teeth",
+          "C": "18 teeth",
+          "D": "12 teeth"
         },
         "correctAnswer": "A",
-        "explanation": "The first number that is a multiple of both 9 and 12 is 36.",
+        "explanation": "The small gear is back after a multiple of 9 teeth and the big gear after a multiple of 12. The first number that is both is the LCM, 36.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "medium",
         "steps": [
+          "The small gear is back at the start after a multiple of 9 teeth, and the big gear after a multiple of 12. Find the least common multiple (LCM).",
           "List multiples of the bigger number, 12: 12, 24, 36.",
           "Test each one by dividing by 9: 12 no, 24 no, 36 yes.",
           "36 is the first multiple of 12 that 9 divides evenly.",
-          "So the LCM of 9 and 12 is 36."
+          "So the answer is 36 teeth."
         ],
         "check": "Check: 36 ÷ 9 = 4 and 36 ÷ 12 = 3, both whole numbers. No smaller multiple of 12 is also a multiple of 9.",
         "mistakes": {
@@ -9899,22 +9910,23 @@
       {
         "id": "3-10-q20",
         "section": "math",
-        "question": "Find the LCM of 12 and 16.",
+        "question": "Jo rides one lap of a track in 12 minutes. Kai rides one lap in 16 minutes. They start together at the line. After how many minutes are they at the line together again?",
         "choices": {
-          "A": "48",
-          "B": "16",
-          "C": "192",
-          "D": "28"
+          "A": "48 minutes",
+          "B": "16 minutes",
+          "C": "192 minutes",
+          "D": "28 minutes"
         },
         "correctAnswer": "A",
-        "explanation": "The first number that is a multiple of both 12 and 16 is 48.",
+        "explanation": "They are at the line together at the first time that is a multiple of 12 and of 16. That is the LCM, 48.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "medium",
         "steps": [
+          "Each one is at the line after a multiple of their lap time, so find the least common multiple (LCM) of 12 and 16.",
           "List multiples of the bigger number, 16: 16, 32, 48.",
           "Test each one by dividing by 12: 16 no, 32 no, 48 yes.",
           "48 is the first multiple of 16 that 12 divides evenly.",
-          "So the LCM of 12 and 16 is 48."
+          "So the answer is 48 minutes."
         ],
         "check": "Check: 48 ÷ 12 = 4 and 48 ÷ 16 = 3, both whole numbers. No smaller multiple of 16 is also a multiple of 12.",
         "mistakes": {
@@ -9988,7 +10000,7 @@
           "D": "2 hot dogs"
         },
         "correctAnswer": "B",
-        "explanation": "The first time both happen together is the least common multiple of 10 and 8, which is 40.",
+        "explanation": "The smallest number of hot dogs that matches whole packs of buns is the LCM of 10 and 8, which is 40.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "medium",
         "steps": [
@@ -10034,22 +10046,23 @@
       {
         "id": "3-10-q25",
         "section": "math",
-        "question": "What is the least common multiple of 14 and 21?",
+        "question": "A vendor restocks the fruit stand every 14 days and the flower stand every 21 days. Both are restocked today. In how many days are both restocked on the same day again?",
         "choices": {
-          "A": "35",
-          "B": "42",
-          "C": "21",
-          "D": "28"
+          "A": "35 days",
+          "B": "42 days",
+          "C": "21 days",
+          "D": "28 days"
         },
         "correctAnswer": "B",
-        "explanation": "The first number that is a multiple of both 14 and 21 is 42.",
+        "explanation": "Both are restocked on the first day that is a multiple of 14 and of 21. That is the LCM, 42.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "medium",
         "steps": [
+          "Both are restocked on a day that is a multiple of 14 and of 21, so find the least common multiple (LCM).",
           "List multiples of the bigger number, 21: 21, 42.",
           "Test each one by dividing by 14: 21 no, 42 yes.",
           "42 is the first multiple of 21 that 14 divides evenly.",
-          "So the LCM of 14 and 21 is 42."
+          "So the answer is 42 days."
         ],
         "check": "Check: 42 ÷ 14 = 3 and 42 ÷ 21 = 2, both whole numbers. No smaller multiple of 21 is also a multiple of 14.",
         "mistakes": {
@@ -10096,7 +10109,7 @@
           "D": "40 cm"
         },
         "correctAnswer": "D",
-        "explanation": "The first time both happen together is the least common multiple of 8 and 20, which is 40.",
+        "explanation": "The shortest length where both rows end together is the LCM of 8 and 20, which is 40 cm.",
         "standard": "MA.6.NSO.3.1",
         "difficulty": "medium",
         "steps": [
@@ -10212,10 +10225,11 @@
           "That is the greatest common factor: the GCF of 36 and 48 is 12.",
           "So the answer is \"Use the GCF\"."
         ],
-        "check": "Check: 36 ÷ 12 = 3 and 48 ÷ 12 = 4, so 12 groups share both amounts with none left over.",
+        "check": "Check: pieces 12 cm long fit exactly: 36 ÷ 12 = 3 pieces and 48 ÷ 12 = 4 pieces, with none left over.",
         "mistakes": {
           "A": "The LCM finds when things repeat together. This question splits things into equal groups.",
-          "B": "Adding the numbers does not find a shared group size or a shared time."
+          "B": "Adding the numbers does not find a shared group size or a shared time.",
+          "D": "Multiplying makes a number far too big: 36 × 48 = 1728 is not a piece that fits into either ribbon."
         }
       },
       {
@@ -10294,7 +10308,8 @@
         "check": "Check: 60 ÷ 20 = 3 and 60 ÷ 30 = 2, so both repeat evenly by 60.",
         "mistakes": {
           "A": "The GCF splits things into equal groups. This question asks when two repeating things meet again.",
-          "C": "Adding the numbers does not find a shared group size or a shared time."
+          "C": "Adding the numbers does not find a shared group size or a shared time.",
+          "D": "Multiplying gives a common multiple, but usually not the least: 20 × 30 = 600, while they first blink together after 60 seconds."
         }
       },
       {
@@ -10373,7 +10388,8 @@
         "check": "Check: 90 ÷ 18 = 5 and 90 ÷ 45 = 2, so both repeat evenly by 90.",
         "mistakes": {
           "A": "The GCF splits things into equal groups. This question asks when two repeating things meet again.",
-          "B": "Adding the numbers does not find a shared group size or a shared time."
+          "B": "Adding the numbers does not find a shared group size or a shared time.",
+          "D": "Multiplying gives a common multiple, but usually not the least: 18 × 45 = 810, while they first come together after 90 minutes."
         }
       },
       {
@@ -10452,7 +10468,8 @@
         "check": "Check: 18 ÷ 9 = 2 and 27 ÷ 9 = 3, so 9 groups share both amounts with none left over.",
         "mistakes": {
           "B": "The LCM finds when things repeat together. This question splits things into equal groups.",
-          "C": "Adding the numbers does not find a shared group size or a shared time."
+          "C": "Adding the numbers does not find a shared group size or a shared time.",
+          "D": "Multiplying makes a number far too big: 18 × 27 = 486 is more bags than she has pencils."
         }
       }
     ]
