@@ -166,7 +166,7 @@
             // ---- Built-in Writing Coach (rule-based, instant, free) ----
             var RUBRIC = d.rubric || [];
             var TIPS = d.improveTips || {};
-            function analyzeEssay(text, mode){
+            function analyzeEssay(text, mode, titles){
                 var EXPO = mode === 'expository';
                 var t = (text||'').trim();
                 var lower = t.toLowerCase();
@@ -175,13 +175,17 @@
                 var sentences = t.split(/[.!?]+/).map(function(s){return s.trim();}).filter(Boolean);
                 var has = function(arr){ return arr.some(function(k){ return lower.indexOf(k)>=0; }); };
                 var claim = has(['i believe','i think','should ','should not','must ','i argue','in my opinion','it is clear that','the best']);
-                var evidenceCues = ['according to','the source','source 1','source 2','the author','the article','states that','for example','research shows','the passage','the text','studies show','"'];
+                var evidenceCues = ['according to','the source','source 1','source 2','source 3','source 4','first source','second source','third source','fourth source','the author','the article','states that','for example','research shows','the passage','the text','studies show','"'];
                 var evidenceCount = evidenceCues.reduce(function(n,k){ return n + (lower.split(k).length-1); }, 0);
+                // how many DIFFERENT sources are named (by number or by title): the state wants evidence from more than one
+                var named = {}; ['first','second','third','fourth'].forEach(function(w,i){ var n=i+1; if (new RegExp('(source|passage)\\s+'+n+'([^0-9]|$)|'+w+'\\s+(source|passage)').test(lower)) named[n]=1; });
+                (titles||[]).forEach(function(tt,i){ if (tt && lower.indexOf(String(tt).toLowerCase())>=0) named[i+1]=1; });
+                var namedCount = Object.keys(named).length;
                 var counter = has(['some people','others argue','others may','however','on the other hand','while it is true','critics','opponents','some may say','even though','although some']);
                 var conclusion = has(['in conclusion','for these reasons','to sum up','overall','in the end','that is why','this is why']) || paras.length>=4;
-                var transitions = ['first','second','next','also','for example','in addition','furthermore','therefore','because','as a result','finally','moreover'].reduce(function(n,k){return n+(lower.indexOf(k)>=0?1:0);},0);
+                var transitions = ['first','second','next','also','for example','in addition','furthermore','therefore','because','as a result','finally','moreover','another','however','in other words','this is why','for instance','in conclusion','at the same time','fortunately','once '].reduce(function(n,k){return n+(lower.indexOf(k)>=0?1:0);},0);
                 var casual = ['gonna','wanna','kinda','lol','a lot of stuff','stuff','gotta','kids these days','u ','ur ',' cuz'];
-                var casualHits = casual.filter(function(k){ return lower.indexOf(k)>=0; });
+                var casualHits = casual.map(function(k){ return k.trim(); }).filter(function(k){ return new RegExp('(^|[^a-z])'+k.replace(/ /g,'\\s+')+'([^a-z]|$)').test(lower); });   // whole words only: 'u ' must not match 'you '
                 // varied sentence starts
                 var starts = {}; sentences.forEach(function(s){ var w=(s.split(/\s+/)[0]||'').toLowerCase(); starts[w]=(starts[w]||0)+1; });
                 var maxStart = Math.max.apply(null, [1].concat(Object.keys(starts).map(function(k){return starts[k];})));
@@ -196,7 +200,7 @@
                 // Domain 2: Development/Evidence (0-4)
                 var d2=0, d2n=[];
                 if (evidenceCount>=1) d2++; else d2n.push('Use evidence FROM the sources — quote or paraphrase and write "According to Source 1...".');
-                if (evidenceCount>=2) d2++; else d2n.push('Use evidence from BOTH sources (at least 2 pieces total).');
+                if (evidenceCount>=2 && namedCount>=2) d2++; else d2n.push('Use evidence from at least TWO different sources, and name each one ("Source 1 says...", "According to Source 2..."). On the state test, an essay with no sources named cannot score above 2 of 4 for development.');
                 if (words>=250) d2++; else d2n.push('Develop your ideas more — aim for at least 300–400 words.');
                 if (evidenceCount>=2 && words>=320) d2++; else d2n.push(EXPO ? 'After each piece of evidence, EXPLAIN it in your own words and say how it supports your central idea.' : 'After each piece of evidence, EXPLAIN how it proves your claim (don’t just drop a quote).');
 
@@ -224,7 +228,8 @@
                     box.innerHTML = '<b>Write a bit more first</b> — type at least a few sentences in the box above, then press “Check my essay” and I’ll check it and show you how to improve.';
                     return;
                 }
-                var r = analyzeEssay(text, ((d.prompts||[]).filter(function(x){return x.id===pid;})[0]||{}).mode);
+                var pr = (d.prompts||[]).filter(function(x){return x.id===pid;})[0]||{};
+                var r = analyzeEssay(text, pr.mode, (pr.sources||[]).map(function(s){return s.title;}));
                 var msg = r.total>=10 ? '🌟 Great essay!' : r.total>=7 ? '👍 Good start — here’s how to score higher:' : '💪 Let’s make this stronger — here’s exactly how:';
                 var hh = '<div class="total">Checklist: '+r.total+' of 12 boxes</div><div style="font-size:.82rem;color:#555;margin:.2rem 0">This is a quick computer checklist, not the state’s score. It looks for the parts a strong essay has. A parent or teacher reading the essay is the real test.</div><div style="font-size:.85rem;color:#777;">'+r.words+' words · '+msg+'</div>';
                 r.domains.forEach(function(dom){
