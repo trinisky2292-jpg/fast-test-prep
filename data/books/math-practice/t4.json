@@ -1117,7 +1117,7 @@
         ],
         "check": "Check: add 2 to -5. You get -3, which is the value we tested.",
         "mistakes": {
-          "A": "-3 - 2 is not -1. Moving 2 steps left from -3 lands on -5.",
+          "A": "-1 comes from working out 3 - 2 = 1 and keeping the minus sign. Taking 2 away from -3 moves further left, to -5.",
           "D": "That subtracts 2 from the wrong number. You must put -3 in for x first."
         }
       },
@@ -1142,7 +1142,7 @@
           "12 = 12, so the equation is true.",
           "So x = 4."
         ],
-        "check": "Check: try one other value, such as x = 2. Then 3 × 2 = 6 but 2 + 8 = 10, so 2 fails and 4 is the only one that works.",
+        "check": "Check: take x away from both sides to get 2x = 8. Then x = 8 ÷ 2 = 4, the value we tested.",
         "mistakes": {
           "B": "8 is only the number added on the right side. Try it: 3 × 8 = 24, but 8 + 8 = 16.",
           "D": "3x - x = 8 gives 2x = 8. The 2 is only the number in front of x. You still must divide 8 by 2."
@@ -1168,7 +1168,7 @@
           "45 = 45, so w = 5 makes the equation true.",
           "So w = 5."
         ],
-        "check": "Check: try w = 3. The left is 35 and the right is 41, which do not match. Only w = 5 gives equal amounts.",
+        "check": "Check: take 2w and 20 away from both sides to get 3w = 15. Then w = 15 ÷ 3 = 5.",
         "mistakes": {
           "C": "15 ÷ 5 = 3 forgets that Ben also adds 2 dollars every week.",
           "D": "35 - 20 = 15 only removes the starting dollars. The weekly amounts, 5w and 2w, are different too."
@@ -1248,7 +1248,7 @@
         "check": "Check: 2 × -4 = -8, and -8 + 3 = -5. That is the right side of the equation.",
         "mistakes": {
           "A": "The 2n has to be -8, so n is negative. Check: 2 × 4 + 3 = 11, not -5.",
-          "B": "-5 + 3 = -2 adds 3 when you should subtract it. Subtract 3 from -5 first.",
+          "B": "-5 + 3 = -2 adds 3 when it should be subtracted, and then -2 ÷ 2 = -1. Subtract first: -5 - 3 = -8, and -8 ÷ 2 = -4.",
           "C": "-8 is what 2n equals. You still need to divide by 2."
         }
       },
@@ -1275,7 +1275,7 @@
         "check": "Check: 4 × 7 - 8 = 28 - 8 = 20, which is the number on the left.",
         "mistakes": {
           "B": "20 + 8 = 28 is the right first move, but you still must divide by 4.",
-          "C": "20 - 8 = 12 subtracts the 8 when it should be added. The equation says 8 was already taken away.",
+          "C": "20 - 8 = 12 and 12 ÷ 4 = 3 subtracts the 8 when it should be added. The 8 was taken away, so add it back: 20 + 8 = 28, then 28 ÷ 4 = 7.",
           "D": "20 ÷ 4 = 5 ignores the 8 completely."
         }
       },
@@ -1296,7 +1296,8 @@
         "steps": [
           "Test -3: left 2 × -3 + 1 = -5, right -3 - 2 = -5. They match.",
           "Test -1: left is -1, right is -3. No match.",
-          "Test 0: left is 1, right is -2. No match. Test 2: left is 5, right is 0. No match.",
+          "Test 0: left is 1, right is -2. No match.",
+          "Test 2: left is 5, right is 0. No match.",
           "Only -3 works, so exactly 1 value makes it true.",
           "So the answer is \"Exactly 1 value\"."
         ],
@@ -1532,7 +1533,7 @@
           "14 = 14, so the equation is true.",
           "So n = 5."
         ],
-        "check": "Check: try n = 4. Left is 13, right is 11, so 4 fails.",
+        "check": "Check: take n away from both sides to get 9 = 2n - 1. Add 1 to get 10 = 2n, so n = 10 ÷ 2 = 5.",
         "mistakes": {
           "C": "9 - 1 = 8 moves the numbers the wrong way and forgets the n terms.",
           "D": "9 + 1 = 10 is the right move, but n + 9 = 3n - 1 still has two n's. Subtract n first and then divide."
@@ -2794,13 +2795,14 @@
         "steps": [
           "Test 1: left 3, right 1. Is 3 > 1? Yes.",
           "Test 2: left 5, right 4. Is 5 > 4? Yes.",
-          "Test 4: left 9, right 10. Is 9 > 10? No. Test 6: left 13, right 16. No.",
+          "Test 4: left 9, right 10. Is 9 > 10? No.",
+          "Test 6: left 13, right 16. Is 13 > 16? No.",
           "Only 1 and 2 work, so there are 2 values.",
           "So the answer is \"Exactly 2 values\"."
         ],
         "check": "Check: subtract 2x from both sides to get 1 > x - 2, so x < 3. Only 1 and 2 are less than 3.",
         "mistakes": {
-          "A": "Test 1 and 2: both make the left side bigger, so there are two values."
+          "A": "Exactly 1 value comes from stopping after x = 1. Test x = 2 too: 2 × 2 + 1 = 5 and 3 × 2 - 2 = 4, and 5 > 4."
         }
       },
       {
@@ -2978,7 +2980,7 @@
         "mistakes": {
           "B": "At x = -2, 2 × -2 + 3 = -1, and -1 is less than 1.",
           "C": "At x = -1, 2 × -1 + 3 = 1, and >= allows equal, so -1 works too.",
-          "D": "These are the values that fail or only just work. Try 2: 2 × 2 + 3 = 7."
+          "D": "-2 and -1 make 2x + 3 <= 1, with the sign turned around. The sign is >=, so you need results of 1 or more. Try 2: 2 × 2 + 3 = 7, and 7 >= 1."
         }
       },
       {
@@ -4353,7 +4355,7 @@
         ],
         "check": "Check: put -11 back in. 9 - (-11) = 9 + 11 = 20, which matches.",
         "mistakes": {
-          "A": "9 - 20 = -11, so x is negative. The sign was dropped.",
+          "A": "20 - 9 = 11 is the value of -x, not x. If -x = 11, then x is the opposite of 11. Test it: 9 - 11 = -2, not 20.",
           "C": "9 + 20 = 29 adds the two numbers. Test it: 9 - 29 = -20."
         }
       },
@@ -4619,27 +4621,26 @@
       {
         "id": "4-3-q57",
         "section": "math",
-        "question": "A submarine is at -150 meters. It rises r meters and is now at -90 meters. Solve -150 + r = -90.",
+        "question": "A submarine rises 60 meters and is now at -90 meters. Solve s + 60 = -90 for its starting depth s.",
         "choices": {
-          "A": "r = 60",
-          "B": "r = -240",
-          "C": "r = 240",
-          "D": "r = -60"
+          "A": "s = -150",
+          "B": "s = -30",
+          "C": "s = 150",
+          "D": "s = 30"
         },
         "correctAnswer": "A",
-        "explanation": "The submarine rose 60 meters, from -150 up to -90.",
+        "explanation": "The submarine started at -150 meters, because -150 + 60 = -90.",
         "standard": "MA.6.AR.2.2",
         "difficulty": "hard",
         "steps": [
-          "Add 150 to both sides to undo the -150.",
-          "-150 + r + 150 = -90 + 150.",
-          "-90 + 150 = 60.",
-          "So r = 60."
+          "The 60 meters it rose were added to the start, so subtract 60 from both sides.",
+          "s + 60 - 60 = -90 - 60.",
+          "-90 - 60 = -150, because you move 60 steps left from -90.",
+          "So s = -150."
         ],
-        "check": "Check: -150 + 60 = -90. From -150 up to -90 is 60 meters.",
+        "check": "Check: start at -150 and rise 60 meters. -150 + 60 = -90, which is where it is now.",
         "mistakes": {
-          "C": "150 + 90 = 240 adds the two depths.",
-          "D": "Rising is upward, so the distance is positive. -150 + -60 = -210."
+          "B": "-90 + 60 = -30 adds 60 when it should be subtracted. Undo adding 60 by subtracting 60."
         }
       },
       {
@@ -4664,8 +4665,9 @@
         ],
         "check": "Check: put -30 back in. -30 + 25 = -5, which matches.",
         "mistakes": {
-          "A": "-5 + 25 = -20 adds 25 when it should be subtracted.",
-          "C": "The negative sign is lost. 30 + 25 = 55, not -5."
+          "A": "5 - 25 = -20 drops the minus sign on -5. Start at -5: -5 - 25 = -30.",
+          "C": "5 + 25 = 30 drops the minus sign on -5. Test it: 30 + 25 = 55, not -5.",
+          "D": "-5 + 25 = 20 adds 25 when it should be subtracted."
         }
       },
       {
@@ -4721,27 +4723,27 @@
       {
         "id": "4-3-q61",
         "section": "math",
-        "question": "Solve x + 10 = 3.",
+        "question": "Solve -4 = x - 3.",
         "choices": {
-          "A": "x = 7",
-          "B": "x = 13",
-          "C": "x = -13",
-          "D": "x = -7"
+          "A": "x = -7",
+          "B": "x = 1",
+          "C": "x = 7",
+          "D": "x = -1"
         },
         "correctAnswer": "D",
-        "explanation": "Subtract 10 from both sides. 3 - 10 = -7.",
+        "explanation": "Add 3 to both sides. -4 + 3 = -1.",
         "standard": "MA.6.AR.2.2",
         "difficulty": "easy",
         "steps": [
-          "The equation adds 10 to x, so subtract 10 from both sides.",
-          "x + 10 - 10 = 3 - 10.",
-          "3 - 10 = -7.",
-          "So x = -7."
+          "The equation subtracts 3 from x, so add 3 to both sides.",
+          "-4 + 3 = x - 3 + 3.",
+          "-4 + 3 = -1, because you move 3 steps right from -4.",
+          "So x = -1."
         ],
-        "check": "Check: put -7 back in. -7 + 10 = 3, which matches.",
+        "check": "Check: put -1 back in. -1 - 3 = -4, which matches the left side.",
         "mistakes": {
-          "A": "10 - 3 = 7 loses the sign. 3 is less than 10, so the answer is below zero.",
-          "B": "13 comes from adding 10 and 3."
+          "A": "-4 - 3 = -7 subtracts. Undo subtracting 3 by adding 3.",
+          "B": "4 - 3 = 1 loses the sign. -4 is below zero, so adding 3 still leaves a number below zero."
         }
       },
       {
@@ -6004,7 +6006,7 @@
       {
         "id": "4-4-q47",
         "section": "math",
-        "question": "A diver moves the same number of meters each minute. After 5 minutes she is at -30 meters, so 5d = -30. Solve for d, the change in meters each minute.",
+        "question": "A diver starts at the surface, 0 meters, and moves down the same number of meters each minute. After 5 minutes she is at -30 meters, so 5d = -30. Solve for d, the change in meters each minute.",
         "choices": {
           "A": "d = -150",
           "B": "d = 6",
@@ -6051,7 +6053,7 @@
         "mistakes": {
           "B": "Divided is not the same as minus.",
           "C": "6x means 6 times the number. The words say divided by 6.",
-          "D": "The sign of the answer is lost, and x is divided instead of multiplied."
+          "D": "The number divided by 6 is -4, not 4. Keep the negative sign."
         }
       },
       {
@@ -6293,27 +6295,28 @@
       {
         "id": "4-4-q58",
         "section": "math",
-        "question": "A cave explorer goes down at the same speed each minute. After 8 minutes she is at -40 meters, so 8s = -40. Solve for her change s in meters each minute.",
+        "question": "A cave explorer starts at the entrance, 0 meters, and goes down 5 meters each minute. After m minutes she is at -40 meters, so -5m = -40. Solve for the number of minutes m.",
         "choices": {
-          "A": "s = -320",
-          "B": "s = -32",
-          "C": "s = 5",
-          "D": "s = -5"
+          "A": "m = -8",
+          "B": "m = 200",
+          "C": "m = -45",
+          "D": "m = 8"
         },
         "correctAnswer": "D",
-        "explanation": "She goes down 5 meters each minute, written as -5.",
+        "explanation": "She has been going down for 8 minutes, because -5 × 8 = -40.",
         "standard": "MA.6.AR.2.3",
         "difficulty": "hard",
         "steps": [
-          "The equation multiplies s by 8, so divide both sides by 8.",
-          "8s ÷ 8 = -40 ÷ 8.",
-          "-40 ÷ 8 = -5.",
-          "So s = -5."
+          "The equation multiplies m by -5, so divide both sides by -5.",
+          "-5m ÷ -5 = -40 ÷ -5.",
+          "-40 ÷ -5 = 8, because a negative divided by a negative is positive.",
+          "So m = 8."
         ],
-        "check": "Check: 8 × -5 = -40, which is her depth after 8 minutes.",
+        "check": "Check: 5 meters down each minute for 8 minutes is -5 × 8 = -40 meters.",
         "mistakes": {
-          "B": "-40 + 8 = -32 adds. Undo multiplying by dividing.",
-          "C": "Going down is negative. 8 × 5 = 40, not -40."
+          "A": "-40 ÷ -5 is positive, because both numbers are negative. Time cannot be -8 minutes.",
+          "B": "-40 × -5 = 200 multiplies. Undo multiplying by dividing.",
+          "C": "-40 + -5 = -45 adds. Undo multiplying by dividing."
         }
       },
       {
@@ -6437,7 +6440,7 @@
         "steps": [
           "Put -8 in for x in each equation.",
           "4x becomes 4 × -8 = -32, which matches the first equation.",
-          "The other equations give 32 and -2 on the left, which do not match.",
+          "The other equations give -32, -2 and -2 on the left, which do not match 32, 2 and -32.",
           "So the answer is \"4x = -32\"."
         ],
         "check": "Check: divide -32 by 4. You get -8.",
@@ -7527,27 +7530,28 @@
       {
         "id": "4-5-q42",
         "section": "math",
-        "question": "Solve x ÷ 2.5 = 4.",
+        "question": "Solve x ÷ 1.5 = 2.4.",
         "choices": {
           "A": "x = 1.6",
-          "B": "x = 10",
-          "C": "x = 1.5",
-          "D": "x = 6.5"
+          "B": "x = 3.6",
+          "C": "x = 0.9",
+          "D": "x = 3.9"
         },
         "correctAnswer": "B",
-        "explanation": "Multiply both sides by 2.5. 4 × 2.5 = 10.",
+        "explanation": "Multiply both sides by 1.5. 2.4 × 1.5 = 3.6.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
-          "The equation divides x by 2.5, so multiply both sides by 2.5.",
-          "x ÷ 2.5 × 2.5 = 4 × 2.5.",
-          "4 × 2.5 = 10.",
-          "So x = 10."
+          "The equation divides x by 1.5, so multiply both sides by 1.5.",
+          "x ÷ 1.5 × 1.5 = 2.4 × 1.5.",
+          "2.4 × 1.5 = 3.6.",
+          "So x = 3.6."
         ],
-        "check": "Check: put 10 back in. 10 ÷ 2.5 = 4, which matches.",
+        "check": "Check: put 3.6 back in. 3.6 ÷ 1.5 = 2.4, which matches.",
         "mistakes": {
-          "A": "4 ÷ 2.5 = 1.6 divides the wrong way round. Undo ÷ 2.5 by multiplying by 2.5.",
-          "D": "6.5 comes from adding 4 and 2.5."
+          "A": "2.4 ÷ 1.5 = 1.6 divides the wrong way round. Undo ÷ 1.5 by multiplying by 1.5.",
+          "C": "2.4 - 1.5 = 0.9 subtracts instead of multiplying.",
+          "D": "3.9 comes from adding 2.4 and 1.5."
         }
       },
       {
@@ -7566,13 +7570,13 @@
         "difficulty": "hard",
         "steps": [
           "The equation divides x by 2/3, so multiply both sides by 2/3.",
-          "x ÷ 2/3 × 2/3 = 6 × 2/3.",
+          "x ÷ (2/3) × (2/3) = 6 × (2/3).",
           "6 × 2/3 = 12/3 = 4.",
           "So x = 4."
         ],
-        "check": "Check: put 4 back in. 4 ÷ 2/3 = 4 × 3/2 = 6, which matches.",
+        "check": "Check: put 4 back in. 4 ÷ (2/3) = 4 × 3/2 = 6, which matches.",
         "mistakes": {
-          "A": "6 ÷ 2/3 = 9 divides 6 by the fraction. The unknown is the one being divided, so multiply 6 by 2/3.",
+          "A": "6 ÷ (2/3) = 9 divides 6 by the fraction. The unknown is the one being divided, so multiply 6 by 2/3.",
           "C": "6 × 2 = 12 uses only the top of 2/3."
         }
       },
@@ -7659,27 +7663,28 @@
       {
         "id": "4-5-q47",
         "section": "math",
-        "question": "Solve x ÷ (1/2) = 8.",
+        "question": "Solve x ÷ (3/4) = 2.",
         "choices": {
-          "A": "x = 4",
-          "B": "x = 16",
-          "C": "x = 1/16",
-          "D": "x = 17/2"
+          "A": "x = 3/2",
+          "B": "x = 8/3",
+          "C": "x = 3/8",
+          "D": "x = 11/4"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 1/2. 8 × 1/2 = 4.",
+        "explanation": "Multiply both sides by 3/4. 2 × 3/4 = 3/2.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
-          "The equation divides x by 1/2, so multiply both sides by 1/2.",
-          "x ÷ 1/2 × 1/2 = 8 × 1/2.",
-          "8 × 1/2 = 4.",
-          "So x = 4."
+          "The equation divides x by 3/4, so multiply both sides by 3/4.",
+          "x ÷ (3/4) × (3/4) = 2 × (3/4).",
+          "2 × 3/4 = 6/4 = 3/2.",
+          "So x = 3/2."
         ],
-        "check": "Check: put 4 back in. 4 ÷ 1/2 = 4 × 2 = 8, which matches.",
+        "check": "Check: put 3/2 back in. 3/2 ÷ (3/4) = 3/2 × 4/3 = 12/6 = 2, which matches.",
         "mistakes": {
-          "B": "8 ÷ 1/2 = 16 divides 8 by the fraction. The unknown is divided, so multiply 8 by 1/2.",
-          "D": "17/2 comes from adding 8 and 1/2."
+          "B": "2 ÷ (3/4) = 8/3 divides 2 by the fraction. The unknown is divided, so multiply 2 by 3/4.",
+          "C": "3/4 ÷ 2 = 3/8 divides in the wrong order. Undo ÷ (3/4) by multiplying by 3/4.",
+          "D": "11/4 comes from adding 2 and 3/4."
         }
       },
       {
@@ -7693,16 +7698,16 @@
           "D": "x = 15/4"
         },
         "correctAnswer": "D",
-        "explanation": "x = 3 ÷ 4/5 = 15/4.",
+        "explanation": "x = 3 ÷ (4/5) = 15/4.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
-          "x is the number we divide by. If 3 ÷ x = 4/5, then x = 3 ÷ 4/5.",
+          "x is the number we divide by. If 3 ÷ x = 4/5, then x = 3 ÷ (4/5).",
           "Dividing by 4/5 is the same as multiplying by 5/4.",
           "3 × 5/4 = 15/4.",
           "So x = 15/4."
         ],
-        "check": "Check: put 15/4 back in. 3 ÷ 15/4 = 3 × 4/15 = 12/15 = 4/5, which matches.",
+        "check": "Check: put 15/4 back in. 3 ÷ (15/4) = 3 × 4/15 = 12/15 = 4/5, which matches.",
         "mistakes": {
           "A": "4/5 ÷ 3 = 4/15 divides in the wrong order.",
           "B": "3 × 4/5 = 12/5 multiplies. The unknown is the divisor, so divide 3 by 4/5.",
@@ -7770,11 +7775,11 @@
           "D": "b = 4"
         },
         "correctAnswer": "D",
-        "explanation": "She fills 4 bags, because 3 ÷ 3/4 = 4.",
+        "explanation": "She fills 4 bags, because 3 ÷ (3/4) = 4.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
-          "b is the number we divide by. If 3 ÷ b = 3/4, then b = 3 ÷ 3/4.",
+          "b is the number we divide by. If 3 ÷ b = 3/4, then b = 3 ÷ (3/4).",
           "Dividing by 3/4 is the same as multiplying by 4/3.",
           "3 × 4/3 = 4.",
           "So b = 4."
@@ -7815,28 +7820,28 @@
       {
         "id": "4-5-q53",
         "section": "math",
-        "question": "A jug holds 4.5 liters. It is poured into c cups that each hold 0.3 liter. Solve 4.5 ÷ c = 0.3 for c.",
+        "question": "A jug of juice had j liters. After 0.3 liter was poured out, 4.5 liters were left. Solve j - 0.3 = 4.5 for j.",
         "choices": {
-          "A": "c = 4.2",
-          "B": "c = 15",
-          "C": "c = 1.5",
-          "D": "c = 1.35"
+          "A": "j = 4.2",
+          "B": "j = 4.8",
+          "C": "j = 1.35",
+          "D": "j = 15"
         },
         "correctAnswer": "B",
-        "explanation": "The jug fills 15 cups, because 4.5 ÷ 0.3 = 15.",
+        "explanation": "The jug held 4.8 liters, because 4.8 - 0.3 = 4.5.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
-          "c is the number we divide by. If 4.5 ÷ c = 0.3, then c = 4.5 ÷ 0.3.",
-          "4.5 ÷ 0.3 is the same as 45 ÷ 3.",
-          "45 ÷ 3 = 15.",
-          "So c = 15."
+          "0.3 was taken away from j, so add 0.3 to both sides.",
+          "j - 0.3 + 0.3 = 4.5 + 0.3.",
+          "4.5 + 0.3 = 4.8.",
+          "So j = 4.8."
         ],
-        "check": "Check: 15 cups of 0.3 liter hold 15 × 0.3 = 4.5 liters.",
+        "check": "Check: pour 0.3 liter out of 4.8 liters. 4.8 - 0.3 = 4.5, which is what was left.",
         "mistakes": {
-          "A": "4.5 - 0.3 = 4.2 subtracts instead of dividing.",
-          "C": "4.5 ÷ 0.3 = 15, not 1.5. Move both decimal points one place: 45 ÷ 3.",
-          "D": "4.5 × 0.3 = 1.35 multiplies. The unknown is the divisor, so divide 4.5 by 0.3."
+          "A": "4.5 - 0.3 = 4.2 subtracts. Undo subtracting 0.3 by adding 0.3.",
+          "C": "4.5 × 0.3 = 1.35 multiplies. This equation subtracts, so add 0.3 to 4.5.",
+          "D": "4.5 ÷ 0.3 = 15 divides. This equation subtracts, so add 0.3 to 4.5."
         }
       },
       {
@@ -7867,54 +7872,56 @@
       {
         "id": "4-5-q55",
         "section": "math",
-        "question": "A pitcher of juice is poured equally into 5 cups. Each cup gets 2.4 deciliters. Solve x ÷ 5 = 2.4 for the amount x in the pitcher.",
+        "question": "Tom walks 0.6 kilometer on each lap of a track. He has walked 2.7 kilometers in all. Solve 0.6x = 2.7 for the number of laps x.",
         "choices": {
-          "A": "x = 7.4",
-          "B": "x = 0.48",
-          "C": "x = 12",
-          "D": "x = 2.9"
+          "A": "x = 3.3",
+          "B": "x = 1.62",
+          "C": "x = 4.5",
+          "D": "x = 2.1"
         },
         "correctAnswer": "C",
-        "explanation": "The pitcher holds 12 deciliters.",
+        "explanation": "Divide both sides by 0.6. 2.7 ÷ 0.6 = 4.5.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "medium",
         "steps": [
-          "The equation divides x by 5, so multiply both sides by 5.",
-          "x ÷ 5 × 5 = 2.4 × 5.",
-          "2.4 × 5 = 12.",
-          "So x = 12."
+          "The equation multiplies x by 0.6, so divide both sides by 0.6.",
+          "0.6x ÷ 0.6 = 2.7 ÷ 0.6.",
+          "2.7 ÷ 0.6 is the same as 27 ÷ 6.",
+          "27 ÷ 6 = 4.5.",
+          "So x = 4.5."
         ],
-        "check": "Check: 12 ÷ 5 = 2.4, which is the amount in each cup.",
+        "check": "Check: put 4.5 back in. 0.6 × 4.5 = 2.7, which matches.",
         "mistakes": {
-          "A": "7.4 comes from adding 5 and 2.4.",
-          "B": "2.4 ÷ 5 = 0.48 divides again. Undo ÷ 5 by multiplying by 5."
+          "A": "2.7 + 0.6 = 3.3 adds. Undo multiplying by dividing.",
+          "B": "2.7 × 0.6 = 1.62 multiplies. Undo multiplying by dividing.",
+          "D": "2.7 - 0.6 = 2.1 subtracts. Undo multiplying by dividing."
         }
       },
       {
         "id": "4-5-q56",
         "section": "math",
-        "question": "Solve 1/2 = x ÷ 6.",
+        "question": "Solve 1/2 = x ÷ 5.",
         "choices": {
-          "A": "x = 3",
-          "B": "x = 12",
-          "C": "x = 1/12",
-          "D": "x = 13/2"
+          "A": "x = 5/2",
+          "B": "x = 10",
+          "C": "x = 1/10",
+          "D": "x = 11/2"
         },
         "correctAnswer": "A",
-        "explanation": "Multiply both sides by 6. 1/2 × 6 = 3.",
+        "explanation": "Multiply both sides by 5. 1/2 × 5 = 5/2.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
-          "The variable is on the right. The equation divides x by 6, so multiply both sides by 6.",
-          "1/2 × 6 = x ÷ 6 × 6.",
-          "1/2 × 6 = 3.",
-          "So x = 3."
+          "The variable is on the right. The equation divides x by 5, so multiply both sides by 5.",
+          "1/2 × 5 = x ÷ 5 × 5.",
+          "1/2 × 5 = 5/2.",
+          "So x = 5/2."
         ],
-        "check": "Check: put 3 back in. 3 ÷ 6 = 1/2, which matches the left side.",
+        "check": "Check: put 5/2 back in. 5/2 ÷ 5 = 1/2, which matches the left side.",
         "mistakes": {
-          "B": "6 ÷ 1/2 = 12 divides 6 by the fraction. Multiply 1/2 by 6 instead.",
-          "C": "1/2 ÷ 6 = 1/12 divides again. Undo ÷ 6 by multiplying by 6.",
-          "D": "13/2 comes from adding 6 and 1/2."
+          "B": "5 ÷ (1/2) = 10 divides 5 by the fraction. Multiply 1/2 by 5 instead.",
+          "C": "1/2 ÷ 5 = 1/10 divides again. Undo ÷ 5 by multiplying by 5.",
+          "D": "11/2 comes from adding 5 and 1/2."
         }
       },
       {
@@ -7945,28 +7952,28 @@
       {
         "id": "4-5-q58",
         "section": "math",
-        "question": "Solve x ÷ 0.25 = 12.",
+        "question": "Solve x ÷ 0.25 = 3.6.",
         "choices": {
-          "A": "x = 12.25",
-          "B": "x = 0.3",
-          "C": "x = 48",
-          "D": "x = 3"
+          "A": "x = 3.85",
+          "B": "x = 14.4",
+          "C": "x = 0.09",
+          "D": "x = 0.9"
         },
         "correctAnswer": "D",
-        "explanation": "Multiply both sides by 0.25. 12 × 0.25 = 3.",
+        "explanation": "Multiply both sides by 0.25. 3.6 × 0.25 = 0.9.",
         "standard": "MA.6.AR.2.4",
         "difficulty": "hard",
         "steps": [
           "The equation divides x by 0.25, so multiply both sides by 0.25.",
-          "x ÷ 0.25 × 0.25 = 12 × 0.25.",
-          "12 × 0.25 = 3, because a quarter of 12 is 3.",
-          "So x = 3."
+          "x ÷ 0.25 × 0.25 = 3.6 × 0.25.",
+          "3.6 × 0.25 = 0.9, because a quarter of 3.6 is 0.9.",
+          "So x = 0.9."
         ],
-        "check": "Check: put 3 back in. 3 ÷ 0.25 = 12, which matches.",
+        "check": "Check: put 0.9 back in. 0.9 ÷ 0.25 = 3.6, which matches.",
         "mistakes": {
-          "A": "12.25 comes from adding 12 and 0.25.",
-          "B": "12 × 0.25 = 3, not 0.3. Count the decimal places again.",
-          "C": "12 ÷ 0.25 = 48 divides the wrong number. Undo ÷ 0.25 by multiplying by 0.25."
+          "A": "3.85 comes from adding 3.6 and 0.25.",
+          "B": "3.6 ÷ 0.25 = 14.4 divides the wrong number. Undo ÷ 0.25 by multiplying by 0.25.",
+          "C": "3.6 × 0.25 = 0.9, not 0.09. Count the decimal places again."
         }
       },
       {
@@ -9256,7 +9263,7 @@
         "difficulty": "medium",
         "steps": [
           "The symbol < means less than.",
-          "The number is -2, with nothing after the symbol to include it.",
+          "The symbol < has no line under it, so -2 itself is not included.",
           "So the words are: x is less than -2.",
           "So the answer is \"x is less than -2\"."
         ],
@@ -9321,10 +9328,10 @@
       {
         "id": "4-6-q49",
         "section": "math",
-        "question": "Which situation matches n >= 4.5?",
+        "question": "Let n be the cups of milk a recipe needs. Which situation matches n >= 4.5?",
         "choices": {
           "A": "A recipe needs less than 4.5 cups of milk",
-          "B": "A recipe needs fewer than 4.5 cups of milk",
+          "B": "A recipe needs more than 4.5 cups of milk",
           "C": "A recipe needs at most 4.5 cups of milk",
           "D": "A recipe needs at least 4.5 cups of milk"
         },
@@ -9340,7 +9347,8 @@
         ],
         "check": "Check: 4.5 cups should be allowed, and 4.5 >= 4.5 is true. So the situation must allow exactly 4.5 or more.",
         "mistakes": {
-          "B": "Fewer than means less than, which is <.",
+          "A": "Less than 4.5 does not include 4.5, so it is <.",
+          "B": "More than 4.5 does not include exactly 4.5, so it is >.",
           "C": "At most means 4.5 or less, which is <=."
         }
       },
@@ -9531,7 +9539,7 @@
       {
         "id": "4-6-q57",
         "section": "math",
-        "question": "Which situation matches x <= -3?",
+        "question": "Let t be the temperature in degrees. Which situation matches t <= -3?",
         "choices": {
           "A": "The temperature is below -3 degrees",
           "B": "The temperature is at least -3 degrees",
@@ -9539,7 +9547,7 @@
           "D": "The temperature is at most -3 degrees"
         },
         "correctAnswer": "D",
-        "explanation": "x <= -3 means x is -3 or colder, which is at most -3.",
+        "explanation": "t <= -3 means t is -3 or colder, which is at most -3.",
         "standard": "MA.6.AR.1.2",
         "difficulty": "medium",
         "steps": [
@@ -10837,7 +10845,7 @@
       {
         "id": "4-7-q46",
         "section": "math",
-        "question": "The graph of x >= -2 has a closed circle at -2 and is shaded to the right. The number line shown runs from -5 to 5. How many integers on that line are shaded?",
+        "question": "The graph of x >= -2 has a closed circle at -2 and is shaded to the right. The number line runs from -5 to 5. How many integers on that line are shaded?",
         "choices": {
           "A": "6",
           "B": "7",
@@ -11100,28 +11108,28 @@
       {
         "id": "4-7-q56",
         "section": "math",
-        "question": "A graph shows an open circle at -2 and shading to the left. Which inequality is it?",
+        "question": "Which description matches the number line graph of y < 4?",
         "choices": {
-          "A": "x < -2",
-          "B": "x <= -2",
-          "C": "x < 2",
-          "D": "x > -2"
+          "A": "An open circle at 4 with shading to the left",
+          "B": "A closed circle at 4 with shading to the left",
+          "C": "An open circle at 4 with shading to the right",
+          "D": "A closed circle at 4 with shading to the right"
         },
         "correctAnswer": "A",
-        "explanation": "Open circle at -2 and shading left is x < -2.",
+        "explanation": "y < 4 means numbers smaller than 4, not including 4. That is an open circle at 4 with shading to the left.",
         "standard": "MA.6.AR.1.2",
         "difficulty": "medium",
         "steps": [
-          "An open circle means the number is not included, so use < or >.",
-          "Shading to the left means smaller numbers, so use <.",
-          "The number is -2, so write x < -2.",
-          "So the answer is \"x < -2\"."
+          "The symbol < has no line under it, so 4 is not included. Use an open circle.",
+          "Less than means smaller numbers, so shade to the left.",
+          "So the graph has an open circle at 4 with shading to the left.",
+          "So the answer is \"An open circle at 4 with shading to the left\"."
         ],
-        "check": "Check: -3 is shaded, and -3 < -2 is true. -2 is not shaded, and -2 < -2 is false.",
+        "check": "Check: 3 is in the shaded part and 3 < 4 is true. 4 is not shaded, and 4 < 4 is false, which an open circle shows.",
         "mistakes": {
-          "B": "An open circle means -2 is not included, so there is no line under the symbol.",
-          "C": "The circle is at -2, not 2.",
-          "D": "Shading to the left means smaller numbers, so the symbol is <."
+          "B": "A closed circle includes 4, which needs the symbol <=.",
+          "C": "Shading to the right shows bigger numbers, which is >.",
+          "D": "A closed circle and shading to the right is y >= 4."
         }
       },
       {
