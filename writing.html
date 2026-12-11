@@ -173,6 +173,7 @@
                         '<div class="model hidden" id="model-'+p.id+'">'+esc(p.model)+'</div>' +
                         '<h4 style="margin:.8rem 0 .3rem;">📊 Writing Coach — check my essay &amp; how to improve</h4>' +
                         '<button class="pbtn" data-help="'+p.id+'" style="background:#f0c14b;color:#222;margin-right:.5rem">🙋 I need help</button>' +
+                        '<button class="pbtn" data-show="'+p.id+'" style="background:#2F6BFF;color:#fff;margin-right:.5rem">✏️ Show me how</button>' +
                         '<button class="pbtn" data-coach="'+p.id+'">Check my essay</button>' +
                         '<div class="coach hidden" id="help-'+p.id+'" style="border:2px solid #f0c14b"></div>' +
                         '<div class="coach hidden" id="coach-'+p.id+'"></div>' +
@@ -316,6 +317,51 @@
                 SAY['help'+pid] = lines.join('\n\n');
                 readAloud('help'+pid);
             }
+            // ---- "Show me how": the helper pops up with a writing board, writes ONE example sentence and says why. The child then writes their own. ----
+            var boardRun = 0;
+            function closeBoard(){ boardRun++; stopVoice(); var o = document.getElementById('coach-board'); if (o) o.remove(); }
+            function showMeHow(pid){
+                var pr = (d.prompts||[]).filter(function(x){return x.id===pid;})[0]; if (!pr || !pr.model) return;
+                var EXPO = pr.mode==='expository', ta = document.getElementById('ta-'+pid), text = ((ta&&ta.value)||'').trim();
+                var mine = text.split(/\n\s*\n/).map(function(s){return s.trim();}).filter(Boolean);
+                var model = pr.model.split(/\n\s*\n/).map(function(s){return s.trim();}).filter(Boolean);
+                var k = mine.length; if (k && mine[k-1].split(/\s+/).length < 40) k--;       // still inside a short paragraph
+                k = Math.min(k, model.length-1);
+                var sents = model[k].replace(/([.!?]["”’]?)\s+(?=[A-Z“"])/g, '$1\u0001').split('\u0001').map(function(s){return s.trim();}).filter(Boolean);
+                var part, sentence, why;
+                if (k === 0) {
+                    part = 'the first paragraph'; sentence = sents[sents.length-1];
+                    why = ['It answers the question in the prompt in one sentence.', EXPO ? 'It tells the reader the points I will explain. It does not pick a side.' : 'It picks ONE side, so the reader knows what I will prove.', 'Everything else in my essay will connect back to it.'];
+                } else if (k === model.length-1) {
+                    part = 'the conclusion'; sentence = sents[0];
+                    why = ['It says my main idea again, in new words.', 'It adds no new facts. A conclusion only wraps up.'];
+                } else {
+                    part = 'body paragraph ' + k; sentence = sents.filter(function(s){ return /source|according to|passage/i.test(s); })[0] || sents[0];
+                    why = ['It names the source, so the reader knows where the fact came from. That is called citing.', 'It is in my own words. I did not copy the source.', 'My next sentence will explain why this fact matters.'];
+                }
+                closeBoard(); var run = ++boardRun;
+                var o = document.createElement('div'); o.id = 'coach-board';
+                o.innerHTML = '<style>#coach-board{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;align-items:flex-end;justify-content:center;gap:.4rem;padding:.6rem;background:linear-gradient(transparent,rgba(16,32,63,.55) 35%);pointer-events:none}' +
+                    '#coach-board .guy{width:150px;height:150px;flex:0 0 auto;animation:cbUp .55s cubic-bezier(.2,1.4,.4,1) both;pointer-events:auto}' +
+                    '#coach-board .wb{pointer-events:auto;position:relative;flex:1 1 auto;max-width:560px;background:#fff;border:6px solid #10203F;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.35);padding:.8rem .9rem 1rem;animation:cbUp .5s .1s ease-out both;max-height:70vh;overflow:auto}' +
+                    '#coach-board .wb h4{margin:0 2rem .4rem 0;color:#10203F;font-size:1rem}#coach-board .ink{font-family:"Comic Sans MS","Marker Felt","Bradley Hand",cursive;font-size:1.12rem;line-height:1.5;color:#1d3fbf;min-height:3.2em;user-select:none;-webkit-user-select:none}' +
+                    '#coach-board .ink:after{content:"";display:inline-block;width:.5em;height:1em;background:#FF7A1A;margin-left:2px;vertical-align:-2px;animation:cbBlink .7s steps(2) infinite}#coach-board .ink.done:after{display:none}' +
+                    '#coach-board .why{margin:.5rem 0 0;padding-left:1.1rem;font-size:.95rem;line-height:1.45}#coach-board .why li{opacity:0;transition:opacity .5s}#coach-board .why li.on{opacity:1}' +
+                    '#coach-board .turn{margin-top:.6rem;background:#fff8e1;border-radius:8px;padding:.5rem .6rem;font-weight:700;opacity:0;transition:opacity .5s}#coach-board .turn.on{opacity:1}' +
+                    '#coach-board .x{position:absolute;top:.35rem;right:.45rem;border:0;background:#10203F;color:#fff;border-radius:999px;width:2rem;height:2rem;font-size:1rem;cursor:pointer}' +
+                    '@keyframes cbUp{from{transform:translateY(120%);opacity:0}to{transform:none;opacity:1}}@keyframes cbBlink{50%{opacity:0}}@media(max-width:520px){#coach-board .guy{width:118px;height:118px;margin-right:-.6rem}}</style>' +
+                    '<img class="guy" src="img/coach.png" alt="Your writing helper">' +
+                    '<div class="wb" role="dialog" aria-label="Writing board"><button class="x" type="button" aria-label="Close">✕</button><h4>✏️ Watch how I write ' + esc(part) + '</h4><div class="ink"></div>' +
+                    '<div style="margin-top:.5rem;font-weight:700;color:#10203F">I wrote it this way because:</div><ul class="why">' + why.map(function(w){ return '<li>'+esc(w)+'</li>'; }).join('') + '</ul>' +
+                    '<div class="turn">Now it is your turn. Do not copy my sentence. Write your OWN sentence in your essay box.</div></div>';
+                document.body.appendChild(o);
+                o.querySelector('.x').addEventListener('click', closeBoard);
+                var ink = o.querySelector('.ink'), i = 0;
+                (function type(){ if (run !== boardRun) return; i += 2; ink.textContent = sentence.slice(0, i); if (i < sentence.length) setTimeout(type, 55); else { ink.classList.add('done'); reveal(0); } })();
+                function reveal(n){ if (run !== boardRun) return; var li = o.querySelectorAll('.why li'); if (n < li.length) { li[n].classList.add('on'); setTimeout(function(){ reveal(n+1); }, 1400); } else o.querySelector('.turn').classList.add('on'); }
+                SAY['board'+pid] = 'Watch how I write ' + part + '.\n\nI will write: ' + sentence + '\n\nI wrote it this way because: ' + why.join(' ') + '\n\nNow it is your turn. Do not copy my sentence. Write your own sentence in your essay box.';
+                readAloud('board'+pid);
+            }
             function renderCoach(pid){
                 var ta = document.getElementById('ta-'+pid);
                 var box = document.getElementById('coach-'+pid);
@@ -346,6 +392,7 @@
                 box.classList.remove('hidden');
                 box.innerHTML = hh;
             }
+            document.querySelectorAll('[data-show]').forEach(function(b){ b.addEventListener('click', function(){ showMeHow(b.getAttribute('data-show')); }); });
             document.querySelectorAll('[data-help]').forEach(function(b){ b.addEventListener('click', function(){ helpMe(b.getAttribute('data-help')); }); });
             document.querySelectorAll('[data-coach]').forEach(function(b){
                 b.addEventListener('click', function(){ renderCoach(b.getAttribute('data-coach')); });
