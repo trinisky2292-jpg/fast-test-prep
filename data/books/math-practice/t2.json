@@ -8086,26 +8086,27 @@
       {
         "id": "2-9-q1",
         "section": "math",
-        "question": "A town is 2.5 meters below sea level. Which number shows its elevation?",
+        "question": "A dock is 7.5 meters below sea level. Which number shows its elevation?",
         "choices": {
-          "A": "-2.5",
-          "B": "2.5",
+          "A": "-7.5",
+          "B": "7.5",
           "C": "0",
-          "D": "-25"
+          "D": "-75"
         },
         "correctAnswer": "A",
-        "explanation": "Below sea level means less than zero, so the number is negative: -2.5.",
+        "explanation": "Below sea level means less than zero, so the number is negative: -7.5.",
         "standard": "MA.6.NSO.1.2",
         "difficulty": "easy",
         "steps": [
           "Sea level is 0.",
           "'Below' sea level means below zero, so the number is negative.",
-          "The distance is 2.5 meters, so the elevation is -2.5."
+          "The distance is 7.5 meters, so the elevation is -7.5."
         ],
-        "check": "Check: -2.5 is 2.5 steps to the left of 0, and left of 0 means below sea level.",
+        "check": "Check: -7.5 is 7.5 steps to the left of 0, and left of 0 means below sea level.",
         "mistakes": {
-          "B": "2.5 has the right size but the wrong sign. Below sea level is below zero, so it is negative.",
-          "C": "0 is sea level itself. The town is 2.5 meters away from it."
+          "B": "7.5 has the right size but the wrong sign. Below sea level is below zero, so it is negative.",
+          "C": "0 is sea level itself. The dock is 7.5 meters away from it.",
+          "D": "-75 moves the decimal point. The dock is 7.5 meters below sea level, not 75."
         }
       },
       {
@@ -8130,6 +8131,7 @@
         "check": "Check: -3 1/2 is less than 0, and she owes money, so the sign fits the story.",
         "mistakes": {
           "A": "3 1/2 has the right size but the wrong sign. Owing money is less than zero, so it is negative.",
+          "B": "-1/2 keeps only the fraction and leaves out the 3 whole dollars.",
           "D": "0 would mean she owes nothing."
         }
       },
@@ -8156,7 +8158,8 @@
         "check": "Check: 3/4 + (-3/4) = 0, and opposites always add to 0.",
         "mistakes": {
           "B": "3/4 is the number itself. The opposite is on the other side of 0.",
-          "C": "4/3 flips the fraction upside down. The opposite changes the sign, not the fraction."
+          "C": "4/3 flips the fraction upside down. The opposite changes the sign, not the fraction.",
+          "D": "-4/3 flips the fraction and also changes the sign. The opposite changes only the sign."
         }
       },
       {
@@ -8180,30 +8183,34 @@
         ],
         "check": "Check: -6.5 + 6.5 = 0, so the two numbers are opposites.",
         "mistakes": {
-          "B": "-6.5 is the number itself. The opposite is on the other side of 0."
+          "B": "-6.5 is the number itself. The opposite is on the other side of 0.",
+          "C": "0.65 moves the decimal point. The opposite keeps the digits 6.5 and changes only the sign.",
+          "D": "-0.65 moves the decimal point and keeps the negative sign. The opposite of -6.5 is 6.5."
         }
       },
       {
         "id": "2-9-q5",
         "section": "math",
-        "question": "Ruth's bank balance is 0 dollars. What does the 0 mean?",
+        "question": "Jo's weight change this month is 0 pounds. A gain is positive and a loss is negative. What does the 0 mean?",
         "choices": {
-          "A": "She owes the bank 1 dollar",
-          "B": "She has 100 dollars",
-          "C": "Her account is closed forever",
-          "D": "She has no money and she owes no money"
+          "A": "She lost 1 pound",
+          "B": "She gained 10 pounds",
+          "C": "She now weighs 0 pounds",
+          "D": "Her weight did not change"
         },
         "correctAnswer": "D",
-        "explanation": "A balance of 0 is the middle point between having money and owing money.",
+        "explanation": "A change of 0 is the middle point between a gain and a loss, so nothing changed.",
         "standard": "MA.6.NSO.1.2",
         "difficulty": "easy",
         "steps": [
-          "Positive balances mean you have money. Negative balances mean you owe money.",
-          "0 is neither one.",
-          "So a balance of 0 means she has no money and she owes no money."
+          "A gain is positive. A loss is negative.",
+          "0 is neither a gain nor a loss.",
+          "So a change of 0 means her weight did not change."
         ],
-        "check": "Check: any amount above 0 or below 0 would mean she has some money or some debt, and 0 is neither.",
-        "mistakes": {}
+        "check": "Check: any gain would be above 0 and any loss would be below 0. The change is exactly 0, so her weight stayed the same.",
+        "mistakes": {
+          "C": "0 is the change, not her weight. A change of 0 means the weight stayed the same."
+        }
       },
       {
         "id": "2-9-q6",
@@ -8225,7 +8232,10 @@
           "0 is neither, so the boat is exactly at sea level."
         ],
         "check": "Check: if the boat were 1 foot higher the elevation would be 1, and 1 foot lower would be -1, so only 0 means exactly at sea level.",
-        "mistakes": {}
+        "mistakes": {
+          "C": "0 is not the bottom of the sea. The sea floor is far below sea level, so it would be a negative number.",
+          "D": "0 does not mean there is nothing there. On an elevation scale, 0 is the level of the sea."
+        }
       },
       {
         "id": "2-9-q7",
@@ -8248,7 +8258,8 @@
         ],
         "check": "Check: going back 4 yards is the opposite of a gain of 4 yards, and its number is -4.",
         "mistakes": {
-          "A": "A gain is positive. -4 has a negative sign, so it is a loss."
+          "A": "A gain is positive. -4 has a negative sign, so it is a loss.",
+          "D": "40 yards is ten times too far. The play shows -4, a loss of 4 yards."
         }
       },
       {
@@ -8272,7 +8283,8 @@
         ],
         "check": "Check: buying something makes your money go down, and a negative number goes down from zero.",
         "mistakes": {
-          "A": "Money coming in is positive. The negative sign means money going out."
+          "A": "Money coming in is positive. The negative sign means money going out.",
+          "B": "-12.75 is the size of the purchase, not the money left. The statement shows what went out."
         }
       },
       {
@@ -8297,7 +8309,8 @@
         "check": "Check: 1 3/4 + (-1 3/4) = 0.",
         "mistakes": {
           "B": "1 3/4 is the same spot as point A. The opposite is on the other side of 0.",
-          "C": "-3 1/2 is twice as far from 0. The opposite is the same distance from 0."
+          "C": "-3 1/2 is twice as far from 0. The opposite is the same distance from 0.",
+          "D": "-3/4 leaves out the whole number 1. The opposite of 1 3/4 is -1 3/4."
         }
       },
       {
@@ -8322,7 +8335,9 @@
         ],
         "check": "Check: count from -1.5 to 0 (1.5 units), then from 0 to 1.5 (1.5 more units). That is 3 units.",
         "mistakes": {
-          "A": "1.5 units is only the distance from 0 to one point. The two points are on opposite sides of 0."
+          "A": "1.5 units is only the distance from 0 to one point. The two points are on opposite sides of 0.",
+          "C": "0 is what you get by putting -1.5 and 1.5 together. The question asks how far apart the points are, which is 1.5 + 1.5.",
+          "D": "A distance is never negative. The points are 3 units apart."
         }
       },
       {
@@ -8352,25 +8367,27 @@
       {
         "id": "2-9-q12",
         "section": "math",
-        "question": "Dan owes 8.50 dollars. Eva owes 5.25 dollars. Which describes the lower balance?",
+        "question": "Kai owes 6.40 dollars. Lu owes 6.04 dollars. Which describes the lower balance?",
         "choices": {
-          "A": "Eva, at -5.25",
+          "A": "Lu, at -6.04",
           "B": "They are the same",
-          "C": "Eva, at 5.25",
-          "D": "Dan, at -8.50"
+          "C": "Lu, at 6.04",
+          "D": "Kai, at -6.40"
         },
         "correctAnswer": "D",
-        "explanation": "Dan owes more, so his balance, -8.50, is farther left on the number line and is lower.",
+        "explanation": "Kai owes more, so his balance, -6.40, is farther left on the number line and is lower.",
         "standard": "MA.6.NSO.1.2",
         "difficulty": "medium",
         "steps": [
-          "Debts are negative: Dan is -8.50 and Eva is -5.25.",
-          "On a number line, -8.50 is farther left than -5.25.",
-          "The farther left number is lower, so the lower balance is Dan, at -8.50."
+          "Debts are negative: Kai is -6.40 and Lu is -6.04.",
+          "On a number line, -6.40 is farther left than -6.04.",
+          "The farther left number is lower, so the lower balance is Kai, at -6.40."
         ],
-        "check": "Check: owing more money leaves you worse off, so the person who owes more has the lower balance.",
+        "check": "Check: to get back to 0, Kai must pay 6.40 dollars and Lu must pay 6.04 dollars, so Kai is deeper in debt.",
         "mistakes": {
-          "A": "-5.25 is closer to 0, so it is the higher balance."
+          "A": "-6.04 is closer to 0, so it is the higher balance.",
+          "B": "6.40 and 6.04 use the same digits, but they are not the same amount. 6.40 is greater than 6.04.",
+          "C": "This treats the debt as the positive number 6.04. A debt is negative, and the person who owes more has the lower balance."
         }
       },
       {
@@ -8395,6 +8412,7 @@
         "check": "Check: 12 and -12 are the same distance from 0 on opposite sides, just like the bird and fish.",
         "mistakes": {
           "B": "The fish is below sea level, so its number must be negative.",
+          "C": "0 is sea level itself. The fish is 12 feet below sea level, so it is at -12.",
           "D": "The bird is above sea level, so its number is positive."
         }
       },
@@ -8419,7 +8437,8 @@
         ],
         "check": "Check: write each situation as a number. A fall of 5/8 is -5/8, and a rise of 5/8 would be 5/8.",
         "mistakes": {
-          "A": "A rise is positive. The negative sign means a fall."
+          "A": "A rise is positive. The negative sign means a fall.",
+          "C": "-5/8 is a change in the price, not the price itself. The negative sign shows the price went down."
         }
       },
       {
@@ -8443,7 +8462,8 @@
         ],
         "check": "Check: a rise of 1.5 meters is written +1.5, and a drop of 1.5 meters would be -1.5.",
         "mistakes": {
-          "B": "A drop is negative. +1.5 is positive, so it shows a rise."
+          "B": "A drop is negative. +1.5 is positive, so it shows a rise.",
+          "D": "15 drops the decimal point. +1.5 is 1.5 meters, not 15."
         }
       },
       {
@@ -8467,7 +8487,9 @@
         ],
         "check": "Check: -3 is 3 steps left of 0, and left on a timeline means earlier.",
         "mistakes": {
-          "A": "After 0 is positive. -3 is negative, so it is before."
+          "A": "After 0 is positive. -3 is negative, so it is before.",
+          "B": "This ignores the negative sign. Year 3 would be written 3, not -3.",
+          "D": "-3 tells where a time is compared with 0. It does not tell how long the school was open."
         }
       },
       {
@@ -8492,7 +8514,8 @@
         "check": "Check: -7 is 7 steps left of 0, and left means earlier.",
         "mistakes": {
           "B": "Before the launch is negative. 7 would mean after.",
-          "C": "0 is the moment of launch itself."
+          "C": "0 is the moment of launch itself.",
+          "D": "-70 is ten times too big. 7 seconds before the launch is -7."
         }
       },
       {
@@ -8515,7 +8538,9 @@
           "So 0 days is the day of the play itself."
         ],
         "check": "Check: -1 would be the day before and 1 the day after, so only 0 is the day itself.",
-        "mistakes": {}
+        "mistakes": {
+          "D": "0 does not mean nothing happened. On this timeline, 0 marks the day of the play."
+        }
       },
       {
         "id": "2-9-q19",
@@ -8539,7 +8564,8 @@
         "check": "Check: -3 is 3 steps below 0, and her score is 3 below par.",
         "mistakes": {
           "A": "Under par is below 0, so the number is negative.",
-          "B": "0 would mean she is exactly at par."
+          "B": "0 would mean she is exactly at par.",
+          "C": "-30 is ten times too big. 3 under par is -3."
         }
       },
       {
@@ -8563,7 +8589,8 @@
         ],
         "check": "Check: 1 floor up from the lobby is 1, so 1 floor down must be the opposite, -1.",
         "mistakes": {
-          "A": "Above the lobby is positive. -1 is negative, so it is below."
+          "A": "Above the lobby is positive. -1 is negative, so it is below.",
+          "B": "The lobby is floor 0. Floor -1 is a different floor."
         }
       },
       {
@@ -8587,7 +8614,9 @@
         ],
         "check": "Check: -2 3/4 + 2 3/4 = 0.",
         "mistakes": {
-          "A": "-2 3/4 is the number itself."
+          "A": "-2 3/4 is the number itself.",
+          "B": "3/4 leaves out the whole number 2 and the sign. The opposite of -2 3/4 is 2 3/4.",
+          "D": "-3/4 leaves out the whole number 2. It is not the opposite of -2 3/4."
         }
       },
       {
@@ -8613,6 +8642,7 @@
         "check": "Check: from -0.8 to 0 is 0.8 and from 0 to 0.8 is 0.8. 0.8 + 0.8 = 1.6.",
         "mistakes": {
           "A": "These two numbers are 3.2 units apart, not 1.6.",
+          "C": "0.8 and 0.8 are the same number. Opposites are on different sides of 0, so one is negative.",
           "D": "0 and 1.6 are 1.6 units apart, but they are not opposites."
         }
       },
@@ -8637,7 +8667,8 @@
         ],
         "check": "Check: line up the decimals as 4.50, 4.05 and 0.45. The first one is clearly the biggest, so Ana owes the most.",
         "mistakes": {
-          "A": "4.05 has more digits but 4.5 is larger. Ben owes less than Ana."
+          "A": "4.05 has more digits but 4.5 is larger. Ben owes less than Ana.",
+          "D": "4.5, 4.05 and 0.45 use the same digits, but the digits are in different places, so the amounts are different."
         }
       },
       {
@@ -8686,7 +8717,9 @@
         ],
         "check": "Check: from -3 to 0 is 3 steps, and from 0 to 3 is 3 steps. The steps match.",
         "mistakes": {
-          "B": "-1 1/2 is halfway between P and 0, not between P and Q."
+          "B": "-1 1/2 is halfway between P and 0, not between P and Q.",
+          "C": "1 1/2 is halfway between 0 and Q, not between P and Q.",
+          "D": "3 is point Q itself. Halfway between -3 and 3 is the middle, not an end."
         }
       },
       {
@@ -8710,7 +8743,8 @@
         ],
         "check": "Check: temperatures below 0 are below freezing and temperatures above 0 are above freezing. 0 sits right between.",
         "mistakes": {
-          "B": "0 is to the right of -2.5, so it is warmer."
+          "B": "0 is to the right of -2.5, so it is warmer.",
+          "C": "0 degrees is a real temperature. It is the point where water freezes, not 'no temperature'."
         }
       },
       {
@@ -8735,32 +8769,35 @@
         "check": "Check: -1 1/4 is below 0, and a loss moves the price down.",
         "mistakes": {
           "A": "1 1/4 has the wrong sign. A loss is negative.",
-          "B": "-1/4 leaves out the whole dollar."
+          "B": "-1/4 leaves out the whole dollar.",
+          "D": "1/4 leaves out the whole dollar and the negative sign. A loss of 1 1/4 dollars is -1 1/4."
         }
       },
       {
         "id": "2-9-q28",
         "section": "math",
-        "question": "A mountain peak is 3.2 kilometers above sea level and a trench is 3.2 kilometers below sea level. Which number shows the trench?",
+        "question": "A depth map shows a trench floor at -3.2 kilometers and a bay floor at -2.3 kilometers. Which spot is deeper?",
         "choices": {
-          "A": "3.2",
-          "B": "-3.2",
-          "C": "0",
-          "D": "6.4"
+          "A": "The bay, at -2.3",
+          "B": "The trench, at -3.2",
+          "C": "The trench, at 3.2",
+          "D": "They are equally deep"
         },
         "correctAnswer": "B",
-        "explanation": "Below sea level is negative, so the trench is at -3.2.",
+        "explanation": "Deeper means farther below sea level. -3.2 is farther left than -2.3, so the trench is deeper.",
         "standard": "MA.6.NSO.1.2",
         "difficulty": "medium",
         "steps": [
-          "The peak is above sea level, so it is 3.2.",
-          "The trench is below sea level, so its number is negative.",
-          "The trench is at -3.2."
+          "Both floors are below sea level, so both numbers are negative.",
+          "-3.2 is 3.2 units left of 0 and -2.3 is 2.3 units left of 0.",
+          "The number farther left is farther below sea level.",
+          "The deeper spot is the trench, at -3.2."
         ],
-        "check": "Check: 3.2 and -3.2 are opposites, and the peak and trench are the same distance from sea level on opposite sides.",
+        "check": "Check: -3.2 is 3.2 kilometers down and -2.3 is only 2.3 kilometers down, and 3.2 is greater than 2.3.",
         "mistakes": {
-          "A": "3.2 would be above sea level. The trench is below.",
-          "D": "6.4 is how far apart they are, not the trench's elevation."
+          "A": "-2.3 is closer to 0, so it is not as deep. Deeper means farther from 0.",
+          "C": "3.2 has lost its negative sign. The trench floor is below sea level, so it is -3.2.",
+          "D": "3.2 and 2.3 use the same digits, but they are not the same distance from 0."
         }
       },
       {
@@ -8785,7 +8822,8 @@
         "check": "Check: -2.5 + 2.5 = 0, which is true for any pair of opposites.",
         "mistakes": {
           "A": "-2.5 and 2.5 have different signs, so they are not equal.",
-          "B": "-2.5 is left of 2.5, so Priya's score is lower."
+          "B": "-2.5 is left of 2.5, so Priya's score is lower.",
+          "C": "2.5 is a rational number. It can be written as the fraction 5/2."
         }
       },
       {
@@ -8855,7 +8893,8 @@
         ],
         "check": "Check: -1.5 is 1.5 steps left of 0, and left means colder.",
         "mistakes": {
-          "A": "1.5 has the wrong sign. Cooling is a drop, so it is negative."
+          "A": "1.5 has the wrong sign. Cooling is a drop, so it is negative.",
+          "D": "-15 drops the decimal point. The water cooled by 1.5 degrees, not 15."
         }
       },
       {
@@ -8879,6 +8918,8 @@
         ],
         "check": "Check: 2.5 + (-2.5) = 0.",
         "mistakes": {
+          "A": "0.25 is 2.5 with the decimal point moved. Opposites have the same digits and different signs.",
+          "B": "-2.5 and -5 are both left of 0. Opposites are on opposite sides of 0.",
           "D": "These two are the same number, not opposites."
         }
       },
@@ -8903,7 +8944,9 @@
         ],
         "check": "Check: opposites are always the same distance from 0, so the two answers should match, and they do.",
         "mistakes": {
-          "A": "7 units is the distance between the two points. Each point is only half of that from 0."
+          "A": "7 units is the distance between the two points. Each point is only half of that from 0.",
+          "B": "0 is the point the distance is measured from. Each point is 3.5 units away from it.",
+          "D": "A distance is never negative. The point at -3.5 is 3.5 units from 0."
         }
       },
       {
@@ -8978,7 +9021,8 @@
         ],
         "check": "Check: the opposite of -3/5 is 3/5, which would be the same distance on the right side.",
         "mistakes": {
-          "A": "Right of 0 is positive. This point is on the left."
+          "A": "Right of 0 is positive. This point is on the left.",
+          "C": "-5/3 flips the fraction. The point is 3/5 of a unit from 0, so the number is -3/5."
         }
       },
       {
@@ -9002,7 +9046,9 @@
         ],
         "check": "Check: -1 is 1/2 unit to the right of -1 1/2, because 1 1/2 minus 1 is 1/2.",
         "mistakes": {
-          "A": "-2 is 1/2 unit to the left of Rosa's point, not the right."
+          "A": "-2 is 1/2 unit to the left of Rosa's point, not the right.",
+          "B": "1 is positive, but Sam's point is still left of 0. 1/2 unit right of -1 1/2 is -1.",
+          "D": "-1/2 is the size of the move. Sam's point is found by moving 1/2 unit from -1 1/2, not from 0."
         }
       },
       {
@@ -9025,7 +9071,11 @@
           "-2.5 is the farthest left, so the coldest day was Monday."
         ],
         "check": "Check: only Monday and Wednesday are below 0, and -2.5 is farther below 0 than -0.5.",
-        "mistakes": {}
+        "mistakes": {
+          "A": "1.5 is above 0, so Tuesday was the warmest day, not the coldest.",
+          "B": "-0.5 is below 0, but -2.5 is farther left, so Monday was colder.",
+          "C": "0 is not the smallest number here. -2.5 and -0.5 are below 0."
+        }
       },
       {
         "id": "2-9-q40",
@@ -9047,7 +9097,11 @@
           "So she owes nothing and has nothing."
         ],
         "check": "Check: adding 20 dollars to -20 dollars gives 0, so the debt is paid and no extra money is left.",
-        "mistakes": {}
+        "mistakes": {
+          "A": "20 is what she owed before. Her balance is now 0, not 20.",
+          "B": "That was her old balance. A balance of 0 means she owes nothing.",
+          "C": "0 is to the right of -20, so she owes less now, not more."
+        }
       }
     ]
   }
