@@ -23,6 +23,11 @@
         .genre.literary { background:#1f3a5f; } .genre.poetry { background:#EC407A; } .genre.informational { background:#1f3a5f; } .genre.paired { background:#1f3a5f; }
         .set-card h3 { font-size:1.05rem; margin-bottom:.3rem; }
         .set-card .meta { font-size:.85rem; color:var(--light); margin-bottom:1rem; flex:1; }
+        .fulltest { background:#fff; border-radius:14px; padding:1.1rem 1.25rem; border-left:6px solid #1f3a5f; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+        .fulltest p { margin:.4rem 0 .9rem; }
+        .fulltest .go { display:flex; gap:.75rem; flex-wrap:wrap; }
+        .fulltest a.start { background:var(--primary); color:#fff; padding:.65rem 1.4rem; border-radius:50px; text-decoration:none; font-weight:700; }
+        .fulltest a.start.alt { background:#fff; color:#1f3a5f; border:2px solid #1f3a5f; }
         .set-card a.start { background:var(--primary); color:#fff; text-align:center; padding:.65rem 1rem; border-radius:50px; text-decoration:none; font-weight:700; }
         .empty { background:var(--white); border-radius:12px; padding:2rem; text-align:center; color:var(--light); }
         @media (max-width:480px){ header{flex-direction:column;align-items:stretch;} }
@@ -37,6 +42,11 @@
             <a class="home" href="index.html">&larr; Home</a>
         </header>
         <div class="intro">Read a story or article, then answer questions — just like the FAST test. Organized by the 3 reading skills the state tests (most important first). 📚</div>
+        <div class="cat fulltest">
+            <div class="cat-head"><h2>Full Reading Practice Test</h2><span class="wt">36 questions · 6 passages · up to 120 minutes</span></div>
+            <p>The whole grade in one test, in the same mix as the state test. Every test is different.</p>
+            <div class="go"><a class="start" href="reading.html?test=full&mode=test">Real test (timed) →</a><a class="start alt" href="reading.html?test=full">Learn as you go →</a></div>
+        </div>
         <div id="cats"><div class="empty">Loading…</div></div>
     </div>
 
