@@ -114,7 +114,7 @@
                 var w = d.walkthrough;
                 var wh = '<div class="card"><h2>📘 Worked Example — a prompt from blank page to finished essay</h2>' +
                     '<div class="promptbox">'+esc(w.prompt||w.promptTitle||'')+'</div>';
-                (w.sources||[]).forEach(function(s){ wh += '<div class="src"><h4>📄 '+esc(s.title)+'</h4><p>'+esc(s.text)+'</p></div>'; });
+                (w.sources||[]).forEach(function(s){ wh += '<div class="src"><h4>📄 '+esc(s.title)+'</h4>'+paras(s.text)+'</div>'; });
                 wh += '<ul class="steps">' + (w.steps||[]).map(function(st){
                     return '<li><b>'+esc(st.title)+'</b><span>'+esc(st.think||'')+'</span>' + (st.example ? '<div class="model" style="margin-top:.4rem;background:#E8F5E9;">'+esc(st.example)+'</div>' : '') + '</li>';
                 }).join('') + '</ul>';
@@ -129,9 +129,9 @@
                 html += '<div class="card prompt-card"><h2>✍️ '+esc(p.title)+'</h2><div style="font-size:.85rem;font-weight:700;color:#0b6bcb;margin:-.2rem 0 .5rem">'+(p.mode==='expository'?'Explain essay (expository)':'Argue essay (argumentative)')+' · '+(p.sources||[]).length+' sources</div>' +
                     '<button class="pbtn" data-open="'+p.id+'">Open this writing prompt</button>' +
                     '<div class="hidden" id="body-'+p.id+'">' +
-                        (p.sources||[]).map(function(s){ return '<div class="src"><h4>📄 '+esc(s.title)+'</h4><p>'+esc(s.text)+'</p></div>'; }).join('') +
+                        (p.sources||[]).map(function(s){ return '<div class="src"><h4>📄 '+esc(s.title)+'</h4>'+paras(s.text)+'</div>'; }).join('') +
                         '<div class="promptbox">'+esc(p.prompt)+'</div>' +
-                        (p.planner ? '<div class="planner"><b>Plan it:</b> '+esc(p.planner.question||'')+'<br>'+(p.mode==='expository'?'Central idea: ':'One side: ')+esc(p.planner.sideA||'')+(p.mode==='expository'?'<br>Main points: ':' · Other side: ')+esc(p.planner.sideB||'')+(p.planner.hint?'<br>'+esc(p.planner.hint):'')+'</div>' : '') +
+                        (p.planner ? '<div class="planner"><b>Plan it:</b> '+esc(p.planner.question||'')+'<br>'+(p.mode==='expository'?'':'One side: ')+esc(p.planner.sideA||'')+(p.mode==='expository'?'<br>':' · Other side: ')+esc(p.planner.sideB||'')+(p.planner.hint?'<br>'+esc(p.planner.hint):'')+'</div>' : '') +
                         '<h4 style="margin:.6rem 0 .3rem;">Write your essay here:</h4>' +
                         '<textarea id="ta-'+p.id+'" placeholder="Start with your hook and your claim..."></textarea>' +
                         '<div class="wc" id="wc-'+p.id+'">0 words · saved automatically</div>' +
@@ -147,7 +147,8 @@
             });
             document.getElementById('content').innerHTML = html;
 
-            // Wire interactions
+            // Wire interactions (paras() is hoisted and used above)
+            function paras(x){ return String(x||'').split(/\s*(?=Paragraph \d+:)/).filter(Boolean).map(function(s){ var m=s.match(/^Paragraph (\d+):\s*([\s\S]*)$/); return m ? '<p style="margin:.5rem 0"><b style="color:#667;font-size:.8em">'+m[1]+'</b>&nbsp; '+esc(m[2])+'</p>' : '<p>'+esc(s)+'</p>'; }).join(''); }
             document.querySelectorAll('[data-open]').forEach(function(b){
                 b.addEventListener('click', function(){
                     var id=b.getAttribute('data-open'); var body=document.getElementById('body-'+id);
@@ -211,7 +212,7 @@
                     {name: RUBRIC[1] ? RUBRIC[1].domain : 'Development & Evidence', score:d2, tips:d2n},
                     {name: RUBRIC[2] ? RUBRIC[2].domain : 'Language & Conventions', score:d3, tips:d3n}
                 ];
-                return {words:words, total:d1+d2+d3, domains:domains};
+                return {words:words, total:d1+d2+d3, domains:domains, expo:EXPO};
             }
             function renderCoach(pid){
                 var ta = document.getElementById('ta-'+pid);
@@ -231,7 +232,7 @@
                     hh += '<div class="dom"><h4>'+esc(dom.name)+': '+dom.score+'/4</h4><div class="bar"><div class="fill" style="width:'+pct+'%"></div></div>';
                     if (dom.score>=4) { hh += '<div class="good">✅ Strong here!</div>'; }
                     else {
-                        var extra = (TIPS[dom.name]||[]);
+                        var extra = r.expo ? [] : (TIPS[dom.name]||[]);
                         var allTips = dom.tips.concat(extra).slice(0,4);
                         hh += '<ul class="tips">'+allTips.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';
                     }

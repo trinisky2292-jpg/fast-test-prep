@@ -11487,6 +11487,278 @@
             "open": true
           }
         }
+      },
+      {
+        "id": "4-7-q61",
+        "section": "math",
+        "question": "Graph the inequality x > 3 on the number line.",
+        "choices": {
+          "A": "An open circle at 3, with the arrow to the left",
+          "B": "An open circle at 3, with the arrow to the right",
+          "C": "A closed circle at 3, with the arrow to the right",
+          "D": "A closed circle at 3, with the arrow to the left"
+        },
+        "correctAnswer": "B",
+        "explanation": "The sign has no \"or equal to\" line, so the number itself is not a solution. Use an open circle. x is greater than 3, so the arrow points right, toward the larger numbers.",
+        "standard": "MA.6.AR.1.2",
+        "difficulty": "easy",
+        "steps": [
+          "Find 3 on the number line and place the circle there.",
+          "The sign has no \"or equal to\" line, so the number itself is not a solution. Use an open circle.",
+          "x is greater than 3, so the arrow points right, toward the larger numbers."
+        ],
+        "check": "Check: pick a number your arrow covers and put it in x > 3. It makes the inequality true.",
+        "interact": {
+          "kind": "ineq",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": {
+            "from": 3,
+            "dir": "right",
+            "open": true
+          }
+        }
+      },
+      {
+        "id": "4-7-q62",
+        "section": "math",
+        "question": "Graph the inequality x < 5 on the number line.",
+        "choices": {
+          "A": "An open circle at 5, with the arrow to the right",
+          "B": "A closed circle at 5, with the arrow to the left",
+          "C": "A closed circle at 5, with the arrow to the right",
+          "D": "An open circle at 5, with the arrow to the left"
+        },
+        "correctAnswer": "D",
+        "explanation": "The sign has no \"or equal to\" line, so the number itself is not a solution. Use an open circle. x is less than 5, so the arrow points left, toward the smaller numbers.",
+        "standard": "MA.6.AR.1.2",
+        "difficulty": "easy",
+        "steps": [
+          "Find 5 on the number line and place the circle there.",
+          "The sign has no \"or equal to\" line, so the number itself is not a solution. Use an open circle.",
+          "x is less than 5, so the arrow points left, toward the smaller numbers."
+        ],
+        "check": "Check: pick a number your arrow covers and put it in x < 5. It makes the inequality true.",
+        "interact": {
+          "kind": "ineq",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": {
+            "from": 5,
+            "dir": "left",
+            "open": true
+          }
+        }
+      },
+      {
+        "id": "4-7-q63",
+        "section": "math",
+        "question": "Graph the inequality x ≥ −2 on the number line.",
+        "choices": {
+          "A": "A closed circle at −2, with the arrow to the right",
+          "B": "A closed circle at −2, with the arrow to the left",
+          "C": "An open circle at −2, with the arrow to the right",
+          "D": "An open circle at −2, with the arrow to the left"
+        },
+        "correctAnswer": "A",
+        "explanation": "The sign has an \"or equal to\" line, so the number itself is a solution. Use a closed circle. x is greater than or equal to −2, so the arrow points right, toward the larger numbers.",
+        "standard": "MA.6.AR.1.2",
+        "difficulty": "medium",
+        "steps": [
+          "Find −2 on the number line and place the circle there.",
+          "The sign has an \"or equal to\" line, so the number itself is a solution. Use a closed circle.",
+          "x is greater than or equal to −2, so the arrow points right, toward the larger numbers."
+        ],
+        "check": "Check: pick a number your arrow covers and put it in x ≥ −2. It makes the inequality true.",
+        "interact": {
+          "kind": "ineq",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": {
+            "from": -2,
+            "dir": "right",
+            "open": false
+          }
+        }
+      },
+      {
+        "id": "4-7-q64",
+        "section": "math",
+        "question": "Graph the inequality x ≤ −4 on the number line.",
+        "choices": {
+          "A": "A closed circle at −4, with the arrow to the right",
+          "B": "An open circle at −4, with the arrow to the left",
+          "C": "A closed circle at −4, with the arrow to the left",
+          "D": "An open circle at −4, with the arrow to the right"
+        },
+        "correctAnswer": "C",
+        "explanation": "The sign has an \"or equal to\" line, so the number itself is a solution. Use a closed circle. x is less than or equal to −4, so the arrow points left, toward the smaller numbers.",
+        "standard": "MA.6.AR.1.2",
+        "difficulty": "medium",
+        "steps": [
+          "Find −4 on the number line and place the circle there.",
+          "The sign has an \"or equal to\" line, so the number itself is a solution. Use a closed circle.",
+          "x is less than or equal to −4, so the arrow points left, toward the smaller numbers."
+        ],
+        "check": "Check: pick a number your arrow covers and put it in x ≤ −4. It makes the inequality true.",
+        "interact": {
+          "kind": "ineq",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": {
+            "from": -4,
+            "dir": "left",
+            "open": false
+          }
+        }
+      },
+      {
+        "id": "4-7-q65",
+        "section": "math",
+        "question": "A ride is only for children who are more than 6 years old. Let a be a child's age. Graph a > 6 on the number line.",
+        "choices": {
+          "A": "An open circle at 6, with the arrow to the left",
+          "B": "A closed circle at 6, with the arrow to the right",
+          "C": "A closed circle at 6, with the arrow to the left",
+          "D": "An open circle at 6, with the arrow to the right"
+        },
+        "correctAnswer": "D",
+        "explanation": "More than 6 does not include 6 itself. Use an open circle. Ages more than 6 are larger numbers, so the arrow points right.",
+        "standard": "MA.6.AR.1.2",
+        "difficulty": "medium",
+        "steps": [
+          "Find 6 on the number line and place the circle there.",
+          "More than 6 does not include 6 itself. Use an open circle.",
+          "Ages more than 6 are larger numbers, so the arrow points right."
+        ],
+        "check": "Check: pick a number your arrow covers and put it in a > 6. It makes the inequality true.",
+        "interact": {
+          "kind": "ineq",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": {
+            "from": 6,
+            "dir": "right",
+            "open": true
+          }
+        }
+      },
+      {
+        "id": "4-7-q66",
+        "section": "math",
+        "question": "The temperature t tonight will be at most −3 degrees. Graph the inequality that shows the possible temperatures.",
+        "choices": {
+          "A": "A closed circle at −3, with the arrow to the right",
+          "B": "A closed circle at −3, with the arrow to the left",
+          "C": "An open circle at −3, with the arrow to the left",
+          "D": "An open circle at −3, with the arrow to the right"
+        },
+        "correctAnswer": "B",
+        "explanation": "At most −3 means −3 or lower, so −3 is included. Use a closed circle. Lower temperatures are smaller numbers, so the arrow points left. The inequality is t ≤ −3.",
+        "standard": "MA.6.AR.1.2",
+        "difficulty": "hard",
+        "steps": [
+          "Find −3 on the number line and place the circle there.",
+          "At most −3 means −3 or lower, so −3 is included. Use a closed circle.",
+          "Lower temperatures are smaller numbers, so the arrow points left. The inequality is t ≤ −3."
+        ],
+        "check": "Check: pick a number your arrow covers and put it in t ≤ −3. It makes the inequality true.",
+        "interact": {
+          "kind": "ineq",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": {
+            "from": -3,
+            "dir": "left",
+            "open": false
+          }
+        }
+      },
+      {
+        "id": "4-7-q67",
+        "section": "math",
+        "question": "Graph the inequality 2 > x on the number line.",
+        "choices": {
+          "A": "An open circle at 2, with the arrow to the left",
+          "B": "An open circle at 2, with the arrow to the right",
+          "C": "A closed circle at 2, with the arrow to the left",
+          "D": "A closed circle at 2, with the arrow to the right"
+        },
+        "correctAnswer": "A",
+        "explanation": "2 > x has no \"or equal to\" line, so 2 is not a solution. Use an open circle. 2 > x means x is less than 2, so the arrow points left, toward the smaller numbers.",
+        "standard": "MA.6.AR.1.2",
+        "difficulty": "hard",
+        "steps": [
+          "Find 2 on the number line and place the circle there.",
+          "2 > x has no \"or equal to\" line, so 2 is not a solution. Use an open circle.",
+          "2 > x means x is less than 2, so the arrow points left, toward the smaller numbers."
+        ],
+        "check": "Check: pick a number your arrow covers and put it in 2 > x. It makes the inequality true.",
+        "interact": {
+          "kind": "ineq",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": {
+            "from": 2,
+            "dir": "left",
+            "open": true
+          }
+        }
+      },
+      {
+        "id": "4-7-q68",
+        "section": "math",
+        "question": "You need at least 4 points to pass a level. Let p be your points. Graph the inequality that shows the passing scores.",
+        "choices": {
+          "A": "A closed circle at 4, with the arrow to the left",
+          "B": "An open circle at 4, with the arrow to the right",
+          "C": "A closed circle at 4, with the arrow to the right",
+          "D": "An open circle at 4, with the arrow to the left"
+        },
+        "correctAnswer": "C",
+        "explanation": "At least 4 means 4 or more, so 4 is included. Use a closed circle. More points are larger numbers, so the arrow points right. The inequality is p ≥ 4.",
+        "standard": "MA.6.AR.1.2",
+        "difficulty": "hard",
+        "steps": [
+          "Find 4 on the number line and place the circle there.",
+          "At least 4 means 4 or more, so 4 is included. Use a closed circle.",
+          "More points are larger numbers, so the arrow points right. The inequality is p ≥ 4."
+        ],
+        "check": "Check: pick a number your arrow covers and put it in p ≥ 4. It makes the inequality true.",
+        "interact": {
+          "kind": "ineq",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": {
+            "from": 4,
+            "dir": "right",
+            "open": false
+          }
+        }
       }
     ]
   }
