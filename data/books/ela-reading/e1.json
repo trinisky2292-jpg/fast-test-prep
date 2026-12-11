@@ -842,6 +842,228 @@
      "difficulty": "easy"
     }
    ]
+  },
+  {
+   "id": "e1-s9",
+   "title": "Learning to Ride: Two Points of View (Paired Passages)",
+   "genre": "paired passages",
+   "passages": [
+    {
+     "id": "p1",
+     "title": "Passage 1: A Diary Entry, Written in 1895",
+     "author": "",
+     "text": "Paragraph 1: June 3, 1895. Father bought me a bicycle today! It is tall and heavy, with thin rubber tires and a bell on the handlebar. Some neighbors say a girl should not ride one, but I do not care. I wobbled down Mill Lane three times before I fell into the hedge. Mother tied my skirt with a ribbon so it would not catch in the wheel, and Father ran beside me, holding the seat, until I found my balance.\n\nParagraph 2: Riding is hard work. I must push the pedals with all my strength, and the hills leave me out of breath. Still, I have never gone so fast without a horse. The wind pulled my hat off, and I laughed the whole way home.\n\nParagraph 3: Mother worries that the bicycle is only a passing fad. I think it is a wonderful new freedom. With a bicycle, I can visit my aunt in the next town in one hour instead of waiting for the wagon. I believe that someday everyone will ride one."
+    },
+    {
+     "id": "p2",
+     "title": "Passage 2: A Blog Post, Written Today",
+     "author": "",
+     "text": "Paragraph 1: Last weekend my mom bought me an electric bike, and I have not stopped talking about it. It looks like a regular bike, but it has a small battery and a motor that helps when I pedal. A screen on the handlebar shows my speed and how much battery is left.\n\nParagraph 2: Hills used to wear me out. Now I press a button and the motor does part of the work, so I glide up without getting tired. Riding is still exercise, because I have to keep pedaling, but it feels much easier. I always wear a helmet, since this bike goes faster than my old one.\n\nParagraph 3: Some people say e-bikes are cheating. I think they are a smart way to travel. I can ride to my friend's house across town in fifteen minutes, and I never need a ride from a parent. Bikes keep getting better, and I cannot wait to see what comes next."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e1-s9-q1",
+     "passageId": "p1",
+     "question": "How do both writers feel about their new bicycles?",
+     "choices": {
+      "A": "Both are afraid of riding on the steep hills.",
+      "B": "Both think bicycles are only a passing fad.",
+      "C": "Both are excited and glad to own a new bike.",
+      "D": "Both are angry that their parents bought one."
+     },
+     "correctAnswer": "C",
+     "explanation": "Choice C is correct. In Passage 1, Paragraph 1 says \"Father bought me a bicycle today!\" and Paragraph 3 calls it \"a wonderful new freedom.\" In Passage 2, Paragraph 1 says the writer has \"not stopped talking about it\" and Paragraph 3 calls e-bikes \"a smart way to travel.\"",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s9-q2",
+     "passageId": "p2",
+     "question": "How is riding up a hill different for the two writers?",
+     "choices": {
+      "A": "The 1895 rider uses only her own strength, but the e-bike rider gets help from a motor.",
+      "B": "The 1895 rider gets help from a motor, but the e-bike rider uses only strength.",
+      "C": "Both riders get help from a motor when they climb hills.",
+      "D": "Neither rider finds the hills hard to climb at all."
+     },
+     "correctAnswer": "A",
+     "explanation": "Choice A is correct. Passage 1, Paragraph 2 says she must \"push the pedals with all my strength\" and the hills leave her out of breath. Passage 2, Paragraph 2 says the motor \"does part of the work.\"",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s9-q3",
+     "passageId": "p1",
+     "question": "What does each writer say a bicycle can help them do?",
+     "choices": {
+      "A": "Race against the horses and wagons nearby.",
+      "B": "Carry heavy loads to the market each week.",
+      "C": "Learn to ride without any help from adults.",
+      "D": "Travel to visit someone in a different place."
+     },
+     "correctAnswer": "D",
+     "explanation": "Choice D is correct. Passage 1, Paragraph 3 says she can visit her aunt in the next town. Passage 2, Paragraph 3 says the writer can ride to a friend's house across town.",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s9-q4",
+     "passageId": "p2",
+     "question": "What do some people in each piece think about the new kind of bike?",
+     "choices": {
+      "A": "They want to buy one for themselves.",
+      "B": "They feel riding one is somehow wrong.",
+      "C": "They think it is too slow to be useful.",
+      "D": "They say it is easy for anyone to ride."
+     },
+     "correctAnswer": "B",
+     "explanation": "Choice B is correct. In Passage 1, Paragraph 1, some neighbors say a girl should not ride a bicycle. In Passage 2, Paragraph 3, some people say e-bikes are \"cheating.\"",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s9-q5",
+     "passageId": "p2",
+     "question": "What change over time explains why the hills are easier for the writer of Passage 2?",
+     "choices": {
+      "A": "Bikes can now have a battery and a motor.",
+      "B": "Bikes now have thin rubber tires and bells.",
+      "C": "Bikes now have a screen that shows speed.",
+      "D": "Bikes can now go faster than horses can."
+     },
+     "correctAnswer": "A",
+     "explanation": "Choice A is correct. Passage 2, Paragraph 1 describes a bike with \"a small battery and a motor,\" and Paragraph 2 says the motor helps on hills. Passage 1, Paragraph 2 describes a bicycle with no motor, so the hills are hard work.",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s9-q6",
+     "passageId": "p2",
+     "question": "Which detail is in the modern blog post but NOT in the 1895 diary?",
+     "choices": {
+      "A": "The rider falls into a hedge.",
+      "B": "The wind blows off the rider's hat.",
+      "C": "The rider always wears a helmet.",
+      "D": "The bike has a bell on the handlebar."
+     },
+     "correctAnswer": "C",
+     "explanation": "Choice C is correct. Passage 2, Paragraph 2 says the writer always wears a helmet. Passage 1 mentions the hedge (Paragraph 1), the hat (Paragraph 2), and the bell (Paragraph 1), but never a helmet.",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    }
+   ]
+  },
+  {
+   "id": "e1-s10",
+   "title": "Going to School: Two Points of View (Paired Passages)",
+   "genre": "paired passages",
+   "passages": [
+    {
+     "id": "p1",
+     "title": "Passage 1: A Letter, Written in 1892",
+     "author": "",
+     "text": "Paragraph 1: Dear Cousin, I must tell you about my school. All the children in our district, from the smallest to the oldest, learn in one room with a single teacher. There is a stove in the middle, and the big boys carry in wood every morning.\n\nParagraph 2: We write on slates with chalk and copy our lessons from the teacher's board. We have only a few books, so we take turns reading aloud. When I finish my own lesson, I help the little ones learn their letters. The teacher rings a brass bell to call us in from the yard, and we sit on long wooden benches by age.\n\nParagraph 3: School is open only when the farm work is slow. At harvest, many of us stay home to help our families. I walk two miles each way, rain or shine. In winter the snow is deep, and some days the roads are buried in drifts. I love learning, and I hope to finish eighth grade, which few children in our district ever do."
+    },
+    {
+     "id": "p2",
+     "title": "Passage 2: A Student Essay, Written Today",
+     "author": "",
+     "text": "Paragraph 1: My school has about four hundred students, and I have a different teacher for each subject. My classroom has air conditioning, bright lights, and a big screen where the teacher shows videos and maps. Each class lasts about fifty minutes, and a bell tells us when to switch rooms. Every student gets a tablet to use.\n\nParagraph 2: We type our assignments and look up facts online, so we do not use many paper books. My backpack holds a tablet, a charger, and a few notebooks. When I finish early, I help a classmate who is stuck. The bus picks me up at the corner, and the ride takes ten minutes.\n\nParagraph 3: School is open almost every weekday from August to May, and students are expected to finish at least twelfth grade. On sunny days, we eat lunch outside in the courtyard with our friends. I love learning, and I hope to go to college. I wonder what school will look like for kids a hundred years from now."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e1-s10-q1",
+     "passageId": "p1",
+     "question": "What do both writers say about learning?",
+     "choices": {
+      "A": "They find it boring and want to stop soon.",
+      "B": "They love it and hope to keep going in school.",
+      "C": "They think books are too hard for them to read.",
+      "D": "They would rather work on a farm all day."
+     },
+     "correctAnswer": "B",
+     "explanation": "Choice B is correct. Passage 1, Paragraph 3 says \"I love learning, and I hope to finish eighth grade.\" Passage 2, Paragraph 3 says \"I love learning, and I hope to go to college.\"",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s10-q2",
+     "passageId": "p2",
+     "question": "How is the number of teachers different in the two schools?",
+     "choices": {
+      "A": "The 1892 school has many teachers, and the modern school has one.",
+      "B": "Both schools have just one teacher.",
+      "C": "Both schools have many teachers.",
+      "D": "The 1892 school has one teacher, and the modern school has many."
+     },
+     "correctAnswer": "D",
+     "explanation": "Choice D is correct. Passage 1, Paragraph 1 says all the children learn \"in one room with a single teacher.\" Passage 2, Paragraph 1 says the writer has \"a different teacher for each subject.\"",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s10-q3",
+     "passageId": "p1",
+     "question": "What tools do the students in each piece use to do their schoolwork?",
+     "choices": {
+      "A": "Slates and chalk long ago, and tablets in school today.",
+      "B": "Tablets in the past, and slates and chalk in the present.",
+      "C": "Slates and chalk both long ago and still today.",
+      "D": "Paper books long ago, and only paper books today."
+     },
+     "correctAnswer": "A",
+     "explanation": "Choice A is correct. Passage 1, Paragraph 2 says they write \"on slates with chalk.\" Passage 2, Paragraph 1 says every student gets a tablet, and Paragraph 2 says they type assignments.",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s10-q4",
+     "passageId": "p2",
+     "question": "How does each writer get to school?",
+     "choices": {
+      "A": "One rides a horse to school, and the other rides in a car.",
+      "B": "Both walk two miles to school each morning.",
+      "C": "One walks two miles, and one rides a bus for ten minutes.",
+      "D": "One takes a bus, and the other rides a bike to school."
+     },
+     "correctAnswer": "C",
+     "explanation": "Choice C is correct. Passage 1, Paragraph 3 says \"I walk two miles each way.\" Passage 2, Paragraph 2 says the bus ride \"takes ten minutes.\"",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s10-q5",
+     "passageId": "p1",
+     "question": "What is something that both writers say they do for other students?",
+     "choices": {
+      "A": "They carry wood in for the stove.",
+      "B": "They show videos to the class.",
+      "C": "They teach the little ones to read aloud.",
+      "D": "They help other students learn."
+     },
+     "correctAnswer": "D",
+     "explanation": "Choice D is correct. Passage 1, Paragraph 2 says the writer helps the little ones learn their letters. Passage 2, Paragraph 2 says the writer helps a classmate who is stuck.",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    },
+    {
+     "id": "e1-s10-q6",
+     "passageId": "p2",
+     "question": "How is the amount of school students are expected to finish different in the two time periods?",
+     "choices": {
+      "A": "Today students may stop after eighth grade, but in 1892 all finished twelfth.",
+      "B": "Today students should finish twelfth grade, but in 1892 few finished eighth.",
+      "C": "Today students stay home at harvest, but in 1892 they never did.",
+      "D": "Today few students finish eighth grade, but in 1892 most children finished it."
+     },
+     "correctAnswer": "B",
+     "explanation": "Choice B is correct. Passage 1, Paragraph 3 says few children in the district finish eighth grade. Passage 2, Paragraph 3 says students are expected to finish at least twelfth grade.",
+     "standard": "ELA.6.R.3.3",
+     "difficulty": "easy"
+    }
+   ]
   }
  ]
 }
