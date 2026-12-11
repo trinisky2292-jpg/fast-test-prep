@@ -13,8 +13,9 @@ def look(x):
     except urllib.error.HTTPError as e: return (code, title, 'DEAD' if e.code in (401, 403, 404) else 'COULD NOT CHECK', 'HTTP %s' % e.code)
     except Exception as e: return (code, title, 'COULD NOT CHECK', str(e)[:60])   # never counted as alive
 dead = unknown = 0
-for subject in (sys.argv[1:] or ['math', 'grammar']):
+for subject in ([a for a in sys.argv[1:] if a != '-v'] or ['math', 'grammar', 'writing']):
     b = json.load(open('data/books/%s.json' % subject))
+    if 'topics' not in b: b = {'topics': [{'lessons': [{'code': 'L%s' % l['n'], 'title': l['title'], 'videoId': l.get('video', '')} for l in b.get('lessons', [])]}]}   # the essay book keeps its lessons in one list
     with cf.ThreadPoolExecutor(8) as ex: rows = list(ex.map(look, [(l['code'], l['title'], l.get('videoId', '')) for t in b['topics'] for l in t['lessons']]))
     print('==', subject, {k: sum(1 for r in rows if r[2] == k) for k in ('OK', 'NO VIDEO', 'DEAD', 'COULD NOT CHECK')})
     for r in rows:
