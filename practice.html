@@ -57,6 +57,30 @@
   $('modepill').classList.toggle('test', MODE === 'test');
   $('modehelp').textContent = MODE === 'test' ? 'No help until the end, just like test day.' : 'Tap an answer to see right away if you got it.';
 
+  // Lesson practice is mixed by how the last try at this lesson went, easiest questions first, so a child who
+  // struggled gets some wins and comes back. The full practice test is never eased: that score has to stay true.
+  const MIXES = { lift: [5, 4, 1], steady: [3, 5, 2], stretch: [1, 4, 5] };
+  function lastLessonScore() {
+    try {
+      const list = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').filter(s => s && s.section === 'math' && s.total && s.total < 30).sort((x, y) => (y.completedAt || 0) - (x.completedAt || 0));
+      for (const s of list.slice(0, 25)) {
+        const d = JSON.parse(localStorage.getItem('fast-session-' + s.sessionId) || 'null');
+        if (d && d.answers && d.answers[0] && String(d.answers[0].questionId || '').startsWith(lessonCode + '-q')) return s.percentage != null ? s.percentage : Math.round(s.score / s.total * 100);
+      }
+    } catch (e) {}
+    return null;
+  }
+  function buildLesson() {
+    const last = lastLessonScore(), mix = MIXES[last == null ? 'steady' : last < 70 ? 'lift' : last >= 90 ? 'stretch' : 'steady'];
+    const by = { easy: [], medium: [], hard: [] };
+    shuffle(pool.slice()).forEach(q => (by[q.difficulty] || by.medium).push(q));
+    const want = mix.map(n => Math.round(n * COUNT / 10)), names = ['easy', 'medium', 'hard'], out = [[], [], []];
+    names.forEach((d, i) => { out[i] = by[d].splice(0, want[i]); });
+    // If one level runs short, fill from the nearest level so the practice is still full length.
+    let need = COUNT - out.reduce((n, a) => n + a.length, 0);
+    for (const i of [1, 0, 2]) { while (need > 0 && by[names[i]].length) { out[i].push(by[names[i]].shift()); need--; } }
+    return out[0].concat(out[1], out[2]).slice(0, COUNT);
+  }
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
   // In a full test each question remembers its own lesson (title, video, code).
@@ -81,7 +105,7 @@
     return shuffle(out);
   }
   function build() {
-    qs = FULL ? buildFull() : shuffle(pool.slice()).slice(0, COUNT);
+    qs = FULL ? buildFull() : buildLesson();
     let numericSeen = 0;
     qs.forEach(q => {
       // Some number questions become type-in answers, as on the state test.
