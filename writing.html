@@ -108,7 +108,7 @@
                 (function step(i){
                     if (mine !== sayRun) return;
                     if (i >= parts.length) { resetListen(); hideBubble(); return; }
-                    var p = parts[i], ex = !!(p && p.example), line = typeof p === 'string' ? p : (p.ask || 'I would write: ' + p.example), wait = (p && p.wait) || 0;
+                    var p = parts[i], ex = !!(p && p.example), line = typeof p === 'string' ? p : (p.ask || p.example), wait = (p && p.wait) || 0;
                     if (talk) showBubble(line, 0, ex);
                     var count = function(s){ if (mine !== sayRun) return; if (s <= 0) { step(i+1); return; } showBubble(line, s, ex); setTimeout(function(){ count(s-1); }, 1000); };
                     var next = function(){ if (mine !== sayRun) return; if (wait) count(wait); else if (talk) setTimeout(function(){ step(i+1); }, 600); else step(i+1); };
