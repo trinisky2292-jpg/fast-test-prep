@@ -169,3 +169,6 @@ ol.steps{margin:0 0 0 1.3em;padding:0} ol.steps li{margin-bottom:.45em;padding-l
 .tm .cell.wrong{background:var(--red);border-color:var(--red)}
 .passage h3.sec{color:var(--navy);margin:16px 0 6px;font-size:1.08em}
 .passage .para.box{background:#f4f7fb;border-left:4px solid var(--navy-2);border-radius:8px;padding:8px 10px;font-size:.93em}
+.passage .para.verse{margin-top:0;margin-bottom:0;padding-top:1px;padding-bottom:1px}
+.passage .para.verse .n{font-size:.72em;opacity:.6}
+.passage .para.verse.gap{margin-top:16px}

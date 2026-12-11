@@ -47,12 +47,21 @@
 
   // A passage is stored as "Paragraph 1: ... \n Paragraph 2: ..." or as plain lines (poems).
   function paragraphs(text) {
-    return String(text).split(/\n+/).map(s => s.trim()).filter(Boolean).map((s, i) => {
+    let gap = false; const out = [];
+    for (const raw of String(text).split('\n')) {
+      const s = raw.trim();
+      if (!s) { gap = out.length > 0; continue; }
       const m = s.match(/^\(?Paragraph (\d+)\)?:?\s*/);
-      if (s.startsWith('## ')) return { n: null, t: s.slice(3), kind: 'sec' };   // section heading
-      if (s.startsWith('> ')) return { n: null, t: s.slice(2), kind: 'box' };    // caption, sidebar or footnote
-      return m ? { n: +m[1], t: s.slice(m[0].length) } : { n: null, t: s };
-    });
+      let it;
+      if (s.startsWith('## ')) it = { n: null, t: s.slice(3), kind: 'sec' };        // section heading
+      else if (s.startsWith('> ')) it = { n: null, t: s.slice(2), kind: 'box' };   // caption, sidebar or footnote
+      else it = m ? { n: +m[1], t: s.slice(m[0].length) } : { n: null, t: s };
+      it.gap = gap; gap = false; out.push(it);
+    }
+    // A poem: short plain lines with no paragraph numbers. Number its lines and keep the stanza gaps.
+    const plain = out.filter(x => !x.kind);
+    if (plain.length >= 8 && plain.every(x => x.n === null && x.t.length < 90)) plain.forEach((x, i) => { x.ln = i + 1; });
+    return out;
   }
 
   // Find where the answer is proven: quoted words from the explanation, or a named paragraph.
@@ -82,7 +91,7 @@
       if (pr) for (const ph of pr.phrases) { const e = esc(ph); if (t.includes(e)) { t = t.replace(e, `<mark>${e}</mark>`); hit = true; } }
       const lit = pr && !pr.phrases.length && pr.para !== null && par.n === pr.para;
       if (par.kind === 'sec') return `<h3 class="sec"${hit ? ' data-proof="1"' : ''}>${t}</h3>`;
-      return `<div class="para${lit ? ' lit' : ''}${par.kind ? ' ' + par.kind : ''}"${hit || lit ? ' data-proof="1"' : ''}><span class="n">${par.n ?? ''}</span><span class="t">${t}</span></div>`;
+      return `<div class="para${lit ? ' lit' : ''}${par.kind ? ' ' + par.kind : ''}${par.ln ? ' verse' : ''}${par.gap && par.ln ? ' gap' : ''}"${hit || lit ? ' data-proof="1"' : ''}><span class="n">${par.n ?? par.ln ?? ''}</span><span class="t">${t}</span></div>`;
     }).join('');
     return `<div class="passage" id="passage">${tabs}<h2>${esc(p.title || set.title)}</h2>${p.author ? `<div class="by">by ${esc(p.author)}</div>` : '<div class="by"></div>'}${body}</div>`;
   }
