@@ -464,7 +464,28 @@
       "n": 0,
       "kind": "both",
       "title": "Argue or Explain? Read the Prompt First",
-      "teach": "The test gives you ONE essay to write. It will be one of two kinds. Your first job is to find out which kind, because the two are written differently.\n\nLook for the signal words in the prompt.\n\nIf the prompt says ARGUE, or asks WHETHER something should happen, it is an ARGUE essay. You pick one side and prove it. Example: \"Write an essay in which you argue whether schools should start later.\"\n\nIf the prompt says EXPLAIN, or asks HOW or WHY something works, it is an EXPLAIN essay. You do not pick a side. You teach the reader. Example: \"Write an essay that explains how honeybees help provide our food.\"\n\nHere is a quick test. Ask yourself: could two smart people disagree about the answer? If yes, you argue. If the answer is a set of facts to teach, you explain.\n\nThen find the question your whole essay must answer. Say it in your own words before you write anything. Every paragraph you write must help answer that one question.\n\nLast, look at how many sources there are. Plan to use every one of them, and name each source when you use it.\n\nRemember this: a beautiful essay that does not follow the prompt gets a low score. Follow the prompt first. Write beautifully second."
+      "teach": "The test gives you ONE essay to write. It will be one of two kinds. Your first job is to find out which kind, because the two are written differently.\n\nLook for the signal words in the prompt.\n\nIf the prompt says ARGUE, or asks WHETHER something should happen, it is an ARGUE essay. You pick one side and prove it. Example: \"Write an essay in which you argue whether schools should start later.\"\n\nIf the prompt says EXPLAIN, or asks HOW or WHY something works, it is an EXPLAIN essay. You do not pick a side. You teach the reader. Example: \"Write an essay that explains how honeybees help provide our food.\"\n\nHere is a quick test. Ask yourself: could two smart people disagree about the answer? If yes, you argue. If the answer is a set of facts to teach, you explain.\n\nThen find the question your whole essay must answer. Say it in your own words before you write anything. Every paragraph you write must help answer that one question.\n\nLast, look at how many sources there are. Plan to use every one of them, and name each source when you use it.\n\nRemember this: a beautiful essay that does not follow the prompt gets a low score. Follow the prompt first. Write beautifully second.",
+      "talk": [
+        "I am going to explain one thing to you. It is the most important thing on the essay test.",
+        "Read the writing prompt first. The prompt tells you what kind of essay to write.",
+        "There are only two kinds. Argue. Or explain.",
+        "If the prompt says argue, you pick one side. Then you prove your side with facts from the sources.",
+        "You can pick either side. You do not have to agree with what a source says. But you must pick one side, and stay on it.",
+        {
+          "ask": "So think about this. You get an argue essay, and you never pick a side. Did you follow the prompt? I will give you a few seconds to think about it.",
+          "wait": 5
+        },
+        "No. You did not. And that essay gets a low score, however nicely it is written. That is how they grade you.",
+        "Now the other kind. If the prompt says explain, you do not pick a side. You teach the reader about the topic, with facts from the sources.",
+        {
+          "ask": "Think again. In an explain essay, should you write, I think this one is better? Take a few seconds.",
+          "wait": 5
+        },
+        "No. An explain essay has no opinion. You only explain.",
+        "I am going to say the main thing again, because it is so important.",
+        "Read the prompt. Find the kind of essay. Argue means pick a side and prove it. Explain means teach, with no side.",
+        "That is it. The rest of this lesson is on the screen. Read it, and press Read this to me any time you want to hear me again."
+      ]
     },
     {
       "n": 1,

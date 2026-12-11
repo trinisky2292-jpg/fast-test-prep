@@ -39,7 +39,7 @@ if (process.argv.includes('essay')) {
   const d = JSON.parse(fs.readFileSync(path.join(root, 'data/books/writing.json'), 'utf8'));
   const chunks = s => s.split(/\n\n+/).filter(x => x.trim()).forEach(x => add(x));
   const stepTalk = a => a.map((m, i) => 'Step ' + (i + 1) + '. ' + m.title + '. ' + m.do).join('\n\n');
-  for (const L of d.lessons || []) chunks(L.title + '.\n\n' + L.teach);
+  for (const L of d.lessons || []) { if (L.talk) L.talk.forEach(x => add(typeof x === 'string' ? x : x.ask)); else chunks(L.title + '.\n\n' + L.teach); }
   chunks('How to write an argue essay.\n\n' + stepTalk(d.method));
   if (d.methodExplain) chunks('How to write an explain essay.\n\n' + stepTalk(d.methodExplain));
   add('Now it is your turn. Do not copy my sentence. Write your own sentence in your essay box.');
