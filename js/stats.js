@@ -9,9 +9,13 @@
   var TONE = { bad: '#c0392b', near: '#b27400', good: '#2e7d5b' };
   function tone(p) { return p < WEAK ? 'bad' : p < STRONG ? 'near' : 'good'; }
   // Stars for each finished test: 5 stars, one for every 20 points, in halves (10% = half, 50% = 2 and a half,
-  // 75% = 4, 95% = 5). Finishing always earns at least half a star. Every 25 stars in a subject earns a trophy.
-  var MAXSTARS = 5, TROPHY = 25;
+  // 75% = 4, 95% = 5). Finishing always earns at least half a star.
+  // Trophies come from the score of each test (owner's rule): 80 to 89% = 1 trophy, 90% and up = 2 trophies,
+  // 100% = 2 trophies and a Super Brain.
+  var MAXSTARS = 5;
   function stars(p) { return Math.max(0.5, Math.min(MAXSTARS, Math.round(p / 10) / 2)); }
+  function trophies(p) { return p >= 90 ? 2 : p >= 80 ? 1 : 0; }
+  function brain(p) { return p >= 100 ? 1 : 0; }
   function starWord(n) { var w = Math.floor(n), h = n % 1 ? (w ? ' and a half' : 'half a') : ''; return w ? w + h + (n === 1 ? ' star' : ' stars') : h + ' star'; }
   function starRow(n, cls) {
     var out = ''; for (var i = 0; i < MAXSTARS; i++) out += n >= i + 1 ? '<i class="on">⭐</i>' : n > i ? '<i class="half"><b>⭐</b><s>⭐</s></i>' : '<i>⭐</i>';
@@ -19,17 +23,14 @@
   }
   function reward(list, section, opts) {
     var mine = list.filter(function (s) { return s.section === section; }); if (!mine.length) return '';
-    var last = mine[mine.length - 1], got = stars(last.pct), total = mine.reduce(function (n, s) { return n + stars(s.pct); }, 0);
-    var trophies = Math.floor(total / TROPHY), toGo = TROPHY - total % TROPHY, name = SUBJECTS[section].toLowerCase();
-    var won = Math.floor((total - got) / TROPHY) < trophies;
-    var earned = 'This test earned ' + starWord(got) + '.';
+    var last = mine[mine.length - 1], p = last.pct, got = stars(p), name = SUBJECTS[section].toLowerCase();
+    var total = 0, cups = 0, brains = 0; mine.forEach(function (s) { total += stars(s.pct); cups += trophies(s.pct); brains += brain(s.pct); });
     var count = function (n) { var w = Math.floor(n); return w ? w + (n % 1 ? ' and a half' : '') : 'half a'; };
-    var have = 'You have ' + count(total) + ' ' + name + (total <= 1 ? ' star' : ' stars') + (trophies ? ' and ' + trophies + (trophies === 1 ? ' trophy 🏆' : ' trophies 🏆') : '') + '.';
-    var more = toGo === 0.5 ? 'Half a star more' : count(toGo) + ' more' + (toGo === 1 ? ' star' : ' stars');
-    var need = Math.min(100, Math.ceil(((got + 0.5) * 20 - 5) / 5) * 5);
-    var next = got < MAXSTARS ? 'Score ' + need + '% or more next time to earn ' + starWord(got + 0.5) + '.' : 'Five stars is the most one test can earn. Keep it up!';
-    var trophy = toGo <= MAXSTARS ? more + ' and you win ' + (trophies ? 'another' : 'your first') + ' trophy 🏆. One great test can do it!' : more + ' to your ' + (trophies ? 'next' : 'first') + ' trophy 🏆.';
-    return '<div class="st-reward">' + (opts && opts.noStars ? '' : starRow(got, 'st-stars')) + (won ? '<p class="st-won">🏆 You just won a trophy!</p>' : '') + '<p><b>' + earned + '</b> ' + have + '</p><p>' + next + ' ' + trophy + '</p></div>';
+    var won = trophies(p), wonLine = brain(p) ? '🧠 Super Brain! 🏆🏆 A perfect score wins 2 trophies and the Super Brain.' : won === 2 ? '🏆🏆 You just won 2 trophies!' : won === 1 ? '🏆 You just won a trophy!' : '';
+    var earned = 'This test earned ' + starWord(got) + (won ? ' and ' + won + (won === 1 ? ' trophy' : ' trophies') : '') + '.';
+    var have = 'You have ' + count(total) + ' ' + name + (total <= 1 ? ' star' : ' stars') + (cups ? (brains ? ', ' : ' and ') + cups + (cups === 1 ? ' trophy 🏆' : ' trophies 🏆') : '') + (brains ? ' and ' + brains + (brains === 1 ? ' Super Brain 🧠' : ' Super Brains 🧠') : '') + '.';
+    var next = p >= 100 ? 'That is the best score there is. Do it again!' : p >= 90 ? 'Score 100% to win the Super Brain 🧠.' : p >= 80 ? 'Score 90% or more next time to win 2 trophies 🏆🏆.' : 'Score 80% or more next time to win a trophy 🏆.';
+    return '<div class="st-reward">' + (opts && opts.noStars ? '' : starRow(got, 'st-stars')) + (wonLine ? '<p class="st-won">' + wonLine + '</p>' : '') + '<p><b>' + earned + '</b> ' + have + '</p><p>' + next + '</p></div>';
   }
   var SUBJECTS = { math: 'Math', reading: 'Reading' }, COLOR = { math: '#1f3a5f', reading: '#2e7d5b' };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -201,5 +202,5 @@
       el.innerHTML = html;
     });
   }
-  global.FastStats = { start: start, tone: tone, stars: stars, starRow: starRow, starWord: starWord, _reward: reward, mini: mini, page: page, _sessions: sessions, _skills: skills, _gain: gain, _index: index };
+  global.FastStats = { start: start, tone: tone, stars: stars, trophies: trophies, starRow: starRow, starWord: starWord, _reward: reward, mini: mini, page: page, _sessions: sessions, _skills: skills, _gain: gain, _index: index };
 })(window);

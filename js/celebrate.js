@@ -26,6 +26,10 @@
     var need = Math.min(100, Math.ceil(((got + 0.5) * 20 - 5) / 5) * 5);
     var stars = '<div class="stars" aria-label="' + word + ' of 5">' + row + '</div>' +
       '<p class="starline">' + (got >= 5 ? 'All 5 stars! Excellent.' : 'You earned ' + word + '. Score ' + need + '% next time for more.') + '</p>';
+    // Trophies by score (owner's rule, same as js/stats.js): 80 to 89% = 1, 90% and up = 2, 100% adds the Super Brain.
+    var cups = r.pct >= 90 ? 2 : r.pct >= 80 ? 1 : 0, sb = r.pct >= 100;
+    stars += (cups ? '<div class="cups">' + (sb ? '<i>🧠</i>' : '') + (cups === 2 ? '<i>🏆</i><i>🏆</i>' : '<i>🏆</i>') + '</div>' : '') +
+      '<p class="cupline">' + (sb ? 'Super Brain! A perfect score wins 2 trophies and the Super Brain.' : cups === 2 ? 'You won 2 trophies! Score 100% for the Super Brain.' : cups === 1 ? 'You won a trophy! Score 90% next time for 2.' : 'Score 80% to win a trophy 🏆.') + '</p>';
     return '<div class="big ' + (r.pass ? 'pass' : near ? 'near' : 'fail') + '">' + r.pct + '%</div>' + stars +
       '<div class="badge ' + cls + '">' + (r.pass ? r.tier.badge : near ? 'Almost there' : 'Keep going') + '</div>' +
       '<p class="outof">' + right + ' of ' + total + ' correct</p><p>' + r.msg + '</p>';
