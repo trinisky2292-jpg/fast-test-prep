@@ -172,7 +172,9 @@
                         '<button class="toggle" data-clear="'+p.id+'">🗑️ Clear my writing</button>' +
                         '<div class="model hidden" id="model-'+p.id+'">'+esc(p.model)+'</div>' +
                         '<h4 style="margin:.8rem 0 .3rem;">📊 Writing Coach — check my essay &amp; how to improve</h4>' +
+                        '<button class="pbtn" data-help="'+p.id+'" style="background:#f0c14b;color:#222;margin-right:.5rem">🙋 I need help</button>' +
                         '<button class="pbtn" data-coach="'+p.id+'">Check my essay</button>' +
+                        '<div class="coach hidden" id="help-'+p.id+'" style="border:2px solid #f0c14b"></div>' +
                         '<div class="coach hidden" id="coach-'+p.id+'"></div>' +
                         '<h4 style="margin:.8rem 0 .3rem;">Check your own essay:</h4>' +
                         '<ul class="checklist">'+(p.checklist||[]).map(function(c,i){ return '<li><label><input type="checkbox" data-chk="'+p.id+'-'+i+'">'+esc(c)+'</label></li>'; }).join('')+'</ul>' +
@@ -275,6 +277,45 @@
                 ];
                 return {words:words, total:d1+d2+d3, domains:domains, expo:EXPO, follow:follow};
             }
+            // ---- "I need help": looks at what the child has typed so far and coaches the NEXT step. It never writes the essay for them. ----
+            function helpMe(pid){
+                var ta = document.getElementById('ta-'+pid), box = document.getElementById('help-'+pid);
+                if (!ta || !box) return;
+                var pr = (d.prompts||[]).filter(function(x){return x.id===pid;})[0]||{};
+                var EXPO = pr.mode==='expository', nSrc = (pr.sources||[]).length, q = (pr.planner||{}).question||'';
+                var text = (ta.value||'').trim(), words = text ? text.split(/\s+/).length : 0;
+                var paras = text.split(/\n\s*\n/).map(function(s){return s.trim();}).filter(Boolean);
+                var kind = EXPO ? 'an EXPLAIN essay, so teach the reader and do not pick a side' : 'an ARGUE essay, so pick one side and prove it';
+                var lines = [];
+                if (words < 15) {
+                    lines.push('You have not written much yet, and that is okay. Let us start together.');
+                    lines.push('Remember what the writing prompt asks. It is '+kind+'. The question your whole essay must answer is: '+q);
+                    lines.push('Your next step: write your first paragraph. Begin with one interesting sentence about the topic. Then write one sentence that answers the question. '+(EXPO ? 'That sentence is your central idea.' : 'That sentence is your claim. It tells which side you are on.'));
+                } else {
+                    var r = analyzeEssay(text, pr.mode, (pr.sources||[]).map(function(s){return s.title;}), (pr.prompt||'').split('. ')[0]+' '+q);
+                    var good = r.follow.filter(function(x){return x.ok;}).map(function(x){return x.yes;});
+                    var fix = r.follow.filter(function(x){return !x.ok;}).map(function(x){return x.no;});
+                    r.domains.forEach(function(dm){ (dm.tips||[]).forEach(function(tip){ if (fix.length < 3 && fix.indexOf(tip) < 0) fix.push(tip); }); });
+                    fix = fix.slice(0,3);
+                    lines.push('I looked at your writing. You have '+words+' words in '+paras.length+' paragraph'+(paras.length===1?'':'s')+' so far.' + (good.length ? ' Here is what you are doing well. ' + good.slice(0,2).join(' ') : ' Keep going.'));
+                    lines.push('Remember what the writing prompt asks. It is '+kind+'. Your whole essay must answer this question: '+q+' You need evidence from all '+nSrc+' sources, and you must say which source each piece came from. That is called citing the source.');
+                    if (fix.length) lines.push('Here is what to fix now.\n' + fix.map(function(x,i){ return (i+1)+'. '+x; }).join('\n'));
+                    var lower = text.toLowerCase(), missing = [];
+                    ['first','second','third','fourth'].slice(0,nSrc).forEach(function(w,i){ var n=i+1, ttl=((pr.sources[i]||{}).title||'').toLowerCase(); if (!(new RegExp('(source|passage)\\s+'+n+'([^0-9]|$)|'+w+'\\s+(source|passage)').test(lower) || (ttl && lower.indexOf(ttl)>=0))) missing.push(n); });
+                    var next;
+                    if (paras.length < 2) next = 'write your first body paragraph. Give one '+(EXPO?'main point':'reason')+', then evidence from a source, then the name of the source, then one sentence of your own that explains why it matters.';
+                    else if (paras.length < 4) next = 'write your next body paragraph with a new '+(EXPO?'point':'reason')+'.' + (missing.length ? ' Use Source '+missing[0]+' this time, because you have not named it yet.' : '');
+                    else if (!EXPO && !/some people|opponents|critics|other side|others say|others argue|disagree/.test(lower)) next = 'write a paragraph about the other side. Say what people who disagree think, then explain why your side is still stronger.';
+                    else if (paras.length < 5) next = 'write your conclusion. Say your '+(EXPO?'central idea':'claim')+' again in new words. Do not add new facts.';
+                    else next = 'read the prompt one more time, then read your essay aloud quietly. Fix anything that does not answer the prompt, and check spelling, capitals and punctuation.' + (missing.length ? ' You still have not named Source '+missing.join(' or Source ')+'.' : '');
+                    lines.push('Your next step: ' + next);
+                }
+                lines.push('You can do this. Press I need help again any time.');
+                box.classList.remove('hidden');
+                box.innerHTML = '<b>🙋 Your writing coach</b>' + lines.map(function(x){ return '<p style="margin:.5rem 0;white-space:pre-line">'+esc(x)+'</p>'; }).join('');
+                SAY['help'+pid] = lines.join('\n\n');
+                readAloud('help'+pid);
+            }
             function renderCoach(pid){
                 var ta = document.getElementById('ta-'+pid);
                 var box = document.getElementById('coach-'+pid);
@@ -305,6 +346,7 @@
                 box.classList.remove('hidden');
                 box.innerHTML = hh;
             }
+            document.querySelectorAll('[data-help]').forEach(function(b){ b.addEventListener('click', function(){ helpMe(b.getAttribute('data-help')); }); });
             document.querySelectorAll('[data-coach]').forEach(function(b){
                 b.addEventListener('click', function(){ renderCoach(b.getAttribute('data-coach')); });
             });
