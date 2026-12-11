@@ -153,3 +153,19 @@ ol.steps{margin:0 0 0 1.3em;padding:0} ol.steps li{margin-bottom:.45em;padding-l
 .nextrow b{display:block;color:var(--navy)} .nextrow span{font-size:.88em;color:#b42318;font-weight:700}
 .nexthint{margin:8px 0 0;font-size:.85em;color:#5b6b7f}
 .saybtn.reading{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* Reading: two-part, pick-several and table questions; headings and boxes inside a passage */
+.twoparts{font-size:.92em;color:#51607a;margin:2px 0 10px}
+.partlab{font-weight:800;color:var(--navy);margin:14px 0 4px;font-size:1.05em}
+.pickn{font-size:.9em;font-weight:700;color:var(--navy-2);margin:-10px 0 12px}
+.tm{overflow-x:auto;margin-bottom:12px}
+.tm table{border-collapse:collapse;width:100%}
+.tm th,.tm td{border:1px solid var(--line);padding:8px 10px;text-align:center;font-size:.95em}
+.tm th{background:#eef2f7;color:var(--navy)}
+.tm td.rt{text-align:left}
+.tm .cell{width:34px;height:34px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:#fff;font-size:15px;line-height:1}
+.tm .cell.sel{background:var(--navy)}
+.tm .cell.right{background:var(--green);border-color:var(--green)}
+.tm .cell.wrong{background:var(--red);border-color:var(--red)}
+.passage h3.sec{color:var(--navy);margin:16px 0 6px;font-size:1.08em}
+.passage .para.box{background:#f4f7fb;border-left:4px solid var(--navy-2);border-radius:8px;padding:8px 10px;font-size:.93em}

@@ -49,6 +49,8 @@
   function paragraphs(text) {
     return String(text).split(/\n+/).map(s => s.trim()).filter(Boolean).map((s, i) => {
       const m = s.match(/^\(?Paragraph (\d+)\)?:?\s*/);
+      if (s.startsWith('## ')) return { n: null, t: s.slice(3), kind: 'sec' };   // section heading
+      if (s.startsWith('> ')) return { n: null, t: s.slice(2), kind: 'box' };    // caption, sidebar or footnote
       return m ? { n: +m[1], t: s.slice(m[0].length) } : { n: null, t: s };
     });
   }
@@ -79,18 +81,46 @@
       let t = esc(par.t), hit = false;
       if (pr) for (const ph of pr.phrases) { const e = esc(ph); if (t.includes(e)) { t = t.replace(e, `<mark>${e}</mark>`); hit = true; } }
       const lit = pr && !pr.phrases.length && pr.para !== null && par.n === pr.para;
-      return `<div class="para${lit ? ' lit' : ''}"${hit || lit ? ' data-proof="1"' : ''}><span class="n">${par.n ?? ''}</span><span class="t">${t}</span></div>`;
+      if (par.kind === 'sec') return `<h3 class="sec"${hit ? ' data-proof="1"' : ''}>${t}</h3>`;
+      return `<div class="para${lit ? ' lit' : ''}${par.kind ? ' ' + par.kind : ''}"${hit || lit ? ' data-proof="1"' : ''}><span class="n">${par.n ?? ''}</span><span class="t">${t}</span></div>`;
     }).join('');
     return `<div class="passage" id="passage">${tabs}<h2>${esc(p.title || set.title)}</h2>${p.author ? `<div class="by">by ${esc(p.author)}</div>` : '<div class="by"></div>'}${body}</div>`;
   }
 
-  function answered(i) { return st[i].pick !== null; }
-  function grade(i) { st[i].correct = st[i].pick === qs[i].correctAnswer; st[i].checked = true; }
+  // Question kinds: one answer (a letter), pick several (correctAnswer is a list),
+  // two parts (q.partB holds Part B), and a table (q.table: columns + rows with the right column).
+  const isMulti = p => Array.isArray(p.correctAnswer);
+  const need = p => isMulti(p) ? p.correctAnswer.length : 1;
+  const parts = q => q.partB ? [q, q.partB] : [q];
+  const simple = q => !q.partB && !q.table && !isMulti(q);
+  const same = (a, b) => a.length === b.length && [...a].sort().join() === [...b].sort().join();
+  const NUM = ['', 'ONE', 'TWO', 'THREE', 'FOUR'];
+  function answered(i) {
+    const q = qs[i], s = st[i];
+    if (q.table) return q.table.rows.every((_, r) => s.rows[r] !== undefined);
+    return parts(q).every((p, k) => isMulti(p) ? s.picks[k].length === need(p) : s.picks[k] !== null);
+  }
+  function grade(i) {
+    const q = qs[i], s = st[i];
+    s.correct = q.table ? q.table.rows.every((row, r) => s.rows[r] === row.answer)
+      : parts(q).every((p, k) => isMulti(p) ? same(s.picks[k], p.correctAnswer) : s.picks[k] === p.correctAnswer);
+    s.checked = true;
+  }
+  const lines = (p, picked) => (Array.isArray(picked) ? [...picked].sort() : picked ? [picked] : []).map(L => `${L} — ${p.choices[L]}`);
+  // The right answer as plain lines: shown on the screen and spoken, so they can never disagree.
+  function answerLines(q) {
+    if (q.table) return q.table.rows.map(r => `${r.text} → ${q.table.columns[r.answer]}`);
+    return parts(q).flatMap((p, k) => lines(p, p.correctAnswer).map(t => (q.partB ? `Part ${'AB'[k]}: ` : '') + t));
+  }
+  function yourLines(q, s) {
+    if (q.table) return q.table.rows.map((r, i) => `${r.text} → ${s.rows[i] === undefined ? '(blank)' : q.table.columns[s.rows[i]]}`);
+    return parts(q).flatMap((p, k) => { const l = lines(p, s.picks[k]); return (l.length ? l : ['(blank)']).map(t => (q.partB ? `Part ${'AB'[k]}: ` : '') + t); });
+  }
 
   function helpHtml(q, open, i) {
     const steps = esc(q.explanation || '').replace(/([.!?])\s+(?=[A-Z0-9(])/g, '$1<br>');
     const pb = findProof(q) ? `<button class="proofbtn" data-proof-q="${i}">Show me in the passage</button>` : '';
-    return `<div class="ansbox"><b>Answer</b><span>${q.correctAnswer} — ${esc(q.choices[q.correctAnswer])}</span></div>
+    return `<div class="ansbox"><b>Answer</b><span>${answerLines(q).map(esc).join('<br>')}</span></div>
       <details class="how"${open ? ' open' : ''}><summary>How to find it</summary><div class="body">${steps}</div></details>${pb}`;
   }
 
@@ -121,25 +151,46 @@
     if (scroll) { const el = document.querySelector('#passage [data-proof]'); const box = $('passage'); if (el && box) box.scrollTo({ top: el.offsetTop - 80, behavior: 'smooth' }); }
   }
 
+  function choicesHtml(p, k, s, locked) {
+    const pick = s.picks[k], multi = isMulti(p);
+    const has = L => multi ? pick.includes(L) : pick === L;
+    const good = L => multi ? p.correctAnswer.includes(L) : L === p.correctAnswer;
+    return Object.entries(p.choices).map(([L, t]) => {
+      let c = 'choice';
+      if (locked) { if (good(L)) c += ' right'; else if (has(L)) c += ' wrong'; }
+      else if (has(L)) c += ' sel';
+      if (s.struck.has(k + L) && !locked) c += ' struck';
+      const mark = !locked ? '' : good(L) ? '<span class="mark ok">✓</span>' : has(L) ? '<span class="mark no">✕</span>' : '';
+      return `<button class="${c}" data-pick="${L}" data-part="${k}"${locked ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
+    }).join('');
+  }
+
+  function tableHtml(q, s, locked) {
+    const T = q.table;
+    return `<div class="tm"><table><tr><th></th>${T.columns.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${T.rows.map((row, r) =>
+      `<tr><td class="rt">${esc(row.text)}</td>${T.columns.map((col, c) => {
+        const on = s.rows[r] === c; let k = 'cell';
+        if (locked) { if (c === row.answer) k += ' right'; else if (on) k += ' wrong'; } else if (on) k += ' sel';
+        return `<td><button class="${k}" data-row="${r}" data-col="${c}" aria-label="${esc(col)}"${locked ? ' disabled' : ''}>${on || (locked && c === row.answer) ? '●' : ''}</button></td>`;
+      }).join('')}</tr>`).join('')}</table></div>`;
+  }
+
   function render() {
     if (finished) return renderResults();
     const q = qs[idx], s = st[idx], locked = s.checked && MODE === 'learn';
-    const choices = Object.entries(q.choices).map(([L, t]) => {
-      let c = 'choice';
-      if (locked) { if (L === q.correctAnswer) c += ' right'; else if (L === s.pick) c += ' wrong'; }
-      else if (s.pick === L) c += ' sel';
-      if (s.struck.has(L) && !locked) c += ' struck';
-      const mark = !locked ? '' : L === q.correctAnswer ? '<span class="mark ok">✓</span>' : L === s.pick ? '<span class="mark no">✕</span>' : '';
-      return `<button class="${c}" data-pick="${L}"${locked ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
-    }).join('');
+    const body = q.table ? `<div class="qtext">${esc(q.question)}</div>${tableHtml(q, s, locked)}`
+      : (q.partB ? '<div class="twoparts">This question has two parts. First, answer Part A. Then, answer Part B.</div>' : '') +
+        parts(q).map((p, k) => `${q.partB ? `<div class="partlab">Part ${'AB'[k]}</div>` : ''}<div class="qtext">${esc(p.question)}</div>${isMulti(p) ? `<div class="pickn">Choose ${NUM[need(p)] || need(p)} answers.</div>` : ''}${choicesHtml(p, k, s, locked)}`).join('');
     let fb = '';
     if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? OK_LINE : NO_LINE}</h3>${helpHtml(q, !s.correct, idx)}</div>`;
     const last = idx === qs.length - 1;
-    const primary = MODE === 'learn' && !s.checked ? '<span class="hint">Tap an answer to see if you are right.</span>' : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
+    const primary = MODE === 'learn' && !s.checked
+      ? (simple(q) ? '<span class="hint">Tap an answer to see if you are right.</span>' : '<button class="btn" id="check">Check my answer</button>')
+      : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
     $('main').className = 'split';
     $('main').innerHTML = `${passageHtml()}<div class="card">${qtabs()}
       <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Reading</span><span class="chip skill">${esc(q.standard || '')}</span></div>
-      <div class="qtext">${esc(q.question)}</div>${choices}${fb}
+      ${body}${fb}
       <div class="actions"><span class="hint">${strikeOn ? 'Cross out is on: tap a choice to rule it out.' : ''}</span>${primary}</div></div>`;
     renderBar();
   }
@@ -148,9 +199,9 @@
     const right = st.filter(s => s.correct).length;
     const rows = qs.map((q, i) => {
       const s = st[i];
-      return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}</div>
+      return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}${q.partB ? '<br>' + esc(q.partB.question) : ''}</div>
         <span class="tag ${s.correct ? 'ok' : 'no'}">${s.correct ? 'Correct' : 'Missed'}</span><span class="chip skill">${esc(q.standard || '')}</span>
-        <div class="yours">Your answer: ${s.pick ? `${s.pick} — ${esc(q.choices[s.pick])}` : '(blank)'}</div>${helpHtml(q, false, i)}</div>`;
+        <div class="yours">Your answer: ${yourLines(q, s).map(esc).join('<br>')}</div>${helpHtml(q, false, i)}</div>`;
     }).join('');
     const msg = right === qs.length ? 'Perfect score!' : right >= qs.length * 0.7 ? 'Strong work. Look over the ones you missed.' : 'Good effort. Open "How to find it" on the ones you missed and look back at the passage.';
     $('main').className = 'split';
@@ -161,21 +212,30 @@
     renderBar();
   }
 
-  function start() { st = qs.map(() => ({ pick: null, checked: false, correct: null, flag: false, struck: new Set() })); idx = 0; finished = false; proof = null; goPassage(); render(); }
+  function start() { st = qs.map(q => ({ picks: parts(q).map(p => isMulti(p) ? [] : null), rows: [], checked: false, correct: null, flag: false, struck: new Set() })); idx = 0; finished = false; proof = null; goPassage(); render(); }
   function goPassage() { const pi = set.passages.findIndex(p => p.id === qs[idx].passageId); curPassage = pi < 0 ? 0 : pi; proof = null; }
   function ask(text) { $('modaltext').textContent = text; $('modal').classList.remove('hidden'); }
   function next() {
     FastSpeak.stop();
     if (finished) return;
-    if (!answered(idx)) return ask(MODE === 'test' ? 'You must answer this question before moving to the next one.' : 'Choose an answer first.');
+    if (!answered(idx)) return ask(MODE === 'test' ? 'You must answer this question before moving to the next one.' : 'Answer every part first.');
+    if (MODE === 'learn' && !st[idx].checked) return checkNow();
     if (idx < qs.length - 1) { idx++; goPassage(); render(); }
     else {
       if (MODE === 'test') qs.forEach((_, i) => grade(i));
       finished = true; proof = null;
-      const saved = window.FastSave && FastSave.save('reading', qs.map((q, i) => ({ questionId: q.id, selected: st[i].pick, correct: q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard, questionText: q.question })));
+      const saved = window.FastSave && FastSave.save('reading', qs.map((q, i) => ({ questionId: q.id, selected: yourLines(q, st[i]).join(' | '), correct: answerLines(q).join(' | '), isCorrect: !!st[i].correct, standard: q.standard, questionText: q.question })));
       savedNote = saved ? 'Your score is saved.' : 'Your score could not be saved on this device.';
       render(); window.scrollTo(0, 0);
     }
+  }
+  // Learn mode: mark the question, show the proof in the passage, and say the same words that are on the screen.
+  function checkNow() {
+    const s = st[idx], q = qs[idx];
+    grade(idx); if (!s.correct) proof = findProof(q); if (proof) curPassage = proof.passage;
+    render();
+    FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' ' + answerLines(q).join('. ').replace(/ — /g, ', ').replace(/ → /g, ' goes with ') + '.');
+    if (!s.correct && proof) { const el = document.querySelector('#passage [data-proof]'); const box = $('passage'); if (el && box) box.scrollTo({ top: el.offsetTop - 80 }); }
   }
 
   document.addEventListener('click', e => {
@@ -186,18 +246,20 @@
     if (t.dataset.ptab !== undefined) { curPassage = +t.dataset.ptab; $('passage').outerHTML = passageHtml(); return; }
     if (t.dataset.proofQ !== undefined) return showProof(+t.dataset.proofQ, true);
     if (finished) return;
-    const s = st[idx];
+    const s = st[idx], q = qs[idx];
     if (t.dataset.go !== undefined) { const g = +t.dataset.go; if (g <= idx || answered(idx)) { idx = g; goPassage(); render(); } return; }
     if (t.dataset.pick) {
-      const L = t.dataset.pick;
-      if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; return render(); }
-      s.pick = L; s.struck.delete(L);
-      if (MODE === 'learn') { grade(idx); if (!s.correct) proof = findProof(qs[idx]); if (proof) curPassage = proof.passage; }
-      render();
-      if (MODE === 'learn') FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' The answer is ' + qs[idx].correctAnswer + ', ' + qs[idx].choices[qs[idx].correctAnswer] + '.');
-      if (MODE === 'learn' && !s.correct && proof) { const el = document.querySelector('#passage [data-proof]'); const box = $('passage'); if (el && box) box.scrollTo({ top: el.offsetTop - 80 }); }
-      return;
+      const L = t.dataset.pick, k = +(t.dataset.part || 0), p = parts(q)[k], multi = isMulti(p);
+      const drop = () => { if (multi) { const j = s.picks[k].indexOf(L); if (j >= 0) s.picks[k].splice(j, 1); } else if (s.picks[k] === L) s.picks[k] = null; };
+      if (strikeOn) { s.struck.has(k + L) ? s.struck.delete(k + L) : s.struck.add(k + L); drop(); return render(); }
+      if (multi) { if (s.picks[k].includes(L)) drop(); else { if (s.picks[k].length >= need(p)) s.picks[k].shift(); s.picks[k].push(L); } }
+      else s.picks[k] = L;
+      s.struck.delete(k + L);
+      if (MODE === 'learn' && simple(q)) return checkNow();
+      return render();
     }
+    if (t.dataset.row !== undefined) { s.rows[+t.dataset.row] = +t.dataset.col; return render(); }
+    if (t.id === 'check') { if (!answered(idx)) return ask('Answer every part first.'); return checkNow(); }
     if (t.id === 'go' || t.id === 't-next') return next();
     if (t.id === 't-back') { if (idx > 0) { idx--; goPassage(); render(); } return; }
     if (t.id === 't-flag') { s.flag = !s.flag; return render(); }
