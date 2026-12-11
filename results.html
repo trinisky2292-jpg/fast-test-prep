@@ -279,7 +279,7 @@
 <body>
     <div class="results-container">
         <header>
-            <h1>Great job! Here's how you did:</h1>
+            <h1 id="result-title">Here's how you did:</h1>
         </header>
 
         <div class="celebration" id="celebration"></div>
@@ -288,7 +288,7 @@
             <div class="score-percentage" id="score-percentage">--%</div>
         </div>
 
-        <div class="score-text" id="score-text">You got: -- / -- = --%</div>
+        <div class="score-text" id="score-text">Your score: --%</div>
 
         <div class="encouragement" id="encouragement"></div>
 
@@ -340,22 +340,23 @@
 
         // Update score circle percentage
         const percentage = Math.round((sessionData.score / sessionData.total) * 100);
-        document.getElementById('score-number').textContent = `${sessionData.score} / ${sessionData.total}`;
-        document.getElementById('score-percentage').textContent = `${percentage}%`;
+        document.getElementById('score-number').textContent = `${percentage}%`;
+        document.getElementById('score-percentage').textContent = 'Goal 75%';
+        if (percentage >= 75) document.getElementById('result-title').textContent = "Great job! Here's how you did:";
         document.getElementById('score-circle').style.setProperty('--percentage', percentage);
         
         // Update score text
-        document.getElementById('score-text').textContent = `You got: ${sessionData.score} / ${sessionData.total} = ${percentage}%`;
+        document.getElementById('score-text').textContent = `Your score: ${percentage}%`;
         
         // Update celebration emoji + encouragement message
         const celebrationEl = document.getElementById('celebration');
         const encouragementEl = document.getElementById('encouragement');
         if (percentage >= 90) {
             celebrationEl.textContent = '🎉🌟🏆';
-            encouragementEl.innerHTML = '✨ Amazing job! You\'re a math superstar! ✨';
+            encouragementEl.innerHTML = '✨ Amazing job! You\'re a superstar! ✨';
             encouragementEl.className = 'encouragement amazing';
             launchConfetti();
-        } else if (percentage >= 70) {
+        } else if (percentage >= 75) {
             celebrationEl.textContent = '💪😊👏';
             encouragementEl.innerHTML = '🎯 Good work! You\'re getting there!';
             encouragementEl.className = 'encouragement good';
@@ -460,7 +461,7 @@
                             </div>
                             <a href="${practiceUrl}" class="practice-btn">Practice This</a>
                         </div>
-                        <div class="standard-stats">${data.count} wrong out of ${data.totalInStandard} (${wrongPct}% missed)</div>
+                        <div class="standard-stats">${wrongPct}% missed</div>
                         <div class="standard-questions">
                             ${data.questions.map(q => `
                                 <div class="question-item">"${q.text}"</div>
