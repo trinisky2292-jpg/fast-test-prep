@@ -48,6 +48,8 @@
   const $ = id => document.getElementById(id);
   // The same words are shown on the screen and spoken, so they can never disagree.
   const OK_LINE = 'Correct. Nice work!', NO_LINE = 'Not quite. Here is the right answer.';
+  // Lesson practice gives two tries. The score counts the first try only.
+  const RETRY_LINE = 'Not quite. Try one more time.', SECOND_LINE = 'Yes. You got it on the second try.', SHOW_LINE = 'Not quite. Tap Show me how to do it, and I will show you.', BOARD_LINE = 'Let me show you how to do it.', WHOLE_LINE = 'Here is the whole problem, from start to finish. Read it one more time.';
   const esc = s => String(s).replace(/>=/g, '≥').replace(/<=/g, '≤').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const isNum = s => /^-?\d+(\.\d+)?$/.test(String(s).replace(/,/g, '').trim());
   const norm = s => { const n = parseFloat(String(s).replace(/,/g, '').trim()); return isNaN(n) ? null : n; };
@@ -135,7 +137,7 @@
   // The starting check grows one question at a time; a step practice test uses only that step's levels.
   let climb = null, placed = null, stepNow = null, stepMove = null, numericSeen = 0, levelEst = null;
   const STEP = () => (!START && FULL && window.FastClimb && FastClimb.read()) || null;
-  const blank = () => ({ pick: null, typed: '', checked: false, correct: null, flag: false, struck: new Set(), g: FastGraph.blank() });
+  const blank = () => ({ tries: 0, tried: null, second: false, pick: null, typed: '', checked: false, correct: null, flag: false, struck: new Set(), g: FastGraph.blank() });
   // Some number questions become type-in answers, as on the state test.
   function setType(q) { q._type = 'mc'; if (q.interact && FastGraph.ok(q)) { q._type = 'graph'; return; } if (Object.values(q.choices).every(isNum)) { numericSeen++; if (numericSeen % 2 === 0) q._type = 'type'; } }
   function build() {
@@ -185,6 +187,14 @@
   }
 
   function answered(i) { const s = st[i], q = qs[i]; return q._type === 'graph' ? FastGraph.answered(q, s) : q._type === 'type' ? s.typed.trim() !== '' : s.pick !== null; }
+  function isRight(i) { const s = st[i], q = qs[i]; return q._type === 'graph' ? FastGraph.correct(q, s) : q._type === 'type' ? norm(s.typed) !== null && norm(s.typed) === norm(q.choices[q.correctAnswer]) : s.pick === q.correctAnswer; }
+  // Lesson practice: a wrong first answer gets one more try. A second wrong answer offers "Show me how to do it".
+  function tryAnswer() {
+    const s = st[idx], q = qs[idx];
+    if (isRight(idx)) { s.second = s.tries > 0; s.checked = true; s.correct = !s.second; render(); return FastSpeak.say(s.second ? SECOND_LINE : OK_LINE); }
+    if (!s.tries && q._type !== 'graph') { s.tries = 1; s.tried = q._type === 'type' ? s.typed : s.pick; s.pick = null; s.typed = ''; render(); return FastSpeak.say(RETRY_LINE); }
+    s.tries++; s.checked = true; s.correct = false; render(); FastSpeak.say(SHOW_LINE);
+  }
   function grade(i) {
     const s = st[i], q = qs[i];
     s.correct = q._type === 'graph' ? FastGraph.correct(q, s) : q._type === 'type' ? norm(s.typed) !== null && norm(s.typed) === norm(q.choices[q.correctAnswer]) : s.pick === q.correctAnswer;
@@ -243,12 +253,16 @@
         if (locked) { if (L === q.correctAnswer) c += ' right'; else if (L === s.pick) c += ' wrong'; }
         else if (s.pick === L) c += ' sel';
         if (s.struck.has(L) && !locked) c += ' struck';
-        const mark = !locked ? '' : L === q.correctAnswer ? '<span class="mark ok">✓</span>' : L === s.pick ? '<span class="mark no">✕</span>' : '';
-        return `<button class="${c}" data-pick="${L}"${locked ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
+        const tried1 = MODE === 'learn' && s.tries && s.tried === L && L !== q.correctAnswer; if (tried1) c += ' wrong';
+        const mark = tried1 ? '<span class="mark no">✕</span>' : !locked ? '' : L === q.correctAnswer ? '<span class="mark ok">✓</span>' : L === s.pick ? '<span class="mark no">✕</span>' : '';
+        return `<button class="${c}" data-pick="${L}"${locked || tried1 ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
       }).join('');
     }
     let fb = '';
-    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? OK_LINE : NO_LINE}</h3>${helpHtml(q, !s.correct, s)}${missNote(q, s)}</div>`;
+    const good = s.correct || s.second;
+    const showBtn = '<button class="btn" id="showhow" style="display:block;width:100%;margin:6px 0 12px;font-size:1.05rem;padding:14px">👩‍🏫 Show me how to do it</button>';
+    if (locked) fb = `<div class="fb ${good ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${good ? 'ok' : 'no'}">${good ? '✓' : '✕'}</span>${s.correct ? OK_LINE : s.second ? SECOND_LINE : 'Not quite.'}</h3>${good ? '' : showBtn}${helpHtml(q, false, s)}${missNote(q, s)}</div>`;
+    else if (MODE === 'learn' && s.tries) { const note = q._type === 'mc' && q.mistakes && q.mistakes[s.tried] ? `<div class="wrongwhy"><b>A hint:</b> ${esc(q.mistakes[s.tried])}</div>` : ''; fb = `<div class="fb no"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark no">✕</span>${RETRY_LINE}</h3>${note}</div>`; }
     const last = START ? idx === FastClimb.TOTAL - 1 : idx === qs.length - 1;
     const another = locked && !s.correct && spare(q).length ? '<button class="btn ghost" id="another">Try another one like this</button>' : '';
     const primary = MODE === 'learn' && !s.checked
@@ -281,6 +295,52 @@
     if (btn && btn.classList.contains('reading')) return FastSpeak.stop();
     const ok = FastSpeak.say((q.steps && q.steps.length ? q.steps.map((x, i) => 'Step ' + (i + 1) + '. ' + x).join(' ') : q.explanation || '') + (q.check ? ' ' + q.check : ''), reset);
     if (ok && btn) { btn.classList.add('reading'); btn.textContent = '⏹ Stop reading'; }
+  }
+
+  // "Show me how to do it": the teacher writes the steps on her board, one at a time.
+  let boardRun = 0;
+  function closeHow() { boardRun++; FastSpeak.stop(); const o = document.getElementById('how-board'); if (o) o.remove(); }
+  function showHow(i) {
+    closeHow(); const run = boardRun, q = qs[i];
+    const steps = q.steps && q.steps.length ? q.steps.slice() : String(q.explanation || '').split(/(?<=[.!?])\s+(?=[A-Z0-9(])/).filter(x => x.trim());
+    const lines = steps.map((x, k) => 'Step ' + (k + 1) + '. ' + x).concat(q.check ? [q.check] : []);
+    const o = document.createElement('div'); o.id = 'how-board';
+    o.innerHTML = `<style>#how-board{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;align-items:flex-end;justify-content:center;gap:.4rem;padding:.6rem;background:linear-gradient(transparent,rgba(16,32,63,.55) 35%)}
+      #how-board .guy{width:150px;height:150px;margin-right:-.8rem;flex:0 0 auto;animation:hbUp .55s cubic-bezier(.2,1.4,.4,1) both}
+      #how-board .wb{position:relative;flex:1 1 auto;max-width:600px;background:#fff;border:6px solid #10203F;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.35);padding:.8rem .9rem 1rem;animation:hbUp .5s .1s ease-out both;max-height:72vh;overflow:auto;text-align:left}
+      #how-board h4{margin:0 2rem .3rem 0;color:#10203F;font-size:1rem}#how-board .hq{font-size:.92rem;color:#456;margin:0 0 .5rem}
+      #how-board pre{font-size:1rem;background:#f4f7ff;border-radius:8px;padding:.5rem .7rem;overflow:auto;margin:.2rem 0 .5rem}
+      #how-board ol{margin:0;padding:0;list-style:none}#how-board li{font-family:"Comic Sans MS","Marker Felt","Bradley Hand",cursive;font-size:1.08rem;line-height:1.45;color:#1d3fbf;padding:.3rem 0;border-bottom:1px dashed #dde;opacity:0;max-height:0;overflow:hidden;transition:opacity .5s}
+      #how-board li.on{opacity:1;max-height:none}#how-board .ans{display:none;margin-top:.6rem;padding:.5rem .7rem;background:#e9f9ee;border-radius:8px;font-weight:700;color:#0a6b2b}#how-board .ans.on{display:block}
+      #how-board .x{position:absolute;top:.35rem;right:.45rem;border:0;background:#eef1f7;border-radius:50%;width:2rem;height:2rem;font-size:1.1rem;cursor:pointer}
+      #how-board .row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}#how-board .row button{border:0;border-radius:999px;padding:.55rem 1rem;font-weight:700;font-size:.95rem;cursor:pointer;background:#2F6BFF;color:#fff}#how-board .row .alt{background:#eef1f7;color:#10203F}
+      @keyframes hbUp{from{transform:translateY(110%);opacity:0}to{transform:none;opacity:1}}@media(max-width:560px){#how-board .guy{width:92px;height:92px}}</style>
+      <img class="guy" src="img/coach.png" alt="Your teacher"><div class="wb"><button class="x" aria-label="Close">✕</button><h4>👩‍🏫 ${BOARD_LINE}</h4><div class="hq">${esc(q.question)}</div>${q.work ? `<pre>${esc(q.work)}</pre>` : ''}
+      <ol>${lines.map(x => `<li>${esc(x)}</li>`).join('')}</ol><div class="ans">The answer is ${ansText(q)}</div>
+      <div class="row"><button class="nxt">Next step ▶</button><button class="alt again">↺ Show me again</button>${spare(q).length ? '<button class="alt more">Try another one like this</button>' : ''}</div></div>`;
+    document.body.appendChild(o);
+    const li = [...o.querySelectorAll('li')], nxt = o.querySelector('.nxt'), img = o.querySelector('.guy'); let shown = 0;
+    const reveal = n => { while (shown < n && shown < li.length) { li[shown].classList.add('on'); li[shown].scrollIntoView({ block: 'nearest' }); shown++; } if (shown >= li.length && !o.dataset.whole) { o.dataset.whole = '1'; o.querySelector('.ans').classList.add('on'); nxt.style.display = 'none'; o.querySelector('h4').textContent = '👩‍🏫 Here is the whole problem, from start to finish.'; setTimeout(() => { if (run === boardRun) o.querySelector('.wb').scrollTop = 0; }, 400); } };
+    o.querySelector('.x').onclick = closeHow; o.querySelector('.again').onclick = () => showHow(i);
+    const more = o.querySelector('.more'); if (more) more.onclick = () => { closeHow(); const b = document.getElementById('another'); if (b) b.click(); };
+    nxt.onclick = () => { FastSpeak.stop(); reveal(shown + 1); };
+    const face = setInterval(() => { if (run !== boardRun) return clearInterval(face); img.src = FastSpeak.speaking() ? 'img/coach.png' : 'img/coach-still.png'; }, 250);
+    const voice = FastSpeak.supported && FastSpeak.on(), whole = lines.join(' ');
+    if (!voice) return reveal(1);
+    nxt.style.display = 'none';
+    const tail = () => { if (run === boardRun) { reveal(li.length); FastSpeak.say(WHOLE_LINE); } };
+    FastSpeak.say(BOARD_LINE, () => {
+      if (run !== boardRun) return;
+      if (FastSpeak.has(whole)) {
+        // One recording holds all the steps: show each step when the voice reaches it.
+        const len = lines.map(x => x.length), tot = len.reduce((a, b) => a + b, 0) || 1; let acc = 0; const at = len.map(n => { const v = acc / tot; acc += n; return v; });
+        reveal(1);
+        const tick = setInterval(() => { if (run !== boardRun) return clearInterval(tick); const p = FastSpeak.progress(); if (p === null) return; reveal(at.filter(v => v <= p + 0.01).length); }, 200);
+        FastSpeak.say(whole, () => { clearInterval(tick); tail(); });
+      } else {
+        (function each(k) { if (run !== boardRun) return; if (k >= lines.length) return tail(); reveal(k + 1); if (!FastSpeak.say(lines[k], () => each(k + 1))) tail(); })(0);
+      }
+    }) || reveal(li.length);
   }
 
   function renderResults() {
@@ -380,11 +440,12 @@
     if (finished) return;
     const s = st[idx], q = qs[idx];
     if (t.dataset.go !== undefined) { if (START) return; const g = +t.dataset.go; if (MODE === 'test' ? (g <= idx || answered(idx)) : (g <= idx || s.checked)) { idx = g; render(); } return; }
-    if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); if (MODE === 'learn') { grade(idx); render(); return speakResult(); } } return render(); }
+    if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); if (MODE === 'learn') return tryAnswer(); } return render(); }
     if (t.dataset.gtb) { if (s.checked && MODE === 'learn') return; FastGraph.press(q, s, t.dataset.gtb); return render(); }
     if (t.dataset.k && q._type === 'graph') { FastGraph.key(q, s, t.dataset.k); return render(); }
     if (t.dataset.k) { const k = t.dataset.k; if (k === 'del') s.typed = s.typed.slice(0, -1); else if (k === '−') s.typed = s.typed.startsWith('-') ? s.typed.slice(1) : '-' + s.typed; else if (!(k === '.' && s.typed.includes('.')) && s.typed.length < 12) s.typed += k; return render(); }
-    if (t.id === 'check') { grade(idx); render(); return speakResult(); }
+    if (t.id === 'check') { if (MODE === 'learn') return tryAnswer(); grade(idx); render(); return speakResult(); }
+    if (t.id === 'showhow') return showHow(idx);
     if (t.dataset.say !== undefined) { const i = +t.dataset.say; return speakSteps(qs[i], t); }
     if (t.id === 'another') {
       const c = spare(q); if (!c.length) return;

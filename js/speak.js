@@ -74,5 +74,5 @@
     }
     return tts(onDone);
   }
-  global.FastSpeak = { on: on, setOn: setOn, say: say, stop: stop, speaking: speaking, voiceName: function () { return voice ? voice.name : ''; }, spoken: spoken, supported: !!synth || !!global.Audio, key: key, recorded: function () { return !!player; }, last: function () { return last; } };
+  global.FastSpeak = { on: on, setOn: setOn, say: say, stop: stop, speaking: speaking, voiceName: function () { return voice ? voice.name : ''; }, spoken: spoken, supported: !!synth || !!global.Audio, key: key, recorded: function () { return !!player; }, has: function (x) { var s = spoken(x); return !!(clips && s && clips[key(s)]); }, progress: function () { return player && player.duration > 0 ? player.currentTime / player.duration : null; }, last: function () { return last; } };
 })(window);
