@@ -56,12 +56,14 @@
         @media (max-width:480px){ header{flex-direction:column;align-items:stretch;} }
     </style>
     <script src="js/grade.js"></script>
+    <script src="js/speak.js"></script>
     <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
     <div class="container">
         <header>
             <h1>📝 Writing Builder</h1>
+            <button id="voice-toggle" type="button" style="border:2px solid #1565c0;background:#fff;color:#1565c0;border-radius:999px;padding:.45rem .9rem;font-weight:700;cursor:pointer">🔊 Voice: on</button>
             <a class="home" href="index.html">&larr; Home</a>
         </header>
         <div id="content"><div class="empty">Loading…</div></div>
@@ -75,6 +77,20 @@
         .then(function(d){
             if (!d) { document.getElementById('content').innerHTML = '<div class="empty">📝 The writing lessons are being prepared — check back in a minute!</div>'; return; }
             var html = '';
+            // ---- Voice: reads a lesson or a step list aloud, one paragraph at a time. The button at the top turns it off. ----
+            var SAY = {}, sayRun = 0, HAS_VOICE = !!(window.FastSpeak && FastSpeak.supported);
+            function listenBtn(k){ return HAS_VOICE ? '<button type="button" class="listen" data-listen="'+k+'" style="display:block;margin:.2rem 0 .6rem;border:0;background:#1565c0;color:#fff;border-radius:999px;padding:.4rem .9rem;font-weight:700;cursor:pointer;white-space:normal">🔊 Read this to me</button>' : ''; }
+            function resetListen(){ document.querySelectorAll('.listen.reading').forEach(function(b){ b.classList.remove('reading'); b.textContent = '🔊 Read this to me'; }); }
+            function stopVoice(){ sayRun++; if (HAS_VOICE) FastSpeak.stop(); resetListen(); }
+            function readAloud(k){
+                if (!HAS_VOICE || !FastSpeak.on() || !SAY[k]) return false;
+                stopVoice();
+                var mine = sayRun, parts = SAY[k].split(/\n\n+/).filter(function(x){ return x.trim(); });
+                document.querySelectorAll('[data-listen="'+k+'"]').forEach(function(b){ b.classList.add('reading'); b.textContent = '⏹ Stop reading'; });
+                (function step(i){ if (mine !== sayRun) return; if (i >= parts.length) { resetListen(); return; } if (!FastSpeak.say(parts[i], function(){ step(i+1); })) resetListen(); })(0);
+                return true;
+            }
+            function paintVoice(){ var b = document.getElementById('voice-toggle'); if (!b) return; if (!HAS_VOICE) { b.style.display = 'none'; return; } b.textContent = FastSpeak.on() ? '🔊 Voice: on' : '🔇 Voice: off'; }
             // Overview
             if (d.overview) {
                 html += '<div class="card"><h2>What is the 6th-grade writing test?</h2><p>' + esc(d.overview.what) + '</p>' +
@@ -89,9 +105,14 @@
             }
             // Method
             if (d.method) {
-                html += '<div class="card"><h2>How to write the essay — step by step</h2><ul class="steps">' + d.method.map(function(m){
-                    return '<li><b>'+esc(m.title)+'</b><span>'+esc(m.do)+'</span></li>';
-                }).join('') + '</ul></div>';
+                var stepList = function(a){ return '<ul class="steps">' + a.map(function(m){ return '<li><b>'+esc(m.title)+'</b><span>'+esc(m.do)+'</span></li>'; }).join('') + '</ul>'; };
+                var stepTalk = function(a){ return a.map(function(m,i){ return 'Step '+(i+1)+'. '+m.title+'. '+m.do; }).join('\n\n'); };
+                SAY.argueSteps = 'How to write an argue essay.\n\n' + stepTalk(d.method);
+                html += '<div class="card"><h2>How to write an ARGUE essay, step by step</h2>'+listenBtn('argueSteps')+stepList(d.method)+'</div>';
+                if (d.methodExplain) {
+                    SAY.explainSteps = 'How to write an explain essay.\n\n' + stepTalk(d.methodExplain);
+                    html += '<div class="card"><h2>How to write an EXPLAIN essay, step by step</h2>'+listenBtn('explainSteps')+stepList(d.methodExplain)+'</div>';
+                }
             }
             // Transitions
             if (d.transitions) {
@@ -103,10 +124,16 @@
             }
             // Writing Lessons
             if (d.lessons && d.lessons.length) {
-                html += '<div class="card"><h2>✍️ Writing Lessons — learn how to write the essay</h2>' +
-                    d.lessons.map(function(L){
-                        return '<button class="toggle" data-lesson="'+L.n+'" style="display:block;width:100%;text-align:left;margin:.3rem 0;">📖 Lesson '+L.n+': '+esc(L.title)+'</button>' +
-                            '<div class="model hidden" id="lesson-'+L.n+'" style="background:#FFF3E0;">'+esc(L.teach)+'</div>';
+                var groups = [['both','Start here: both kinds of essay'],['argue','The ARGUE essay (pick a side and prove it)'],['explain','The EXPLAIN essay (teach the reader)']];
+                html += '<div class="card"><h2>✍️ Writing Lessons: learn both kinds of essay</h2><p style="margin:.2rem 0 .6rem;color:#555">Tap a lesson and it will be read to you. Use the Voice button at the top to turn the voice off.</p>' +
+                    groups.map(function(g){
+                        var ls = d.lessons.filter(function(L){ return (L.kind||'argue')===g[0]; });
+                        if (!ls.length) return '';
+                        return '<h3 style="margin:.8rem 0 .3rem">'+g[1]+'</h3>' + ls.map(function(L){
+                            SAY['lesson'+L.n] = L.title + '.\n\n' + L.teach;
+                            return '<button class="toggle" data-lesson="'+L.n+'" style="display:block;width:100%;text-align:left;margin:.3rem 0;">📖 '+esc(L.title)+'</button>' +
+                                '<div class="model hidden" id="lesson-'+L.n+'" style="background:#FFF3E0;">'+listenBtn('lesson'+L.n)+esc(L.teach)+'</div>';
+                        }).join('');
                     }).join('') + '</div>';
             }
             // Worked Example (walkthrough)
@@ -167,7 +194,16 @@
                 b.addEventListener('click', function(){ document.getElementById('model-'+b.getAttribute('data-model')).classList.toggle('hidden'); });
             });
             document.querySelectorAll('[data-lesson]').forEach(function(b){
-                b.addEventListener('click', function(){ document.getElementById('lesson-'+b.getAttribute('data-lesson')).classList.toggle('hidden'); });
+                b.addEventListener('click', function(){ var box = document.getElementById('lesson-'+b.getAttribute('data-lesson')); box.classList.toggle('hidden'); if (box.classList.contains('hidden')) stopVoice(); else readAloud('lesson'+b.getAttribute('data-lesson')); });
+            });
+            document.querySelectorAll('[data-listen]').forEach(function(b){
+                b.addEventListener('click', function(e){ e.stopPropagation(); if (b.classList.contains('reading')) return stopVoice(); if (!FastSpeak.on()) { FastSpeak.setOn(true); paintVoice(); } readAloud(b.getAttribute('data-listen')); });
+            });
+            paintVoice();
+            var vt = document.getElementById('voice-toggle');
+            if (vt) vt.addEventListener('click', function(){ var now = !FastSpeak.on(); if (!now) stopVoice(); FastSpeak.setOn(now); paintVoice(); });
+            window.addEventListener('pagehide', stopVoice);
+            [0].forEach(function(){
             });
 
             // ---- Built-in Writing Coach (rule-based, instant, free) ----
