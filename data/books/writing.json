@@ -49,47 +49,65 @@
     {
       "step": 1,
       "title": "Read the sources & the prompt",
-      "do": "Read every source carefully and then read the prompt twice so you know EXACTLY what question you are arguing. Underline or jot the strongest facts, quotes, and numbers from each source as you read."
+      "do": "Read every source carefully and then read the prompt twice so you know EXACTLY what question you are arguing. Underline or jot the strongest facts, quotes, and numbers from each source as you read.",
+      "say": "Read every source. Then read the prompt two times, so you know exactly what question you must answer.",
+      "example": "My prompt says ARGUE. The question is: should students be allowed to use phones during the school day?"
     },
     {
       "step": 2,
       "title": "Pick your side",
-      "do": "Decide which side you can prove best with the evidence in the sources — not just the side you like more. Whichever side has stronger evidence in the passages is usually the smarter side to argue."
+      "do": "The sources show more than one side. Pick ONE of those sides: the one you can prove best with the evidence in the sources, not just the side you like more. You do not have to invent a new side or disagree with the sources.",
+      "say": "The sources show more than one side. You do not make up a new side. You pick ONE of the sides, the one you can prove best with facts from the sources.",
+      "example": "Source 1 says phones help. Source 2 says phones distract. Source 2 gives me the strongest facts, so my side is: no phones during the school day."
     },
     {
       "step": 3,
       "title": "Write your thesis (claim)",
-      "do": "Write one clear sentence that says exactly what you believe. A good thesis names the topic and your position, like 'Schools should…' or 'The evidence shows that…' Put it at the end of your intro."
+      "do": "Write one clear sentence that says exactly what you believe. A good thesis names the topic and your position, like 'Schools should…' or 'The evidence shows that…' Put it at the end of your intro.",
+      "say": "Write one clear sentence that tells your side. That sentence is your claim.",
+      "example": "Schools should not allow students to use phones during the school day."
     },
     {
       "step": 4,
       "title": "Plan 2–3 reasons + evidence from the sources",
-      "do": "List 2 or 3 reasons your side is right. Under each reason, write the fact, quote, or number from a source that backs it up. Make sure you use BOTH sources somewhere in your plan."
+      "do": "List 2 or 3 reasons your side is right. Under each reason, write the fact, quote, or number from a source that backs it up. Make sure you use ALL the sources somewhere in your plan.",
+      "say": "Plan two or three reasons. Under each reason, write the fact from a source that proves it. Use all the sources.",
+      "example": "Reason 1: phones break focus. Source 2 says it can take several minutes to refocus after a phone alert. Reason 2: phones can hurt how students treat each other. Source 2 says some students send mean messages. Reason 3: a full ban is simple. Source 3 says no one has to guess when a phone is allowed."
     },
     {
       "step": 5,
       "title": "Write the intro (hook + claim)",
-      "do": "Start with a hook — a question, a surprising fact, or a bold statement that grabs the reader. Then introduce the topic in a sentence or two and end the paragraph with your thesis."
+      "do": "Start with a hook — a question, a surprising fact, or a bold statement that grabs the reader. Then introduce the topic in a sentence or two and end the paragraph with your thesis.",
+      "say": "Start with a hook that grabs the reader. End the first paragraph with your claim.",
+      "example": "How well could you read this page if a phone buzzed every two minutes? Schools should not allow students to use phones during the school day."
     },
     {
       "step": 6,
       "title": "Write body paragraphs (reason → evidence → explain)",
-      "do": "Give each body paragraph one reason. State the reason, add evidence from a source ('According to Source 1…'), then EXPLAIN in your own words how that evidence proves your point. Explaining is what earns the most points."
+      "do": "Give each body paragraph one reason. State the reason, add evidence from a source ('According to Source 1…'), then EXPLAIN in your own words how that evidence proves your point. Explaining is what earns the most points.",
+      "say": "Each body paragraph gets one reason. Give the reason. Give the fact and name the source. Then explain it in your own words. The explaining earns the most points.",
+      "example": "Phones break students' focus. According to Source 2, it can take several minutes to refocus after a phone alert. This means a few alerts in one class can waste much of the lesson."
     },
     {
       "step": 7,
       "title": "Address the other side (counterclaim) & answer it",
-      "do": "In one paragraph, fairly state what the other side believes ('Some people argue…'). Then knock it down with a fact or reason that shows why your side is still stronger. This makes your argument look fair and powerful."
+      "do": "In one paragraph, fairly state what the other side believes ('Some people argue…'). Then knock it down with a fact or reason that shows why your side is still stronger. This makes your argument look fair and powerful.",
+      "say": "Say fairly what the other side believes. Then answer it with a fact.",
+      "example": "Some people argue that students need phones for safety, as Source 1 explains. However, Source 3 shows that in schools with a ban, phones stay in lockers or bags, so they are still at school if they are needed."
     },
     {
       "step": 8,
       "title": "Write the conclusion",
-      "do": "Restate your claim in fresh words, quickly remind the reader of your best reasons, and end with one strong sentence — a call to action or a final thought that sticks. Never add brand-new evidence here."
+      "do": "Restate your claim in fresh words, quickly remind the reader of your best reasons, and end with one strong sentence — a call to action or a final thought that sticks. Never add brand-new evidence here.",
+      "say": "Say your claim again in new words. Remind the reader of your best reasons. Add no new facts.",
+      "example": "Phones pull students away from learning and from each other. For those reasons, the school day should be phone free."
     },
     {
       "step": 9,
       "title": "Check your work (reread for the rubric)",
-      "do": "Reread your essay slowly. Check that your claim is clear, you used at least two sources, you explained your evidence, you answered the other side, and your spelling, grammar, and tone are clean. Fix anything you can before time runs out."
+      "do": "Reread your essay slowly. Check that your claim is clear, you used and named every source, you explained your evidence, you answered the other side, and your spelling, grammar, and tone are clean. Fix anything you can before time runs out.",
+      "say": "Read your essay again, slowly. Check each thing on your list, and fix what you can.",
+      "example": "My list: Is my claim clear? Did I name every source? Did I explain each fact? Did I answer the other side? Is my spelling clean?"
     }
   ],
   "transitions": {
@@ -973,37 +991,53 @@
     {
       "step": 1,
       "title": "Read the prompt and the sources",
-      "do": "Find the signal word EXPLAIN and the question your essay must answer. Read every source and mark facts that help answer it."
+      "do": "Find the signal word EXPLAIN and the question your essay must answer. Read every source and mark facts that help answer it.",
+      "say": "Find the word EXPLAIN in the prompt, and the question you must answer. Then read every source and mark the facts that help.",
+      "example": "My prompt says EXPLAIN. It asks two things: how sleep helps students learn, and what students can do to get enough sleep."
     },
     {
       "step": 2,
       "title": "Write your central idea",
-      "do": "Answer the prompt's question in one sentence that lists your three points. Do not pick a side."
+      "do": "Answer the prompt's question in one sentence that lists your three points. Do not pick a side.",
+      "say": "Answer the prompt in one sentence that lists your points. Do not pick a side.",
+      "example": "Sleep helps students remember and pay attention, and good bedtime habits help them get enough of it."
     },
     {
       "step": 3,
       "title": "Plan three points with evidence",
-      "do": "For each point, choose evidence and note which source it comes from. Try to use a different source for each point so every source gets used."
+      "do": "For each point, choose evidence and note which source it comes from. Try to use a different source for each point so every source gets used.",
+      "say": "Plan three points. For each point, pick a fact and note which source it comes from.",
+      "example": "Point 1: sleep sorts memories, from Source 1. Point 2: a tired brain cannot pay attention, from Source 2. Point 3: a steady bedtime and no screens before bed, from Source 3."
     },
     {
       "step": 4,
       "title": "Write the introduction",
-      "do": "Start with a hook about the topic, then give your central idea."
+      "do": "Start with a hook about the topic, then give your central idea.",
+      "say": "Start with a hook about the topic. Then give your central idea.",
+      "example": "Have you ever read the same sentence three times and still not understood it? Sleep helps students remember and pay attention, and good bedtime habits help them get enough of it."
     },
     {
       "step": 5,
       "title": "Write three body paragraphs",
-      "do": "Topic sentence, evidence, the name of the source, then your own sentence that explains why it matters. Link the paragraphs with words like first, in addition and finally."
+      "do": "Topic sentence, evidence, the name of the source, then your own sentence that explains why it matters. Link the paragraphs with words like first, in addition and finally.",
+      "say": "Each body paragraph gets one point. Give the point. Give the fact and name the source. Then explain why it matters.",
+      "example": "First, sleep helps the brain keep what it learned. According to Source 1, the brain sorts memories during sleep and strengthens the facts a student practiced. This is why studying and then sleeping well works better than staying up late."
     },
     {
       "step": 6,
       "title": "Write the conclusion",
-      "do": "Say your central idea again in new words and tell the reader why the topic matters. Add no new facts."
+      "do": "Say your central idea again in new words and tell the reader why the topic matters. Add no new facts.",
+      "say": "Say your central idea again in new words. Tell the reader why the topic matters. Add no new facts.",
+      "example": "Sleep is part of learning, not a break from it. With a steady bedtime, students give their brains the time they need."
     },
     {
       "step": 7,
       "title": "Check your work",
-      "do": "Reread the prompt. Did you explain and not argue? Did you use and name every source? Then fix spelling, capitals and punctuation."
+      "do": "Reread the prompt. Did you explain and not argue? Did you use and name every source? Then fix spelling, capitals and punctuation.",
+      "say": "Read the prompt again. Then check each thing on your list.",
+      "example": "My list: Did I explain and not argue? Did I answer both parts of the prompt? Did I name every source? Is my spelling clean?"
     }
-  ]
+  ],
+  "methodIntro": "I will show you each step, with my own example. My prompt asks whether students should be allowed to use phones during the school day.",
+  "methodExplainIntro": "I will show you each step, with my own example. My prompt asks how sleep helps students learn, and what students can do to get enough of it."
 }

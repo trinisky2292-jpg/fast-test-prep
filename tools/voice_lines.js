@@ -40,8 +40,10 @@ if (process.argv.includes('essay')) {
   const chunks = s => s.split(/\n\n+/).filter(x => x.trim()).forEach(x => add(x));
   const stepTalk = a => a.map((m, i) => 'Step ' + (i + 1) + '. ' + m.title + '. ' + m.do).join('\n\n');
   for (const L of d.lessons || []) { if (L.talk) L.talk.forEach(x => add(typeof x === 'string' ? x : (x.ask || x.example))); else chunks(L.title + '.\n\n' + L.teach); }
-  chunks('How to write an argue essay.\n\n' + stepTalk(d.method));
-  if (d.methodExplain) chunks('How to write an explain essay.\n\n' + stepTalk(d.methodExplain));
+  // Must match stepTalkList() in writing.html.
+  const stepLines = (head, intro, a) => { add(head); if (intro) add(intro); a.forEach((m, i) => { add('Step ' + (i + 1) + '. ' + (m.say || (m.title + '. ' + m.do))); if (m.example) { add('Look at my example.'); add(m.example); } }); add('Those are the steps. Now you try, one step at a time.'); };
+  if (d.method[0].say) stepLines('How to write an argue essay.', d.methodIntro, d.method); else chunks('How to write an argue essay.\n\n' + stepTalk(d.method));
+  if (d.methodExplain) { if (d.methodExplain[0].say) stepLines('How to write an explain essay.', d.methodExplainIntro, d.methodExplain); else chunks('How to write an explain essay.\n\n' + stepTalk(d.methodExplain)); }
   add('Now it is your turn. Do not copy my sentence. Write your own sentence in your essay box.');
   add('Yes. You got it.'); add('Not quite. Listen to this.');
   add('Here is my whole essay. Look at how I did each part. Then write your own, in your own words.');

@@ -25,6 +25,7 @@
         .steps li { position:relative; padding:.5rem 0 .5rem 2.4rem; border-bottom:1px dashed #eee; }
         .steps li:before { counter-increment:s; content:counter(s); position:absolute; left:0; top:.5rem; width:1.7rem; height:1.7rem; background:var(--write); color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:.85rem; }
         .steps li b { display:block; }
+        .steps li .step-ex { margin-top:.35rem; padding:.45rem .6rem; background:#eef3ff; border-left:4px solid #2F6BFF; border-radius:8px; font-size:.92rem; color:#1d3fbf; font-family:"Comic Sans MS","Marker Felt","Bradley Hand",cursive; }
         .steps li span { font-size:.9rem; color:var(--light); }
         .tbank { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:.7rem; }
         .tbank .tb { background:#F1F8E9; border-radius:8px; padding:.6rem .7rem; }
@@ -138,12 +139,14 @@
             }
             // Method
             if (d.method) {
-                var stepList = function(a){ return '<ul class="steps">' + a.map(function(m){ return '<li><b>'+esc(m.title)+'</b><span>'+esc(m.do)+'</span></li>'; }).join('') + '</ul>'; };
+                var stepList = function(a){ return '<ul class="steps">' + a.map(function(m){ return '<li><b>'+esc(m.title)+'</b><span>'+esc(m.do)+'</span>'+(m.example ? '<div class="step-ex">✏️ <b style="display:inline">My example:</b> '+esc(m.example)+'</div>' : '')+'</li>'; }).join('') + '</ul>'; };
+                var LOOK = 'Look at my example.';
+                var stepTalkList = function(head, intro, a){ var o = [head]; if (intro) o.push(intro); a.forEach(function(m,i){ o.push('Step '+(i+1)+'. '+(m.say || (m.title+'. '+m.do))); if (m.example) { o.push(LOOK); o.push({example: m.example}); } }); o.push('Those are the steps. Now you try, one step at a time.'); return o; };
                 var stepTalk = function(a){ return a.map(function(m,i){ return 'Step '+(i+1)+'. '+m.title+'. '+m.do; }).join('\n\n'); };
-                SAY.argueSteps = 'How to write an argue essay.\n\n' + stepTalk(d.method);
+                SAY.argueSteps = d.method[0].say ? stepTalkList('How to write an argue essay.', d.methodIntro, d.method) : 'How to write an argue essay.\n\n' + stepTalk(d.method);
                 html += '<div class="card"><h2>How to write an ARGUE essay, step by step</h2>'+listenBtn('argueSteps')+stepList(d.method)+'</div>';
                 if (d.methodExplain) {
-                    SAY.explainSteps = 'How to write an explain essay.\n\n' + stepTalk(d.methodExplain);
+                    SAY.explainSteps = d.methodExplain[0].say ? stepTalkList('How to write an explain essay.', d.methodExplainIntro, d.methodExplain) : 'How to write an explain essay.\n\n' + stepTalk(d.methodExplain);
                     html += '<div class="card"><h2>How to write an EXPLAIN essay, step by step</h2>'+listenBtn('explainSteps')+stepList(d.methodExplain)+'</div>';
                 }
             }
