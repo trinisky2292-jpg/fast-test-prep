@@ -245,7 +245,7 @@
         "correctAnswer": "B",
         "explanation": "-100 is greater than -250 (closer to the surface, which is 0), so the fish is higher.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "'Higher' means we look for the greatest number.",
           "From least to greatest the numbers are: -250, -100.",
@@ -819,7 +819,7 @@
         "correctAnswer": "B",
         "explanation": "-45 is less than -20 (farther below 0), so Diver X is deeper.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "'Deeper' means we look for the least number.",
           "From least to greatest the numbers are: -45, -20.",
@@ -905,7 +905,7 @@
         "correctAnswer": "A",
         "explanation": "Least to greatest: -200, then -50, then 0, then 150.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Picture the number line. Numbers farther to the right are greater.",
           "Negative numbers are left of zero, and the farther left, the less. Zero is in the middle and positive numbers are on the right.",
@@ -954,7 +954,7 @@
         "correctAnswer": "B",
         "explanation": "-12 is closer to zero than -21, so -12 is greater: -12 > -21.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Find -12 and -21 on the number line.",
           "-12 is closer to zero than -21, so -12 is to the right of -21.",
@@ -979,7 +979,7 @@
         "correctAnswer": "A",
         "explanation": "Least to greatest: -30, then -5, then 0, then 12.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Picture the number line. Numbers farther to the right are greater.",
           "Negative numbers are left of zero, and the farther left, the less. Zero is in the middle and positive numbers are on the right.",
@@ -1231,7 +1231,7 @@
         "correctAnswer": "D",
         "explanation": "Halfway between -3 and -2 is -2.5 (or -2 1/2).",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Halfway between two numbers is the number in the middle.",
           "-3 and -2 are 1 apart, so half of that is 0.5.",
@@ -1272,7 +1272,7 @@
         "correctAnswer": "B",
         "explanation": "Distance from zero: 2/3≈0.67, 1/2=0.5, 1/4=0.25, 3/4=0.75. The smallest distance is 1/4, so -1/4 is closest to zero.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Distance from zero ignores the sign. Use the sizes: 2/3, 1/2, 1/4, 3/4.",
           "Give them the same bottom number, 12: 8/12, 6/12, 3/12, 9/12.",
@@ -1843,7 +1843,7 @@
         "correctAnswer": "A",
         "explanation": "-5/8 = -0.625 is to the right of -7/8 = -0.875, so -5/8 is greater.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Both bottom numbers are 8, so the pieces are the same size. Both numbers are negative, so they are LEFT of 0.",
           "-7/8 is 7 eighths left of 0 and -5/8 is 5 eighths left of 0.",
@@ -1929,7 +1929,7 @@
         "correctAnswer": "C",
         "explanation": "-1.75 is less than -1.25, so point N is farther to the left.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The farther left a number is, the less it is.",
           "-1.75 is 1.75 from zero and -1.25 is 1.25 from zero, both on the left.",
@@ -1950,7 +1950,7 @@
         "correctAnswer": "B",
         "explanation": "Left to right: -2/3, -1/3, 1/3, 2/3.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Every number is in thirds, so compare the tops with their signs: 1, -1, 2, -2.",
           "On the number line, numbers farther right are greater. Negative numbers are left of 0.",
@@ -1996,7 +1996,7 @@
         "correctAnswer": "A",
         "explanation": "7 divided by 10 = 0.7, so 7/10 = 0.7.",
         "standard": "MA.6.NSO.3.5",
-        "difficulty": "hard",
+        "difficulty": "easy",
         "steps": [
           "The bottom number is 10, so 7/10 is already in tenths.",
           "7/10 is 7 tenths, which is 0.7 as a decimal."
@@ -2020,7 +2020,7 @@
         "correctAnswer": "C",
         "explanation": "-5/4 = -1.25, which is between -2 and -1.",
         "standard": "MA.6.NSO.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "5/4 means 5 out of 4. 4 goes into 5 1 time, with 1 left over, so it is 1 and 1/4.",
           "The number is negative, so start at 0 and go LEFT 1 whole step, then a bit more.",
@@ -2555,7 +2555,7 @@
         "correctAnswer": "B",
         "explanation": "|-1/2| = 1/2 = 0.5 and |-1/4| = 1/4 = 0.25. Since 0.5 > 0.25, |-1/2| is greater.",
         "standard": "MA.6.NSO.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "|-1/2| = 1/2 and |-1/4| = 1/4.",
           "1/2 is more than 1/4.",
@@ -3073,7 +3073,7 @@
         "correctAnswer": "B",
         "explanation": "|-3/4| = 0.75 and |-1/2| = 0.5. Since 0.75 > 0.5, |-3/4| is greater.",
         "standard": "MA.6.NSO.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "|-3/4| = 3/4 and |-1/2| = 1/2.",
           "3/4 is more than 1/2.",
@@ -3221,7 +3221,7 @@
         "correctAnswer": "B",
         "explanation": "|-15| = 15 and |12| = 12. Since 15 > 12, -15 is greater in absolute value.",
         "standard": "MA.6.NSO.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Absolute value is the distance from zero, so ignore the signs.",
           "|-15| = 15 and |12| = 12.",
@@ -3270,7 +3270,7 @@
         "correctAnswer": "C",
         "explanation": "|-4| = 4 and |4| = 4, so they are equal.",
         "standard": "MA.6.NSO.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Check each statement, one at a time.",
           "'|-4| is greater': |-4| = 4 and |4| = 4. 4 is not greater than 4, so this is false.",
@@ -3323,7 +3323,7 @@
         "correctAnswer": "A",
         "explanation": "|-18| = 18 and |11| = 11. Since 18 > 11, the diver's position has the greater absolute value.",
         "standard": "MA.6.NSO.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The diver is at -18 ft and the kite is at +11 ft. Distance from sea level is the absolute value.",
           "|-18| = 18 and |11| = 11.",
@@ -3540,7 +3540,7 @@
         "correctAnswer": "A",
         "explanation": "|-1 1/4| is the distance from 0 to -1 1/4, which is 1 1/4.",
         "standard": "MA.6.NSO.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Absolute value is the distance from 0.",
           "-1 1/4 is 1 1/4 units from 0.",
@@ -3908,7 +3908,7 @@
         "correctAnswer": "A",
         "explanation": "-25 + 10: different signs, subtract 25 - 10 = 15. The 25 is larger and negative, so -15 (still owes 15 dollars).",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The signs are different. Subtract the smaller size from the bigger size: 25 - 10 = 15.",
           "The bigger size, 25, belongs to the negative number -25, so the answer is negative: -15.",
@@ -4293,7 +4293,7 @@
         "correctAnswer": "A",
         "explanation": "A number plus its opposite equals zero: -16 + 16 = 0.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "-16 and 16 are opposites: the same distance from zero on opposite sides.",
           "Opposites add to 0.",
@@ -4344,7 +4344,7 @@
         "correctAnswer": "C",
         "explanation": "Adding 0 keeps the value unchanged: -7 + 0 = -7.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "Adding 0 changes nothing, so the answer is -7.",
           "So -7 + 0 = -7."
@@ -4602,7 +4602,7 @@
         "correctAnswer": "A",
         "explanation": "Different signs: subtract 40 - 25 = 15. The 40 is larger and positive, so 15.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The signs are different. Subtract the smaller size from the bigger size: 40 - 25 = 15.",
           "The bigger size, 40, belongs to the positive number 40, so the answer is positive: 15.",
@@ -4951,7 +4951,7 @@
         "correctAnswer": "C",
         "explanation": "7 - (-12) = 7 + 12 = 19. The distance between them is 19 units.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "To find how far apart two numbers are, subtract: bigger number minus smaller number.",
           "Subtracting means adding the opposite. The opposite of -12 is 12, so 7 - (-12) becomes 7 + 12.",
@@ -5364,7 +5364,7 @@
         "correctAnswer": "B",
         "explanation": "Keep-Change-Change: -15 + 15 = 0.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "Subtracting means adding the opposite. The opposite of -15 is 15, so -15 - (-15) becomes -15 + 15.",
           "-15 and 15 are opposites: the same distance from zero on opposite sides.",
@@ -5564,7 +5564,7 @@
         "correctAnswer": "C",
         "explanation": "14 - (-6) = 14 + 6 = 20 ft apart.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "To find how far apart two numbers are, subtract: bigger number minus smaller number.",
           "Subtracting means adding the opposite. The opposite of -6 is 6, so 14 - (-6) becomes 14 + 6.",
@@ -5618,7 +5618,7 @@
         "correctAnswer": "D",
         "explanation": "Keep-Change-Change: -25 + 40. Different signs, subtract 40 - 25 = 15, the 40 is larger and positive, so 15.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Subtracting means adding the opposite. The opposite of -40 is 40, so -25 - (-40) becomes -25 + 40.",
           "The signs are different. Subtract the smaller size from the bigger size: 40 - 25 = 15.",
@@ -5723,7 +5723,7 @@
         "correctAnswer": "D",
         "explanation": "Keep-Change-Change: -7 + 3. Different signs, subtract 7 - 3 = 4, the 7 is larger and negative, so -4.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Subtracting means adding the opposite. The opposite of -3 is 3, so -7 - (-3) becomes -7 + 3.",
           "The signs are different. Subtract the smaller size from the bigger size: 7 - 3 = 4.",
@@ -5750,7 +5750,7 @@
         "correctAnswer": "A",
         "explanation": "-4 - (-15) = -4 + 15 = 11 units apart.",
         "standard": "MA.6.NSO.4.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "To find how far apart two numbers are, subtract: bigger number minus smaller number.",
           "Subtracting means adding the opposite. The opposite of -15 is 15, so -4 - (-15) becomes -4 + 15.",
@@ -6670,7 +6670,7 @@
         "correctAnswer": "C",
         "explanation": "-6 × 5 = -30, meaning 30 ft below the start.",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the sizes: 6 × 5 = 30.",
           "The signs are different, so the answer is negative: -30.",
@@ -6748,7 +6748,7 @@
         "correctAnswer": "A",
         "explanation": "Two negatives make a positive: 7 × 8 = 56, so 56.",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the sizes: 7 × 8 = 56.",
           "The signs are the same (both numbers are negative), so the answer is positive: 56.",
@@ -6800,7 +6800,7 @@
         "correctAnswer": "D",
         "explanation": "-3 × 8 = -24, meaning 24 ft down total.",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the sizes: 3 × 8 = 24.",
           "The signs are different, so the answer is negative: -24.",
@@ -7065,7 +7065,7 @@
         "correctAnswer": "B",
         "explanation": "-18 ÷ 3 has different signs, giving -6. The others all have same signs (positive results).",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Work out every choice, one at a time.",
           "-10 ÷ (-2) = 5.",
@@ -7526,7 +7526,7 @@
         "correctAnswer": "D",
         "explanation": "Zero divided by any nonzero number is zero.",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "Zero divided by any number (except 0) is 0.",
           "So 0 ÷ 12 = 0."
@@ -7649,7 +7649,7 @@
         "correctAnswer": "B",
         "explanation": "24 ÷ -6 = -4 (different signs). The others have same signs (positive results).",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Work out every choice, one at a time.",
           "-16 ÷ (-2) = 8.",
@@ -7676,7 +7676,7 @@
         "correctAnswer": "A",
         "explanation": "-36 ÷ 6 = -6 m/min (descending 6 meters each minute).",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Divide the sizes: 36 ÷ 6 = 6.",
           "The signs are different, so the answer is negative: -6.",
@@ -7702,7 +7702,7 @@
         "correctAnswer": "B",
         "explanation": "Two negatives make a positive: 81 ÷ 9 = 9, so 9.",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Divide the sizes: 81 ÷ 9 = 9.",
           "The signs are the same, so the answer is positive: 9.",
@@ -7779,7 +7779,7 @@
         "correctAnswer": "D",
         "explanation": "Two negatives make a positive: 90 ÷ 10 = 9, so 9.",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Divide the sizes: 90 ÷ 10 = 9.",
           "The signs are the same, so the answer is positive: 9.",
@@ -7830,7 +7830,7 @@
         "correctAnswer": "A",
         "explanation": "-50 ÷ 10 = -5, meaning 5 ft down each step.",
         "standard": "MA.6.NSO.4.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Divide the sizes: 50 ÷ 10 = 5.",
           "The signs are different, so the answer is negative: -5.",
@@ -8029,7 +8029,7 @@
         "correctAnswer": "A",
         "explanation": "|-40| = 40 and |35| = 35. Since 40 > 35, the -40 change is bigger in size.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The size of a change is its absolute value, so ignore the plus or minus.",
           "|-40| = 40 and |35| = 35.",
@@ -8053,7 +8053,7 @@
         "correctAnswer": "D",
         "explanation": "|-15| = 15 and |9| = 9. The smaller distance is 9, so the second hiker is closer.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Distance from 0 ignores the sign. It is the absolute value.",
           "|-15| = 15 and |9| = 9.",
@@ -8102,7 +8102,7 @@
         "correctAnswer": "D",
         "explanation": "The same distance from 0 as -4 on the positive side is |-4| = 4 degrees.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The new reading is the same distance from 0, but on the positive side.",
           "|-4| = 4.",
@@ -8499,7 +8499,7 @@
         "correctAnswer": "A",
         "explanation": "|-55| = 55 and |48| = 48. Since 55 > 48, the -55 change is bigger in size.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The size of a change is its absolute value, so ignore the plus or minus.",
           "|-55| = 55 and |48| = 48.",
@@ -8548,7 +8548,7 @@
         "correctAnswer": "C",
         "explanation": "Distances: |−9|=9, |4|=4, |−6|=6. The greatest distance is 9, so -9 is farthest from 0.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Distance from 0 is the absolute value. Find each one: |-9| = 9, |4| = 4, |-6| = 6.",
           "The biggest distance is 9, which belongs to -9.",
@@ -8572,7 +8572,7 @@
         "correctAnswer": "B",
         "explanation": "The same distance from 0 as -6 on the positive side is |-6| = 6 degrees.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The new reading is the same distance from 0, but on the positive side.",
           "|-6| = 6.",
@@ -8621,7 +8621,7 @@
         "correctAnswer": "A",
         "explanation": "|-40| = 40 and |28| = 28. Since 40 > 28, the diver is farther from sea level.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Distance from 0 ignores the sign. It is the absolute value.",
           "|-40| = 40 and |28| = 28.",
@@ -8645,7 +8645,7 @@
         "correctAnswer": "D",
         "explanation": "Distances: |−100|=100, |75|=75, |−90|=90. The greatest is 100, so -100 is farthest from 0.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Distance from 0 is the absolute value. Find each one: |-100| = 100, |75| = 75, |-90| = 90.",
           "The biggest distance is 100, which belongs to -100.",
@@ -8669,7 +8669,7 @@
         "correctAnswer": "C",
         "explanation": "The same distance from 0 as -64 but above is |-64| = 64, so +64 ft.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "-64 ft means 64 ft below sea level.",
           "The same distance above sea level is 64 ft up.",
@@ -8694,7 +8694,7 @@
         "correctAnswer": "B",
         "explanation": "|-30| = 30 and |25| = 25. Since 30 > 25, -30 is farther from 0.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Check each statement, one at a time.",
           "'25 is farther from 0': |25| = 25 and |-30| = 30. 25 is less than 30, so 25 is not farther. False.",
@@ -8721,7 +8721,7 @@
         "correctAnswer": "C",
         "explanation": "|-12| = 12 for both, so both are the same distance from the surface.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Distance from 0 ignores the sign. It is the absolute value.",
           "|-12| = 12 and |-12| = 12.",
@@ -8766,7 +8766,7 @@
         "correctAnswer": "B",
         "explanation": "|-18| = 18 and |18| = 18. Both effects are the same size, 18 dollars.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The size of a change is its absolute value, so ignore the plus or minus.",
           "|-18| = 18 and |18| = 18.",
@@ -8788,7 +8788,7 @@
         "correctAnswer": "D",
         "explanation": "|-95| = 95 and |80| = 80. Since 95 > 80, the cave floor is farther from ground level.",
         "standard": "MA.6.NSO.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Distance from 0 ignores the sign. It is the absolute value.",
           "|-95| = 95 and |80| = 80.",
@@ -9292,7 +9292,7 @@
         "correctAnswer": "B",
         "explanation": "D is at 1.5. Each point is 1.5 units from 0, on opposite sides, so they are 1.5 + 1.5 = 3 units apart.",
         "standard": "MA.6.NSO.1.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Point D, the opposite of -1.5, is at 1.5.",
           "C is 1.5 units left of 0 and D is 1.5 units right of 0.",
@@ -9663,7 +9663,7 @@
         "correctAnswer": "B",
         "explanation": "-3/4 is farther left than -1/2, so Cave A is lower and deeper.",
         "standard": "MA.6.NSO.1.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Write both with the same bottom number: -3/4 and -2/4.",
           "3/4 is farther from 0 than 2/4.",
@@ -9726,7 +9726,7 @@
         "correctAnswer": "A",
         "explanation": "On the Celsius scale, 0 degrees is the point where water freezes. It is a place on the scale, not an empty temperature.",
         "standard": "MA.6.NSO.1.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "On the Celsius scale, 0 is a starting point on the scale.",
           "That starting point is the temperature where water freezes.",
@@ -9830,7 +9830,7 @@
         "correctAnswer": "B",
         "explanation": "-1.2 is farther left than -0.9 on the number line, so Marta's elevation is lower.",
         "standard": "MA.6.NSO.1.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Both numbers are below 0.",
           "1.2 is farther from 0 than 0.9.",
@@ -10058,7 +10058,7 @@
         "correctAnswer": "C",
         "explanation": "Moving right on a number line makes the number greater. 1/2 unit right of -1 1/2 is -1.",
         "standard": "MA.6.NSO.1.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Right on the number line means greater.",
           "From -1 1/2, move 1/2 unit to the right.",
@@ -10097,7 +10097,7 @@
         "correctAnswer": "D",
         "explanation": "-2.5 is the farthest left number on the number line, so Monday was the coldest day.",
         "standard": "MA.6.NSO.1.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Place the numbers on a number line: -2.5, -0.5, 0 and 1.5.",
           "The farthest left number is the lowest.",

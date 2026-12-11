@@ -36,7 +36,7 @@
       } else if (s) {
         s.streak = 0;
         if (s.level < s.target) { if (!steppedUp[k]) { steppedUp[k] = true; s.level += 1; wants.push({ kind: k, level: s.level, std: q.standard, target: s.target }); } }
-        else delete state[k];
+        else if (!steppedUp[k]) delete state[k];   // a kind that just stepped up must still be proven at the higher level
       } else rightKinds.push({ kind: k, level: lv(q.difficulty), std: q.standard });
     });
     if (!wants.length) return { qs: [], state: state, eased: false };

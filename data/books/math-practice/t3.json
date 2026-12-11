@@ -142,7 +142,7 @@
         "correctAnswer": "C",
         "explanation": "10^3 = 10 × 10 × 10 = 100 × 10 = 1000.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "10^3 means 10 is used as a factor 3 times: 10 × 10 × 10.",
           "Multiply two at a time: 10 × 10 = 100, 100 × 10 = 1000.",
@@ -216,7 +216,7 @@
         "correctAnswer": "B",
         "explanation": "Do the exponent first: 6^2 = 36. Then add 4: 36 + 4 = 40.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then adding and subtracting from left to right.",
           "Do the exponent: 6^2 = 6 × 6 = 36. Now: 36 + 4.",
@@ -648,7 +648,7 @@
         "correctAnswer": "D",
         "explanation": "2^5 = 32 and 2^4 = 16, and 32 - 16 = 16.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "Work out each power: 2^5 = 32 and 2^4 = 16.",
           "Subtract: 32 - 16 = 16.",
@@ -798,7 +798,7 @@
         "correctAnswer": "D",
         "explanation": "Area of a square = side × side = 9 × 9 = 81 square feet.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The area is 9^2 square feet.",
           "9^2 means 9 × 9.",
@@ -823,7 +823,7 @@
         "correctAnswer": "B",
         "explanation": "Exponent first: 3^2 = 9. Then multiply by 2: 9 × 2 = 18.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Work in this order: exponents, then multiplying and dividing from left to right.",
           "Do the exponent: 3^2 = 3 × 3 = 9. Now: 9 × 2.",
@@ -849,7 +849,7 @@
         "correctAnswer": "C",
         "explanation": "2^5 = 2 × 2 × 2 × 2 × 2 = 32 bacteria.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The count doubles every hour, so after 5 hours there are 2^5 bacteria.",
           "2^5 means 2 is used as a factor 5 times: 2 × 2 × 2 × 2 × 2.",
@@ -1084,7 +1084,7 @@
         "correctAnswer": "D",
         "explanation": "Each 0.3 has one decimal place, so the product has two: 0.09.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Squared means 0.3 × 0.3.",
           "Multiply as whole numbers: 3 × 3 = 9.",
@@ -1111,7 +1111,7 @@
         "correctAnswer": "A",
         "explanation": "Squaring a side gives the area, and 1.5 × 1.5 = 2.25.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Area of a square = side × side = 1.5 × 1.5.",
           "Multiply as whole numbers: 15 × 15 = 225.",
@@ -1138,7 +1138,7 @@
         "correctAnswer": "D",
         "explanation": "Two negative factors give a positive product.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Squared means use -3 as a factor 2 times: (-3) × (-3).",
           "Negative times negative gives positive.",
@@ -1192,7 +1192,7 @@
         "correctAnswer": "B",
         "explanation": "Five negative factors is an odd number, so the answer is negative.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Five factors of -2: (-2) × (-2) × (-2) × (-2) × (-2).",
           "Pair them up: (-2) × (-2) = 4, twice, so 4 × 4 = 16.",
@@ -1246,7 +1246,7 @@
         "correctAnswer": "C",
         "explanation": "Multiply 3 by itself 5 times.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "3^5 means 3 used as a factor 5 times.",
           "3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81.",
@@ -1273,7 +1273,7 @@
         "correctAnswer": "D",
         "explanation": "Multiply the edge by itself three times.",
         "standard": "MA.6.NSO.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Volume of a cube = edge × edge × edge = 0.5 × 0.5 × 0.5.",
           "0.5 × 0.5 = 0.25.",
@@ -1461,7 +1461,7 @@
         "correctAnswer": "D",
         "explanation": "Factors of 5: 1, 5. Factors of 8: 1, 2, 4, 8. The only shared factor is 1, so the GCF is 1.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "Factors of 5: 1, 5.",
           "Factors of 8: 1, 2, 4, 8.",
@@ -1590,7 +1590,7 @@
         "correctAnswer": "C",
         "explanation": "48 = 2×2×2×2×3 and 60 = 2×2×3×5. They share 2×2×3 = 12.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
           "Factors of 60: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60.",
@@ -2171,7 +2171,7 @@
         "correctAnswer": "A",
         "explanation": "32 = 2×2×2×2×2 and 48 = 2×2×2×2×3. They share four 2s: 2×2×2×2 = 16.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Factors of 32: 1, 2, 4, 8, 16, 32.",
           "Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
@@ -2223,7 +2223,7 @@
         "correctAnswer": "B",
         "explanation": "45 = 3×3×5 and 75 = 3×5×5. They share one 3 and one 5: 3×5 = 15.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Factors of 45: 1, 3, 5, 9, 15, 45.",
           "Factors of 75: 1, 3, 5, 15, 25, 75.",
@@ -2274,7 +2274,7 @@
         "correctAnswer": "B",
         "explanation": "54 = 2×3×3×3 and 72 = 2×2×2×3×3. They share one 2 and two 3s: 2×3×3 = 18.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Factors of 54: 1, 2, 3, 6, 9, 18, 27, 54.",
           "Factors of 72: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72.",
@@ -2327,7 +2327,7 @@
         "correctAnswer": "C",
         "explanation": "100 = 2×2×5×5 and 60 = 2×2×3×5. They share 2×2×5 = 20.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Factors of 100: 1, 2, 4, 5, 10, 20, 25, 50, 100.",
           "Factors of 60: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60.",
@@ -3875,7 +3875,7 @@
         "correctAnswer": "D",
         "explanation": "“Twice” means 2 times, so it is 2x.",
         "standard": "MA.6.AR.1.1",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "'twice' means multiply by 2.",
           "The letter x stands for the number, and the other number is 2.",
@@ -3953,7 +3953,7 @@
         "correctAnswer": "C",
         "explanation": "Buying 5 more adds to what she has, so b + 5.",
         "standard": "MA.6.AR.1.1",
-        "difficulty": "hard",
+        "difficulty": "easy",
         "steps": [
           "Maria starts with b books.",
           "She buys 5 more, so add 5.",
@@ -4421,7 +4421,7 @@
         "correctAnswer": "C",
         "explanation": "x ÷ 6 means a number x divided by 6.",
         "standard": "MA.6.AR.1.1",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "The ÷ sign means divide.",
           "x ÷ 6 means x divided by 6.",
@@ -4577,7 +4577,7 @@
         "correctAnswer": "C",
         "explanation": "Splitting s students into 4 equal groups means dividing: s ÷ 4.",
         "standard": "MA.6.AR.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Splitting s students equally into 4 groups is a division.",
           "Divide s by 4: s ÷ 4.",
@@ -4655,7 +4655,7 @@
         "correctAnswer": "A",
         "explanation": "The base pizza is $9 and toppings add $1 each (1 × t = t), giving 9 + t.",
         "standard": "MA.6.AR.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The pizza costs $9.",
           "Each topping adds $1, so t toppings add t dollars.",
@@ -4734,7 +4734,7 @@
         "correctAnswer": "A",
         "explanation": "Spending half leaves the other half, which is d ÷ 2.",
         "standard": "MA.6.AR.1.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Half of d is d divided by 2.",
           "Spending half leaves the other half: d ÷ 2.",
@@ -5230,7 +5230,7 @@
         "correctAnswer": "B",
         "explanation": "Substitute: 2(2) + 3(4) = 4 + 12 = 16.",
         "standard": "MA.6.AR.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Replace x with 2 and y with 4: 2 × 2 + 3 × 4.",
           "Multiply: 2 × 2 = 4, 3 × 4 = 12. Now: 4 + 12.",
@@ -5278,7 +5278,7 @@
         "correctAnswer": "D",
         "explanation": "Substitute m = 3: 60 × 3 = 180 miles.",
         "standard": "MA.6.AR.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The car goes 60m miles in m hours, so for 3 hours use m = 3.",
           "Replace m with 3: 60 × 3.",
@@ -5584,7 +5584,7 @@
         "correctAnswer": "D",
         "explanation": "Substitute: 6^2 = 6 × 6 = 36.",
         "standard": "MA.6.AR.1.3",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "Replace x with 6: 6^2.",
           "Do the exponent: 6^2 = 6 × 6 = 36.",
@@ -5860,7 +5860,7 @@
         "correctAnswer": "D",
         "explanation": "Substitute: 4(5) - 2(3) = 20 - 6 = 14.",
         "standard": "MA.6.AR.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Replace a with 5 and b with 3: 4 × 5 - 2 × 3.",
           "Multiply: 4 × 5 = 20, 2 × 3 = 6. Now: 20 - 6.",
@@ -6011,7 +6011,7 @@
         "correctAnswer": "C",
         "explanation": "Substitute: 5(3) - 7 = 15 - 7 = 8.",
         "standard": "MA.6.AR.1.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Replace x with 3 and y with 7: 5 × 3 - 7.",
           "Multiply: 5 × 3 = 15. Now: 15 - 7.",
@@ -6060,7 +6060,7 @@
         "correctAnswer": "A",
         "explanation": "Adding a positive number moves right on the number line.",
         "standard": "MA.6.AR.1.3",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Replace x with -3: -3 + 8.",
           "Start at -3 on the number line and move 8 to the right.",
@@ -6604,7 +6604,7 @@
         "correctAnswer": "D",
         "explanation": "4 × 2x = 8x and 4 × 3y = 12y, giving 8x + 12y.",
         "standard": "MA.6.AR.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply 4 by each term inside the parentheses: 2x and 3y.",
           "First term: 4 × 2 = 8, so 4 times 2x is 8x.",
@@ -7277,7 +7277,7 @@
         "correctAnswer": "D",
         "explanation": "5 × 2x = 10x and 5 × 3y = 15y, giving 10x + 15y.",
         "standard": "MA.6.AR.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply 5 by each term inside the parentheses: 2x and 3y.",
           "First term: 5 × 2 = 10, so 5 times 2x is 10x.",
@@ -7414,7 +7414,7 @@
         "correctAnswer": "A",
         "explanation": "3 × 3x = 9x and 3 × 4 = 12, with subtraction: 9x - 12.",
         "standard": "MA.6.AR.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply 3 by each term inside the parentheses: 3x and -4.",
           "First term: 3 × 3 = 9, so 3 times 3x is 9x.",
@@ -8824,7 +8824,7 @@
         "correctAnswer": "B",
         "explanation": "All like terms: 1x + 2x + 3x = 6x.",
         "standard": "MA.6.AR.1.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The perimeter is the sum of the three sides: x + 2x + 3x.",
           "Like terms have the same letter part. Find them: the x terms: x, 2x and 3x.",
@@ -9498,7 +9498,7 @@
         "correctAnswer": "C",
         "explanation": "36 ÷ 12 = 3 packs and 60 ÷ 12 = 5 packs, so the total is 12 × (3 + 5).",
         "standard": "MA.6.NSO.3.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Change each amount to packs: 36 ÷ 12 = 3 packs and 60 ÷ 12 = 5 packs.",
           "All the packs: 3 + 5.",
@@ -9525,7 +9525,7 @@
         "correctAnswer": "C",
         "explanation": "35 ÷ 7 = 5 and 49 ÷ 7 = 7, so the total is 7 × (5 + 7).",
         "standard": "MA.6.NSO.3.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Rows of 7: divide each group by 7.",
           "35 ÷ 7 = 5 rows and 49 ÷ 7 = 7 rows.",
@@ -9552,7 +9552,7 @@
         "correctAnswer": "D",
         "explanation": "24 ÷ 8 = 3 packs and 56 ÷ 8 = 7 packs, so the total is 8 × (3 + 7).",
         "standard": "MA.6.NSO.3.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Change each amount to packs: 24 ÷ 8 = 3 packs and 56 ÷ 8 = 7 packs.",
           "All the packs: 3 + 7.",
@@ -10058,7 +10058,7 @@
         "correctAnswer": "A",
         "explanation": "The question names the factor 5. 40 ÷ 5 = 8 and 60 ÷ 5 = 12, so 40 + 60 = 5 × (8 + 12).",
         "standard": "MA.6.NSO.3.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "5 is a common factor, because 5 divides 40 and 5 divides 60.",
           "Divide each number by 5: 40 ÷ 5 = 8 and 60 ÷ 5 = 12.",
@@ -10112,7 +10112,7 @@
         "correctAnswer": "D",
         "explanation": "24 + 36 = 60, and 6 × (4 + 10) = 6 × 14 = 84. The other three expressions equal 60.",
         "standard": "MA.6.NSO.3.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "24 + 36 = 60, so look for the expression that does not equal 60.",
           "2 × (12 + 18) = 2 × 30 = 60.",
@@ -10140,7 +10140,7 @@
         "correctAnswer": "A",
         "explanation": "The question names the factor 15. 30 ÷ 15 = 2 and 90 ÷ 15 = 6, so 30 + 90 = 15 × (2 + 6).",
         "standard": "MA.6.NSO.3.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "15 is a common factor, because 15 divides 30 and 15 divides 90.",
           "Divide each number by 15: 30 ÷ 15 = 2 and 90 ÷ 15 = 6.",
@@ -10414,7 +10414,7 @@
         "correctAnswer": "B",
         "explanation": "112 has 4 factors of 2, so the missing exponent is 4.",
         "standard": "MA.6.NSO.3.4",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Divide 112 by 2 again and again: 112 → 56 → 28 → 14 → 7.",
           "2 divided out 4 times, so 2 is used as a factor 4 times.",
@@ -10440,7 +10440,7 @@
         "correctAnswer": "A",
         "explanation": "400 has 2 factors of 5, so the missing exponent is 2.",
         "standard": "MA.6.NSO.3.4",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Divide 400 by 5 again and again: 400 → 80 → 16.",
           "5 divided out 2 times, so 5 is used as a factor 2 times.",
@@ -10492,7 +10492,7 @@
         "correctAnswer": "D",
         "explanation": "225 has 2 factors of 5, so the missing exponent is 2.",
         "standard": "MA.6.NSO.3.4",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Divide 225 by 5 again and again: 225 → 45 → 9.",
           "5 divided out 2 times, so 5 is used as a factor 2 times.",
@@ -11427,7 +11427,7 @@
         "correctAnswer": "D",
         "explanation": "40 is a multiple of 4 and of 10, but 20 is smaller and also works.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "The LCM of 4 and 10 is 20.",
           "Every multiple of 20 is also a common multiple of 4 and 10.",
@@ -11510,7 +11510,7 @@
         "correctAnswer": "A",
         "explanation": "120 is a multiple of 12 and of 15, but 60 is smaller and also works.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "The LCM of 12 and 15 is 60.",
           "Every multiple of 60 is also a common multiple of 12 and 15.",
@@ -11537,7 +11537,7 @@
         "correctAnswer": "B",
         "explanation": "36 is a multiple of 6 and of 9, but 18 is smaller and also works.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "The LCM of 6 and 9 is 18.",
           "Every multiple of 18 is also a common multiple of 6 and 9.",
@@ -11702,7 +11702,7 @@
         "correctAnswer": "A",
         "explanation": "48 is a multiple of 6 and of 8, but 24 is smaller and also works.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "The LCM of 6 and 8 is 24.",
           "Every multiple of 24 is also a common multiple of 6 and 8.",
@@ -12351,7 +12351,7 @@
         "correctAnswer": "D",
         "explanation": "The first time both happen together is the least common multiple of 9 and 21, which is 63.",
         "standard": "MA.6.NSO.3.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "List multiples of the bigger number, 21: 21, 42, 63.",
           "Test each one by dividing by 9: 21 no, 42 no, 63 yes.",

@@ -95,7 +95,7 @@
         "correctAnswer": "C",
         "explanation": "12 × 5 = 60, with 3 decimal places total: 0.060 = 0.06.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Ignore the decimal points for now and multiply the whole numbers. 12 × 5 = 60.",
           "Count the decimal places in the question: 1.2 has 1 decimal place and 0.05 has 2 decimal places. That is 3 decimal places in all.",
@@ -692,7 +692,7 @@
         "correctAnswer": "B",
         "explanation": "25 × 4 = 100, with 3 decimal places total: 0.100 = 0.1.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Ignore the decimal points for now and multiply the whole numbers. 25 × 4 = 100.",
           "Count the decimal places in the question: 0.25 has 2 decimal places and 0.4 has 1 decimal place. That is 3 decimal places in all.",
@@ -719,7 +719,7 @@
         "correctAnswer": "C",
         "explanation": "12 × 5 = 60, with 3 decimal places total: 0.060 = 0.06.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Ignore the decimal points for now and multiply the whole numbers. 12 × 5 = 60.",
           "Count the decimal places in the question: 0.12 has 2 decimal places and 0.5 has 1 decimal place. That is 3 decimal places in all.",
@@ -982,7 +982,7 @@
         "correctAnswer": "D",
         "explanation": "25 × 25 = 625, with 2 decimal places total: 6.25.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Ignore the decimal points for now and multiply the whole numbers. 25 × 25: break it up. 25 × 20 = 500, and 25 × 5 = 125. Add them: 500 + 125 = 625.",
           "Count the decimal places in the question: 2.5 has 1 decimal place and 2.5 has 1 decimal place. That is 2 decimal places in all.",
@@ -1037,7 +1037,7 @@
         "correctAnswer": "C",
         "explanation": "1.50 + 2.75 = 4.25, plus 0.25 = 4.50.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Write the numbers one under the other with the decimal points lined up.",
           "Fill the empty places with zeros so every number has 2 decimal places: 1.50, 2.75, 0.25.",
@@ -1308,7 +1308,7 @@
         "correctAnswer": "D",
         "explanation": "0.85 × 6.4 = 5.44, so Ana pays $5.44.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "The cost is price times length: 0.85 × 6.4.",
           "Ignore the decimal points and multiply the whole numbers. 85 × 64 = 5440.",
@@ -1634,7 +1634,7 @@
         "correctAnswer": "D",
         "explanation": "Move both decimals 2 places: 90 ÷ 3 = 30.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The number you divide by must be a whole number. 0.03 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 0.9 becomes 90 and 0.03 becomes 3.",
           "Now divide 90 by 3, one digit at a time from the left.",
@@ -2098,7 +2098,7 @@
         "correctAnswer": "C",
         "explanation": "Move both decimals 2 places: 144 ÷ 12 = 12.",
         "standard": "MA.6.NSO.2.1",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The number you divide by must be a whole number. 0.12 has 2 digits after the decimal point, so move the decimal point 2 places to the right in both numbers: 1.44 becomes 144 and 0.12 becomes 12.",
           "144 ÷ 12 = 12, because 12 × 12 = 144."
@@ -3206,7 +3206,7 @@
         "correctAnswer": "D",
         "explanation": "5x3=15 over 6x10=60, and 15/60 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 5 × 3 = 15.",
           "Multiply the bottoms: 6 × 10 = 60.",
@@ -3304,7 +3304,7 @@
         "correctAnswer": "A",
         "explanation": "4x3=12 over 9x8=72, and 12/72 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 4 × 3 = 12.",
           "Multiply the bottoms: 9 × 8 = 72.",
@@ -3326,7 +3326,7 @@
         "correctAnswer": "C",
         "explanation": "7x5=35 over 10x14=140, and 35/140 simplifies to 1/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 7 × 5 = 35.",
           "Multiply the bottoms: 10 × 14 = 140.",
@@ -3496,7 +3496,7 @@
         "correctAnswer": "A",
         "explanation": "3x4=12 over 8x9=72, and 12/72 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 3 × 4 = 12.",
           "Multiply the bottoms: 8 × 9 = 72.",
@@ -3595,7 +3595,7 @@
         "correctAnswer": "D",
         "explanation": "2x3=6 over 9x4=36, and 6/36 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 2 × 3 = 6.",
           "Multiply the bottoms: 9 × 4 = 36.",
@@ -3645,7 +3645,7 @@
         "correctAnswer": "C",
         "explanation": "3x7=21 over 7x9=63, and 21/63 simplifies to 1/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 3 × 7 = 21.",
           "Multiply the bottoms: 7 × 9 = 63.",
@@ -3772,7 +3772,7 @@
         "correctAnswer": "D",
         "explanation": "9x5=45 over 10x6=60, and 45/60 simplifies to 3/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 9 × 5 = 45.",
           "Multiply the bottoms: 10 × 6 = 60.",
@@ -3819,7 +3819,7 @@
         "correctAnswer": "C",
         "explanation": "3x5=15 over 10x9=90, and 15/90 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 3 × 5 = 15.",
           "Multiply the bottoms: 10 × 9 = 90.",
@@ -3915,7 +3915,7 @@
         "correctAnswer": "A",
         "explanation": "6x7=42 over 7x8=56, and 42/56 simplifies to 3/4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 6 × 7 = 42.",
           "Multiply the bottoms: 7 × 8 = 56.",
@@ -3967,7 +3967,7 @@
         "correctAnswer": "D",
         "explanation": "5x3=15 over 9x10=90, and 15/90 simplifies to 1/6.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 5 × 3 = 15.",
           "Multiply the bottoms: 9 × 10 = 90.",
@@ -4041,7 +4041,7 @@
         "correctAnswer": "D",
         "explanation": "7x6=42 over 12x7=84, and 42/84 simplifies to 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 7 × 6 = 42.",
           "Multiply the bottoms: 12 × 7 = 84.",
@@ -4088,7 +4088,7 @@
         "correctAnswer": "C",
         "explanation": "8x3=24 over 9x4=36, and 24/36 simplifies to 2/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Multiply the tops: 8 × 3 = 24.",
           "Multiply the bottoms: 9 × 4 = 36.",
@@ -4724,7 +4724,7 @@
         "correctAnswer": "B",
         "explanation": "Write 7 as 7/1, then flip it to get 1/7.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "Write the whole number 7 as a fraction: 7/1.",
           "Flip the fraction so the top and the bottom trade places: 7/1 becomes 1/7."
@@ -5004,7 +5004,7 @@
         "correctAnswer": "D",
         "explanation": "Flip 1/9 to get 9/1 = 9.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "Flip the fraction so the top and the bottom trade places: 1/9 becomes 9/1.",
           "9/1 is the same as 9."
@@ -5146,7 +5146,7 @@
         "correctAnswer": "A",
         "explanation": "A number times its reciprocal equals 1: 2/3 × 3/2 = 1, so the answer is 3/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Two numbers that multiply to make 1 are called reciprocals. So you need the reciprocal of 2/3.",
           "Flip the fraction so the top and the bottom trade places: 2/3 becomes 3/2."
@@ -5375,7 +5375,7 @@
         "correctAnswer": "B",
         "explanation": "A number times its reciprocal equals 1: 3/5 × 5/3 = 1, so the answer is 5/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Two numbers that multiply to make 1 are called reciprocals. So you need the reciprocal of 3/5.",
           "Flip the fraction so the top and the bottom trade places: 3/5 becomes 5/3."
@@ -5917,7 +5917,7 @@
         "correctAnswer": "B",
         "explanation": "5/6 × 12/5 = 60/30 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 5/6 × 12/5.",
           "Multiply the tops: 5 × 12 = 60.",
@@ -6025,7 +6025,7 @@
         "correctAnswer": "D",
         "explanation": "7/8 × 4/1 = 28/8 = 7/2 = 3 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 7/8 × 4/1.",
           "Multiply the tops: 7 × 4 = 28.",
@@ -6241,7 +6241,7 @@
         "correctAnswer": "B",
         "explanation": "4/9 × 3/2 = 12/18 = 2/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 4/9 × 3/2.",
           "Multiply the tops: 4 × 3 = 12.",
@@ -6511,7 +6511,7 @@
         "correctAnswer": "D",
         "explanation": "5/12 × 6/5 = 30/60 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 5/12 × 6/5.",
           "Multiply the tops: 5 × 6 = 30.",
@@ -6592,7 +6592,7 @@
         "correctAnswer": "B",
         "explanation": "3/10 × 5/3 = 15/30 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 3/10 × 5/3.",
           "Multiply the tops: 3 × 5 = 15.",
@@ -6810,7 +6810,7 @@
         "correctAnswer": "A",
         "explanation": "2/7 × 7/4 = 14/28 = 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 2/7 × 7/4.",
           "Multiply the tops: 2 × 7 = 14.",
@@ -7302,7 +7302,7 @@
         "correctAnswer": "D",
         "explanation": "9/2 ÷ (3/2) = 9/2 × 2/3 = 18/6 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Change 4 1/2 to an improper fraction: 4 × 2 = 8, then 8 + 1 = 9. So 4 1/2 = 9/2.",
           "Change 1 1/2 to an improper fraction: 1 × 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
@@ -7325,7 +7325,7 @@
         "correctAnswer": "C",
         "explanation": "9/4 ÷ (3/2) = 9/4 × 2/3 = 18/12 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Change 2 1/4 to an improper fraction: 2 × 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
           "Change 1 1/2 to an improper fraction: 1 × 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
@@ -7403,7 +7403,7 @@
         "correctAnswer": "D",
         "explanation": "20/3 ÷ 2 = 20/3 × 1/2 = 20/6 = 10/3 = 3 1/3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Change 6 2/3 to an improper fraction: 6 × 3 = 18, then 18 + 2 = 20. So 6 2/3 = 20/3.",
           "Write the whole number 2 as a fraction: 2/1.",
@@ -7453,7 +7453,7 @@
         "correctAnswer": "C",
         "explanation": "12/5 ÷ (6/5) = 12/5 × 5/6 = 60/30 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Change 2 2/5 to an improper fraction: 2 × 5 = 10, then 10 + 2 = 12. So 2 2/5 = 12/5.",
           "Change 1 1/5 to an improper fraction: 1 × 5 = 5, then 5 + 1 = 6. So 1 1/5 = 6/5.",
@@ -7476,7 +7476,7 @@
         "correctAnswer": "A",
         "explanation": "5/3 ÷ (5/6) = 5/3 × 6/5 = 30/15 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Change 1 2/3 to an improper fraction: 1 × 3 = 3, then 3 + 2 = 5. So 1 2/3 = 5/3.",
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 5/3 × 6/5.",
@@ -7578,7 +7578,7 @@
         "correctAnswer": "D",
         "explanation": "4 ÷ (5/2) = 4 × 2/5 = 8/5 = 1 3/5.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Write the whole number 4 as a fraction: 4/1.",
           "Change 2 1/2 to an improper fraction: 2 × 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
@@ -8114,7 +8114,7 @@
         "correctAnswer": "C",
         "explanation": "11/2 ÷ (11/4) = 11/2 × 4/11 = 44/22 = 2.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Change 5 1/2 to an improper fraction: 5 × 2 = 10, then 10 + 1 = 11. So 5 1/2 = 11/2.",
           "Change 2 3/4 to an improper fraction: 2 × 4 = 8, then 8 + 3 = 11. So 2 3/4 = 11/4.",
@@ -8166,7 +8166,7 @@
         "correctAnswer": "B",
         "explanation": "15/8 ÷ (5/8) = 15/8 × 8/5 = 120/40 = 3.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Change 1 7/8 to an improper fraction: 1 × 8 = 8, then 8 + 7 = 15. So 1 7/8 = 15/8.",
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 15/8 × 8/5.",
@@ -8213,7 +8213,7 @@
         "correctAnswer": "C",
         "explanation": "10/3 ÷ (5/6) = 10/3 × 6/5 = 60/15 = 4.",
         "standard": "MA.6.NSO.2.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Change 3 1/3 to an improper fraction: 3 × 3 = 9, then 9 + 1 = 10. So 3 1/3 = 10/3.",
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 10/3 × 6/5.",
@@ -8701,7 +8701,7 @@
         "correctAnswer": "B",
         "explanation": "Divide: 9/2 ÷ (3/4) = 9/2 × 4/3 = 36/6 = 6 servings.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Write 4 1/2 as a fraction: 4 × 2 + 1 = 9, so it is 9/2.",
           "How many servings means divide: 9/2 ÷ (3/4).",
@@ -8772,7 +8772,7 @@
         "correctAnswer": "D",
         "explanation": "Subtract: 5/6 - 1/3 = 5/6 - 2/6 = 3/6 = 1/2 meter.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "How much is left means subtract: 5/6 - 1/3.",
           "Make the bottoms the same. 1/3 = 2/6, because 1 × 2 = 2 and 3 × 2 = 6.",
@@ -8946,7 +8946,7 @@
         "correctAnswer": "B",
         "explanation": "Divide: 6 ÷ (3/4) = 6 × 4/3 = 24/3 = 8 bags.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "How many bags means divide: 6 ÷ (3/4).",
           "Keep 6, change ÷ to ×, and flip 3/4 to 4/3: 6 × 4/3.",
@@ -9020,7 +9020,7 @@
         "correctAnswer": "D",
         "explanation": "Subtract: 7/8 - 1/4 = 7/8 - 2/8 = 5/8 meter.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "How much is left means subtract: 7/8 - 1/4.",
           "Make the bottoms the same. 1/4 = 2/8, because 1 × 2 = 2 and 4 × 2 = 8.",
@@ -9097,7 +9097,7 @@
         "correctAnswer": "B",
         "explanation": "Divide: 5/2 ÷ (1/2) = 5/2 × 2/1 = 10/2 = 5 posters.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "How many posters fit means divide: 2 1/2 ÷ (1/2).",
           "Write 2 1/2 as a fraction: 2 × 2 + 1 = 5, so it is 5/2.",
@@ -9150,7 +9150,7 @@
         "correctAnswer": "A",
         "explanation": "Each day is 0.6 + 0.6 = 1.2 miles; 1.2 × 5 = 6 miles.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "One school day is to school and back home: 0.6 + 0.6 = 1.2 miles.",
           "5 school days means multiply: 1.2 × 5.",
@@ -9250,7 +9250,7 @@
         "correctAnswer": "C",
         "explanation": "Divide: 21/4 ÷ (3/4) = 21/4 × 4/3 = 84/12 = 7 pieces.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Write 5 1/4 as a fraction: 5 × 4 + 1 = 21, so it is 21/4.",
           "How many pieces means divide: 21/4 ÷ (3/4).",
@@ -9274,7 +9274,7 @@
         "correctAnswer": "B",
         "explanation": "Cost: 1.50 × 2.5 = 3.75; change: 10.00 - 3.75 = 6.25.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "First find the cost of the apples: 1.50 × 2.5.",
           "Ignore the decimal points and multiply: 150 × 25 = 3750.",
@@ -9388,7 +9388,7 @@
         "correctAnswer": "A",
         "explanation": "Subtract: 4 1/2 - 1 3/4 = 9/2 - 7/4 = 18/4 - 7/4 = 11/4 = 2 3/4 yards.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Write both as fractions. 4 1/2: 4 × 2 + 1 = 9, so 9/2. 1 3/4: 1 × 4 + 3 = 7, so 7/4.",
           "Make the bottoms the same: 9/2 = 18/4, because 9 × 2 = 18 and 2 × 2 = 4.",
@@ -9437,7 +9437,7 @@
         "correctAnswer": "B",
         "explanation": "Multiply: 2/3 × 3/4 = 6/12 = 1/2 acre.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Of means multiply: 2/3 × 3/4.",
           "Multiply the tops: 2 × 3 = 6. Multiply the bottoms: 3 × 4 = 12. That gives 6/12.",
@@ -9502,7 +9502,7 @@
         "correctAnswer": "D",
         "explanation": "Divide: 9/4 ÷ (3/8) = 9/4 × 8/3 = 72/12 = 6 cups.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Write 2 1/4 as a fraction: 2 × 4 + 1 = 9, so it is 9/4.",
           "How many cups means divide: 9/4 ÷ (3/8).",
@@ -9551,7 +9551,7 @@
         "correctAnswer": "A",
         "explanation": "She spends 3 × 2.45 + 1.30 = 8.65, so her change is 10 - 8.65 = $1.35.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "Find the cost of the notebooks: 3 × $2.45 = $7.35.",
           "Add the pen: $7.35 + $1.30 = $8.65 spent in all.",
@@ -9687,7 +9687,7 @@
         "correctAnswer": "B",
         "explanation": "2.4 + 3.15 + 1.85 = 7.4, and 10 - 7.4 = 2.6 miles.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "Add the three runs: 2.4 + 3.15 + 1.85 = 7.4 miles.",
           "Subtract from her goal: 10 - 7.4 = 2.6.",
@@ -9849,7 +9849,7 @@
         "correctAnswer": "A",
         "explanation": "3 × 0.35 = 1.05, and 2 - 1.05 = 0.95 kilograms.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "12 muffins is 12 ÷ 4 = 3 times the recipe.",
           "Flour used: 3 × 0.35 = 1.05 kilograms.",
@@ -9876,7 +9876,7 @@
         "correctAnswer": "D",
         "explanation": "3 1/2 + 7 = 10 1/2 walked, and 12 - 10 1/2 = 1 1/2 miles left.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "Afternoon walk: twice 3 1/2 = 2 × 3 1/2 = 7 miles.",
           "Total walked: 3 1/2 + 7 = 10 1/2 miles.",
@@ -9930,7 +9930,7 @@
         "correctAnswer": "A",
         "explanation": "9 - 5 × 3/4 = 9 - 3 3/4 = 5 1/4 feet.",
         "standard": "MA.6.NSO.2.3",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "Ribbon used: 5 pieces × 3/4 foot = 15/4 = 3 3/4 feet.",
           "Ribbon not used: 9 - 3 3/4 = 5 1/4.",

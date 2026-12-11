@@ -30,7 +30,7 @@ console.log('1 miss, round under 50 -> drops now:',low.state[k].level===1,'eased
 const q2=a.qs.find(q=>a.state[FastRetry.kind(q)]&&a.state[FastRetry.kind(q)].streak===1),k2=FastRetry.kind(q2);
 let b=FastRetry.plan(pool,[{questionId:q2.id,isCorrect:false},...pad([q2.id])],a.state,rnd);
 console.log('2nd miss -> one level easier:',b.state[k2].level===1,'eased',b.eased);
-const q3=b.qs.find(q=>FastRetry.kind(q)===k2||q.difficulty==='medium'),k3=FastRetry.kind(q3);
+const q3=b.qs.find(q=>{const s=b.state[FastRetry.kind(q)];return s&&s.level<s.target;}),k3=FastRetry.kind(q3);
 let c=FastRetry.plan(pool,[{questionId:q3.id,isCorrect:true},...pad([q3.id])],b.state,rnd);
 console.log('right at easier level -> back up, asked again:',c.state[k3]&&c.state[k3].level===2,c.qs.length>0);
 const q4=c.qs.find(q=>c.state[FastRetry.kind(q)]),k4=FastRetry.kind(q4);

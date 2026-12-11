@@ -855,7 +855,7 @@
         "correctAnswer": "A",
         "explanation": "All 100 of 100 squares shaded = 100%, the whole.",
         "standard": "MA.6.NSO.3.5",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "The grid has 100 squares, so each square is 1%.",
           "All 100 squares are shaded: 100 out of 100.",
@@ -969,7 +969,7 @@
         "correctAnswer": "C",
         "explanation": "50 out of 50 is all of them = 100%.",
         "standard": "MA.6.NSO.3.5",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "All 50 are counted, so the part is the same as the whole.",
           "50 out of 50 is 1 whole.",
@@ -1026,7 +1026,7 @@
         "correctAnswer": "A",
         "explanation": "25 out of 25 = the whole = 100%.",
         "standard": "MA.6.NSO.3.5",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "All 25 are counted, so the part is the same as the whole.",
           "25 out of 25 is 1 whole.",
@@ -2342,7 +2342,7 @@
         "correctAnswer": "B",
         "explanation": "Move the decimal 2 places right: 0.008 = 0.8%.",
         "standard": "MA.6.NSO.3.5",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so multiply by 100.",
           "Multiplying by 100 moves the decimal point two places to the right.",
@@ -2422,7 +2422,7 @@
         "correctAnswer": "A",
         "explanation": "Move the decimal 2 places left: 0.25% = 0.0025.",
         "standard": "MA.6.NSO.3.5",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so divide by 100.",
           "Dividing by 100 moves the decimal point two places to the left.",
@@ -3172,7 +3172,7 @@
         "correctAnswer": "A",
         "explanation": "Move the decimal 2 places left: 0.75% = 0.0075.",
         "standard": "MA.6.NSO.3.5",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Percent means out of 100, so divide by 100.",
           "Dividing by 100 moves the decimal point two places to the left.",
@@ -4353,7 +4353,7 @@
         "correctAnswer": "B",
         "explanation": "10% of 80 is 8, and 20% is double that, so the tip is about $16.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "Round $82 to the nearest ten: $80.",
           "10% of $80 is $8.",
@@ -4511,7 +4511,7 @@
         "correctAnswer": "A",
         "explanation": "20% is two groups of 10%, so double $4.50 to get $9.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "20% is double 10%.",
           "Double $4.50: $4.50 × 2 = $9.",
@@ -4747,7 +4747,7 @@
         "correctAnswer": "C",
         "explanation": "80% = 0.80, and 0.80 × 25 = 20 students.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "80% means 80 out of 100, so multiply by 80 and divide by 100.",
           "80 × 25 = 2,000.",
@@ -5424,7 +5424,7 @@
         "correctAnswer": "D",
         "explanation": "80% = 0.80, and 0.80 × 45 = 36 students.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "80% means 80 out of 100, so multiply by 80 and divide by 100.",
           "80 × 45 = 3,600.",
@@ -5849,7 +5849,7 @@
         "correctAnswer": "A",
         "explanation": "140 out of 400 is 140 ÷ 400 = 0.35, which is 35%.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The part is 140 and the whole is 400.",
           "Divide the part by the whole: 140 ÷ 400 = 0.35.",
@@ -6225,7 +6225,7 @@
         "correctAnswer": "B",
         "explanation": "Plain muffins are 60% of 150, and 0.60 × 150 = 90.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Plain muffins are 100% - 40% = 60% of the muffins.",
           "60% of 150: 0.60 × 150 = 90.",
@@ -6405,7 +6405,7 @@
         "correctAnswer": "A",
         "explanation": "30% = 0.30. 18 divided by 0.30 = 60. Check: 0.30 × 60 = 18.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "30% is 3 groups of 10%, so divide 18 by 3 to find 10%.",
           "18 ÷ 3 = 6, so 10% is 6.",
@@ -7193,7 +7193,7 @@
         "correctAnswer": "B",
         "explanation": "75% = 0.75. 21 ÷ 0.75 = 28. Check: 0.75 × 28 = 21.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "75% is three quarters, so 21 is 3 quarters of the whole.",
           "One quarter: 21 ÷ 3 = 7.",
@@ -7321,7 +7321,7 @@
         "correctAnswer": "D",
         "explanation": "240 is 80% of the whole, so 1% is 3 and 100% is 300.",
         "standard": "MA.6.AR.3.4",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The part is 240, and it is 80% of the whole.",
           "Find 1%: 240 ÷ 80 = 3.",

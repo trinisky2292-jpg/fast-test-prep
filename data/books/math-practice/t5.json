@@ -1045,7 +1045,7 @@
         "correctAnswer": "B",
         "explanation": "Adults first (6), children second (14), so the ratio is 6:14.",
         "standard": "MA.6.AR.3.1",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "The ratio of adults to children puts adults first and children second.",
           "Adults: 6. Children: 14.",
@@ -1072,7 +1072,7 @@
         "correctAnswer": "D",
         "explanation": "Teachers first (8), students second (24), so the ratio is 8:24.",
         "standard": "MA.6.AR.3.1",
-        "difficulty": "medium",
+        "difficulty": "easy",
         "steps": [
           "The ratio of teachers to students puts teachers first and students second.",
           "Teachers: 8. Students: 24.",
@@ -1357,7 +1357,7 @@
         "correctAnswer": "D",
         "explanation": "3 cups became 12, so multiplier is 12 ÷ 3 = 4. Multiply eggs: 2 × 4 = 8 eggs.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The recipe uses 2 eggs for every 3 cups of flour, so the ratio of eggs to flour is 2:3.",
           "Find how many times as much flour: 12 ÷ 3 = 4.",
@@ -1676,7 +1676,7 @@
         "correctAnswer": "A",
         "explanation": "The GCF of 20 and 50 is 10: 20 ÷ 10 = 2 and 50 ÷ 10 = 5, giving 2:5.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "easy",
         "steps": [
           "Find the biggest number that divides both 20 and 50. That number is 10.",
           "Divide both numbers by 10: 20 ÷ 10 = 2 and 50 ÷ 10 = 5.",
@@ -1752,7 +1752,7 @@
         "correctAnswer": "A",
         "explanation": "5 became 30, so the multiplier is 30 ÷ 5 = 6. Then 4 × 6 = 24.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Match the second numbers of the two ratios: 5 in 4:5 and 30 in ?:30.",
           "5 × 6 = 30, so the second number was multiplied by 6.",
@@ -2017,7 +2017,7 @@
         "correctAnswer": "A",
         "explanation": "4 became 16, a multiplier of 16 ÷ 4 = 4. Then 3 × 4 = 12 eggs.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The recipe uses 3 eggs for every 4 cups of flour, so the ratio of eggs to flour is 3:4.",
           "Find how many times as much flour: 16 ÷ 4 = 4.",
@@ -2043,7 +2043,7 @@
         "correctAnswer": "C",
         "explanation": "5 became 20, a multiplier of 20 ÷ 5 = 4. Then 2 × 4 = 8 eggs.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The recipe uses 2 eggs for every 5 cups of flour, so the ratio of eggs to flour is 2:5.",
           "Find how many times as much flour: 20 ÷ 5 = 4.",
@@ -3736,7 +3736,7 @@
         "correctAnswer": "B",
         "explanation": "Every number in Row 1 is multiplied by 4, so the daisy number is 5 × 4 = 20.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "In Row 1 the whole is the two parts added: 4 + 5 = 9.",
           "9 × 4 = 36, so every number in the row is multiplied by 4.",
@@ -3830,7 +3830,7 @@
         "correctAnswer": "B",
         "explanation": "Row 2 follows the rule of Row 1, so it has 14 buckets of soil. Row 3 follows it too, so it has 35 buckets of soil.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Row 2: 4 × 2 = 8, so every number in the row is multiplied by 2.",
           "7 × 2 = 14, so Row 2 has 14 buckets of soil.",
@@ -3879,7 +3879,7 @@
         "correctAnswer": "A",
         "explanation": "Every number in Row 1 is multiplied by 4, so pink paint is 5 × 4 = 20.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "In Row 1 the whole is the two parts added: 2 + 3 = 5.",
           "3 × 4 = 12, so every number in the row is multiplied by 4.",
@@ -3926,7 +3926,7 @@
         "correctAnswer": "D",
         "explanation": "Every number in Row 1 is multiplied by 4, so the nuts number is 5 × 4 = 20.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Look at the raisins numbers in Row 1 and Row 3: 3 and 12.",
           "3 × 4 = 12, so every number in the row is multiplied by 4.",
@@ -4110,7 +4110,7 @@
         "correctAnswer": "D",
         "explanation": "Every number in Row 1 is multiplied by 7, so white paint is 5 × 7 = 35 ounces.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "easy",
         "steps": [
           "Look at the red paint numbers in Row 1 and Row 2: 3 and 21.",
           "3 × 7 = 21, so every number in the row is multiplied by 7.",
@@ -4243,7 +4243,7 @@
         "correctAnswer": "D",
         "explanation": "10 ÷ 2.5 = 4, and 3 × 4 = 12, so the multiplier is 4.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Pick one column. The blue paint amount goes from 2.5 to 10.",
           "Find the number that turns 2.5 into 10: 10 ÷ 2.5 = 4.",
@@ -4476,7 +4476,7 @@
         "correctAnswer": "D",
         "explanation": "Each foot is 12 inches, so 3.5 feet is 3.5 × 12 = 42 inches.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The chart shows that 1 foot = 12 inches, so each foot is worth 12 inches.",
           "Going to the smaller unit gives more of them, so multiply.",
@@ -4549,7 +4549,7 @@
         "correctAnswer": "C",
         "explanation": "Every number in Row 1 is multiplied by 4, so juice is 5 × 4 = 20.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "In Row 1 the whole is the two parts added: 5 + 4 = 9.",
           "9 × 4 = 36, so every number in the row is multiplied by 4.",
@@ -4783,7 +4783,7 @@
         "correctAnswer": "A",
         "explanation": "Every number in Row 1 is multiplied by 3, so trail mix is 8 × 3 = 24.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "In Row 1 the whole is the two parts added: 3 + 5 = 8.",
           "5 × 3 = 15, so every number in the row is multiplied by 3.",
@@ -5005,7 +5005,7 @@
         "correctAnswer": "D",
         "explanation": "Every number in Row 1 is multiplied by 4, so orange concentrate is 2 × 4 = 8 cups.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Look at the water numbers in Row 1 and Row 2: 9 and 36.",
           "9 × 4 = 36, so every number in the row is multiplied by 4.",
@@ -5190,7 +5190,7 @@
         "correctAnswer": "B",
         "explanation": "Every number in Row 1 is multiplied by 6, so nuts is 4 × 6 = 24.",
         "standard": "MA.6.AR.3.3",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "In Row 1 the whole is the two parts added: 4 + 3 = 7.",
           "3 × 6 = 18, so every number in the row is multiplied by 6.",
@@ -6274,7 +6274,7 @@
         "correctAnswer": "D",
         "explanation": "Divide miles by gallons: 220 ÷ 4 = 55 miles per gallon.",
         "standard": "MA.6.AR.3.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "A unit rate is the amount for 1 gallon. To find the amount per gallon, divide 220 by 4.",
           "220 ÷ 4 = 55.",
@@ -6885,7 +6885,7 @@
         "correctAnswer": "D",
         "explanation": "First: 2.5 ÷ 5 = $0.50 per pen. Second: 3.2 ÷ 8 = $0.40 per pen. The lower price per pen is the better buy.",
         "standard": "MA.6.AR.3.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Find the price of one pen for each by dividing the price by the amount.",
           "5 pens for $2.50: $2.50 ÷ 5 = $0.50 per pen.",
@@ -6984,7 +6984,7 @@
         "correctAnswer": "C",
         "explanation": "A: 120 ÷ 3 = 40. B: 200 ÷ 4 = 50. Car B has the greater rate.",
         "standard": "MA.6.AR.3.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Find the kilometers per hour for each by dividing the first number by the second.",
           "Car A: 120 ÷ 3 = 40 kilometers per hour.",
@@ -7032,7 +7032,7 @@
         "correctAnswer": "A",
         "explanation": "A: 60 ÷ 5 = 12. B: 84 ÷ 7 = 12. The rates are equal.",
         "standard": "MA.6.AR.3.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Find the toys per hour for each by dividing the first number by the second.",
           "Worker A: 60 ÷ 5 = 12 toys per hour.",
@@ -7056,7 +7056,7 @@
         "correctAnswer": "D",
         "explanation": "A: 45 ÷ 9 = 5. B: 60 ÷ 10 = 6. Hose B has the greater rate.",
         "standard": "MA.6.AR.3.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Find the gallons per minute for each by dividing the first number by the second.",
           "Hose A: 45 ÷ 9 = 5 gallons per minute.",
@@ -7104,7 +7104,7 @@
         "correctAnswer": "B",
         "explanation": "Plan A: 30 ÷ 6 = $5 per GB. Plan B: 40 ÷ 10 = $4 per GB. Plan B is cheaper per GB.",
         "standard": "MA.6.AR.3.2",
-        "difficulty": "easy",
+        "difficulty": "medium",
         "steps": [
           "Find the price of one GB for each by dividing the price by the amount.",
           "Plan A: $30 ÷ 6 = $5 per GB.",
@@ -7429,7 +7429,7 @@
         "correctAnswer": "B",
         "explanation": "A: 100 ÷ 5 = 20 boxes per minute. B: 90 ÷ 3 = 30 boxes per minute. Machine B is higher.",
         "standard": "MA.6.AR.3.2",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "Find the boxes per minute for each by dividing the first number by the second.",
           "Machine A: 100 ÷ 5 = 20 boxes per minute.",
@@ -8682,7 +8682,7 @@
         "correctAnswer": "D",
         "explanation": "28 is 7 times 4, so blue paint is 3 × 7 = 21 ounces.",
         "standard": "MA.6.AR.3.5",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "The recipe uses 4 ounces of yellow paint for 3 ounces of blue paint.",
           "Find how many times bigger 28 is than 4: 28 ÷ 4 = 7.",
@@ -9058,7 +9058,7 @@
         "correctAnswer": "A",
         "explanation": "The rates are 14 and 18 words per minute, so they differ by 4.",
         "standard": "MA.6.AR.3.5",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "Ana: 42 ÷ 3 = 14 words per minute.",
           "Ben: 90 ÷ 5 = 18 words per minute.",
@@ -9084,7 +9084,7 @@
         "correctAnswer": "D",
         "explanation": "The rates are 4 and 3 dollars per pen, so they differ by 1.",
         "standard": "MA.6.AR.3.5",
-        "difficulty": "medium",
+        "difficulty": "hard",
         "steps": [
           "Shop 1: 12 ÷ 3 = 4 dollars per pen.",
           "Shop 2: 15 ÷ 5 = 3 dollars per pen.",
@@ -11164,7 +11164,7 @@
         "correctAnswer": "C",
         "explanation": "Grams to kilograms: divide by 1,000. 750 ÷ 1,000 = 0.75 kilograms.",
         "standard": "MA.6.AR.3.5",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "1 kilogram = 1,000 grams, so every kilogram holds 1,000 grams.",
           "Going from grams to kilograms, the number gets smaller, so divide by 1,000.",
@@ -11483,7 +11483,7 @@
         "correctAnswer": "D",
         "explanation": "Liters to milliliters: multiply by 1,000. 0.5 × 1,000 = 500 milliliters.",
         "standard": "MA.6.AR.3.5",
-        "difficulty": "hard",
+        "difficulty": "medium",
         "steps": [
           "1 liter = 1,000 milliliters, so every liter holds 1,000 milliliters.",
           "Going from liters to milliliters, the number gets bigger, so multiply by 1,000.",
