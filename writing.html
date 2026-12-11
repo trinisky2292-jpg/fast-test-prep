@@ -131,6 +131,12 @@
                     '<div class="hidden" id="body-'+p.id+'">' +
                         (paraRun = 0, p.sources||[]).map(function(s){ return '<div class="src"><h4>📄 '+esc(s.title)+'</h4>'+paras(s.text)+'</div>'; }).join('') +
                         '<div class="promptbox">'+esc(p.prompt)+'</div>' +
+                        '<div style="background:#fff8e1;border:2px solid #f0c14b;border-radius:12px;padding:.7rem .9rem;margin:.6rem 0;font-size:.95rem"><b>📌 Before you write: what is this prompt asking?</b>' +
+                        '<ol style="margin:.4rem 0 0 1.2rem;line-height:1.5">' +
+                        '<li><b>Kind of essay:</b> '+(p.mode==='expository' ? 'EXPLAIN. Teach the reader. Do not pick a side or give your opinion.' : 'ARGUE. Pick ONE side and prove it. Answer the other side too.')+'</li>' +
+                        '<li><b>The question your whole essay must answer:</b> '+esc((p.planner||{}).question||'')+'</li>' +
+                        '<li><b>Evidence:</b> use all '+(p.sources||[]).length+' sources and name each one when you use it.</li>' +
+                        '</ol><div style="margin-top:.4rem;color:#555">An essay that does not follow the prompt scores low, however well it is written. Reread these three lines before you start and again before you finish.</div></div>' +
                         (p.planner ? '<div class="planner"><b>Plan it:</b> '+esc(p.planner.question||'')+'<br>'+(p.mode==='expository'?'':'One side: ')+esc(p.planner.sideA||'')+(p.mode==='expository'?'<br>':' · Other side: ')+esc(p.planner.sideB||'')+(p.planner.hint?'<br>'+esc(p.planner.hint):'')+'</div>' : '') +
                         '<h4 style="margin:.6rem 0 .3rem;">Write your essay here:</h4>' +
                         '<textarea id="ta-'+p.id+'" placeholder="Start with your hook and your claim..."></textarea>' +
@@ -167,7 +173,7 @@
             // ---- Built-in Writing Coach (rule-based, instant, free) ----
             var RUBRIC = d.rubric || [];
             var TIPS = d.improveTips || {};
-            function analyzeEssay(text, mode, titles){
+            function analyzeEssay(text, mode, titles, promptText){
                 var EXPO = mode === 'expository';
                 var t = (text||'').trim();
                 var lower = t.toLowerCase();
@@ -217,7 +223,21 @@
                     {name: RUBRIC[1] ? RUBRIC[1].domain : 'Development & Evidence', score:d2, tips:d2n},
                     {name: RUBRIC[2] ? RUBRIC[2].domain : 'Language & Conventions', score:d3, tips:d3n}
                 ];
-                return {words:words, total:d1+d2+d3, domains:domains, expo:EXPO};
+                // ---- Does it FOLLOW THE PROMPT? (shown above the 12 boxes; the state's first scoring point) ----
+                var STOP = 'about after also because before being could during every explains explain write essay argue argumentative expository whether which while where their there these those should would people students student information evidence sources source support using your with from that this have what when into than them they will does good help enough allowed require provide stay single middle later start wear'.split(' ');
+                var keys = {}; String(promptText||'').toLowerCase().replace(/[^a-z ]/g,' ').split(/\s+/).forEach(function(w){ if (w.length>=4 && STOP.indexOf(w)<0) keys[w.replace(/s$/,'')]=1; });
+                var keyList = Object.keys(keys), used = keyList.filter(function(k){ return lower.indexOf(k)>=0; });
+                var first = (paras[0]||'').toLowerCase(), last = (paras[paras.length-1]||'').toLowerCase();
+                var inFirst = keyList.filter(function(k){ return first.indexOf(k)>=0; }).length, inLast = paras.length>1 ? keyList.filter(function(k){ return last.indexOf(k)>=0; }).length : 0;
+                var opinion = has(['i believe','i think','in my opinion','i argue','i feel that','some people say','some people argue','some people think','opponents','critics say','the other side','those who disagree']);
+                var nSrc = (titles||[]).length || 2;
+                var follow = [
+                    { ok: keyList.length>0 && used.length >= (keyList.length<=2 ? keyList.length : Math.ceil(keyList.length*0.75)), yes: 'Your essay is about the topic in the prompt.', no: 'Your essay does not seem to be about what the prompt asks. Reread the prompt. Its key words should appear in your essay.' },
+                    { ok: inFirst>=1 && inLast>=1, yes: 'Your first and last paragraphs both come back to the prompt.', no: 'Answer the prompt in your FIRST paragraph and come back to it in your LAST paragraph, using the prompt’s own key words.' },
+                    { ok: EXPO ? !opinion : claim, yes: EXPO ? 'It explains. It does not argue.' : 'It takes a clear side.', no: EXPO ? 'This prompt asks you to EXPLAIN, not argue. Do not pick a side or answer “the other side”. Take out phrases like “I think” or “some people argue” and teach the reader instead.' : 'This prompt asks you to ARGUE. State clearly which side you are on in your first paragraph.' },
+                    { ok: namedCount >= nSrc, yes: 'You used all '+nSrc+' sources.', no: 'You named '+namedCount+' of the '+nSrc+' sources. Use evidence from every source and name it (“Source 3 says...”).' }
+                ];
+                return {words:words, total:d1+d2+d3, domains:domains, expo:EXPO, follow:follow};
             }
             function renderCoach(pid){
                 var ta = document.getElementById('ta-'+pid);
@@ -230,9 +250,10 @@
                     return;
                 }
                 var pr = (d.prompts||[]).filter(function(x){return x.id===pid;})[0]||{};
-                var r = analyzeEssay(text, pr.mode, (pr.sources||[]).map(function(s){return s.title;}));
+                var r = analyzeEssay(text, pr.mode, (pr.sources||[]).map(function(s){return s.title;}), (pr.prompt||'').split('. ')[0]+' '+((pr.planner||{}).question||''));
                 var msg = r.total>=10 ? '🌟 Great essay!' : r.total>=7 ? '👍 Good start — here’s how to score higher:' : '💪 Let’s make this stronger — here’s exactly how:';
                 var hh = '<div class="total">Checklist: '+r.total+' of 12 boxes</div><div style="font-size:.82rem;color:#555;margin:.2rem 0">This is a quick computer checklist, not the state’s score. It looks for the parts a strong essay has. A parent or teacher reading the essay is the real test.</div><div style="font-size:.85rem;color:#777;">'+r.words+' words · '+msg+'</div>';
+                hh += '<div class="dom" style="border:2px solid #f0c14b;border-radius:10px;padding:.5rem .7rem;margin:.5rem 0"><h4>📌 Did you follow the prompt? '+r.follow.filter(function(x){return x.ok;}).length+' of '+r.follow.length+'</h4><ul class="tips" style="list-style:none;margin-left:0;padding-left:0">'+r.follow.map(function(x){ return '<li>'+(x.ok?'✅ ':'❌ ')+esc(x.ok?x.yes:x.no)+'</li>'; }).join('')+'</ul></div>';
                 r.domains.forEach(function(dom){
                     var pct = (dom.score/4)*100;
                     hh += '<div class="dom"><h4>'+esc(dom.name)+': '+dom.score+'/4</h4><div class="bar"><div class="fill" style="width:'+pct+'%"></div></div>';
