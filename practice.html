@@ -29,6 +29,7 @@
 
 <script src="js/figure.js"></script>
 <script src="js/savescore.js"></script>
+<script src="js/stats.js"></script>
 <script src="js/speak.js"></script>
 <script src="js/celebrate.js"></script>
 <script>
@@ -202,7 +203,8 @@
     const nextHtml = MODE !== 'test' ? '' : weak.length ? `<div class="nextbox"><h3>What to do next</h3>${weak.map(g => `<div class="nextrow"><div><b>${esc(g.les.title)}</b><span>Missed ${g.missed} of ${g.total}</span></div><a class="btn" href="${g.href}" style="text-decoration:none">${g.teach ? 'Do this lesson' : 'Practice this skill'}</a></div>`).join('')}<p class="nexthint">Your next test will bring these skills back with new questions.</p></div>` : `<div class="nextbox"><h3>What to do next</h3><p>Nothing missed. Take another test to keep it sharp.</p></div>`;
     $('main').innerHTML = `<div class="card"><div class="score">${FastCelebrate.html(right, qs.length)}<p style="font-size:.85em">${savedNote}</p></div>
       <div class="actions" style="justify-content:center">${MODE === 'test' && weak.length ? `<a class="btn green" href="${weak[0].href}" style="text-decoration:none">Start my first lesson</a>` : ''}<button class="btn${MODE === 'test' && weak.length ? '' : ' green'}" id="newtest">${MODE === 'test' ? 'Take another test' : 'New practice'}</button><a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">Back to lessons</a></div>
-      ${nextHtml}<h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
+      ${nextHtml}<h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}<div id="mini"></div></div>`;
+    window.FastStats && FastStats.mini('math', $('mini'));
     window._celebrated = FastCelebrate.celebrate(right, qs.length, FastSpeak.on());
     renderBar(); window.scrollTo(0, 0);
   }

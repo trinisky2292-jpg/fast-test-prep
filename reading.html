@@ -26,6 +26,7 @@
 <div class="modal hidden" id="modal"><div class="in"><p id="modaltext"></p><button class="btn" id="modalok">OK</button></div></div>
 
 <script src="js/savescore.js"></script>
+<script src="js/stats.js"></script>
 <script src="js/speak.js"></script>
 <script src="js/celebrate.js"></script>
 <script src="js/readingtest.js"></script>
@@ -225,7 +226,8 @@
     $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score">${FastCelebrate.html(right, qs.length)}<p style="font-size:.85em">${savedNote}</p></div>
       ${FULL ? fullSummary() : ''}
       <div class="actions" style="justify-content:center"><button class="btn green" id="again">${FULL ? 'Take another test' : 'Try this passage again'}</button><a class="btn ghost" href="ela.html" style="text-decoration:none">${FULL ? 'Back to reading' : 'Pick a new passage'}</a></div>
-      <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}</div>`;
+      <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}<div id="mini"></div></div>`;
+    window.FastStats && FastStats.mini('reading', $('mini'));
     window._celebrated = FastCelebrate.celebrate(right, qs.length, FastSpeak.on());
     renderBar();
   }
