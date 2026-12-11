@@ -261,10 +261,10 @@
     if (MODE === 'test') qs.forEach((_, i) => grade(i)); else if (FULL) qs.forEach((_, i) => { if (!st[i].checked) grade(i); });
     finished = true; proof = null; clearInterval(ticker); $('clock').classList.add('hidden');
     // The same test open in two tabs is scored once.
-    if (FULL && store.get(DONE).t === startedAt) { savedNote = 'Your score is saved.'; store.del(PROG); render(); window.scrollTo(0, 0); return; }
+    if (FULL && store.get(DONE).t === startedAt) { savedNote = 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>'; store.del(PROG); render(); window.scrollTo(0, 0); return; }
     if (FULL) store.set(DONE, { t: startedAt });
     const saved = window.FastSave && FastSave.save('reading', qs.map((q, i) => ({ questionId: q.id, selected: yourLines(q, st[i]).join(' | '), correct: answerLines(q).join(' | '), isCorrect: !!st[i].correct, standard: q.standard, questionText: q.question })));
-    savedNote = saved ? 'Your score is saved.' : 'Your score could not be saved on this device.';
+    savedNote = saved ? 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>' : 'Your score could not be saved on this device.';
     if (FULL) {
       store.del(PROG);
       const seen = store.get(SEEN); [...new Set(qs.map(q => q._set.id))].forEach(id => { seen[id] = Date.now(); }); store.set(SEEN, seen);

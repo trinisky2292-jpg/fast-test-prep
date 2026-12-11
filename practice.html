@@ -224,7 +224,7 @@
         Object.entries(res).forEach(([k, allRight]) => { if (!allRight) due[k] = 2; else if (due[k]) { due[k]--; if (!due[k]) delete due[k]; } });
         store.set(SEEN, seen); store.set(DUE, due);
       }
-      savedNote = saved ? 'Your score is saved.' : 'Your score could not be saved on this device.';
+      savedNote = saved ? 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>' : 'Your score could not be saved on this device.';
       render();
     }
   }
