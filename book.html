@@ -99,7 +99,7 @@
             const topicsHtml = (data.topics || []).map(function (t) {
                 let practice = '';
                 if (subject === 'math' && t.practiceTopic) {
-                    practice = '<a class="topic-practice" href="ai-practice.html?section=math&topic=' + t.practiceTopic + '">✏️ Practice this topic</a><br>';
+                    practice = '';   // each lesson below has its own practice; the old topic link needed an outside AI key
                 } else if (data.practiceSection) {
                     practice = '<a class="topic-practice" href="quiz.html?section=' + data.practiceSection + '">✏️ Practice this topic</a><br>';
                 }

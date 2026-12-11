@@ -304,7 +304,9 @@
         const autoFallback = getStore('fast-auto-fallback', true);
 
         if (!apiKey) {
-            document.getElementById('api-warning').style.display = 'block';
+            // No key saved: this page cannot make questions. Send the child to the built-in practice for that subject.
+            var _sec = new URLSearchParams(location.search).get('section') || '';
+            location.replace(_sec === 'math' ? 'book.html?subject=math' : _sec === 'reading' || _sec === 'figurative' ? 'ela.html' : _sec === 'grammar' ? 'book.html?subject=grammar' : 'index.html');
         }
 
         // --- State ---

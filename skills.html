@@ -112,6 +112,11 @@
         }
     </style>
     <script src="js/grade.js"></script>
+    <script>
+    // The topic cards on this page open questions written by an outside AI service. With no key saved they lead nowhere,
+    // so send the child to My progress, which lists the skills to work on from the built-in questions.
+    (function () { var k = null; try { k = JSON.parse(localStorage.getItem('fast-openrouter-key')); } catch (e) { k = localStorage.getItem('fast-openrouter-key'); } if (!k) location.replace('progress.html'); })();
+    </script>
     <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
