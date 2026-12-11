@@ -32,6 +32,7 @@
 <script src="js/graphtool.js"></script>
 <script src="js/savescore.js"></script>
 <script src="js/retry.js"></script>
+<script src="js/mathlines.js"></script>
 <script src="js/climb.js"></script>
 <script src="js/fastscore.js"></script>
 <script src="js/stats.js"></script>
@@ -49,7 +50,7 @@
   // The same words are shown on the screen and spoken, so they can never disagree.
   const OK_LINE = 'Correct. Nice work!', NO_LINE = 'Not quite. Here is the right answer.';
   // Lesson practice gives two tries. The score counts the first try only.
-  const RETRY_LINE = 'Not quite. Try one more time.', SECOND_LINE = 'Yes. You got it on the second try.', SHOW_LINE = 'Not quite. Tap Show me how to do it, and I will show you.', BOARD_LINE = 'Let me show you how to do it.', WHOLE_LINE = 'Here is the whole problem, from start to finish. Read it one more time.';
+  const RETRY_LINE = 'Not quite. Try one more time.', SECOND_LINE = 'Yes. You got it on the second try.', SHOW_LINE = 'Not quite. Tap Show me how to do it, and I will show you.', BOARD_LINE = 'Let me show you how to do it.', WHOLE_LINE = 'Now look at the whole problem, with the math written out.';
   const esc = s => String(s).replace(/>=/g, '≥').replace(/<=/g, '≤').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const isNum = s => /^-?\d+(\.\d+)?$/.test(String(s).replace(/,/g, '').trim());
   const norm = s => { const n = parseFloat(String(s).replace(/,/g, '').trim()); return isNaN(n) ? null : n; };
@@ -304,6 +305,7 @@
     closeHow(); const run = boardRun, q = qs[i];
     const steps = q.steps && q.steps.length ? q.steps.slice() : String(q.explanation || '').split(/(?<=[.!?])\s+(?=[A-Z0-9(])/).filter(x => x.trim());
     const lines = steps.map((x, k) => 'Step ' + (k + 1) + '. ' + x).concat(q.check ? [q.check] : []);
+    const math = q.work ? [] : mathLines(steps);
     const o = document.createElement('div'); o.id = 'how-board';
     o.innerHTML = `<style>#how-board{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;align-items:flex-end;justify-content:center;gap:.4rem;padding:.6rem;background:linear-gradient(transparent,rgba(16,32,63,.55) 35%)}
       #how-board .guy{width:150px;height:150px;margin-right:-.8rem;flex:0 0 auto;animation:hbUp .55s cubic-bezier(.2,1.4,.4,1) both}
@@ -311,16 +313,17 @@
       #how-board h4{margin:0 2rem .3rem 0;color:#10203F;font-size:1rem}#how-board .hq{font-size:.92rem;color:#456;margin:0 0 .5rem}
       #how-board pre{font-size:1rem;background:#f4f7ff;border-radius:8px;padding:.5rem .7rem;overflow:auto;margin:.2rem 0 .5rem}
       #how-board ol{margin:0;padding:0;list-style:none}#how-board li{font-family:"Comic Sans MS","Marker Felt","Bradley Hand",cursive;font-size:1.08rem;line-height:1.45;color:#1d3fbf;padding:.3rem 0;border-bottom:1px dashed #dde;opacity:0;max-height:0;overflow:hidden;transition:opacity .5s}
-      #how-board li.on{opacity:1;max-height:none}#how-board .ans{display:none;margin-top:.6rem;padding:.5rem .7rem;background:#e9f9ee;border-radius:8px;font-weight:700;color:#0a6b2b}#how-board .ans.on{display:block}
+      #how-board li.on{opacity:1;max-height:none}#how-board .ans{display:none;margin-top:.7rem;padding:.6rem .8rem;background:#fffbe8;border:2px solid #f0c94a;border-radius:10px;color:#10203F}#how-board .ans.on{display:block}#how-board .mh{font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:#8a6500}#how-board .mq{font-weight:700;margin:.2rem 0 .4rem}#how-board .ml div{font-family:ui-monospace,Menlo,monospace;font-size:1.1rem;padding:.12rem 0}#how-board .ma{margin-top:.45rem;font-weight:800;color:#0a6b2b;font-size:1.05rem}
       #how-board .x{position:absolute;top:.35rem;right:.45rem;border:0;background:#eef1f7;border-radius:50%;width:2rem;height:2rem;font-size:1.1rem;cursor:pointer}
       #how-board .row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}#how-board .row button{border:0;border-radius:999px;padding:.55rem 1rem;font-weight:700;font-size:.95rem;cursor:pointer;background:#2F6BFF;color:#fff}#how-board .row .alt{background:#eef1f7;color:#10203F}
       @keyframes hbUp{from{transform:translateY(110%);opacity:0}to{transform:none;opacity:1}}@media(max-width:560px){#how-board .guy{width:92px;height:92px}}</style>
-      <img class="guy" src="img/coach.png" alt="Your teacher"><div class="wb"><button class="x" aria-label="Close">✕</button><h4>👩‍🏫 ${BOARD_LINE}</h4><div class="hq">${esc(q.question)}</div>${q.work ? `<pre>${esc(q.work)}</pre>` : ''}
-      <ol>${lines.map(x => `<li>${esc(x)}</li>`).join('')}</ol><div class="ans">The answer is ${ansText(q)}</div>
+      <img class="guy" src="img/coach.png" alt="Your teacher"><div class="wb"><button class="x" aria-label="Close">✕</button><h4>👩‍🏫 ${BOARD_LINE}</h4><div class="hq">${esc(q.question)}</div>
+      <ol>${lines.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
+      <div class="ans"><div class="mh">The whole problem</div><div class="mq">${esc(q.question)}</div>${q.work ? `<pre>${esc(q.work)}</pre>` : math.length ? `<div class="ml">${math.map(x => `<div>${esc(x)}</div>`).join('')}</div>` : ''}<div class="ma">Answer: ${ansText(q)}</div></div>
       <div class="row"><button class="nxt">Next step ▶</button><button class="alt again">↺ Show me again</button>${spare(q).length ? '<button class="alt more">Try another one like this</button>' : ''}</div></div>`;
     document.body.appendChild(o);
     const li = [...o.querySelectorAll('li')], nxt = o.querySelector('.nxt'), img = o.querySelector('.guy'); let shown = 0;
-    const reveal = n => { while (shown < n && shown < li.length) { li[shown].classList.add('on'); li[shown].scrollIntoView({ block: 'nearest' }); shown++; } if (shown >= li.length && !o.dataset.whole) { o.dataset.whole = '1'; o.querySelector('.ans').classList.add('on'); nxt.style.display = 'none'; o.querySelector('h4').textContent = '👩‍🏫 Here is the whole problem, from start to finish.'; setTimeout(() => { if (run === boardRun) o.querySelector('.wb').scrollTop = 0; }, 400); } };
+    const reveal = n => { while (shown < n && shown < li.length) { li[shown].classList.add('on'); li[shown].scrollIntoView({ block: 'nearest' }); shown++; } if (shown >= li.length && !o.dataset.whole) { o.dataset.whole = '1'; o.querySelector('.ans').classList.add('on'); nxt.style.display = 'none'; setTimeout(() => { if (run === boardRun) o.querySelector('.ans').scrollIntoView({ block: 'nearest' }); }, 400); } };
     o.querySelector('.x').onclick = closeHow; o.querySelector('.again').onclick = () => showHow(i);
     const more = o.querySelector('.more'); if (more) more.onclick = () => { closeHow(); const b = document.getElementById('another'); if (b) b.click(); };
     nxt.onclick = () => { FastSpeak.stop(); reveal(shown + 1); };
