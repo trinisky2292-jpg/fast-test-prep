@@ -67,7 +67,7 @@
     <script>
     (function () {
         if (window.FastGrade && FastGrade.get() !== '6') FastGrade.set('6');
-        const CATS = ['c1', 'c2', 'c3'];
+        const CATS = ['e1', 'c1', 'c2', 'c3'];   // e1 = short, easier warm-up sets; the full test uses c1-c3 only
         function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
         Promise.all(CATS.map(function (c) {
             return fetch('data/books/ela-reading/' + c + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });

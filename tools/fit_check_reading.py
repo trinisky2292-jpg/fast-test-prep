@@ -9,7 +9,7 @@ def check(name, problems, show=6):
     if problems: bad += 1; print('FAIL', name, '->', len(problems), problems[:show])
     else: print('OK  ', name)
 sets = []
-for c in ('c1','c2','c3'):
+for c in ('e1','c1','c2','c3'):
     for s in json.load(open(f'data/books/ela-reading/{c}.json'))['sets']: sets.append((c, s))
 qs = [(s, q) for _, s in sets for q in s['questions']]
 words = lambda s: sum(len(' '.join(p if isinstance(p, str) else str(p.get('text','')) for p in (ps.get('paragraphs') or ps.get('lines') or [])).split()) for ps in s['passages'])
