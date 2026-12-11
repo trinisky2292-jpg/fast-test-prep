@@ -1,4 +1,4 @@
-/* End-of-test result: 75% or more is a pass (green, confetti). Below is red with a push to try again. */
+/* End-of-test result: 75% or more is a pass (green, confetti). 70 to 74 is yellow, almost there. Under 70 is red with a push to try again. */
 (function (global) {
   var PASS = 75;
   // Each step up gets a bigger reward.
@@ -12,14 +12,14 @@
     var pct = total ? Math.round(right / total * 100) : 0, tier = null;
     for (var i = 0; i < TIERS.length; i++) if (pct >= TIERS[i].min) { tier = TIERS[i]; break; }
     var msg = tier ? tier.msg
-      : pct >= 60 ? 'So close! You need ' + PASS + '% to pass. Look at the ones you missed and try again.'
+      : pct >= 70 ? 'So close! You need ' + PASS + '% to pass. Look at the ones you missed and try again.'
       : 'Not there yet. You need ' + PASS + '% to pass. Go through the steps below, then try again. You can do this.';
     return { pct: pct, pass: !!tier, tier: tier, msg: msg };
   }
   function html(right, total) {
-    var r = result(right, total), cls = r.pass ? r.tier.cls : 'fail';
-    return '<div class="big ' + (r.pass ? 'pass' : 'fail') + '">' + r.pct + '%</div>' +
-      '<div class="badge ' + cls + '">' + (r.pass ? r.tier.badge : 'Keep going') + '</div>' +
+    var r = result(right, total), near = !r.pass && r.pct >= 70, cls = r.pass ? r.tier.cls : near ? 'near' : 'fail';
+    return '<div class="big ' + (r.pass ? 'pass' : near ? 'near' : 'fail') + '">' + r.pct + '%</div>' +
+      '<div class="badge ' + cls + '">' + (r.pass ? r.tier.badge : near ? 'Almost there' : 'Keep going') + '</div>' +
       '<p class="outof">' + right + ' of ' + total + ' correct</p><p>' + r.msg + '</p>';
   }
   function confetti(count) {

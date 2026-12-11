@@ -143,6 +143,7 @@ ol.steps{margin:0 0 0 1.3em;padding:0} ol.steps li{margin-bottom:.45em;padding-l
 .score .badge{display:inline-block;margin:6px 0 4px;padding:5px 16px;border-radius:999px;font-weight:800;font-size:.95em}
 .score .badge.pass{background:#e6f6ec;color:#16794a;border:1px solid #b7e4c7}
 .score .badge.fail{background:#fdecea;color:#b42318;border:1px solid #f7c6c0}
+.score .big.near{color:#b27400}.score .badge.near{background:#fff6d6;color:#8a6100;border:1px solid #f1d98a}
 
 .score .badge.gold{background:#fff6d6;color:#8a6100;border:1px solid #f1d98a}
 

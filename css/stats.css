@@ -29,3 +29,7 @@
 .st-past span{flex:1;color:var(--muted);font-size:.92rem}.st-past i{font-style:normal;color:var(--navy);font-weight:700;white-space:nowrap}
 @media (max-width:560px){.st-row{grid-template-columns:minmax(0,1fr) 48px}.st-bar{display:none}.st-row .st-go,.st-row .st-ok{grid-column:1 / -1;justify-self:start}}
 @media print{.bar,.st-go,.st-more,.noprint{display:none!important}body{background:#fff}}
+.st-t-bad,.st-big.st-t-bad,.st-past b.st-t-bad{color:var(--red)}.st-t-near,.st-big.st-t-near,.st-past b.st-t-near{color:#b27400}.st-t-good,.st-big.st-t-good,.st-past b.st-t-good{color:var(--green)}
+.st-row.mid .st-bar i{background:#e0a100}.st-ex{font-size:1rem;font-weight:800;color:#8a6100;background:#fff6d6;border:1px solid #f1d98a;border-radius:999px;padding:3px 12px;vertical-align:middle;white-space:nowrap}
+.st-reward{background:#fffaf0;border:1px solid #f1d98a;border-radius:12px;padding:10px 14px;margin:8px 0 12px}.st-reward p{margin:4px 0;font-size:.95rem}.st-won{font-weight:800;font-size:1.1rem!important;color:#8a6100}
+.st-stars i{font-style:normal;font-size:2rem;line-height:1;color:#d5dbe3;margin-right:4px}.st-stars i.on{color:#f5b301}

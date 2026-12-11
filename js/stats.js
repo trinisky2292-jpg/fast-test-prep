@@ -4,7 +4,25 @@
  * Scores are always percentages. Every area that needs help carries a link to start work on it.
  * Reads only: fast-sessions-list, fast-session-<id>, fast-seen-reading, and data/skills-g6.json. */
 (function (global) {
-  var PASS = 75, RECENT = 12, WEAK = 60, STRONG = 80, MIN = 2;
+  var PASS = 75, RECENT = 12, WEAK = 70, STRONG = 75, MIN = 2;
+  // The owner's color rule for every score: under 70 red, 70 to 74 yellow, 75 and up green, 90 and up is excellent.
+  var TONE = { bad: '#c0392b', near: '#b27400', good: '#2e7d5b' };
+  function tone(p) { return p < WEAK ? 'bad' : p < STRONG ? 'near' : 'good'; }
+  // Stars for each finished test: 75% = 1, 80% = 2, 90% = 3. Every 10 stars in a subject earns a trophy.
+  var STAR_AT = [75, 80, 90], TROPHY = 10;
+  function stars(p) { return p >= 90 ? 3 : p >= 80 ? 2 : p >= 75 ? 1 : 0; }
+  function reward(list, section) {
+    var mine = list.filter(function (s) { return s.section === section; }); if (!mine.length) return '';
+    var last = mine[mine.length - 1], got = stars(last.pct), total = mine.reduce(function (n, s) { return n + stars(s.pct); }, 0);
+    var trophies = Math.floor(total / TROPHY), toGo = TROPHY - total % TROPHY, name = SUBJECTS[section].toLowerCase();
+    var won = got > 0 && Math.floor((total - got) / TROPHY) < trophies;
+    var row = '<span class="st-stars" aria-label="' + got + ' of 3 stars">' + [0, 1, 2].map(function (i) { return '<i class="' + (i < got ? 'on' : '') + '">★</i>'; }).join('') + '</span>';
+    var earned = got ? 'This test earned ' + got + (got === 1 ? ' star.' : ' stars.') : 'No star this time. Score ' + STAR_AT[0] + '% or more to earn one.';
+    var have = 'You have ' + total + ' ' + name + (total === 1 ? ' star' : ' stars') + (trophies ? ' and ' + trophies + (trophies === 1 ? ' trophy 🏆' : ' trophies 🏆') : '') + '.';
+    var next = got < 3 ? 'Score ' + STAR_AT[got] + '% or more on your next test to earn ' + (got + 1) + (got + 1 === 1 ? ' star' : ' stars') + '.' : 'Three stars is the most one test can earn. Keep it up!';
+    var trophy = toGo <= 3 ? (toGo === 1 ? 'One more star' : toGo + ' more stars') + ' and you win ' + (trophies ? 'another' : 'your first') + ' trophy 🏆. One great test can do it!' : toGo + ' more stars to your ' + (trophies ? 'next' : 'first') + ' trophy 🏆.';
+    return '<div class="st-reward">' + row + (won ? '<p class="st-won">🏆 You just won a trophy!</p>' : '') + '<p><b>' + earned + '</b> ' + have + '</p><p>' + next + ' ' + trophy + '</p></div>';
+  }
   var SUBJECTS = { math: 'Math', reading: 'Reading' }, COLOR = { math: '#1f3a5f', reading: '#2e7d5b' };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function read(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
@@ -70,12 +88,12 @@
     var every = !narrow && n > 7 ? 2 : 1;
     pts.forEach(function (p, i) {
       var x = X(i).toFixed(1), last = i === n - 1, d = new Date(p.at);
-      out += '<circle cx="' + x + '" cy="' + Y(p.pct).toFixed(1) + '" r="' + (p.full ? 6.5 : 4.5) + '" fill="' + (p.full ? c : '#fff') + '" stroke="' + c + '" stroke-width="2.5"/>';
-      if (n <= 7 || last) out += '<text x="' + x + '" y="' + (Y(p.pct) - 11).toFixed(1) + '" text-anchor="middle" font-size="' + (last ? 14 : 12) + '" font-weight="' + (last ? 800 : 600) + '" fill="' + c + '" paint-order="stroke" stroke="#fff" stroke-width="4">' + p.pct + '%</text>';
+      out += '<circle cx="' + x + '" cy="' + Y(p.pct).toFixed(1) + '" r="' + (p.full ? 6.5 : 4.5) + '" fill="' + (p.full ? TONE[tone(p.pct)] : '#fff') + '" stroke="' + TONE[tone(p.pct)] + '" stroke-width="2.5"/>';
+      if (n <= 7 || last) out += '<text x="' + x + '" y="' + (Y(p.pct) - 11).toFixed(1) + '" text-anchor="middle" font-size="' + (last ? 14 : 12) + '" font-weight="' + (last ? 800 : 600) + '" fill="' + TONE[tone(p.pct)] + '" paint-order="stroke" stroke="#fff" stroke-width="4">' + p.pct + '%</text>';
       if (!isNaN(d) && ((n - 1 - i) % every === 0)) out += '<text x="' + x + '" y="' + (H - 12) + '" text-anchor="middle" font-size="11" fill="#5d6b7a">' + esc(d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })) + '</text>';
     });
     return '<svg class="st-chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + SUBJECTS[section] + ' scores over time, as percentages, with the date of each test">' + out + '</svg>' +
-      '<div class="st-key"><span><i class="dot full" style="background:' + c + ';border-color:' + c + '"></i>Full test</span><span><i class="dot" style="border-color:' + c + '"></i>Practice</span><span><i style="background:#e0a100;height:3px;vertical-align:4px"></i>Goal ' + PASS + '%</span></div>';
+      '<div class="st-key"><span><i class="dot full" style="background:#5d6b7a;border-color:#5d6b7a"></i>Full test</span><span><i class="dot" style="border-color:#5d6b7a"></i>Practice</span><span><i style="background:' + TONE.good + '"></i>75% and up</span><span><i style="background:' + TONE.near + '"></i>70 to 74%</span><span><i style="background:' + TONE.bad + '"></i>Under 70%</span><span><i style="background:#e0a100;height:3px;vertical-align:4px"></i>Goal ' + PASS + '%</span></div>';
   }
 
   // "Up 8 points from your last full math test."
@@ -90,8 +108,8 @@
 
   function rows(list, idx, max) {
     return list.slice(0, max).map(function (g) { var l = link(g, idx);
-      return '<div class="st-row ' + g.level + '"><div class="st-name"><b>' + esc(g.title) + '</b><span>' + esc(g.area) + ' · ' + g.right + ' of the last ' + g.total + ' right</span></div><div class="st-bar"><i style="width:' + Math.max(4, g.pct) + '%"></i></div><div class="st-pct">' + g.pct + '%</div>' +
-        (g.level === 'strong' ? '<span class="st-ok">Strong</span>' : '<a class="st-go" href="' + l.href + '">' + l.text + ' →</a>') + '</div>'; }).join('');
+      return '<div class="st-row ' + g.level + '"><div class="st-name"><b>' + esc(g.title) + '</b><span>' + esc(g.area) + ' · ' + g.right + ' of the last ' + g.total + ' right</span></div><div class="st-bar"><i style="width:' + Math.max(4, g.pct) + '%"></i></div><div class="st-pct st-t-' + tone(g.pct) + '">' + g.pct + '%</div>' +
+        (g.level === 'strong' ? '<span class="st-ok">' + (g.pct >= 90 ? '🌟 Excellent' : 'Strong') + '</span>' : '<a class="st-go" href="' + l.href + '">' + l.text + ' →</a>') + '</div>'; }).join('');
   }
   var worst = function (a, b) { return a.pct - b.pct || b.total - a.total; };
 
@@ -101,7 +119,7 @@
       var list = sessions(section); if (!list.length || !idx) { el.innerHTML = ''; return; }
       var sk = skills(list, idx), weak = sk.filter(function (g) { return g.level === 'weak' || g.level === 'mid'; }).sort(function (a, b) { return (b.now > 0) - (a.now > 0) || worst(a, b); });
       var fromNow = weak.filter(function (g) { return g.now > 0; }).length;
-      el.innerHTML = '<div class="st-box"><h3>How you are doing in ' + SUBJECTS[section].toLowerCase() + '</h3><p class="st-gain">' + esc(gain(list, section)) + '</p>' + chart(list, section, { small: true, width: el.clientWidth - 36 }) +
+      el.innerHTML = '<div class="st-box"><h3>How you are doing in ' + SUBJECTS[section].toLowerCase() + '</h3><p class="st-gain">' + esc(gain(list, section)) + '</p>' + reward(list, section) + chart(list, section, { small: true, width: el.clientWidth - 36 }) +
         '<h4>' + (weak.length ? 'Areas to work on' + (fromNow ? ', starting with this test' : '') : 'No weak areas right now') + '</h4>' + (weak.length ? rows(weak, idx, 3) : '<p class="st-note">Keep taking tests to keep every skill strong.</p>') +
         '<p class="st-more"><a href="progress.html">See all my progress →</a></p></div>';
     });
@@ -116,7 +134,7 @@
       Object.keys(SUBJECTS).forEach(function (s) {
         var mine = all.filter(function (x) { return x.section === s; }); if (!mine.length) { html += '<div class="st-card"><h3>' + SUBJECTS[s] + '</h3><p class="st-note">No ' + SUBJECTS[s].toLowerCase() + ' yet.</p><a class="st-go" href="' + (s === 'math' ? 'math.html' : 'ela.html') + '">Start ' + SUBJECTS[s].toLowerCase() + ' →</a></div>'; return; }
         var last = mine[mine.length - 1], best = Math.max.apply(null, mine.map(function (x) { return x.pct; }));
-        html += '<div class="st-card"><h3>' + SUBJECTS[s] + '</h3><div class="st-big' + (last.pct >= PASS ? ' pass' : '') + '">' + last.pct + '%</div><p class="st-note">Latest score · best ' + best + '% · ' + mine.length + (mine.length === 1 ? ' finished' : ' finished') + '</p><p class="st-gain">' + esc(gain(all, s)) + '</p></div>';
+        html += '<div class="st-card"><h3>' + SUBJECTS[s] + '</h3><div class="st-big st-t-' + tone(last.pct) + '">' + last.pct + '%' + (last.pct >= 90 ? ' <span class="st-ex">🌟 Excellent</span>' : '') + '</div><p class="st-note">Latest score · best ' + best + '% · ' + mine.length + (mine.length === 1 ? ' finished' : ' finished') + '</p><p class="st-gain">' + esc(gain(all, s)) + '</p>' + reward(all, s) + '</div>';
       });
       html += '</div>';
       Object.keys(SUBJECTS).forEach(function (s) { var g = chart(all, s, { width: el.clientWidth - 36 }); if (g) html += '<div class="st-box"><h3>' + SUBJECTS[s] + ' scores over time</h3>' + g + '</div>'; });
@@ -127,13 +145,13 @@
       // By area: the picture a parent wants first.
       var areas = {}; sk.forEach(function (g) { var a = areas[g.area] = areas[g.area] || { right: 0, total: 0, section: g.section }; a.right += g.right; a.total += g.total; });
       html += '<div class="st-box"><h3>By area</h3>' + Object.keys(areas).map(function (n) { var a = areas[n], p = pct(a.right, a.total);
-        return '<div class="st-row ' + (p < WEAK ? 'weak' : p < STRONG ? 'mid' : 'strong') + '"><div class="st-name"><b>' + esc(n) + '</b><span>' + SUBJECTS[a.section] + ' · ' + a.total + ' recent answers</span></div><div class="st-bar"><i style="width:' + Math.max(4, p) + '%"></i></div><div class="st-pct">' + p + '%</div></div>'; }).join('') + '</div>';
+        return '<div class="st-row ' + (p < WEAK ? 'weak' : p < STRONG ? 'mid' : 'strong') + '"><div class="st-name"><b>' + esc(n) + '</b><span>' + SUBJECTS[a.section] + ' · ' + a.total + ' recent answers</span></div><div class="st-bar"><i style="width:' + Math.max(4, p) + '%"></i></div><div class="st-pct st-t-' + tone(p) + '">' + p + '%</div></div>'; }).join('') + '</div>';
       var recent = all.slice(-6).reverse();
       html += '<div class="st-box"><h3>Latest tests</h3>' + recent.map(function (s) { var d = new Date(s.at);
-        return '<a class="st-past" href="past.html?s=' + encodeURIComponent(s.id) + '"><b class="' + (s.pct >= PASS ? 'pass' : '') + '">' + s.pct + '%</b><span>' + SUBJECTS[s.section] + (s.full ? ' full test' : ' practice') + ' · ' + s.total + ' questions · ' + (isNaN(d) ? '' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })) + '</span><i>Look again →</i></a>'; }).join('') +
+        return '<a class="st-past" href="past.html?s=' + encodeURIComponent(s.id) + '"><b class="st-t-' + tone(s.pct) + '">' + s.pct + '%</b><span>' + SUBJECTS[s.section] + (s.full ? ' full test' : ' practice') + ' · ' + s.total + ' questions · ' + (isNaN(d) ? '' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })) + '</span><i>Look again →</i></a>'; }).join('') +
         '<p class="st-more"><a href="past.html">All past tests →</a></p></div>';
       el.innerHTML = html;
     });
   }
-  global.FastStats = { mini: mini, page: page, _sessions: sessions, _skills: skills, _gain: gain, _index: index };
+  global.FastStats = { tone: tone, stars: stars, _reward: reward, mini: mini, page: page, _sessions: sessions, _skills: skills, _gain: gain, _index: index };
 })(window);

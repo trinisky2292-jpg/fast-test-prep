@@ -13,7 +13,7 @@
   .top a { color: var(--navy); font-weight: 700; text-decoration: none; }
   .row { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; text-decoration: none; color: var(--text); }
   .row .pct { font-size: 1.5rem; font-weight: 800; min-width: 74px; color: var(--navy); }
-  .row .pct.pass { color: var(--green); }
+  .row .pct.good, .sum b.good { color: var(--green); } .row .pct.near, .sum b.near { color: #b27400; } .row .pct.bad, .sum b.bad { color: #c0392b; }
   .row .what { flex: 1; }
   .row .what b { display: block; }
   .row .what span { color: var(--muted); font-size: .9rem; }
@@ -50,13 +50,14 @@
   const name = s => NAMES[s] || (s ? s.charAt(0).toUpperCase() + s.slice(1) : 'Practice');
   const when = t => { const d = new Date(t); return isNaN(d) ? '' : d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' }) + ', ' + d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }); };
   const PASS = 75;
+  const tone = p => p < 70 ? 'bad' : p < PASS ? 'near' : 'good';
   const id = new URLSearchParams(location.search).get('s');
 
   function list() {
     const all = read('fast-sessions-list', []).filter(s => s && s.sessionId && s.total).sort((a, b) => (b.completedAt || 0) - (a.completedAt || 0));
     if (!all.length) { $('main').innerHTML = '<div class="empty">No finished tests yet. When you finish a practice or a test, it shows up here so you can look at it again.</div>'; return; }
     $('main').innerHTML = all.map(s => { const p = s.percentage != null ? s.percentage : Math.round(s.score / s.total * 100);
-      return `<a class="row" href="past.html?s=${encodeURIComponent(s.sessionId)}"><div class="pct${p >= PASS ? ' pass' : ''}">${p}%</div><div class="what"><b>${esc(name(s.section))} · ${s.total} questions</b><span>${esc(when(s.completedAt))}</span></div><div class="go">Look again →</div></a>`; }).join('');
+      return `<a class="row" href="past.html?s=${encodeURIComponent(s.sessionId)}"><div class="pct ${tone(p)}">${p}%</div><div class="what"><b>${esc(name(s.section))} · ${s.total} questions</b><span>${esc(when(s.completedAt))}</span></div><div class="go">Look again →</div></a>`; }).join('');
   }
 
   // Finds the full question (choices, steps) in the question bank, when it is still there.
@@ -78,7 +79,7 @@
     $('title').textContent = name(s.section) + ' — look again';
     const qs = await Promise.all(s.answers.map(a => find(s.section, a.questionId)));
     const missed = s.answers.filter(a => !a.isCorrect).length;
-    $('main').innerHTML = `<div class="sum"><b>${p}%</b> · ${s.total} questions · ${esc(when(s.completedAt))}<br><span style="color:var(--muted)">${missed ? missed + (missed === 1 ? ' question' : ' questions') + ' to look at again. They have a red edge.' : 'Every question was right.'}</span></div>` +
+    $('main').innerHTML = `<div class="sum"><b class="${tone(p)}">${p}%</b> · ${s.total} questions · ${esc(when(s.completedAt))}<br><span style="color:var(--muted)">${missed ? missed + (missed === 1 ? ' question' : ' questions') + ' to look at again. They have a red edge.' : 'Every question was right.'}</span></div>` +
       s.answers.map((a, i) => { const q = qs[i], blank = a.selected == null || a.selected === '';
         const yours = blank ? 'Left blank' : String(full(q, a.selected)).split(' | ').map(esc).join('<br>');
         const right = String(full(q, a.correct)).split(' | ').map(esc).join('<br>');

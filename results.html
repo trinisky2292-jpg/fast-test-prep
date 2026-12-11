@@ -341,6 +341,7 @@
         // Update score circle percentage
         const percentage = Math.round((sessionData.score / sessionData.total) * 100);
         document.getElementById('score-number').textContent = `${percentage}%`;
+        document.getElementById('score-number').style.color = percentage < 70 ? '#c0392b' : percentage < 75 ? '#b27400' : '#2e7d5b';
         document.getElementById('score-percentage').textContent = 'Goal 75%';
         if (percentage >= 75) document.getElementById('result-title').textContent = "Great job! Here's how you did:";
         document.getElementById('score-circle').style.setProperty('--percentage', percentage);
