@@ -11,7 +11,7 @@
   // Stars for each finished test: 75% = 1, 80% = 2, 90% = 3. Every 10 stars in a subject earns a trophy.
   var STAR_AT = [75, 80, 90], TROPHY = 10;
   function stars(p) { return p >= 90 ? 3 : p >= 80 ? 2 : p >= 75 ? 1 : 0; }
-  function reward(list, section) {
+  function reward(list, section, opts) {
     var mine = list.filter(function (s) { return s.section === section; }); if (!mine.length) return '';
     var last = mine[mine.length - 1], got = stars(last.pct), total = mine.reduce(function (n, s) { return n + stars(s.pct); }, 0);
     var trophies = Math.floor(total / TROPHY), toGo = TROPHY - total % TROPHY, name = SUBJECTS[section].toLowerCase();
@@ -21,7 +21,7 @@
     var have = 'You have ' + total + ' ' + name + (total === 1 ? ' star' : ' stars') + (trophies ? ' and ' + trophies + (trophies === 1 ? ' trophy 🏆' : ' trophies 🏆') : '') + '.';
     var next = got < 3 ? 'Score ' + STAR_AT[got] + '% or more on your next test to earn ' + (got + 1) + (got + 1 === 1 ? ' star' : ' stars') + '.' : 'Three stars is the most one test can earn. Keep it up!';
     var trophy = toGo <= 3 ? (toGo === 1 ? 'One more star' : toGo + ' more stars') + ' and you win ' + (trophies ? 'another' : 'your first') + ' trophy 🏆. One great test can do it!' : toGo + ' more stars to your ' + (trophies ? 'next' : 'first') + ' trophy 🏆.';
-    return '<div class="st-reward">' + row + (won ? '<p class="st-won">🏆 You just won a trophy!</p>' : '') + '<p><b>' + earned + '</b> ' + have + '</p><p>' + next + ' ' + trophy + '</p></div>';
+    return '<div class="st-reward">' + (opts && opts.noStars ? '' : row) + (won ? '<p class="st-won">🏆 You just won a trophy!</p>' : '') + '<p><b>' + earned + '</b> ' + have + '</p><p>' + next + ' ' + trophy + '</p></div>';
   }
   var SUBJECTS = { math: 'Math', reading: 'Reading' }, COLOR = { math: '#1f3a5f', reading: '#2e7d5b' };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -147,7 +147,7 @@
       var list = sessions(section); if (!list.length || !idx) { el.innerHTML = ''; return; }
       var sk = skills(list, idx), weak = sk.filter(function (g) { return g.level === 'weak' || g.level === 'mid'; }).sort(function (a, b) { return (b.now > 0) - (a.now > 0) || worst(a, b); });
       var fromNow = weak.filter(function (g) { return g.now > 0; }).length;
-      el.innerHTML = nextStep(section, list, weak, idx, opts.lesson) + '<div class="st-box"><h3>How you are doing in ' + SUBJECTS[section].toLowerCase() + '</h3><p class="st-gain">' + esc(gain(list, section)) + '</p>' + reward(list, section) + chart(list, section, { small: true, width: el.clientWidth - 36 }) +
+      el.innerHTML = nextStep(section, list, weak, idx, opts.lesson) + '<div class="st-box"><h3>How you are doing in ' + SUBJECTS[section].toLowerCase() + '</h3><p class="st-gain">' + esc(gain(list, section)) + '</p>' + reward(list, section, { noStars: !!global.FastCelebrate }) + chart(list, section, { small: true, width: el.clientWidth - 36 }) +
         '<h4>' + (weak.length ? 'Areas to work on' + (fromNow ? ', starting with this test' : '') : 'No weak areas right now') + '</h4>' + (weak.length ? rows(weak, idx, 3) : '<p class="st-note">Keep taking tests to keep every skill strong.</p>') +
         '<p class="st-more"><a href="progress.html">See all my progress →</a></p></div>';
     });
