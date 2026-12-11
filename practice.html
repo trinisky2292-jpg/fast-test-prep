@@ -131,6 +131,26 @@
     const KEEP = 'fast-last-qs-' + lessonCode;
     let same = null;
     if (!FULL && P.get('again') === '1') { try { const ids = JSON.parse(sessionStorage.getItem(KEEP) || localStorage.getItem(KEEP) || '[]'); const got = ids.map(id => pool.find(q => q.id === id)).filter(Boolean); if (got.length === ids.length && got.length) same = got; } catch (e) {} }
+    // "Try my mistakes again": ?fix=1 gives a NEW problem of the same kind for each one missed in the last quiz on
+    // this lesson (same skill code, same difficulty, same wording pattern where one exists), never a repeat of that quiz.
+    if (!FULL && !same && P.get('fix') === '1') {
+      try {
+        const list = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').slice().sort((a, b) => (b.completedAt || 0) > (a.completedAt || 0) ? 1 : -1);
+        let last = null;
+        for (const s of list.slice(0, 30)) { const d = JSON.parse(localStorage.getItem('fast-session-' + s.sessionId) || 'null'); if (d && d.answers && d.answers[0] && String(d.answers[0].questionId).indexOf(lessonCode + '-q') === 0) { last = d.answers; break; } }
+        if (last) {
+          const used = new Set(last.map(a => a.questionId)), start = q => String(q.question).split(/\s+/).slice(0, 4).join(' ').toLowerCase();
+          const missed = last.filter(a => !a.isCorrect).map(a => pool.find(q => q.id === a.questionId)).filter(Boolean), picked = [];
+          missed.forEach(m => {
+            let best = null, bestScore = -1;
+            pool.forEach(q => { if (used.has(q.id)) return; const sc = (q.standard === m.standard ? 4 : 0) + (q.difficulty === m.difficulty ? 2 : 0) + (start(q) === start(m) ? 3 : 0) + (!!q.figure === !!m.figure ? 1 : 0); if (sc > bestScore) { bestScore = sc; best = q; } });
+            if (best) { used.add(best.id); picked.push(best); }
+          });
+          // A retry round is never shorter than 5, so a perfect retry is a real score: fill up with other new problems.
+          if (picked.length) { pool.filter(q => !used.has(q.id)).sort(() => Math.random() - 0.5).slice(0, Math.max(0, 5 - picked.length)).forEach(q => picked.push(q)); same = picked; }
+        }
+      } catch (e) {}
+    }
     qs = FULL ? buildFull() : same || buildLesson();
     if (!FULL) { try { localStorage.setItem(KEEP, JSON.stringify(qs.map(q => q.id))); } catch (e) {} }
     let numericSeen = 0;

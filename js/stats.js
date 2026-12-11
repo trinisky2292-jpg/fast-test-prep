@@ -132,12 +132,13 @@
         head = (p >= 90 ? 'Excellent work on this lesson!' : 'You did well on this lesson.') + ' What do you want to do next?';
         if (other) out.push(btn(link(other, idx).href, 'Work on my weak point: ' + other.title, true));
         if (nxt) out.push(btn('lesson.html?subject=math&lesson=' + encodeURIComponent(nxt), 'Go on to the next lesson: ' + idx.math[nxt].title, !other));
+        if (p < 100) out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson) + '&fix=1', 'Try the ones I missed, with new problems', false));
         if (!nxt) out.push(btn('practice.html?lesson=full', 'You reached the last lesson. Take the full practice test', !other));
       } else {
         head = p >= WEAK ? 'Almost there on this lesson. One more push?' : 'This lesson needs more work. Do the lesson and come back, or retry right now.';
         out.push(btn('lesson.html?subject=math&lesson=' + encodeURIComponent(lesson), p >= WEAK ? 'Look at the lesson again' : 'Do the lesson first', p < WEAK));
-        out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson) + '&again=1', 'Retry the same questions', p >= WEAK));
-        out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson), 'Quiz with new questions', false));
+        out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson) + '&fix=1', 'Try my mistakes again, with new problems', p >= WEAK));
+        out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson) + '&again=1', 'Retry the same questions', false));
       }
       out.push(btn('book.html?subject=math', 'All math lessons', false));
     } else {
