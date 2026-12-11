@@ -4236,6 +4236,268 @@
           "A": "32 is only 40% of 80. 45% needs all the parts added: 10% + 10% + 10% + 10% + 5%.",
           "C": "40 counts 10% for every part. The last part is only 5%, which is half of 10%."
         }
+      },
+      {
+        "id": "6-4-q41",
+        "section": "math",
+        "question": "A restaurant bill is $40. Dad leaves a 15% tip. About how much is the tip?",
+        "choices": {
+          "A": "$8",
+          "B": "$6",
+          "C": "$2",
+          "D": "$4"
+        },
+        "correctAnswer": "B",
+        "explanation": "10% of 40 is 4 and 5% of 40 is 2. Together, 15% is $6.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "10% of $40 is $4 (move the decimal one place left).",
+          "5% is half of 10%, so 5% of $40 is $2.",
+          "15% = 10% + 5%, so add: $4 + $2 = $6.",
+          "So the tip is $6."
+        ],
+        "check": "Check: 0.15 × 40 = 6.",
+        "mistakes": {
+          "C": "Only 5% of $40 was found. The 10% part was left out.",
+          "D": "Only 10% of $40 was found. The 5% part was left out."
+        }
+      },
+      {
+        "id": "6-4-q42",
+        "section": "math",
+        "question": "A jacket costs $70 and is 30% off. What is the sale price?",
+        "choices": {
+          "A": "$91",
+          "B": "$21",
+          "C": "$49",
+          "D": "$63"
+        },
+        "correctAnswer": "C",
+        "explanation": "The discount is $21, so the sale price is $70 - $21 = $49.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "10% of $70 is $7.",
+          "30% is three tens: 3 × $7 = $21 off.",
+          "Subtract the discount: $70 - $21 = $49.",
+          "So the sale price is $49."
+        ],
+        "check": "Check: $49 + $21 = $70, the original price.",
+        "mistakes": {
+          "A": "The discount was added to the price instead of taken away.",
+          "B": "$21 is the amount taken off. The question asks for the price after the discount.",
+          "D": "Only 10% was taken off ($7), not 30%."
+        }
+      },
+      {
+        "id": "6-4-q43",
+        "section": "math",
+        "question": "Round $85 to $80. Then estimate a 20% tip on the rounded bill.",
+        "choices": {
+          "A": "$8",
+          "B": "$16",
+          "C": "$32",
+          "D": "$1.60"
+        },
+        "correctAnswer": "B",
+        "explanation": "10% of 80 is 8, and 20% is double that, so the tip is about $16.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "Round the bill to $80.",
+          "10% of $80 is $8.",
+          "20% is double 10%, so $8 × 2 = $16.",
+          "So the estimated tip is $16."
+        ],
+        "check": "Check: 0.20 × 80 = 16.",
+        "mistakes": {
+          "A": "Only 10% of $80 was found. A 20% tip is double that.",
+          "D": "The decimal was moved two places. That finds 2%, not 20%."
+        }
+      },
+      {
+        "id": "6-4-q44",
+        "section": "math",
+        "question": "What is 35% of 120?",
+        "choices": {
+          "A": "42",
+          "B": "4.2",
+          "C": "36",
+          "D": "35"
+        },
+        "correctAnswer": "A",
+        "explanation": "30% of 120 is 36 and 5% of 120 is 6. Add them to get 42.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "10% of 120 is 12.",
+          "30% is 3 × 12 = 36.",
+          "5% is half of 10%, so 5% of 120 is 6.",
+          "35% = 30% + 5%, so 36 + 6 = 42."
+        ],
+        "check": "Check: 0.35 × 120 = 42.",
+        "mistakes": {
+          "B": "35% was written as 0.035 instead of 0.35.",
+          "C": "Only the 30% part was found. The 5% part was left out.",
+          "D": "The percent number was used as the answer."
+        }
+      },
+      {
+        "id": "6-4-q45",
+        "section": "math",
+        "question": "Which expression equals 15% of 60?",
+        "choices": {
+          "A": "Half of 10% of 60",
+          "B": "10% of 60 plus 10% of 60",
+          "C": "10% of 60 plus 5% of 60",
+          "D": "5% of 60 plus 5% of 60"
+        },
+        "correctAnswer": "C",
+        "explanation": "15% = 10% + 5%, so you can find each part and add.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "15% can be split into friendly parts: 10% and 5%.",
+          "So 15% of 60 is 10% of 60 plus 5% of 60.",
+          "Check the numbers: 6 + 3 = 9.",
+          "So the answer is 10% of 60 plus 5% of 60."
+        ],
+        "check": "Check: 10% + 5% = 15%, and 0.15 × 60 = 9, which is 6 + 3.",
+        "mistakes": {
+          "A": "That is 5% of 60. It is only part of 15%.",
+          "B": "That adds up to 20%, not 15%.",
+          "D": "That adds up to 10%, not 15%."
+        }
+      },
+      {
+        "id": "6-4-q46",
+        "section": "math",
+        "question": "The bill for a family dinner is $60. They leave a 15% tip and split the tip equally among 3 people. How much tip does each person pay?",
+        "choices": {
+          "A": "$9",
+          "B": "$2",
+          "C": "$27",
+          "D": "$3"
+        },
+        "correctAnswer": "D",
+        "explanation": "The tip is $9 in all. Shared by 3, each person pays $3.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "10% of $60 is $6, and 5% is $3.",
+          "The whole tip is 15%: $6 + $3 = $9.",
+          "Split among 3 people: $9 ÷ 3 = $3.",
+          "So each person pays $3."
+        ],
+        "check": "Check: $3 × 3 = $9, and 0.15 × 60 = 9.",
+        "mistakes": {
+          "A": "This is the whole tip. It was not split among 3 people.",
+          "B": "Only 10% was found ($6), then split by 3.",
+          "C": "The tip was multiplied by 3 instead of divided by 3."
+        }
+      },
+      {
+        "id": "6-4-q47",
+        "section": "math",
+        "question": "A $50 video game has 6% sales tax. About how much is the tax?",
+        "choices": {
+          "A": "$0.30",
+          "B": "$3",
+          "C": "$30",
+          "D": "$6"
+        },
+        "correctAnswer": "B",
+        "explanation": "1% of 50 is 0.50, so 6% is 6 × 0.50 = $3.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "1% of $50 is $0.50 (move the decimal two places left).",
+          "6% is six of those: 6 × $0.50 = $3.",
+          "So the tax is $3."
+        ],
+        "check": "Check: 0.06 × 50 = 3.",
+        "mistakes": {
+          "C": "6% was read as 60%.",
+          "D": "The 6 in 6% was used as the dollar amount."
+        }
+      },
+      {
+        "id": "6-4-q48",
+        "section": "math",
+        "question": "A bike helmet costs $90 and is 10% off. What is the sale price?",
+        "choices": {
+          "A": "$81",
+          "B": "$80",
+          "C": "$99",
+          "D": "$9"
+        },
+        "correctAnswer": "A",
+        "explanation": "10% of 90 is 9, and 90 - 9 = 81.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "10% of $90 is $9.",
+          "Subtract the discount: $90 - $9 = $81.",
+          "So the sale price is $81."
+        ],
+        "check": "Check: $81 + $9 = $90.",
+        "mistakes": {
+          "B": "The 10 from 10% was subtracted from $90 as dollars.",
+          "C": "The discount was added instead of subtracted.",
+          "D": "$9 is the amount taken off. The question asks for the sale price."
+        }
+      },
+      {
+        "id": "6-4-q49",
+        "section": "math",
+        "question": "If 10% of a bill is $4.50, how much is 20% of the bill?",
+        "choices": {
+          "A": "$9",
+          "B": "$2.25",
+          "C": "$18",
+          "D": "$4.50"
+        },
+        "correctAnswer": "A",
+        "explanation": "20% is two groups of 10%, so double $4.50 to get $9.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "easy",
+        "steps": [
+          "20% is double 10%.",
+          "Double $4.50: $4.50 × 2 = $9.",
+          "So 20% of the bill is $9."
+        ],
+        "check": "Check: $9 ÷ 2 = $4.50, which is the 10% amount.",
+        "mistakes": {
+          "B": "This is half of 10%, not double.",
+          "D": "This is 10%. A 20% amount is double."
+        }
+      },
+      {
+        "id": "6-4-q50",
+        "section": "math",
+        "question": "Which is greater, 20% of 70 or 30% of 40, and by how much?",
+        "choices": {
+          "A": "30% of 40, by 2",
+          "B": "They are equal",
+          "C": "20% of 70, by 14",
+          "D": "20% of 70, by 2"
+        },
+        "correctAnswer": "D",
+        "explanation": "20% of 70 is 14 and 30% of 40 is 12, so 20% of 70 is greater by 2.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "20% of 70: 10% is 7, so 20% is 14.",
+          "30% of 40: 10% is 4, so 30% is 12.",
+          "Compare: 14 is greater than 12.",
+          "The difference is 14 - 12 = 2. So the answer is 20% of 70, by 2."
+        ],
+        "check": "Check: 0.20 × 70 = 14, 0.30 × 40 = 12, and 14 - 12 = 2.",
+        "mistakes": {
+          "A": "The larger percent was picked without finding both amounts.",
+          "C": "14 is the size of 20% of 70. It is not the difference between the two amounts."
+        }
       }
     ]
   },
@@ -5250,6 +5512,675 @@
           "B": "80 is the whole amount. The percent was never taken.",
           "D": "105 adds the number 25 to 80. It should add 25% of 80."
         }
+      },
+      {
+        "id": "6-5-q41",
+        "section": "math",
+        "question": "What percent of 40 is 10?",
+        "choices": {
+          "A": "10%",
+          "B": "25%",
+          "C": "75%",
+          "D": "400%"
+        },
+        "correctAnswer": "B",
+        "explanation": "10 out of 40 is 10 ÷ 40 = 0.25, which is 25%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 10 and the whole is 40.",
+          "Divide the part by the whole: 10 ÷ 40 = 0.25.",
+          "Multiply by 100 to make a percent: 0.25 × 100 = 25.",
+          "So the answer is 25%."
+        ],
+        "check": "Check: 25% of 40 = 0.25 × 40 = 10, which is the part.",
+        "mistakes": {
+          "A": "The part number was used as the percent.",
+          "C": "That is the percent that is left over, not the percent asked about.",
+          "D": "The whole was divided by the part (40 ÷ 10 = 4), then multiplied by 100."
+        }
+      },
+      {
+        "id": "6-5-q42",
+        "section": "math",
+        "question": "Nia has read 18 pages of a 60-page book. What percent of the book has she read?",
+        "choices": {
+          "A": "30%",
+          "B": "18%",
+          "C": "70%",
+          "D": "42%"
+        },
+        "correctAnswer": "A",
+        "explanation": "18 out of 60 is 18 ÷ 60 = 0.3, which is 30%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 18 and the whole is 60.",
+          "Divide the part by the whole: 18 ÷ 60 = 0.3.",
+          "Multiply by 100 to make a percent: 0.3 × 100 = 30.",
+          "So the answer is 30%."
+        ],
+        "check": "Check: 30% of 60 = 0.3 × 60 = 18, which is the part.",
+        "mistakes": {
+          "B": "The part number was used as the percent.",
+          "C": "That is the percent that is left over, not the percent asked about.",
+          "D": "60 - 18 = 42 was used as the percent. That is the number of pages left."
+        }
+      },
+      {
+        "id": "6-5-q43",
+        "section": "math",
+        "question": "A bag has 50 marbles. 35 of them are blue. What percent of the marbles are blue?",
+        "choices": {
+          "A": "15%",
+          "B": "35%",
+          "C": "70%",
+          "D": "30%"
+        },
+        "correctAnswer": "C",
+        "explanation": "35 out of 50 is 35 ÷ 50 = 0.7, which is 70%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 35 and the whole is 50.",
+          "Divide the part by the whole: 35 ÷ 50 = 0.7.",
+          "Multiply by 100 to make a percent: 0.7 × 100 = 70.",
+          "So the answer is 70%."
+        ],
+        "check": "Check: 70% of 50 = 0.7 × 50 = 35, which is the part.",
+        "mistakes": {
+          "A": "50 - 35 = 15 was used as the percent.",
+          "B": "The part number was used as the percent.",
+          "D": "That is the percent that are not blue."
+        }
+      },
+      {
+        "id": "6-5-q44",
+        "section": "math",
+        "question": "A basketball player made 9 of her 12 free throws. What percent did she make?",
+        "choices": {
+          "A": "3%",
+          "B": "75%",
+          "C": "9%",
+          "D": "25%"
+        },
+        "correctAnswer": "B",
+        "explanation": "9 out of 12 is 9 ÷ 12 = 0.75, which is 75%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 9 and the whole is 12.",
+          "Divide the part by the whole: 9 ÷ 12 = 0.75.",
+          "Multiply by 100 to make a percent: 0.75 × 100 = 75.",
+          "So the answer is 75%."
+        ],
+        "check": "Check: 75% of 12 = 0.75 × 12 = 9, which is the part.",
+        "mistakes": {
+          "A": "12 - 9 = 3 was used as the percent.",
+          "C": "The part number was used as the percent.",
+          "D": "That is the percent she missed."
+        }
+      },
+      {
+        "id": "6-5-q45",
+        "section": "math",
+        "question": "What percent of 200 is 50?",
+        "choices": {
+          "A": "50%",
+          "B": "4%",
+          "C": "75%",
+          "D": "25%"
+        },
+        "correctAnswer": "D",
+        "explanation": "50 out of 200 is 50 ÷ 200 = 0.25, which is 25%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 50 and the whole is 200.",
+          "Divide the part by the whole: 50 ÷ 200 = 0.25.",
+          "Multiply by 100 to make a percent: 0.25 × 100 = 25.",
+          "So the answer is 25%."
+        ],
+        "check": "Check: 25% of 200 = 0.25 × 200 = 50, which is the part.",
+        "mistakes": {
+          "A": "The part number was used as the percent.",
+          "B": "The whole was divided by the part (200 ÷ 50 = 4) and the ×100 step was skipped."
+        }
+      },
+      {
+        "id": "6-5-q46",
+        "section": "math",
+        "question": "In a class of 25 students, 5 walk to school. What percent of the class walks to school?",
+        "choices": {
+          "A": "20%",
+          "B": "500%",
+          "C": "80%",
+          "D": "5%"
+        },
+        "correctAnswer": "A",
+        "explanation": "5 out of 25 is 5 ÷ 25 = 0.2, which is 20%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 5 and the whole is 25.",
+          "Divide the part by the whole: 5 ÷ 25 = 0.2.",
+          "Multiply by 100 to make a percent: 0.2 × 100 = 20.",
+          "So the answer is 20%."
+        ],
+        "check": "Check: 20% of 25 = 0.2 × 25 = 5, which is the part.",
+        "mistakes": {
+          "B": "The whole was divided by the part (25 ÷ 5 = 5), then multiplied by 100.",
+          "C": "That is the percent who do not walk.",
+          "D": "The part number was used as the percent."
+        }
+      },
+      {
+        "id": "6-5-q47",
+        "section": "math",
+        "question": "45 is what percent of 60?",
+        "choices": {
+          "A": "25%",
+          "B": "45%",
+          "C": "75%",
+          "D": "15%"
+        },
+        "correctAnswer": "C",
+        "explanation": "45 out of 60 is 45 ÷ 60 = 0.75, which is 75%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 45 and the whole is 60.",
+          "Divide the part by the whole: 45 ÷ 60 = 0.75.",
+          "Multiply by 100 to make a percent: 0.75 × 100 = 75.",
+          "So the answer is 75%."
+        ],
+        "check": "Check: 75% of 60 = 0.75 × 60 = 45, which is the part.",
+        "mistakes": {
+          "A": "15 is the amount left over, and 15 out of 60 is 25%. The question asks about 45.",
+          "B": "The part number was used as the percent.",
+          "D": "60 - 45 = 15 was used as the percent."
+        }
+      },
+      {
+        "id": "6-5-q48",
+        "section": "math",
+        "question": "Leo saved $36 of the $90 he won in a contest. What percent of his prize did he save?",
+        "choices": {
+          "A": "36%",
+          "B": "40%",
+          "C": "60%",
+          "D": "54%"
+        },
+        "correctAnswer": "B",
+        "explanation": "36 out of 90 is 36 ÷ 90 = 0.4, which is 40%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 36 and the whole is 90.",
+          "Divide the part by the whole: 36 ÷ 90 = 0.4.",
+          "Multiply by 100 to make a percent: 0.4 × 100 = 40.",
+          "So the answer is 40%."
+        ],
+        "check": "Check: 40% of 90 = 0.4 × 90 = 36, which is the part.",
+        "mistakes": {
+          "A": "The part number was used as the percent.",
+          "C": "That is the percent he did not save.",
+          "D": "90 - 36 = 54 was used as the percent."
+        }
+      },
+      {
+        "id": "6-5-q49",
+        "section": "math",
+        "question": "A 250-milliliter drink has 50 milliliters of juice in it. What percent of the drink is juice?",
+        "choices": {
+          "A": "50%",
+          "B": "5%",
+          "C": "80%",
+          "D": "20%"
+        },
+        "correctAnswer": "D",
+        "explanation": "50 out of 250 is 50 ÷ 250 = 0.2, which is 20%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 50 and the whole is 250.",
+          "Divide the part by the whole: 50 ÷ 250 = 0.2.",
+          "Multiply by 100 to make a percent: 0.2 × 100 = 20.",
+          "So the answer is 20%."
+        ],
+        "check": "Check: 20% of 250 = 0.2 × 250 = 50, which is the part.",
+        "mistakes": {
+          "A": "The part number was used as the percent.",
+          "B": "The whole was divided by the part (250 ÷ 50 = 5) and the ×100 step was skipped.",
+          "C": "That is the percent that is not juice."
+        }
+      },
+      {
+        "id": "6-5-q50",
+        "section": "math",
+        "question": "A quiz has 20 questions. Jada got 7 right. What percent did she get right?",
+        "choices": {
+          "A": "13%",
+          "B": "7%",
+          "C": "65%",
+          "D": "35%"
+        },
+        "correctAnswer": "D",
+        "explanation": "7 out of 20 is 7 ÷ 20 = 0.35, which is 35%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 7 and the whole is 20.",
+          "Divide the part by the whole: 7 ÷ 20 = 0.35.",
+          "Multiply by 100 to make a percent: 0.35 × 100 = 35.",
+          "So the answer is 35%."
+        ],
+        "check": "Check: 35% of 20 = 0.35 × 20 = 7, which is the part.",
+        "mistakes": {
+          "A": "20 - 7 = 13 was used as the percent.",
+          "B": "The part number was used as the percent.",
+          "C": "That is the percent she got wrong."
+        }
+      },
+      {
+        "id": "6-5-q51",
+        "section": "math",
+        "question": "A town has 400 people. 140 of them are children. What percent of the people are children?",
+        "choices": {
+          "A": "35%",
+          "B": "65%",
+          "C": "260%",
+          "D": "140%"
+        },
+        "correctAnswer": "A",
+        "explanation": "140 out of 400 is 140 ÷ 400 = 0.35, which is 35%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 140 and the whole is 400.",
+          "Divide the part by the whole: 140 ÷ 400 = 0.35.",
+          "Multiply by 100 to make a percent: 0.35 × 100 = 35.",
+          "So the answer is 35%."
+        ],
+        "check": "Check: 35% of 400 = 0.35 × 400 = 140, which is the part.",
+        "mistakes": {
+          "B": "That is the percent who are not children.",
+          "C": "400 - 140 = 260 was used as the percent.",
+          "D": "The part number was used as the percent."
+        }
+      },
+      {
+        "id": "6-5-q52",
+        "section": "math",
+        "question": "On a test with 40 questions, Ana missed 6. What percent of the questions did she get right?",
+        "choices": {
+          "A": "15%",
+          "B": "85%",
+          "C": "34%",
+          "D": "6%"
+        },
+        "correctAnswer": "B",
+        "explanation": "34 out of 40 is 34 ÷ 40 = 0.85, which is 85%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 34 and the whole is 40.",
+          "Divide the part by the whole: 34 ÷ 40 = 0.85.",
+          "Multiply by 100 to make a percent: 0.85 × 100 = 85.",
+          "So the answer is 85%."
+        ],
+        "check": "Check: 85% of 40 = 0.85 × 40 = 34, which is the part.",
+        "mistakes": {
+          "A": "That is the percent she missed.",
+          "C": "The number she got right (34) was used as the percent.",
+          "D": "The number she missed was used as the percent."
+        }
+      },
+      {
+        "id": "6-5-q53",
+        "section": "math",
+        "question": "A rope is 60 inches long. A piece 9 inches long is cut off. The piece is what percent of the whole rope?",
+        "choices": {
+          "A": "9%",
+          "B": "85%",
+          "C": "15%",
+          "D": "51%"
+        },
+        "correctAnswer": "C",
+        "explanation": "9 out of 60 is 9 ÷ 60 = 0.15, which is 15%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 9 and the whole is 60.",
+          "Divide the part by the whole: 9 ÷ 60 = 0.15.",
+          "Multiply by 100 to make a percent: 0.15 × 100 = 15.",
+          "So the answer is 15%."
+        ],
+        "check": "Check: 15% of 60 = 0.15 × 60 = 9, which is the part.",
+        "mistakes": {
+          "A": "The part number was used as the percent.",
+          "B": "That is the percent of the rope that is left.",
+          "D": "60 - 9 = 51 was used as the percent."
+        }
+      },
+      {
+        "id": "6-5-q54",
+        "section": "math",
+        "question": "Mark's savings goal is $500. He has saved $125. What percent of his goal has he saved?",
+        "choices": {
+          "A": "125%",
+          "B": "4%",
+          "C": "25%",
+          "D": "75%"
+        },
+        "correctAnswer": "C",
+        "explanation": "125 out of 500 is 125 ÷ 500 = 0.25, which is 25%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 125 and the whole is 500.",
+          "Divide the part by the whole: 125 ÷ 500 = 0.25.",
+          "Multiply by 100 to make a percent: 0.25 × 100 = 25.",
+          "So the answer is 25%."
+        ],
+        "check": "Check: 25% of 500 = 0.25 × 500 = 125, which is the part.",
+        "mistakes": {
+          "A": "The part number was used as the percent.",
+          "B": "The whole was divided by the part (500 ÷ 125 = 4) and the ×100 step was skipped.",
+          "D": "That is the percent of the goal he still needs."
+        }
+      },
+      {
+        "id": "6-5-q55",
+        "section": "math",
+        "question": "A bag has 20 marbles. 8 are red and the rest are not red. What is the ratio of red marbles to marbles that are not red?",
+        "choices": {
+          "A": "2 to 3",
+          "B": "3 to 5",
+          "C": "2 to 5",
+          "D": "3 to 2"
+        },
+        "correctAnswer": "A",
+        "explanation": "There are 12 marbles that are not red. 8 to 12 simplifies to 2 to 3.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "Marbles that are not red: 20 - 8 = 12.",
+          "Write red to not red: 8 to 12.",
+          "Divide both numbers by 4: 2 to 3.",
+          "So the ratio is 2 to 3."
+        ],
+        "check": "Check: 2 × 4 = 8 and 3 × 4 = 12, and 8 + 12 = 20 marbles.",
+        "mistakes": {
+          "B": "The marbles that are not red were compared with all the marbles.",
+          "C": "Red marbles were compared with all the marbles, not with the marbles that are not red.",
+          "D": "The ratio was written in the wrong order."
+        }
+      },
+      {
+        "id": "6-5-q56",
+        "section": "math",
+        "question": "A snack mix is 30% raisins. What is the ratio of raisins to everything that is not raisins?",
+        "choices": {
+          "A": "7 to 3",
+          "B": "7 to 10",
+          "C": "3 to 10",
+          "D": "3 to 7"
+        },
+        "correctAnswer": "D",
+        "explanation": "30% is 30 out of 100. The rest is 70, so the ratio is 30 to 70, which is 3 to 7.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "30% raisins means 30 out of every 100 pieces are raisins.",
+          "The rest is 100 - 30 = 70 out of 100.",
+          "Raisins to not raisins: 30 to 70.",
+          "Divide both by 10: 3 to 7."
+        ],
+        "check": "Check: 3 × 10 = 30 and 7 × 10 = 70, and 30 + 70 = 100.",
+        "mistakes": {
+          "A": "The ratio was written in the wrong order.",
+          "B": "The part that is not raisins was compared with the whole mix.",
+          "C": "Raisins were compared with the whole mix, not with the rest of it."
+        }
+      },
+      {
+        "id": "6-5-q57",
+        "section": "math",
+        "question": "In a class of 30 students, 12 ride the bus. What percent ride the bus, and what is the ratio of bus riders to students who do not ride the bus?",
+        "choices": {
+          "A": "60%, 3 to 2",
+          "B": "40%, 2 to 5",
+          "C": "40%, 2 to 3",
+          "D": "12%, 2 to 3"
+        },
+        "correctAnswer": "C",
+        "explanation": "12 ÷ 30 is 40%. The ratio 12 to 18 simplifies to 2 to 3.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "Percent: 12 ÷ 30 = 0.4, and 0.4 × 100 = 40%.",
+          "Students who do not ride: 30 - 12 = 18.",
+          "Ratio riders to non-riders: 12 to 18, which is 2 to 3.",
+          "So the answer is 40%, 2 to 3."
+        ],
+        "check": "Check: 40% of 30 = 12, and 12 × 3 = 36 equals 18 × 2.",
+        "mistakes": {
+          "A": "This describes the students who do not ride the bus.",
+          "B": "The percent is right, but the ratio compared bus riders with all the students.",
+          "D": "The part number was used as the percent."
+        }
+      },
+      {
+        "id": "6-5-q58",
+        "section": "math",
+        "question": "A 40-gram granola bar has 10 grams of protein. What is the ratio of grams of protein to grams that are not protein?",
+        "choices": {
+          "A": "1 to 4",
+          "B": "10 to 40",
+          "C": "3 to 1",
+          "D": "1 to 3"
+        },
+        "correctAnswer": "D",
+        "explanation": "The non-protein part is 30 grams. 10 to 30 simplifies to 1 to 3.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "Grams that are not protein: 40 - 10 = 30.",
+          "Protein to not protein: 10 to 30.",
+          "Divide both by 10: 1 to 3.",
+          "So the ratio is 1 to 3."
+        ],
+        "check": "Check: 1 × 10 = 10 and 3 × 10 = 30, and 10 + 30 = 40 grams.",
+        "mistakes": {
+          "A": "Protein was compared with the whole bar, not with the grams that are not protein.",
+          "B": "Protein was compared with the whole bar. It also is not simplified.",
+          "C": "The ratio was written in the wrong order."
+        }
+      },
+      {
+        "id": "6-5-q59",
+        "section": "math",
+        "question": "A park has 320 trees. 25% of them are oak trees. How many oak trees are in the park?",
+        "choices": {
+          "A": "1,280",
+          "B": "25",
+          "C": "80",
+          "D": "295"
+        },
+        "correctAnswer": "C",
+        "explanation": "25% means 1 out of every 4, so 320 ÷ 4 = 80.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "25% is the same as one fourth.",
+          "Divide the trees by 4: 320 ÷ 4 = 80.",
+          "So there are 80 oak trees."
+        ],
+        "check": "Check: 80 × 4 = 320, the number of trees.",
+        "mistakes": {
+          "A": "The number of trees was multiplied by 4 instead of divided by 4.",
+          "B": "The percent number was used as the count.",
+          "D": "25 was subtracted from 320."
+        }
+      },
+      {
+        "id": "6-5-q60",
+        "section": "math",
+        "question": "A $64 pair of shoes is 25% off. What is the sale price?",
+        "choices": {
+          "A": "$48",
+          "B": "$80",
+          "C": "$16",
+          "D": "$39"
+        },
+        "correctAnswer": "A",
+        "explanation": "The discount is $16, so the sale price is $64 - $16 = $48.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "25% of $64 is $64 ÷ 4 = $16.",
+          "Subtract the discount: $64 - $16 = $48.",
+          "So the sale price is $48."
+        ],
+        "check": "Check: $48 + $16 = $64, the original price.",
+        "mistakes": {
+          "B": "The discount was added instead of subtracted.",
+          "C": "$16 is the amount taken off. The question asks for the sale price.",
+          "D": "The percent number 25 was subtracted from 64 as dollars."
+        }
+      },
+      {
+        "id": "6-5-q61",
+        "section": "math",
+        "question": "Tanya earned $80. She spends 15% of it on snacks. How many dollars does she spend on snacks?",
+        "choices": {
+          "A": "$68",
+          "B": "$1.20",
+          "C": "$15",
+          "D": "$12"
+        },
+        "correctAnswer": "D",
+        "explanation": "15% of 80 is 0.15 × 80 = 12 dollars.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "15% = 0.15.",
+          "0.15 × 80 = 12.",
+          "So she spends $12."
+        ],
+        "check": "Check: 10% of 80 is 8 and 5% is 4, and 8 + 4 = 12.",
+        "mistakes": {
+          "A": "This is the money she has left, not what she spent.",
+          "B": "The decimal was moved too far. That finds 1.5%.",
+          "C": "The percent number was used as the dollar amount."
+        }
+      },
+      {
+        "id": "6-5-q62",
+        "section": "math",
+        "question": "Sofia has 240 stickers. 45% are animals and 20% are space stickers. The rest are neither. How many stickers are neither?",
+        "choices": {
+          "A": "156",
+          "B": "108",
+          "C": "35",
+          "D": "84"
+        },
+        "correctAnswer": "D",
+        "explanation": "35% of the stickers are neither, and 0.35 × 240 = 84.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "Animals and space together: 45% + 20% = 65%.",
+          "Neither: 100% - 65% = 35%.",
+          "35% of 240: 0.35 × 240 = 84.",
+          "So 84 stickers are neither."
+        ],
+        "check": "Check: 65% of 240 = 156, and 156 + 84 = 240.",
+        "mistakes": {
+          "A": "This is the number of animal and space stickers together.",
+          "B": "This is only the animal stickers.",
+          "C": "The percent left over was used as the number of stickers."
+        }
+      },
+      {
+        "id": "6-5-q63",
+        "section": "math",
+        "question": "A gas tank holds 16 gallons. It is 75% full. How many gallons are in the tank?",
+        "choices": {
+          "A": "12",
+          "B": "1,200",
+          "C": "75",
+          "D": "4"
+        },
+        "correctAnswer": "A",
+        "explanation": "75% of 16 is 3 × (16 ÷ 4) = 12 gallons.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "75% is three fourths.",
+          "One fourth of 16 is 4.",
+          "Three fourths: 3 × 4 = 12.",
+          "So the tank has 12 gallons."
+        ],
+        "check": "Check: 0.75 × 16 = 12.",
+        "mistakes": {
+          "B": "16 was multiplied by 75 without changing 75% to a decimal.",
+          "C": "The percent number was used as the amount.",
+          "D": "This is the number of gallons the tank is missing."
+        }
+      },
+      {
+        "id": "6-5-q64",
+        "section": "math",
+        "question": "A shirt costs $40. The sales tax is 7%. What is the total cost of the shirt with tax?",
+        "choices": {
+          "A": "$2.80",
+          "B": "$42.80",
+          "C": "$47",
+          "D": "$280"
+        },
+        "correctAnswer": "B",
+        "explanation": "The tax is $2.80, so the total is $40 + $2.80 = $42.80.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "Tax: 0.07 × 40 = 2.80.",
+          "Add the tax to the price: 40 + 2.80 = 42.80.",
+          "So the total cost is $42.80."
+        ],
+        "check": "Check: $42.80 - $40 = $2.80, and 1% of 40 is 0.40, so 7% is 7 × 0.40 = 2.80.",
+        "mistakes": {
+          "A": "This is only the tax. The question asks for the total cost.",
+          "C": "The 7 from 7% was added to $40 as dollars.",
+          "D": "40 was multiplied by 7 without changing 7% to a decimal."
+        }
+      },
+      {
+        "id": "6-5-q65",
+        "section": "math",
+        "question": "A bakery makes 150 muffins. 40% are blueberry and the rest are plain. How many plain muffins does it make?",
+        "choices": {
+          "A": "110",
+          "B": "90",
+          "C": "60",
+          "D": "40"
+        },
+        "correctAnswer": "B",
+        "explanation": "Plain muffins are 60% of 150, and 0.60 × 150 = 90.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "Plain muffins are 100% - 40% = 60% of the muffins.",
+          "60% of 150: 0.60 × 150 = 90.",
+          "So the bakery makes 90 plain muffins."
+        ],
+        "check": "Check: 40% of 150 = 60, and 60 + 90 = 150.",
+        "mistakes": {
+          "A": "The percent number 40 was subtracted from 150.",
+          "C": "This is the number of blueberry muffins.",
+          "D": "The percent number was used as the count."
+        }
       }
     ]
   },
@@ -6238,6 +7169,409 @@
         "mistakes": {
           "A": "80 multiplies 16 by the percent number 5.",
           "B": "160 is 16 × 10. That would be right if 16 were 10%, but here it is 5%."
+        }
+      },
+      {
+        "id": "6-6-q41",
+        "section": "math",
+        "question": "Mr. Ruiz paid a $90 deposit for a trip. The deposit is 20% of the full price. What is the full price of the trip?",
+        "choices": {
+          "A": "$360",
+          "B": "$450",
+          "C": "$110",
+          "D": "$18"
+        },
+        "correctAnswer": "B",
+        "explanation": "90 is 20% of the whole, so 1% is 4.5 and 100% is 450.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 90, and it is 20% of the whole.",
+          "Find 1%: 90 ÷ 20 = 4.5.",
+          "The whole is 100%: 4.5 × 100 = 450.",
+          "So the answer is $450."
+        ],
+        "check": "Check: 20% of 450 = 0.2 × 450 = 90, which is the part.",
+        "mistakes": {
+          "A": "This is the amount he still owes, not the full price.",
+          "C": "20 was added to 90.",
+          "D": "20% of $90 was found instead of the whole price."
+        }
+      },
+      {
+        "id": "6-6-q42",
+        "section": "math",
+        "question": "A bucket holds some water. 9 liters of water fill 30% of the bucket. How many liters does the full bucket hold?",
+        "choices": {
+          "A": "270 liters",
+          "B": "39 liters",
+          "C": "30 liters",
+          "D": "2.7 liters"
+        },
+        "correctAnswer": "C",
+        "explanation": "9 is 30% of the whole, so 1% is 0.3 and 100% is 30.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 9, and it is 30% of the whole.",
+          "Find 1%: 9 ÷ 30 = 0.3.",
+          "The whole is 100%: 0.3 × 100 = 30.",
+          "So the answer is 30 liters."
+        ],
+        "check": "Check: 30% of 30 = 0.3 × 30 = 9, which is the part.",
+        "mistakes": {
+          "A": "9 was multiplied by 30.",
+          "B": "30 was added to 9.",
+          "D": "30% of 9 was found instead of the whole."
+        }
+      },
+      {
+        "id": "6-6-q43",
+        "section": "math",
+        "question": "25% of the pages in a photo book are pictures of dogs. 15 pages have dogs. How many pages are in the book?",
+        "choices": {
+          "A": "60 pages",
+          "B": "3.75 pages",
+          "C": "40 pages",
+          "D": "45 pages"
+        },
+        "correctAnswer": "A",
+        "explanation": "15 is 25% of the whole, so 1% is 0.6 and 100% is 60.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 15, and it is 25% of the whole.",
+          "Find 1%: 15 ÷ 25 = 0.6.",
+          "The whole is 100%: 0.6 × 100 = 60.",
+          "So the answer is 60 pages."
+        ],
+        "check": "Check: 25% of 60 = 0.25 × 60 = 15, which is the part.",
+        "mistakes": {
+          "B": "25% of 15 was found instead of the whole.",
+          "C": "25 was added to 15."
+        }
+      },
+      {
+        "id": "6-6-q44",
+        "section": "math",
+        "question": "A sofa is on sale for $240. This sale price is 80% of the regular price. What is the regular price?",
+        "choices": {
+          "A": "$288",
+          "B": "$320",
+          "C": "$192",
+          "D": "$300"
+        },
+        "correctAnswer": "D",
+        "explanation": "240 is 80% of the whole, so 1% is 3 and 100% is 300.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 240, and it is 80% of the whole.",
+          "Find 1%: 240 ÷ 80 = 3.",
+          "The whole is 100%: 3 × 100 = 300.",
+          "So the answer is $300."
+        ],
+        "check": "Check: 80% of 300 = 0.8 × 300 = 240, which is the part.",
+        "mistakes": {
+          "A": "20% of the sale price was added on. The sale price is 80%, so $240 must be divided by 0.80.",
+          "B": "80 was added to 240.",
+          "C": "80% of $240 was found instead of the whole."
+        }
+      },
+      {
+        "id": "6-6-q45",
+        "section": "math",
+        "question": "A town recycled 56 tons of paper. That was 35% of all its trash. How many tons of trash did the town have?",
+        "choices": {
+          "A": "160 tons",
+          "B": "91 tons",
+          "C": "1,960 tons",
+          "D": "19.6 tons"
+        },
+        "correctAnswer": "A",
+        "explanation": "56 is 35% of the whole, so 1% is 1.6 and 100% is 160.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 56, and it is 35% of the whole.",
+          "Find 1%: 56 ÷ 35 = 1.6.",
+          "The whole is 100%: 1.6 × 100 = 160.",
+          "So the answer is 160 tons."
+        ],
+        "check": "Check: 35% of 160 = 0.35 × 160 = 56, which is the part.",
+        "mistakes": {
+          "B": "35 was added to 56.",
+          "C": "56 was multiplied by 35.",
+          "D": "35% of 56 was found instead of the whole."
+        }
+      },
+      {
+        "id": "6-6-q46",
+        "section": "math",
+        "question": "Zoe has read 126 pages. That is 60% of her book. How many pages does she still have to read?",
+        "choices": {
+          "A": "40 pages",
+          "B": "84 pages",
+          "C": "210 pages",
+          "D": "75.6 pages"
+        },
+        "correctAnswer": "B",
+        "explanation": "The book has 210 pages. 210 - 126 = 84 pages left.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "126 pages is 60% of the book, so 10% is 126 ÷ 6 = 21 pages.",
+          "The whole book is 10 × 21 = 210 pages.",
+          "Pages left: 210 - 126 = 84.",
+          "So she has 84 pages left."
+        ],
+        "check": "Check: 84 is 40% of 210, and 0.40 × 210 = 84.",
+        "mistakes": {
+          "A": "The percent left over (40%) was used as the number of pages.",
+          "C": "This is the number of pages in the whole book, not the pages left.",
+          "D": "60% of 126 was found instead of the whole."
+        }
+      },
+      {
+        "id": "6-6-q47",
+        "section": "math",
+        "question": "A runner has gone 3 kilometers. That is 15% of the race. How long is the whole race?",
+        "choices": {
+          "A": "0.45 kilometers",
+          "B": "20 kilometers",
+          "C": "18 kilometers",
+          "D": "45 kilometers"
+        },
+        "correctAnswer": "B",
+        "explanation": "3 is 15% of the whole, so 1% is 0.2 and 100% is 20.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "The part is 3, and it is 15% of the whole.",
+          "Find 1%: 3 ÷ 15 = 0.2.",
+          "The whole is 100%: 0.2 × 100 = 20.",
+          "So the answer is 20 kilometers."
+        ],
+        "check": "Check: 15% of 20 = 0.15 × 20 = 3, which is the part.",
+        "mistakes": {
+          "A": "15% of 3 was found instead of the whole.",
+          "C": "15 was added to 3.",
+          "D": "3 was multiplied by 15."
+        }
+      },
+      {
+        "id": "6-6-q48",
+        "section": "math",
+        "question": "Ben has saved $48. That is 40% of the price of a bike. What is the price of the bike?",
+        "choices": {
+          "A": "$19.20",
+          "B": "$72",
+          "C": "$120",
+          "D": "$88"
+        },
+        "correctAnswer": "C",
+        "explanation": "48 is 40% of the whole, so 1% is 1.2 and 100% is 120.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "The part is 48, and it is 40% of the whole.",
+          "Find 1%: 48 ÷ 40 = 1.2.",
+          "The whole is 100%: 1.2 × 100 = 120.",
+          "So the answer is $120."
+        ],
+        "check": "Check: 40% of 120 = 0.4 × 120 = 48, which is the part.",
+        "mistakes": {
+          "A": "40% of $48 was found instead of the whole price.",
+          "B": "This is the amount he still needs, not the price.",
+          "D": "40 was added to 48."
+        }
+      },
+      {
+        "id": "6-6-q49",
+        "section": "math",
+        "question": "A bakery sold 45 of its 60 loaves. Which statement is true?",
+        "choices": {
+          "A": "45% of the loaves were sold",
+          "B": "60% of the loaves were sold",
+          "C": "75% of the loaves were sold",
+          "D": "25% of the loaves were sold"
+        },
+        "correctAnswer": "C",
+        "explanation": "45 ÷ 60 = 0.75, which is 75%.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "medium",
+        "steps": [
+          "Write the part over the whole: 45 out of 60.",
+          "45 ÷ 60 = 0.75.",
+          "0.75 = 75%.",
+          "So 75% of the loaves were sold."
+        ],
+        "check": "Check: 75% of 60 = 0.75 × 60 = 45.",
+        "mistakes": {
+          "A": "The number sold was used as the percent.",
+          "B": "The number of loaves baked was used as the percent.",
+          "D": "That is the percent that were not sold."
+        }
+      },
+      {
+        "id": "6-6-q50",
+        "section": "math",
+        "question": "Which problem has an answer of 40?",
+        "choices": {
+          "A": "30 is 75% of what number?",
+          "B": "What is 25% of 200?",
+          "C": "What is 40% of 120?",
+          "D": "What is 20% of 150?"
+        },
+        "correctAnswer": "A",
+        "explanation": "Only 30 is 75% of 40. The other problems give 50, 30 and 48.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "25% of 200 is 50.",
+          "20% of 150 is 30, and 40% of 120 is 48.",
+          "For 30 is 75% of what: 1% is 30 ÷ 75 = 0.4, so 100% is 40.",
+          "The only problem with an answer of 40 is: 30 is 75% of what number?"
+        ],
+        "check": "Check: 75% of 40 = 0.75 × 40 = 30.",
+        "mistakes": {
+          "B": "This is 50, not 40.",
+          "C": "This is 48, not 40.",
+          "D": "This is 30, not 40."
+        }
+      },
+      {
+        "id": "6-6-q51",
+        "section": "math",
+        "question": "Ivy got 18 out of 25 on a quiz. Her friend Lena scored 76%. Who scored higher, and what percent did Ivy get?",
+        "choices": {
+          "A": "Lena scored higher; Ivy got 72%",
+          "B": "Lena scored higher; Ivy got 28%",
+          "C": "Ivy scored higher; Ivy got 18%",
+          "D": "Ivy scored higher; Ivy got 72%"
+        },
+        "correctAnswer": "A",
+        "explanation": "Ivy got 72%. Lena's 76% is higher.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "Find Ivy's percent: 18 ÷ 25 = 0.72.",
+          "0.72 = 72%.",
+          "Compare: 76% is greater than 72%.",
+          "So the answer is Lena scored higher; Ivy got 72%."
+        ],
+        "check": "Check: 72% of 25 = 0.72 × 25 = 18.",
+        "mistakes": {
+          "B": "28% is the percent Ivy missed.",
+          "C": "The number right was used as the percent.",
+          "D": "72% is less than 76%, so Ivy did not score higher."
+        }
+      },
+      {
+        "id": "6-6-q52",
+        "section": "math",
+        "question": "A poll asked 150 students about lunch. 60% chose pizza. Of the students who chose pizza, 20 wanted pepperoni. How many pizza students did not want pepperoni?",
+        "choices": {
+          "A": "90",
+          "B": "20",
+          "C": "130",
+          "D": "70"
+        },
+        "correctAnswer": "D",
+        "explanation": "60% of 150 is 90. Then 90 - 20 = 70.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "Students who chose pizza: 0.60 × 150 = 90.",
+          "Subtract those who wanted pepperoni: 90 - 20 = 70.",
+          "So 70 pizza students did not want pepperoni."
+        ],
+        "check": "Check: 70 + 20 = 90, and 90 is 60% of 150.",
+        "mistakes": {
+          "A": "This is the number who chose pizza. The 20 was not subtracted.",
+          "B": "This is the number who wanted pepperoni.",
+          "C": "20 was subtracted from all 150 students."
+        }
+      },
+      {
+        "id": "6-6-q53",
+        "section": "math",
+        "question": "A jersey is on sale for $36. This is 75% of the regular price, because 25% was taken off. What was the regular price?",
+        "choices": {
+          "A": "$45",
+          "B": "$9",
+          "C": "$48",
+          "D": "$27"
+        },
+        "correctAnswer": "C",
+        "explanation": "$36 is 75% of the regular price, so the regular price is $36 ÷ 0.75 = $48.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "$36 is 75% of the regular price.",
+          "1% is $36 ÷ 75 = $0.48.",
+          "100% is 100 × $0.48 = $48.",
+          "So the regular price was $48."
+        ],
+        "check": "Check: 75% of $48 = 0.75 × 48 = 36.",
+        "mistakes": {
+          "A": "25% of the sale price was added on instead of dividing by 75%.",
+          "B": "This is 25% of the sale price.",
+          "D": "25% of the sale price was taken off."
+        }
+      },
+      {
+        "id": "6-6-q54",
+        "section": "math",
+        "question": "Which amount is greatest?",
+        "choices": {
+          "A": "25% of 80",
+          "B": "40% of 60",
+          "C": "50% of 36",
+          "D": "10% of 250"
+        },
+        "correctAnswer": "D",
+        "explanation": "The amounts are 20, 24, 18 and 25, so 10% of 250 is greatest.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "25% of 80 = 20.",
+          "40% of 60 = 24, and 50% of 36 = 18.",
+          "10% of 250 = 25.",
+          "The greatest is 25, which is 10% of 250."
+        ],
+        "check": "Check: 0.10 × 250 = 25, and 25 is greater than 24, 20 and 18.",
+        "mistakes": {
+          "A": "This is 20, which is less than 25.",
+          "B": "The biggest percent was picked, but this is only 24.",
+          "C": "This is 18, which is less than 25."
+        }
+      },
+      {
+        "id": "6-6-q55",
+        "section": "math",
+        "question": "Kai has finished 60% of the 80 levels in a game. How many more levels must he finish to have completed 75% of them?",
+        "choices": {
+          "A": "48",
+          "B": "12",
+          "C": "60",
+          "D": "15"
+        },
+        "correctAnswer": "B",
+        "explanation": "75% of 80 is 60 and he has 48, so he needs 12 more.",
+        "standard": "MA.6.AR.3.4",
+        "difficulty": "hard",
+        "steps": [
+          "60% of 80 = 0.60 × 80 = 48 levels done.",
+          "75% of 80 = 0.75 × 80 = 60 levels.",
+          "More levels needed: 60 - 48 = 12.",
+          "So Kai must finish 12 more levels."
+        ],
+        "check": "Check: 48 + 12 = 60, and 60 is 75% of 80.",
+        "mistakes": {
+          "A": "This is the number of levels he has already finished.",
+          "C": "This is the number of levels in 75% of the game. He has already done 48 of them.",
+          "D": "The difference of the percents (15) was used as the number of levels."
         }
       }
     ]
