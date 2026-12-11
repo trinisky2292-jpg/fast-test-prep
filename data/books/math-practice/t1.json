@@ -1077,6 +1077,468 @@
           "C": "The digits are right, but the decimal point is two places too far right. The factors have 2 + 2 = 4 decimal places.",
           "D": "The digits are right, but the decimal point is one place too far left. The factors have 2 + 2 = 4 decimal places."
         }
+      },
+      {
+        "id": "1-1-q41",
+        "section": "math",
+        "question": "Multiply: 23.45 × 1.6",
+        "choices": {
+          "A": "37.52",
+          "B": "3.752",
+          "C": "375.2",
+          "D": "36.8"
+        },
+        "correctAnswer": "A",
+        "explanation": "2345 × 16 = 37,520, and there are 3 decimal places in all, so the product is 37.52.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points and multiply the whole numbers. 2345 × 16 = 37,520.",
+          "Count the decimal places in the question: 23.45 has 2 and 1.6 has 1. That is 3 in all.",
+          "Start at the right end of 37520 and move the decimal point 3 places to the left: 37.520.",
+          "Drop the zero at the end: 37.52."
+        ],
+        "check": "Check: 23.45 is a little more than 23, and 23 × 1.6 = 36.8. So the answer should be a little more than 36.8. 37.52 fits.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is one place too far left. The factors have 2 + 1 = 3 decimal places.",
+          "C": "The digits are right, but the decimal point is one place too far right. The factors have 2 + 1 = 3 decimal places.",
+          "D": "This is 23 × 1.6. The 0.45 part of 23.45 was left out."
+        }
+      },
+      {
+        "id": "1-1-q42",
+        "section": "math",
+        "question": "Multiply: 0.375 × 0.8",
+        "choices": {
+          "A": "0.03",
+          "B": "3",
+          "C": "300",
+          "D": "0.3"
+        },
+        "correctAnswer": "D",
+        "explanation": "375 × 8 = 3000, and there are 4 decimal places in all, so the product is 0.3000 = 0.3.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points and multiply the whole numbers. 375 × 8 = 3000.",
+          "Count the decimal places in the question: 0.375 has 3 and 0.8 has 1. That is 4 in all.",
+          "Start at the right end of 3000 and move the decimal point 4 places to the left: 0.3000.",
+          "Drop the zeros at the end: 0.3."
+        ],
+        "check": "Check: 0.375 is a little less than 0.4, and 0.4 × 0.8 = 0.32. So the answer should be a little less than 0.32. 0.3 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is one place too far left. The factors have 3 + 1 = 4 decimal places.",
+          "B": "Only the 3 decimal places in 0.375 were counted. The 1 place in 0.8 counts too, so 4 in all.",
+          "C": "Only the 1 decimal place in 0.8 was counted. The 3 places in 0.375 count too, so 4 in all."
+        }
+      },
+      {
+        "id": "1-1-q43",
+        "section": "math",
+        "question": "Gabe buys 2.75 pounds of cheese at $4.80 per pound. How much does he pay?",
+        "choices": {
+          "A": "$132.00",
+          "B": "$13.20",
+          "C": "$1.32",
+          "D": "$7.55"
+        },
+        "correctAnswer": "B",
+        "explanation": "4.80 × 2.75 = 13.2, so Gabe pays $13.20.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "The cost is price per pound times pounds: 4.80 × 2.75.",
+          "Ignore the decimal points and multiply the whole numbers. 480 × 275 = 132,000.",
+          "Count the decimal places: 4.80 has 2 and 2.75 has 2. That is 4 in all.",
+          "Move the decimal point 4 places left in 132000: 13.2000.",
+          "Money has 2 decimal places, so Gabe pays $13.20."
+        ],
+        "check": "Check: 2.75 pounds is about 3 pounds, and 3 × $4.80 = $14.40. So $13.20 is a sensible price, a bit less than $14.40.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is two places too far right. The factors have 2 + 1 = 3 decimal places.",
+          "C": "The digits are right, but the decimal point is one place too far left. The factors have 2 + 1 = 3 decimal places.",
+          "D": "This adds 2.75 + 4.80. The cost is the price per pound times the number of pounds, so multiply."
+        }
+      },
+      {
+        "id": "1-1-q44",
+        "section": "math",
+        "question": "A rectangular garden is 3.6 meters long and 2.45 meters wide. What is its area in square meters?",
+        "choices": {
+          "A": "8.82",
+          "B": "88.2",
+          "C": "0.882",
+          "D": "6.05"
+        },
+        "correctAnswer": "A",
+        "explanation": "3.6 × 2.45 = 8.82, so the area is 8.82 square meters.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Area of a rectangle is length times width: 3.6 × 2.45.",
+          "Ignore the decimal points and multiply the whole numbers. 36 × 245 = 8820.",
+          "Count the decimal places: 3.6 has 1 and 2.45 has 2. That is 3 in all.",
+          "Move the decimal point 3 places left in 8820: 8.820 = 8.82.",
+          "The area is 8.82 square meters."
+        ],
+        "check": "Check: 3.6 × 2.45 is a little more than 3.5 × 2.5 = 8.75, so an answer near 8.8 is right.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is one place too far right. The factors have 1 + 2 = 3 decimal places.",
+          "C": "The digits are right, but the decimal point is one place too far left. The factors have 1 + 2 = 3 decimal places.",
+          "D": "This adds the length and the width: 3.6 + 2.45. Area is length times width, so multiply."
+        }
+      },
+      {
+        "id": "1-1-q45",
+        "section": "math",
+        "question": "Multiply: 0.125 × 0.04",
+        "choices": {
+          "A": "0.05",
+          "B": "0.0005",
+          "C": "0.005",
+          "D": "0.5"
+        },
+        "correctAnswer": "C",
+        "explanation": "125 × 4 = 500, and 5 decimal places gives 0.00500 = 0.005.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points and multiply the whole numbers. 125 × 4 = 500.",
+          "Count the decimal places: 0.125 has 3 and 0.04 has 2. That is 5 in all.",
+          "The answer needs 5 places, but 500 has only 3 digits, so write zeros in front: 0.00500.",
+          "Drop the zeros at the end: 0.005."
+        ],
+        "check": "Check: 0.125 is one eighth, and 0.04 × 0.125 means one eighth of 0.04. One eighth of 0.04 is 0.005.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is one place too far right. The factors have 3 + 2 = 5 decimal places.",
+          "B": "The digits are right, but the decimal point is one place too far left. The factors have 3 + 2 = 5 decimal places.",
+          "D": "The digits are right, but the decimal point is two places too far right. The factors have 3 + 2 = 5 decimal places."
+        }
+      },
+      {
+        "id": "1-1-q46",
+        "section": "math",
+        "question": "Multiply: 14.2 × 3.5",
+        "choices": {
+          "A": "497",
+          "B": "4.97",
+          "C": "17.7",
+          "D": "49.7"
+        },
+        "correctAnswer": "D",
+        "explanation": "142 × 35 = 4970, and 2 decimal places gives 49.70 = 49.7.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points and multiply the whole numbers. 142 × 35 = 4970.",
+          "Count the decimal places: 14.2 has 1 and 3.5 has 1. That is 2 in all.",
+          "Move the decimal point 2 places left in 4970: 49.70.",
+          "Drop the zero at the end: 49.7."
+        ],
+        "check": "Check: 14 × 3.5 = 49, and the extra 0.2 × 3.5 = 0.7 gives 49.7.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is two places too far right. The factors have 1 + 1 = 2 decimal places.",
+          "B": "The digits are right, but the decimal point is one place too far left. The factors have 1 + 1 = 2 decimal places.",
+          "C": "This adds 14.2 + 3.5. The question asks for the product, so multiply."
+        }
+      },
+      {
+        "id": "1-1-q47",
+        "section": "math",
+        "question": "Kim buys 4.9 meters of cord at $6.04 per meter. Which is the best estimate of the cost?",
+        "choices": {
+          "A": "About $30",
+          "B": "About $3",
+          "C": "About $300",
+          "D": "About $11"
+        },
+        "correctAnswer": "A",
+        "explanation": "Rounding gives 5 × 6 = 30, so the cost is about $30.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Round each number to a friendly one: 4.9 is about 5, and 6.04 is about 6.",
+          "Multiply the rounded numbers: 5 × 6 = 30.",
+          "So the cost is about $30."
+        ],
+        "check": "Check: the exact product is a little less than 30, because 4.9 is a little less than 5 and 6.04 is only a little more than 6. About $30 fits.",
+        "mistakes": {
+          "B": "The decimal point is one place too far left. 5 × 6 is 30, not 3.",
+          "C": "The decimal point is one place too far right. 5 × 6 is 30, not 300.",
+          "D": "This adds the rounded numbers, 5 + 6. The cost is price times length, so multiply."
+        }
+      },
+      {
+        "id": "1-1-q48",
+        "section": "math",
+        "question": "Look at this fact: 234 × 15 = 3510. Use it to find 2.34 × 1.5.",
+        "choices": {
+          "A": "3.51",
+          "B": "35.1",
+          "C": "0.351",
+          "D": "351"
+        },
+        "correctAnswer": "A",
+        "explanation": "The digits stay 3510 and 3 decimal places are needed, so 2.34 × 1.5 = 3.51.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "easy",
+        "steps": [
+          "The digits of the product stay the same: 3510.",
+          "Count the decimal places: 2.34 has 2 and 1.5 has 1. That is 3 in all.",
+          "Move the decimal point 3 places left in 3510: 3.510.",
+          "Drop the zero at the end: 3.51."
+        ],
+        "check": "Check: 2.34 is a little more than 2, and 1.5 is one and a half, so the product should be a little more than 3. 3.51 fits.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is one place too far right. 2.34 has 2 places and 1.5 has 1, so 3 in all.",
+          "C": "The digits are right, but the decimal point is one place too far left. 2.34 has 2 places and 1.5 has 1, so 3 in all.",
+          "D": "The digits are right, but the decimal point is two places too far right. 2.34 has 2 places and 1.5 has 1, so 3 in all."
+        }
+      },
+      {
+        "id": "1-1-q49",
+        "section": "math",
+        "question": "Ana buys 6.4 meters of ribbon at $0.85 per meter. How much does she pay?",
+        "choices": {
+          "A": "$54.40",
+          "B": "$0.54",
+          "C": "$7.25",
+          "D": "$5.44"
+        },
+        "correctAnswer": "D",
+        "explanation": "0.85 × 6.4 = 5.44, so Ana pays $5.44.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "easy",
+        "steps": [
+          "The cost is price times length: 0.85 × 6.4.",
+          "Ignore the decimal points and multiply the whole numbers. 85 × 64 = 5440.",
+          "Count the decimal places: 0.85 has 2 and 6.4 has 1. That is 3 in all.",
+          "Move the decimal point 3 places left in 5440: 5.440.",
+          "Ana pays $5.44."
+        ],
+        "check": "Check: 6.4 meters at $0.85 is a bit less than 6.4 × $1 = $6.40, and also more than 6 × $0.80 = $4.80. $5.44 is in between.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is one place too far right. The factors have 1 + 2 = 3 decimal places.",
+          "B": "The digits are right, but the decimal point is one place too far left. The factors have 1 + 2 = 3 decimal places.",
+          "C": "This adds 6.4 + 0.85. The cost is the price per meter times the meters, so multiply."
+        }
+      },
+      {
+        "id": "1-1-q50",
+        "section": "math",
+        "question": "Dev says 1.8 × 0.35 = 6.3. What is the correct product?",
+        "choices": {
+          "A": "6.3",
+          "B": "0.063",
+          "C": "0.63",
+          "D": "63"
+        },
+        "correctAnswer": "C",
+        "explanation": "18 × 35 = 630, and 3 decimal places gives 0.630 = 0.63.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Ignore the decimal points and multiply the whole numbers. 18 × 35 = 630.",
+          "Count the decimal places: 1.8 has 1 and 0.35 has 2. That is 3 in all.",
+          "Move the decimal point 3 places left in 630: 0.630.",
+          "Drop the zero at the end: 0.63."
+        ],
+        "check": "Check: 1.8 is less than 2, and 2 × 0.35 = 0.7. So the answer is a little less than 0.7. 0.63 fits, but 6.3 does not.",
+        "mistakes": {
+          "A": "This is Dev's answer. The digits are right, but the decimal point is one place too far right. The factors have 1 + 2 = 3 decimal places.",
+          "B": "The digits are right, but the decimal point is one place too far left. The factors have 1 + 2 = 3 decimal places.",
+          "D": "The digits are right, but there is no decimal point. The factors have 1 + 2 = 3 decimal places, so it must be moved."
+        }
+      },
+      {
+        "id": "1-1-q51",
+        "section": "math",
+        "question": "Multiply: 0.45 × 0.037",
+        "choices": {
+          "A": "0.1665",
+          "B": "0.001665",
+          "C": "0.01665",
+          "D": "1.665"
+        },
+        "correctAnswer": "C",
+        "explanation": "45 × 37 = 1665, and 5 decimal places gives 0.01665.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points and multiply the whole numbers. 45 × 37 = 1665.",
+          "Count the decimal places: 0.45 has 2 and 0.037 has 3. That is 5 in all.",
+          "1665 has only 4 digits, so write a zero in front to make 5 places: 0.01665."
+        ],
+        "check": "Check: 0.45 is about half, and half of 0.037 is about 0.0185. The answer should be a little less than that. 0.01665 fits.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is one place too far right. The factors have 2 + 3 = 5 decimal places.",
+          "B": "The digits are right, but the decimal point is one place too far left. The factors have 2 + 3 = 5 decimal places.",
+          "D": "The digits are right, but the decimal point is two places too far right. The factors have 2 + 3 = 5 decimal places."
+        }
+      },
+      {
+        "id": "1-1-q52",
+        "section": "math",
+        "question": "A lab uses 0.375 liter of water for each test. How many liters does it use for 24 tests?",
+        "choices": {
+          "A": "90",
+          "B": "9",
+          "C": "0.9",
+          "D": "24.375"
+        },
+        "correctAnswer": "B",
+        "explanation": "0.375 × 24 = 9, so the lab uses 9 liters.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Each test uses 0.375 liter, so multiply: 0.375 × 24.",
+          "Ignore the decimal point and multiply the whole numbers. 375 × 24 = 9000.",
+          "Count the decimal places: 0.375 has 3 and 24 has 0. That is 3 in all.",
+          "Move the decimal point 3 places left in 9000: 9.000 = 9.",
+          "The lab uses 9 liters."
+        ],
+        "check": "Check: 0.375 is three eighths, and 24 ÷ 8 = 3, so one eighth of 24 tests is 3 and three eighths is 9. 9 liters.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is one place too far right. 0.375 has 3 decimal places and 24 has none.",
+          "C": "The digits are right, but the decimal point is one place too far left. 0.375 has 3 decimal places and 24 has none.",
+          "D": "This adds 24 + 0.375. Each test uses 0.375 liter, so 24 tests use 24 times as much. Multiply."
+        }
+      },
+      {
+        "id": "1-1-q53",
+        "section": "math",
+        "question": "Multiply: 40.5 × 2.06",
+        "choices": {
+          "A": "8.343",
+          "B": "83.43",
+          "C": "834.3",
+          "D": "83.043"
+        },
+        "correctAnswer": "B",
+        "explanation": "405 × 206 = 83,430, and 3 decimal places gives 83.430 = 83.43.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points and multiply the whole numbers. 405 × 206 = 83,430.",
+          "To check the zero in 206: 405 × 6 = 2430, and 405 × 200 = 81,000, so the total is 83,430.",
+          "Count the decimal places: 40.5 has 1 and 2.06 has 2. That is 3 in all.",
+          "Move the decimal point 3 places left in 83430: 83.430.",
+          "Drop the zero at the end: 83.43."
+        ],
+        "check": "Check: 40 × 2 = 80, and the extra bits (0.5 × 2.06 and 40 × 0.06) add about 1 + 2.4, so the answer is near 83.4.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is one place too far left. The factors have 1 + 2 = 3 decimal places.",
+          "C": "The digits are right, but the decimal point is one place too far right. The factors have 1 + 2 = 3 decimal places."
+        }
+      },
+      {
+        "id": "1-1-q54",
+        "section": "math",
+        "question": "Which product is equal to 0.42 × 0.3?",
+        "choices": {
+          "A": "4.2 × 0.3",
+          "B": "0.42 × 0.03",
+          "C": "0.042 × 3",
+          "D": "42 × 0.3"
+        },
+        "correctAnswer": "C",
+        "explanation": "0.42 × 0.3 = 0.126, and 0.042 × 3 = 0.126.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "First find 0.42 × 0.3. Multiply 42 × 3 = 126, with 3 decimal places: 0.126.",
+          "Work out each choice the same way. 0.042 × 3 = 0.126.",
+          "The other choices give 1.26, 0.0126 and 12.6.",
+          "So 0.042 × 3 is equal to 0.42 × 0.3."
+        ],
+        "check": "Check: 0.42 became 0.042, which is 10 times smaller. And 0.3 became 3, which is 10 times bigger. The two changes cancel out.",
+        "mistakes": {
+          "A": "4.2 is 10 times bigger than 0.42 and 0.3 did not change, so this product is 10 times too big.",
+          "B": "0.03 is 10 times smaller than 0.3 and 0.42 did not change, so this product is 10 times too small.",
+          "D": "42 is 100 times bigger than 0.42 and 0.3 did not change, so this product is 100 times too big."
+        }
+      },
+      {
+        "id": "1-1-q55",
+        "section": "math",
+        "question": "A poster is 0.65 meter wide and 0.9 meter tall. What is its area in square meters?",
+        "choices": {
+          "A": "0.585",
+          "B": "5.85",
+          "C": "0.0585",
+          "D": "1.55"
+        },
+        "correctAnswer": "A",
+        "explanation": "0.65 × 0.9 = 0.585, so the area is 0.585 square meter.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Area is width times height: 0.65 × 0.9.",
+          "Ignore the decimal points and multiply the whole numbers. 65 × 9 = 585.",
+          "Count the decimal places: 0.65 has 2 and 0.9 has 1. That is 3 in all.",
+          "Move the decimal point 3 places left in 585: 0.585.",
+          "The area is 0.585 square meter."
+        ],
+        "check": "Check: 0.65 × 0.9 should be a little less than 0.65, because 0.9 is a little less than 1. 0.585 fits.",
+        "mistakes": {
+          "B": "The digits are right, but the decimal point is one place too far right. The factors have 2 + 1 = 3 decimal places.",
+          "C": "The digits are right, but the decimal point is one place too far left. The factors have 2 + 1 = 3 decimal places.",
+          "D": "This adds the width and the height: 0.65 + 0.9. Area is width times height, so multiply."
+        }
+      },
+      {
+        "id": "1-1-q56",
+        "section": "math",
+        "question": "Multiply: 3.07 × 0.58",
+        "choices": {
+          "A": "17.806",
+          "B": "1.7806",
+          "C": "0.17806",
+          "D": "178.06"
+        },
+        "correctAnswer": "B",
+        "explanation": "307 × 58 = 17,806, and 4 decimal places gives 1.7806.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Ignore the decimal points and multiply the whole numbers. 307 × 58 = 17,806.",
+          "Count the decimal places: 3.07 has 2 and 0.58 has 2. That is 4 in all.",
+          "Move the decimal point 4 places left in 17806: 1.7806."
+        ],
+        "check": "Check: 3 × 0.58 = 1.74, and the extra 0.07 × 0.58 = 0.0406 gives 1.7806.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is one place too far right. The factors have 2 + 2 = 4 decimal places.",
+          "C": "The digits are right, but the decimal point is one place too far left. The factors have 2 + 2 = 4 decimal places.",
+          "D": "The digits are right, but the decimal point is two places too far right. The factors have 2 + 2 = 4 decimal places."
+        }
+      },
+      {
+        "id": "1-1-q57",
+        "section": "math",
+        "question": "A bottle holds 1.25 liters of juice. A café fills 36 bottles. How many liters of juice is that?",
+        "choices": {
+          "A": "450",
+          "B": "4.5",
+          "C": "37.25",
+          "D": "45"
+        },
+        "correctAnswer": "D",
+        "explanation": "1.25 × 36 = 45, so the café uses 45 liters.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Each bottle holds 1.25 liters, so multiply: 1.25 × 36.",
+          "Ignore the decimal point and multiply the whole numbers. 125 × 36 = 4500.",
+          "Count the decimal places: 1.25 has 2 and 36 has 0. That is 2 in all.",
+          "Move the decimal point 2 places left in 4500: 45.00 = 45.",
+          "The café uses 45 liters."
+        ],
+        "check": "Check: 1.25 liters is one and a quarter. 36 liters plus a quarter of 36 (which is 9) is 45.",
+        "mistakes": {
+          "A": "The digits are right, but the decimal point is one place too far right. 1.25 has 2 decimal places and 36 has none.",
+          "B": "The digits are right, but the decimal point is one place too far left. 1.25 has 2 decimal places and 36 has none.",
+          "C": "This adds 36 + 1.25. Each bottle holds 1.25 liters, so 36 bottles hold 36 times as much. Multiply."
+        }
       }
     ]
   },
@@ -2109,6 +2571,548 @@
           "A": "The decimal point was moved in the divisor but not in the dividend. Move it the same number of places in both numbers.",
           "B": "This is what you get by multiplying: 10 × 0.5 = 5. The question asks you to divide."
         }
+      },
+      {
+        "id": "1-2-q41",
+        "section": "math",
+        "question": "Divide: 38.4 ÷ 0.16",
+        "choices": {
+          "A": "240",
+          "B": "24",
+          "C": "2400",
+          "D": "2.4"
+        },
+        "correctAnswer": "A",
+        "explanation": "Moving both points 2 places turns 38.4 ÷ 0.16 into 3840 ÷ 16 = 240.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 0.16 two places right to get 16.",
+          "Move the point in 38.4 two places right too: 3840.",
+          "Now divide: 3840 ÷ 16 = 240.",
+          "The quotient is 240."
+        ],
+        "check": "Check: multiply back. 240 × 0.16 = 38.4.",
+        "mistakes": {
+          "B": "The point was moved 1 place in 38.4 but 2 places in 0.16. Move both the same number of places.",
+          "C": "The point in 38.4 was moved 3 places but the point in 0.16 only 2. Move both the same number of places.",
+          "D": "The point in 0.16 was moved, but the point in 38.4 was not. Move both the same number of places."
+        }
+      },
+      {
+        "id": "1-2-q42",
+        "section": "math",
+        "question": "Divide: 7.82 ÷ 0.34",
+        "choices": {
+          "A": "0.23",
+          "B": "230",
+          "C": "2.3",
+          "D": "23"
+        },
+        "correctAnswer": "D",
+        "explanation": "Moving both points 2 places turns 7.82 ÷ 0.34 into 782 ÷ 34 = 23.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 0.34 two places right to get 34.",
+          "Move the point in 7.82 two places right too: 782.",
+          "Now divide: 782 ÷ 34 = 23.",
+          "The quotient is 23."
+        ],
+        "check": "Check: multiply back. 23 × 0.34 = 7.82.",
+        "mistakes": {
+          "A": "Only the point in 0.34 was moved. Move the point in 7.82 two places right as well.",
+          "B": "The point in 7.82 was moved 3 places but the point in 0.34 only 2. Move both the same number of places.",
+          "C": "The point in 7.82 was moved 1 place but the point in 0.34 was moved 2. Move both the same number of places."
+        }
+      },
+      {
+        "id": "1-2-q43",
+        "section": "math",
+        "question": "Divide: 0.756 ÷ 0.9",
+        "choices": {
+          "A": "8.4",
+          "B": "0.84",
+          "C": "0.084",
+          "D": "84"
+        },
+        "correctAnswer": "B",
+        "explanation": "Moving both points 1 place turns 0.756 ÷ 0.9 into 7.56 ÷ 9 = 0.84.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 0.9 one place right to get 9.",
+          "Move the point in 0.756 one place right too: 7.56.",
+          "Now divide: 7.56 ÷ 9 = 0.84.",
+          "The quotient is 0.84."
+        ],
+        "check": "Check: multiply back. 0.84 × 0.9 = 0.756.",
+        "mistakes": {
+          "A": "The point in 0.756 was moved but the point in 0.9 was not. Move both the same number of places.",
+          "C": "The quotient has its point one place too far left. 0.9 is less than 1, so the quotient is more than 0.756.",
+          "D": "The point in 0.756 was moved 3 places but the point in 0.9 only 1. Move both the same number of places."
+        }
+      },
+      {
+        "id": "1-2-q44",
+        "section": "math",
+        "question": "Divide: 9.18 ÷ 0.054",
+        "choices": {
+          "A": "17",
+          "B": "1700",
+          "C": "170",
+          "D": "0.17"
+        },
+        "correctAnswer": "C",
+        "explanation": "Moving both points 3 places turns 9.18 ÷ 0.054 into 9180 ÷ 54 = 170.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 0.054 three places right to get 54.",
+          "Move the point in 9.18 three places right too: 9180.",
+          "Now divide: 9180 ÷ 54 = 170.",
+          "The quotient is 170."
+        ],
+        "check": "Check: multiply back. 170 × 0.054 = 9.18.",
+        "mistakes": {
+          "A": "The point in 9.18 was moved 2 places but the point in 0.054 was moved 3. Move both the same number of places.",
+          "B": "The point in 9.18 was moved 4 places but the point in 0.054 only 3. Move both the same number of places.",
+          "D": "Only the point in 0.054 was moved. Move the point in 9.18 three places right as well."
+        }
+      },
+      {
+        "id": "1-2-q45",
+        "section": "math",
+        "question": "A baker uses 0.75 kilogram of flour for each loaf. She has 18 kilograms of flour. How many loaves can she make?",
+        "choices": {
+          "A": "24",
+          "B": "2.4",
+          "C": "240",
+          "D": "13.5"
+        },
+        "correctAnswer": "A",
+        "explanation": "18 ÷ 0.75 = 1800 ÷ 75 = 24, so she can make 24 loaves.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Loaves are how many 0.75 kilogram portions fit in 18 kilograms, so divide: 18 ÷ 0.75.",
+          "Move the point in 0.75 two places right to get 75. Write 18 as 18.00 and move its point two places right: 1800.",
+          "Now divide: 1800 ÷ 75 = 24.",
+          "She can make 24 loaves."
+        ],
+        "check": "Check: multiply back. 24 loaves × 0.75 kilogram = 18 kilograms.",
+        "mistakes": {
+          "B": "The point in the answer is one place too far left. Dividing by 0.75, which is less than 1, gives more than 18 loaves.",
+          "C": "The point in the answer is one place too far right. 240 loaves × 0.75 kilogram = 180 kilograms, more than she has.",
+          "D": "This multiplies 18 × 0.75. The loaves are how many 0.75-kilogram portions fit in 18 kilograms, so divide."
+        }
+      },
+      {
+        "id": "1-2-q46",
+        "section": "math",
+        "question": "A ribbon 14.4 meters long is cut into pieces that are each 0.36 meter long. How many pieces is that?",
+        "choices": {
+          "A": "4",
+          "B": "400",
+          "C": "40",
+          "D": "5.184"
+        },
+        "correctAnswer": "C",
+        "explanation": "14.4 ÷ 0.36 = 1440 ÷ 36 = 40, so there are 40 pieces.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "The pieces are how many 0.36 meter lengths fit in 14.4 meters, so divide: 14.4 ÷ 0.36.",
+          "Move the point in 0.36 two places right to get 36.",
+          "Move the point in 14.4 two places right too: 1440.",
+          "Now divide: 1440 ÷ 36 = 40.",
+          "There are 40 pieces."
+        ],
+        "check": "Check: multiply back. 40 pieces × 0.36 meter = 14.4 meters.",
+        "mistakes": {
+          "A": "The point in the answer is one place too far left. 4 pieces of 0.36 meter would be only about 1.4 meters.",
+          "B": "The answer is one place too far right. 400 pieces × 0.36 meter = 144 meters, much more than the ribbon.",
+          "D": "This multiplies 14.4 × 0.36. The pieces are how many 0.36-meter lengths fit in 14.4 meters, so divide."
+        }
+      },
+      {
+        "id": "1-2-q47",
+        "section": "math",
+        "question": "A 2.5-pound bag of apples costs $6.25. What is the cost of 1 pound?",
+        "choices": {
+          "A": "$0.40",
+          "B": "$2.50",
+          "C": "$25.00",
+          "D": "$8.75"
+        },
+        "correctAnswer": "B",
+        "explanation": "6.25 ÷ 2.5 = 62.5 ÷ 25 = 2.5, so 1 pound costs $2.50.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Cost of 1 pound is dollars divided by pounds: 6.25 ÷ 2.5.",
+          "Move the point in 2.5 one place right to get 25.",
+          "Move the point in 6.25 one place right too: 62.5.",
+          "Now divide: 62.5 ÷ 25 = 2.5.",
+          "One pound costs $2.50."
+        ],
+        "check": "Check: multiply back. 2.5 pounds × $2.50 = $6.25.",
+        "mistakes": {
+          "A": "This divides the pounds by the dollars. Cost per pound means dollars divided by pounds.",
+          "C": "The point in the answer is one place too far right. 2.5 pounds at $25 each would cost far more than $6.25.",
+          "D": "This adds the dollars and the pounds. Cost per pound means dollars divided by pounds."
+        }
+      },
+      {
+        "id": "1-2-q48",
+        "section": "math",
+        "question": "What number makes this true? ? × 0.45 = 3.69",
+        "choices": {
+          "A": "0.82",
+          "B": "82",
+          "C": "4.14",
+          "D": "8.2"
+        },
+        "correctAnswer": "D",
+        "explanation": "3.69 ÷ 0.45 = 369 ÷ 45 = 8.2, so the missing number is 8.2.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "To undo × 0.45, divide: 3.69 ÷ 0.45.",
+          "Move the point in 0.45 two places right to get 45.",
+          "Move the point in 3.69 two places right too: 369.",
+          "Now divide: 369 ÷ 45 = 8.2.",
+          "The missing number is 8.2."
+        ],
+        "check": "Check: multiply back. 8.2 × 0.45 = 3.69.",
+        "mistakes": {
+          "A": "The point in the answer is one place too far left. 0.82 × 0.45 is less than 0.5, not 3.69.",
+          "B": "The point in the answer is one place too far right. 82 × 0.45 = 36.9, not 3.69.",
+          "C": "This adds 3.69 + 0.45. To undo a multiplication you divide."
+        }
+      },
+      {
+        "id": "1-2-q49",
+        "section": "math",
+        "question": "Lin says 5.76 ÷ 0.8 = 72. What is the correct quotient?",
+        "choices": {
+          "A": "72",
+          "B": "7.2",
+          "C": "0.72",
+          "D": "0.072"
+        },
+        "correctAnswer": "B",
+        "explanation": "5.76 ÷ 0.8 = 57.6 ÷ 8 = 7.2.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Move the point in 0.8 one place right to get 8.",
+          "Move the point in 5.76 one place right too: 57.6.",
+          "Now divide: 57.6 ÷ 8 = 7.2.",
+          "The correct quotient is 7.2."
+        ],
+        "check": "Check: multiply back. 7.2 × 0.8 = 5.76. Lin's 72 × 0.8 would give 57.6.",
+        "mistakes": {
+          "A": "This is Lin's answer. 72 × 0.8 = 57.6, not 5.76. The point in the quotient is one place too far right.",
+          "C": "The point in the quotient is one place too far left. 0.72 × 0.8 = 0.576, not 5.76.",
+          "D": "The point in the quotient is two places too far left. 0.072 × 0.8 = 0.0576, not 5.76."
+        }
+      },
+      {
+        "id": "1-2-q50",
+        "section": "math",
+        "question": "Which division has the same quotient as 4.5 ÷ 0.15?",
+        "choices": {
+          "A": "450 ÷ 15",
+          "B": "45 ÷ 15",
+          "C": "4.5 ÷ 15",
+          "D": "450 ÷ 1.5"
+        },
+        "correctAnswer": "A",
+        "explanation": "Moving both points 2 places right gives 450 ÷ 15, and both quotients are 30.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Moving the point 2 places right in both numbers does not change a quotient.",
+          "4.5 becomes 450 and 0.15 becomes 15, so 4.5 ÷ 0.15 = 450 ÷ 15.",
+          "The other choices move the points by different amounts, so their quotients change.",
+          "So 450 ÷ 15 has the same quotient as 4.5 ÷ 0.15."
+        ],
+        "check": "Check: 4.5 ÷ 0.15 = 30, and 450 ÷ 15 = 30.",
+        "mistakes": {
+          "B": "The point in 4.5 was moved 1 place but the point in 0.15 was moved 2. The quotient is 3, not 30.",
+          "C": "Only the point in 0.15 was moved. The quotient is 0.3, not 30.",
+          "D": "The point in 4.5 was moved 2 places but the point in 0.15 only 1. The quotient is 300, not 30."
+        }
+      },
+      {
+        "id": "1-2-q51",
+        "section": "math",
+        "question": "Divide: 62.1 ÷ 2.7",
+        "choices": {
+          "A": "2.3",
+          "B": "23",
+          "C": "230",
+          "D": "59.4"
+        },
+        "correctAnswer": "B",
+        "explanation": "62.1 ÷ 2.7 = 621 ÷ 27 = 23.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 2.7 one place right to get 27.",
+          "Move the point in 62.1 one place right too: 621.",
+          "Now divide: 621 ÷ 27 = 23.",
+          "The quotient is 23."
+        ],
+        "check": "Check: multiply back. 23 × 2.7 = 62.1.",
+        "mistakes": {
+          "A": "Only the point in 2.7 was moved. Move the point in 62.1 one place right as well.",
+          "C": "The point in 62.1 was moved 2 places but the point in 2.7 only 1. Move both the same number of places.",
+          "D": "This subtracts 62.1 - 2.7. The question asks for the quotient, so divide."
+        }
+      },
+      {
+        "id": "1-2-q52",
+        "section": "math",
+        "question": "Pens cost $0.64 each. Mr. Ruiz spent $15.36 on pens. How many pens did he buy?",
+        "choices": {
+          "A": "2.4",
+          "B": "24",
+          "C": "240",
+          "D": "14.72"
+        },
+        "correctAnswer": "B",
+        "explanation": "15.36 ÷ 0.64 = 1536 ÷ 64 = 24, so he bought 24 pens.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "The number of pens is how many $0.64 fit in $15.36, so divide: 15.36 ÷ 0.64.",
+          "Move both points 2 places right: 1536 ÷ 64.",
+          "Divide: 1536 ÷ 64 = 24.",
+          "Mr. Ruiz bought 24 pens."
+        ],
+        "check": "Check: multiply back. 24 pens × $0.64 = $15.36.",
+        "mistakes": {
+          "A": "The point in the answer is one place too far left. 2.4 pens would cost about $1.50, not $15.36.",
+          "C": "The point in the answer is one place too far right. 240 pens at $0.64 would cost $153.60, not $15.36.",
+          "D": "This subtracts 15.36 - 0.64. The number of pens is how many $0.64 fit in $15.36, so divide."
+        }
+      },
+      {
+        "id": "1-2-q53",
+        "section": "math",
+        "question": "A pitcher holds 3.6 liters. Each cup holds 0.24 liter. How many cups can be filled?",
+        "choices": {
+          "A": "1.5",
+          "B": "150",
+          "C": "0.864",
+          "D": "15"
+        },
+        "correctAnswer": "D",
+        "explanation": "3.6 ÷ 0.24 = 360 ÷ 24 = 15, so 15 cups can be filled.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "The cups are how many 0.24 liter portions fit in 3.6 liters, so divide: 3.6 ÷ 0.24.",
+          "Move both points 2 places right: 360 ÷ 24.",
+          "Divide: 360 ÷ 24 = 15.",
+          "The pitcher fills 15 cups."
+        ],
+        "check": "Check: multiply back. 15 cups × 0.24 liter = 3.6 liters.",
+        "mistakes": {
+          "A": "The point in the answer is one place too far left. 1.5 cups of 0.24 liter would be only about 0.36 liter.",
+          "B": "The point in the answer is one place too far right. 150 cups × 0.24 liter = 36 liters, more than the pitcher holds.",
+          "C": "This multiplies 3.6 × 0.24. The cups are how many 0.24-liter portions fit in 3.6 liters, so divide."
+        }
+      },
+      {
+        "id": "1-2-q54",
+        "section": "math",
+        "question": "Divide: 0.432 ÷ 0.18",
+        "choices": {
+          "A": "24",
+          "B": "0.24",
+          "C": "2.4",
+          "D": "0.024"
+        },
+        "correctAnswer": "C",
+        "explanation": "0.432 ÷ 0.18 = 43.2 ÷ 18 = 2.4.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 0.18 two places right to get 18.",
+          "Move the point in 0.432 two places right too: 43.2.",
+          "Now divide: 43.2 ÷ 18 = 2.4.",
+          "The quotient is 2.4."
+        ],
+        "check": "Check: multiply back. 2.4 × 0.18 = 0.432.",
+        "mistakes": {
+          "A": "The point in 0.432 was moved 3 places but the point in 0.18 only 2. Move both the same number of places.",
+          "B": "The point in 0.432 was moved 1 place but the point in 0.18 was moved 2. Move both the same number of places.",
+          "D": "Only the point in 0.18 was moved. Move the point in 0.432 two places right as well."
+        }
+      },
+      {
+        "id": "1-2-q55",
+        "section": "math",
+        "question": "Which is the best estimate of 59.8 ÷ 0.31?",
+        "choices": {
+          "A": "About 20",
+          "B": "About 2,000",
+          "C": "About 60",
+          "D": "About 200"
+        },
+        "correctAnswer": "D",
+        "explanation": "60 ÷ 0.3 = 200, so the quotient is about 200.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Round to friendly numbers: 59.8 is about 60, and 0.31 is about 0.3.",
+          "60 ÷ 0.3 = 600 ÷ 3 = 200.",
+          "So the quotient is about 200."
+        ],
+        "check": "Check: 200 × 0.31 = 62, which is close to 59.8. So about 200 fits.",
+        "mistakes": {
+          "A": "The point is one place too far left. Dividing by 0.3 gives 200, not 20.",
+          "B": "The point is one place too far right. 2,000 × 0.31 is 620, far more than 59.8.",
+          "C": "Dividing by a number less than 1 makes the answer bigger than 59.8, not about the same."
+        }
+      },
+      {
+        "id": "1-2-q56",
+        "section": "math",
+        "question": "Divide: 1.404 ÷ 0.36",
+        "choices": {
+          "A": "39",
+          "B": "0.39",
+          "C": "0.039",
+          "D": "3.9"
+        },
+        "correctAnswer": "D",
+        "explanation": "1.404 ÷ 0.36 = 140.4 ÷ 36 = 3.9.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 0.36 two places right to get 36.",
+          "Move the point in 1.404 two places right too: 140.4.",
+          "Now divide: 140.4 ÷ 36 = 3.9.",
+          "The quotient is 3.9."
+        ],
+        "check": "Check: multiply back. 3.9 × 0.36 = 1.404.",
+        "mistakes": {
+          "A": "The point in 1.404 was moved 3 places but the point in 0.36 only 2. Move both the same number of places.",
+          "B": "The point in 1.404 was moved 1 place but the point in 0.36 was moved 2. Move both the same number of places.",
+          "C": "Only the point in 0.36 was moved. Move the point in 1.404 two places right as well."
+        }
+      },
+      {
+        "id": "1-2-q57",
+        "section": "math",
+        "question": "A car travels 156.8 miles on 5.6 gallons of gas. How many miles does it go on 1 gallon?",
+        "choices": {
+          "A": "2.8",
+          "B": "280",
+          "C": "28",
+          "D": "162.4"
+        },
+        "correctAnswer": "C",
+        "explanation": "156.8 ÷ 5.6 = 1568 ÷ 56 = 28, so the car goes 28 miles on 1 gallon.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Miles on 1 gallon is miles divided by gallons: 156.8 ÷ 5.6.",
+          "Move both points 1 place right: 1568 ÷ 56.",
+          "Divide: 1568 ÷ 56 = 28.",
+          "The car goes 28 miles on 1 gallon."
+        ],
+        "check": "Check: multiply back. 28 miles per gallon × 5.6 gallons = 156.8 miles.",
+        "mistakes": {
+          "A": "The point in the answer is one place too far left. A car going 2.8 miles per gallon would use far more gas.",
+          "B": "The point in the answer is one place too far right. 280 miles per gallon × 5.6 gallons is much more than 156.8 miles.",
+          "D": "This adds the miles and the gallons. Miles per gallon means miles divided by gallons."
+        }
+      },
+      {
+        "id": "1-2-q58",
+        "section": "math",
+        "question": "Divide: 48.6 ÷ 0.045",
+        "choices": {
+          "A": "1080",
+          "B": "108",
+          "C": "10800",
+          "D": "10.8"
+        },
+        "correctAnswer": "A",
+        "explanation": "48.6 ÷ 0.045 = 48600 ÷ 45 = 1080.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 0.045 three places right to get 45.",
+          "Move the point in 48.6 three places right too: 48600.",
+          "Now divide: 48600 ÷ 45 = 1080.",
+          "The quotient is 1080."
+        ],
+        "check": "Check: multiply back. 1080 × 0.045 = 48.6.",
+        "mistakes": {
+          "B": "The point in 48.6 was moved 2 places but the point in 0.045 was moved 3. Move both the same number of places.",
+          "C": "The point in 48.6 was moved 4 places but the point in 0.045 only 3. Move both the same number of places.",
+          "D": "The point in 48.6 was moved 1 place but the point in 0.045 was moved 3. Move both the same number of places."
+        }
+      },
+      {
+        "id": "1-2-q59",
+        "section": "math",
+        "question": "A 0.9-kilogram block of cheese costs $9.45. What is the price of 1 kilogram?",
+        "choices": {
+          "A": "$1.05",
+          "B": "$105.00",
+          "C": "$10.50",
+          "D": "$8.55"
+        },
+        "correctAnswer": "C",
+        "explanation": "9.45 ÷ 0.9 = 94.5 ÷ 9 = 10.5, so 1 kilogram costs $10.50.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "medium",
+        "steps": [
+          "Price of 1 kilogram is dollars divided by kilograms: 9.45 ÷ 0.9.",
+          "Move both points 1 place right: 94.5 ÷ 9.",
+          "Divide: 94.5 ÷ 9 = 10.5.",
+          "One kilogram costs $10.50."
+        ],
+        "check": "Check: multiply back. 0.9 kilogram × $10.50 = $9.45.",
+        "mistakes": {
+          "A": "The point in the answer is one place too far left. A kilogram costs more than the $9.45 block, because the block is under 1 kilogram.",
+          "B": "The point in the answer is one place too far right. $105 per kilogram would make 0.9 kilogram cost about $94, not $9.45.",
+          "D": "This subtracts 9.45 - 0.9. Price per kilogram means dollars divided by kilograms."
+        }
+      },
+      {
+        "id": "1-2-q60",
+        "section": "math",
+        "question": "Divide: 22.4 ÷ 0.014",
+        "choices": {
+          "A": "1600",
+          "B": "16",
+          "C": "160",
+          "D": "16000"
+        },
+        "correctAnswer": "A",
+        "explanation": "22.4 ÷ 0.014 = 22400 ÷ 14 = 1600.",
+        "standard": "MA.6.NSO.2.1",
+        "difficulty": "hard",
+        "steps": [
+          "Make the divisor a whole number. Move the point in 0.014 three places right to get 14.",
+          "Move the point in 22.4 three places right too: 22400.",
+          "Now divide: 22400 ÷ 14 = 1600.",
+          "The quotient is 1600."
+        ],
+        "check": "Check: multiply back. 1600 × 0.014 = 22.4.",
+        "mistakes": {
+          "B": "The point in 22.4 was moved 1 place but the point in 0.014 was moved 3. Move both the same number of places.",
+          "C": "The point in 22.4 was moved 2 places but the point in 0.014 was moved 3. Move both the same number of places.",
+          "D": "The point in 22.4 was moved 4 places but the point in 0.014 only 3. Move both the same number of places."
+        }
       }
     ]
   },
@@ -3095,6 +4099,449 @@
         "mistakes": {
           "A": "24/36 is the right amount, but it is not in simplest form. Divide the top and the bottom by 12 to get 2/3."
         }
+      },
+      {
+        "id": "1-3-q41",
+        "section": "math",
+        "question": "Multiply: 1 1/2 × 2/3",
+        "choices": {
+          "A": "2/3",
+          "B": "1/3",
+          "C": "1",
+          "D": "1 1/3"
+        },
+        "correctAnswer": "C",
+        "explanation": "1 1/2 = 3/2, and 3/2 × 2/3 = 6/6 = 1.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Change 1 1/2 to an improper fraction: 1 × 2 = 2, then 2 + 1 = 3. So 1 1/2 = 3/2.",
+          "Multiply the tops: 3 × 2 = 6.",
+          "Multiply the bottoms: 2 × 3 = 6.",
+          "That gives 6/6, and 6 ÷ 6 = 1.",
+          "The product is 1."
+        ],
+        "check": "Check: 2/3 is less than 1, so 1 1/2 × 2/3 is less than 1 1/2. Also 2/3 of 1 1/2 is 1, because 1 1/2 split into 3 parts is 1/2 each, and 2 parts make 1.",
+        "mistakes": {
+          "A": "The 1/2 part of the mixed number was left out. 1 1/2 is 3/2.",
+          "B": "The whole number 1 was left out. 1 1/2 is 3/2, not 1/2.",
+          "D": "Only the fraction part was multiplied, and the whole number was kept. 1 1/2 is one amount: 3/2."
+        }
+      },
+      {
+        "id": "1-3-q42",
+        "section": "math",
+        "question": "Multiply: 2 1/2 × 1 1/3",
+        "choices": {
+          "A": "2 1/6",
+          "B": "3 1/3",
+          "C": "3 5/6",
+          "D": "6 2/3"
+        },
+        "correctAnswer": "B",
+        "explanation": "5/2 × 4/3 = 20/6 = 10/3 = 3 1/3.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "Change both to improper fractions: 2 1/2 = 5/2 and 1 1/3 = 4/3.",
+          "Multiply the tops: 5 × 4 = 20.",
+          "Multiply the bottoms: 2 × 3 = 6.",
+          "That gives 20/6. Divide top and bottom by 2 to get 10/3.",
+          "Change 10/3 to a mixed number: 10 ÷ 3 = 3 with 1 left over. So 3 1/3."
+        ],
+        "check": "Check: 2 1/2 × 1 1/3 should be a bit more than 2 1/2 × 1 = 2 1/2. Also 2 1/2 × 1 1/3 is 2 1/2 plus a third of 2 1/2 (which is 5/6). That is 3 1/3.",
+        "mistakes": {
+          "A": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
+          "C": "This adds the numbers. The question asks for a product, so multiply.",
+          "D": "The tops were multiplied but only one bottom number was used. Multiply the tops together AND the bottoms together."
+        }
+      },
+      {
+        "id": "1-3-q43",
+        "section": "math",
+        "question": "A recipe needs 2 1/4 cups of flour. Dana makes 1 1/2 times the recipe. How many cups of flour does she need?",
+        "choices": {
+          "A": "2 1/8 cups",
+          "B": "3 3/8 cups",
+          "C": "3 3/4 cups",
+          "D": "6 3/4 cups"
+        },
+        "correctAnswer": "B",
+        "explanation": "9/4 × 3/2 = 27/8 = 3 3/8, so Dana needs 3 3/8 cups.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Making 1 1/2 times the recipe means multiply: 2 1/4 × 1 1/2.",
+          "Change both to improper fractions: 2 1/4 = 9/4 and 1 1/2 = 3/2.",
+          "Multiply the tops: 9 × 3 = 27. Multiply the bottoms: 4 × 2 = 8. That gives 27/8.",
+          "Change 27/8 to a mixed number: 27 ÷ 8 = 3 with 3 left over. So 3 3/8.",
+          "Dana needs 3 3/8 cups of flour."
+        ],
+        "check": "Check: 1 1/2 times 2 1/4 is 2 1/4 plus half of 2 1/4. Half of 2 1/4 is 1 1/8, and 2 1/4 + 1 1/8 = 3 3/8.",
+        "mistakes": {
+          "A": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
+          "C": "This adds 2 1/4 + 1 1/2. Making 1 1/2 times the recipe means multiplying.",
+          "D": "The tops were multiplied but only one bottom number was used. Multiply the tops together AND the bottoms together."
+        }
+      },
+      {
+        "id": "1-3-q44",
+        "section": "math",
+        "question": "Multiply: 3 × 2 2/5",
+        "choices": {
+          "A": "6 2/5",
+          "B": "5 2/5",
+          "C": "2 2/5",
+          "D": "7 1/5"
+        },
+        "correctAnswer": "D",
+        "explanation": "3 × 12/5 = 36/5 = 7 1/5.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Change 2 2/5 to an improper fraction: 2 × 5 = 10, then 10 + 2 = 12. So 2 2/5 = 12/5.",
+          "Write 3 as 3/1 and multiply the tops: 3 × 12 = 36.",
+          "Multiply the bottoms: 1 × 5 = 5. That gives 36/5.",
+          "Change 36/5 to a mixed number: 36 ÷ 5 = 7 with 1 left over. So 7 1/5."
+        ],
+        "check": "Check: 3 × 2 = 6 and 3 × 2/5 = 6/5 = 1 1/5. Add them: 6 + 1 1/5 = 7 1/5.",
+        "mistakes": {
+          "A": "Only the whole-number part of 2 2/5 was multiplied by 3. The 2/5 must be multiplied by 3 as well.",
+          "B": "This adds the numbers. The question asks for a product, so multiply.",
+          "C": "The bottom number was multiplied by 3 too. When you multiply by a whole number, only the top changes."
+        }
+      },
+      {
+        "id": "1-3-q45",
+        "section": "math",
+        "question": "A garden path is 3 1/3 meters long. A snail crawls 1/5 of the path in one hour. How many meters does it crawl?",
+        "choices": {
+          "A": "2/3",
+          "B": "3 8/15",
+          "C": "16 2/3",
+          "D": "1/15"
+        },
+        "correctAnswer": "A",
+        "explanation": "10/3 × 1/5 = 10/15 = 2/3, so the snail crawls 2/3 meter.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "A fifth of the path means multiply: 3 1/3 × 1/5.",
+          "Change 3 1/3 to an improper fraction: 3 × 3 = 9, then 9 + 1 = 10. So 3 1/3 = 10/3.",
+          "Multiply the tops: 10 × 1 = 10. Multiply the bottoms: 3 × 5 = 15. That gives 10/15.",
+          "Divide top and bottom by 5: 10/15 = 2/3.",
+          "The snail crawls 2/3 meter."
+        ],
+        "check": "Check: a fifth of 3 1/3 meters is 3 1/3 ÷ 5. 10/3 ÷ 5 = 10/15 = 2/3. Also 5 × 2/3 = 3 1/3.",
+        "mistakes": {
+          "B": "This adds 3 1/3 + 1/5. A part of the path means multiply.",
+          "C": "This multiplies by 5 instead of by 1/5. A fifth of the path is less than the whole path.",
+          "D": "The whole number 3 was left out. 3 1/3 is 10/3."
+        }
+      },
+      {
+        "id": "1-3-q46",
+        "section": "math",
+        "question": "Multiply: 4 1/2 × 2 2/3",
+        "choices": {
+          "A": "8 1/3",
+          "B": "7 1/6",
+          "C": "12",
+          "D": "24"
+        },
+        "correctAnswer": "C",
+        "explanation": "9/2 × 8/3 = 72/6 = 12.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "Change both to improper fractions: 4 1/2 = 9/2 and 2 2/3 = 8/3.",
+          "Multiply the tops: 9 × 8 = 72.",
+          "Multiply the bottoms: 2 × 3 = 6. That gives 72/6.",
+          "72 ÷ 6 = 12.",
+          "The product is 12."
+        ],
+        "check": "Check: 9/2 × 8/3 can be simplified first. The 9 and the 3 share a 3, and the 8 and the 2 share a 2: 3/1 × 4/1 = 12.",
+        "mistakes": {
+          "A": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
+          "B": "This adds the numbers. The question asks for a product, so multiply.",
+          "D": "Only one bottom number was used. Multiply the tops together AND the bottoms together."
+        }
+      },
+      {
+        "id": "1-3-q47",
+        "section": "math",
+        "question": "A rectangular rug is 2 1/2 meters long and 1 3/5 meters wide. What is its area in square meters?",
+        "choices": {
+          "A": "2 3/10 square meters",
+          "B": "4 square meters",
+          "C": "8 1/5 square meters",
+          "D": "4 1/10 square meters"
+        },
+        "correctAnswer": "B",
+        "explanation": "5/2 × 8/5 = 40/10 = 4, so the area is 4 square meters.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Area is length times width: 2 1/2 × 1 3/5.",
+          "Change both to improper fractions: 2 1/2 = 5/2 and 1 3/5 = 8/5.",
+          "Multiply the tops: 5 × 8 = 40. Multiply the bottoms: 2 × 5 = 10. That gives 40/10.",
+          "40 ÷ 10 = 4.",
+          "The area is 4 square meters."
+        ],
+        "check": "Check: 2 1/2 × 1 3/5 is about 2.5 × 1.6 = 4. That matches.",
+        "mistakes": {
+          "A": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
+          "C": "This is the perimeter. Area is length times width, so multiply.",
+          "D": "This adds the length and the width. Area is length times width, so multiply."
+        }
+      },
+      {
+        "id": "1-3-q48",
+        "section": "math",
+        "question": "What is 3/4 of 2 2/3?",
+        "choices": {
+          "A": "1/2",
+          "B": "3 5/12",
+          "C": "3 5/9",
+          "D": "2"
+        },
+        "correctAnswer": "D",
+        "explanation": "3/4 × 8/3 = 24/12 = 2.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Of means multiply: 3/4 × 2 2/3.",
+          "Change 2 2/3 to an improper fraction: 2 × 3 = 6, then 6 + 2 = 8. So 2 2/3 = 8/3.",
+          "Multiply the tops: 3 × 8 = 24. Multiply the bottoms: 4 × 3 = 12. That gives 24/12.",
+          "24 ÷ 12 = 2.",
+          "3/4 of 2 2/3 is 2."
+        ],
+        "check": "Check: 3/4 of 2 2/3. A quarter of 2 2/3 is 2/3, so three quarters is 3 × 2/3 = 2.",
+        "mistakes": {
+          "A": "The whole number 2 was left out. 2 2/3 is 8/3.",
+          "B": "This adds 3/4 + 2 2/3. The word of means multiply.",
+          "C": "This divides 2 2/3 by 3/4. The word of means multiply."
+        }
+      },
+      {
+        "id": "1-3-q49",
+        "section": "math",
+        "question": "Multiply: 1 3/4 × 1 3/4",
+        "choices": {
+          "A": "3 1/16",
+          "B": "1 9/16",
+          "C": "3 1/2",
+          "D": "12 1/4"
+        },
+        "correctAnswer": "A",
+        "explanation": "7/4 × 7/4 = 49/16 = 3 1/16.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "Change 1 3/4 to an improper fraction: 1 × 4 = 4, then 4 + 3 = 7. So 1 3/4 = 7/4.",
+          "Multiply the tops: 7 × 7 = 49.",
+          "Multiply the bottoms: 4 × 4 = 16. That gives 49/16.",
+          "Change 49/16 to a mixed number: 49 ÷ 16 = 3 with 1 left over. So 3 1/16."
+        ],
+        "check": "Check: 1 3/4 is about 1.75, and 1.75 × 1.75 = 3.0625. And 3 1/16 = 3.0625.",
+        "mistakes": {
+          "B": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
+          "C": "This adds 1 3/4 + 1 3/4. The question asks for a product, so multiply.",
+          "D": "The tops were multiplied but only one bottom number was used. Multiply the tops together AND the bottoms together."
+        }
+      },
+      {
+        "id": "1-3-q50",
+        "section": "math",
+        "question": "Luis walks 1 1/4 miles to school each day. How far does he walk in 3 1/2 days of school?",
+        "choices": {
+          "A": "3 1/8 miles",
+          "B": "4 3/4 miles",
+          "C": "4 3/8 miles",
+          "D": "8 3/4 miles"
+        },
+        "correctAnswer": "C",
+        "explanation": "5/4 × 7/2 = 35/8 = 4 3/8, so Luis walks 4 3/8 miles.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Miles each day times days: 1 1/4 × 3 1/2.",
+          "Change both to improper fractions: 1 1/4 = 5/4 and 3 1/2 = 7/2.",
+          "Multiply the tops: 5 × 7 = 35. Multiply the bottoms: 4 × 2 = 8. That gives 35/8.",
+          "Change 35/8 to a mixed number: 35 ÷ 8 = 4 with 3 left over. So 4 3/8.",
+          "Luis walks 4 3/8 miles."
+        ],
+        "check": "Check: 1 1/4 miles × 3 is 3 3/4, and a half day more is half of 1 1/4, which is 5/8. 3 3/4 + 5/8 = 4 3/8.",
+        "mistakes": {
+          "A": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
+          "B": "This adds 1 1/4 + 3 1/2. Miles each day for several days means multiply.",
+          "D": "The tops were multiplied but only one bottom number was used. Multiply the tops together AND the bottoms together."
+        }
+      },
+      {
+        "id": "1-3-q51",
+        "section": "math",
+        "question": "What is 5/6 × 2 2/5?",
+        "choices": {
+          "A": "1/3",
+          "B": "3 7/30",
+          "C": "1 2/3",
+          "D": "2"
+        },
+        "correctAnswer": "D",
+        "explanation": "5/6 × 12/5 = 60/30 = 2.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Change 2 2/5 to an improper fraction: 2 × 5 = 10, then 10 + 2 = 12. So 2 2/5 = 12/5.",
+          "Multiply the tops: 5 × 12 = 60. Multiply the bottoms: 6 × 5 = 30. That gives 60/30.",
+          "60 ÷ 30 = 2.",
+          "The product is 2."
+        ],
+        "check": "Check: simplify before multiplying. The 5 on top and the 5 on the bottom cancel, and 12 ÷ 6 = 2. That leaves 1 × 2 = 2.",
+        "mistakes": {
+          "A": "The whole number 2 was left out. 2 2/5 is 12/5.",
+          "B": "This adds 5/6 + 2 2/5. The question asks for a product, so multiply.",
+          "C": "Only the whole number part was used. The 2/5 in 2 2/5 counts too."
+        }
+      },
+      {
+        "id": "1-3-q52",
+        "section": "math",
+        "question": "Which product is less than 3 1/2?",
+        "choices": {
+          "A": "3 1/2 × 1 1/4",
+          "B": "3 1/2 × 2",
+          "C": "3 1/2 × 1 1/2",
+          "D": "3 1/2 × 3/4"
+        },
+        "correctAnswer": "D",
+        "explanation": "3/4 is less than 1, so 3 1/2 × 3/4 is the only product less than 3 1/2.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "When you multiply by a number less than 1, the product is smaller than the number you started with.",
+          "When you multiply by a number greater than 1, the product is bigger.",
+          "3/4 is less than 1, and 1 1/4, 2 and 1 1/2 are all greater than 1.",
+          "So only 3 1/2 × 3/4 is less than 3 1/2."
+        ],
+        "check": "Check: 3 1/2 × 3/4 = 7/2 × 3/4 = 21/8 = 2 5/8, which is less than 3 1/2.",
+        "mistakes": {
+          "A": "1 1/4 is greater than 1, so this product is bigger than 3 1/2.",
+          "B": "2 is greater than 1, so this product is bigger than 3 1/2.",
+          "C": "1 1/2 is greater than 1, so this product is bigger than 3 1/2."
+        }
+      },
+      {
+        "id": "1-3-q53",
+        "section": "math",
+        "question": "A can holds 2 2/3 cups of paint. A painter uses 3/8 of the can for the first coat. How many cups is that?",
+        "choices": {
+          "A": "1",
+          "B": "3 1/24",
+          "C": "7 1/9",
+          "D": "3/4"
+        },
+        "correctAnswer": "A",
+        "explanation": "8/3 × 3/8 = 24/24 = 1, so the painter uses 1 cup.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "A fraction of the can means multiply: 2 2/3 × 3/8.",
+          "Change 2 2/3 to an improper fraction: 2 × 3 = 6, then 6 + 2 = 8. So 2 2/3 = 8/3.",
+          "Multiply the tops: 8 × 3 = 24. Multiply the bottoms: 3 × 8 = 24. That gives 24/24.",
+          "24 ÷ 24 = 1.",
+          "The painter uses 1 cup."
+        ],
+        "check": "Check: 3/8 of 2 2/3 cups. One eighth of 8/3 is 1/3, so three eighths is 3 × 1/3 = 1.",
+        "mistakes": {
+          "B": "This adds 2 2/3 + 3/8. A fraction of the can means multiply.",
+          "C": "This divides 2 2/3 by 3/8. A fraction of the can means multiply.",
+          "D": "Only the whole number part of 2 2/3 was used. The 2/3 counts too."
+        }
+      },
+      {
+        "id": "1-3-q54",
+        "section": "math",
+        "question": "Multiply: 6 × 1 5/6",
+        "choices": {
+          "A": "11",
+          "B": "6 5/6",
+          "C": "7 5/6",
+          "D": "66"
+        },
+        "correctAnswer": "A",
+        "explanation": "6 × 11/6 = 66/6 = 11.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Change 1 5/6 to an improper fraction: 1 × 6 = 6, then 6 + 5 = 11. So 1 5/6 = 11/6.",
+          "Write 6 as 6/1. Multiply the tops: 6 × 11 = 66. Multiply the bottoms: 1 × 6 = 6.",
+          "That gives 66/6, and 66 ÷ 6 = 11.",
+          "The product is 11."
+        ],
+        "check": "Check: 6 × 1 = 6 and 6 × 5/6 = 5. Add them: 6 + 5 = 11.",
+        "mistakes": {
+          "B": "Only the whole-number part of 1 5/6 was multiplied by 6. The 5/6 must be multiplied by 6 as well.",
+          "C": "This adds the numbers. The question asks for a product, so multiply.",
+          "D": "The tops were multiplied but the bottom 6 was dropped without dividing. 6 × 11/6 is 66/6."
+        }
+      },
+      {
+        "id": "1-3-q55",
+        "section": "math",
+        "question": "A cyclist rides at 12 1/2 miles per hour for 1 3/5 hours. How far does the cyclist ride?",
+        "choices": {
+          "A": "12 3/10 miles",
+          "B": "14 1/10 miles",
+          "C": "20 miles",
+          "D": "40 miles"
+        },
+        "correctAnswer": "C",
+        "explanation": "25/2 × 8/5 = 200/10 = 20, so the cyclist rides 20 miles.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "Distance is speed times time: 12 1/2 × 1 3/5.",
+          "Change both to improper fractions: 12 1/2 = 25/2 and 1 3/5 = 8/5.",
+          "Multiply the tops: 25 × 8 = 200. Multiply the bottoms: 2 × 5 = 10. That gives 200/10.",
+          "200 ÷ 10 = 20.",
+          "The cyclist rides 20 miles."
+        ],
+        "check": "Check: 12 1/2 × 1 3/5 is about 12.5 × 1.6 = 20. That matches.",
+        "mistakes": {
+          "A": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
+          "B": "This adds the speed and the time. Distance is speed times time, so multiply.",
+          "D": "The tops were multiplied but only one bottom number was used. Multiply the tops together AND the bottoms together."
+        }
+      },
+      {
+        "id": "1-3-q56",
+        "section": "math",
+        "question": "Multiply: 3 3/5 × 2 1/2",
+        "choices": {
+          "A": "6 3/10",
+          "B": "9",
+          "C": "6 1/10",
+          "D": "18"
+        },
+        "correctAnswer": "B",
+        "explanation": "18/5 × 5/2 = 90/10 = 9.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "Change both to improper fractions: 3 3/5 = 18/5 and 2 1/2 = 5/2.",
+          "Multiply the tops: 18 × 5 = 90.",
+          "Multiply the bottoms: 5 × 2 = 10. That gives 90/10.",
+          "90 ÷ 10 = 9.",
+          "The product is 9."
+        ],
+        "check": "Check: 3 3/5 is 3.6 and 2 1/2 is 2.5. 3.6 × 2.5 = 9.",
+        "mistakes": {
+          "A": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
+          "C": "This adds the numbers. The question asks for a product, so multiply.",
+          "D": "Only one bottom number was used. Multiply the tops together AND the bottoms together."
+        }
       }
     ]
   },
@@ -4028,6 +5475,334 @@
         "check": "Check: there are 25 pieces of size 1/5 in 5.",
         "mistakes": {
           "D": "This is 1/5 ÷ 5 = 1/25. The numbers were divided in the wrong order. The question asks for 5 ÷ 1/5."
+        }
+      },
+      {
+        "id": "1-4-q41",
+        "section": "math",
+        "question": "Divide: 3/4 ÷ 3",
+        "choices": {
+          "A": "2 1/4",
+          "B": "4",
+          "C": "1/4",
+          "D": "1/12"
+        },
+        "correctAnswer": "C",
+        "explanation": "3/4 ÷ 3 = 3/4 × 1/3 = 3/12 = 1/4.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by 3 is the same as multiplying by its reciprocal, 1/3.",
+          "Write the problem as a multiplication: 3/4 × 1/3.",
+          "Multiply the tops: 3 × 1 = 3. Multiply the bottoms: 4 × 3 = 12. That gives 3/12.",
+          "Divide top and bottom by 3: 3/12 = 1/4.",
+          "The quotient is 1/4."
+        ],
+        "check": "Check: multiply back. 1/4 × 3 = 3/4.",
+        "mistakes": {
+          "A": "This multiplies 3/4 × 3 instead of dividing by 3. To divide by 3, multiply by 1/3.",
+          "B": "This divides 3 by 3/4. The question divides 3/4 by 3, so the order matters."
+        }
+      },
+      {
+        "id": "1-4-q42",
+        "section": "math",
+        "question": "A 4/5-pound block of cheese is shared equally among 4 friends. How many pounds of cheese does each friend get?",
+        "choices": {
+          "A": "3 1/5",
+          "B": "5",
+          "C": "1/5",
+          "D": "4/9"
+        },
+        "correctAnswer": "C",
+        "explanation": "4/5 ÷ 4 = 4/20 = 1/5, so each friend gets 1/5 pound.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Sharing equally means divide: 4/5 ÷ 4.",
+          "Dividing by 4 is the same as multiplying by 1/4. Write 4/5 × 1/4.",
+          "Multiply the tops: 4 × 1 = 4. Multiply the bottoms: 5 × 4 = 20. That gives 4/20.",
+          "Divide top and bottom by 4: 4/20 = 1/5.",
+          "Each friend gets 1/5 pound."
+        ],
+        "check": "Check: multiply back. 4 friends × 1/5 pound = 4/5 pound.",
+        "mistakes": {
+          "A": "This multiplies 4/5 × 4. Sharing equally means dividing, and each friend gets less than the whole block.",
+          "B": "This divides 4 by 4/5. The block (4/5 pound) is the amount being shared, so it goes first."
+        }
+      },
+      {
+        "id": "1-4-q43",
+        "section": "math",
+        "question": "Divide: 4 ÷ 2/3",
+        "choices": {
+          "A": "6",
+          "B": "2 2/3",
+          "C": "2",
+          "D": "12"
+        },
+        "correctAnswer": "A",
+        "explanation": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by 2/3 is the same as multiplying by its reciprocal, 3/2.",
+          "Write 4 as 4/1 and multiply: 4/1 × 3/2.",
+          "Multiply the tops: 4 × 3 = 12. Multiply the bottoms: 1 × 2 = 2. That gives 12/2.",
+          "12 ÷ 2 = 6.",
+          "The quotient is 6."
+        ],
+        "check": "Check: multiply back. 6 × 2/3 = 12/3 = 4.",
+        "mistakes": {
+          "B": "This multiplies 4 × 2/3. To divide by 2/3, multiply by its flipped fraction 3/2.",
+          "C": "Only the 2 was used. The 3 on the bottom of 2/3 must be used too.",
+          "D": "The 4 was multiplied by 3, but it must also be divided by 2."
+        }
+      },
+      {
+        "id": "1-4-q44",
+        "section": "math",
+        "question": "A water jug holds 6 liters. Each cup holds 3/4 liter. How many cups can be filled?",
+        "choices": {
+          "A": "4 1/2",
+          "B": "18",
+          "C": "24",
+          "D": "8"
+        },
+        "correctAnswer": "D",
+        "explanation": "6 ÷ 3/4 = 6 × 4/3 = 24/3 = 8, so 8 cups can be filled.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The cups are how many 3/4 liter portions fit in 6 liters, so divide: 6 ÷ 3/4.",
+          "Dividing by 3/4 is the same as multiplying by its reciprocal, 4/3.",
+          "Write 6 as 6/1 and multiply: 6/1 × 4/3 = 24/3.",
+          "24 ÷ 3 = 8.",
+          "The jug fills 8 cups."
+        ],
+        "check": "Check: multiply back. 8 cups × 3/4 liter = 24/4 = 6 liters.",
+        "mistakes": {
+          "A": "This multiplies 6 × 3/4. The cups are how many 3/4-liter portions fit in 6 liters, so divide.",
+          "B": "The 6 was multiplied by 3, but it must also be divided by 4.",
+          "C": "The 6 was multiplied by 4, but it must also be divided by 3."
+        }
+      },
+      {
+        "id": "1-4-q45",
+        "section": "math",
+        "question": "A crafter has 5 meters of ribbon. Each bow uses 5/6 meter. How many bows can she make?",
+        "choices": {
+          "A": "4 1/6",
+          "B": "6",
+          "C": "30",
+          "D": "1/6"
+        },
+        "correctAnswer": "B",
+        "explanation": "5 ÷ 5/6 = 5 × 6/5 = 30/5 = 6, so she can make 6 bows.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The bows are how many 5/6 meter pieces fit in 5 meters, so divide: 5 ÷ 5/6.",
+          "Dividing by 5/6 is the same as multiplying by its reciprocal, 6/5.",
+          "Write 5 as 5/1 and multiply: 5/1 × 6/5 = 30/5.",
+          "30 ÷ 5 = 6.",
+          "She can make 6 bows."
+        ],
+        "check": "Check: multiply back. 6 bows × 5/6 meter = 30/6 = 5 meters.",
+        "mistakes": {
+          "A": "This multiplies 5 × 5/6. The bows are how many 5/6-meter pieces fit in 5 meters, so divide.",
+          "C": "The 5 was multiplied by 6, but it must also be divided by 5.",
+          "D": "This divides 5/6 by 5. The 5 meters of ribbon is the amount being cut up, so it goes first."
+        }
+      },
+      {
+        "id": "1-4-q46",
+        "section": "math",
+        "question": "Which multiplication gives the same answer as 3/5 ÷ 2?",
+        "choices": {
+          "A": "3/5 × 2",
+          "B": "3/5 × 1/2",
+          "C": "5/3 × 2",
+          "D": "5/3 × 1/2"
+        },
+        "correctAnswer": "B",
+        "explanation": "3/5 ÷ 2 = 3/5 × 1/2 = 3/10.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by 2 is the same as multiplying by its reciprocal, 1/2.",
+          "So 3/5 ÷ 2 = 3/5 × 1/2.",
+          "The other choices multiply by 2, or flip the first fraction, so they give different answers.",
+          "The matching multiplication is 3/5 × 1/2."
+        ],
+        "check": "Check: 3/5 ÷ 2 means half of 3/5, which is 3/10. And 3/5 × 1/2 = 3/10.",
+        "mistakes": {
+          "A": "This multiplies by 2. To divide by 2 you multiply by 1/2, which is the reciprocal of 2.",
+          "C": "The first fraction was flipped and then multiplied by 2. Only the number you divide by (2) is turned into its reciprocal, and the first fraction stays as it is.",
+          "D": "The first fraction was flipped. Only the number you divide by (2) is flipped."
+        }
+      },
+      {
+        "id": "1-4-q47",
+        "section": "math",
+        "question": "What number makes this true? ? × 3/8 = 1 1/2",
+        "choices": {
+          "A": "4",
+          "B": "9/16",
+          "C": "1 7/8",
+          "D": "1 1/8"
+        },
+        "correctAnswer": "A",
+        "explanation": "1 1/2 ÷ 3/8 = 3/2 × 8/3 = 24/6 = 4.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "To undo × 3/8, divide: 1 1/2 ÷ 3/8.",
+          "Change 1 1/2 to an improper fraction: 3/2. Flip 3/8 to 8/3.",
+          "Multiply: 3/2 × 8/3 = 24/6.",
+          "24 ÷ 6 = 4.",
+          "The missing number is 4."
+        ],
+        "check": "Check: multiply back. 4 × 3/8 = 12/8 = 1 1/2.",
+        "mistakes": {
+          "B": "This multiplies 1 1/2 × 3/8. To undo a multiplication you divide.",
+          "C": "This adds 1 1/2 + 3/8. To undo a multiplication you divide.",
+          "D": "This subtracts 1 1/2 - 3/8. To undo a multiplication you divide."
+        }
+      },
+      {
+        "id": "1-4-q48",
+        "section": "math",
+        "question": "Mara has 3/4 of a pizza left. She cuts it into 6 equal slices. What fraction of the whole pizza is each slice?",
+        "choices": {
+          "A": "4 1/2",
+          "B": "8",
+          "C": "1/8",
+          "D": "1/6"
+        },
+        "correctAnswer": "C",
+        "explanation": "3/4 ÷ 6 = 3/24 = 1/8, so each slice is 1/8 of the whole pizza.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Cutting into equal slices means divide: 3/4 ÷ 6.",
+          "Dividing by 6 is the same as multiplying by 1/6. Write 3/4 × 1/6.",
+          "Multiply the tops: 3 × 1 = 3. Multiply the bottoms: 4 × 6 = 24. That gives 3/24.",
+          "Divide top and bottom by 3: 3/24 = 1/8.",
+          "Each slice is 1/8 of the whole pizza."
+        ],
+        "check": "Check: multiply back. 6 slices × 1/8 = 6/8 = 3/4.",
+        "mistakes": {
+          "A": "This multiplies 3/4 × 6. Cutting into equal slices means dividing, and each slice is smaller than 3/4.",
+          "B": "This divides 6 by 3/4. The 3/4 pizza is what gets cut up, so it goes first."
+        }
+      },
+      {
+        "id": "1-4-q49",
+        "section": "math",
+        "question": "A number line is marked from 0 to 4. A frog jumps 2/3 of a unit each time, starting at 0. How many jumps does it take to land exactly on 4?",
+        "choices": {
+          "A": "6",
+          "B": "2 2/3",
+          "C": "12",
+          "D": "2"
+        },
+        "correctAnswer": "A",
+        "explanation": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6, so it takes 6 jumps.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The jumps are how many 2/3 lengths fit in 4, so divide: 4 ÷ 2/3.",
+          "Dividing by 2/3 is the same as multiplying by 3/2.",
+          "Multiply: 4/1 × 3/2 = 12/2.",
+          "12 ÷ 2 = 6.",
+          "The frog needs 6 jumps."
+        ],
+        "check": "Check: count it. 6 jumps of 2/3 each is 6 × 2/3 = 12/3 = 4.",
+        "mistakes": {
+          "B": "This multiplies 4 × 2/3. The jumps are how many 2/3 lengths fit in 4, so divide.",
+          "C": "The 4 was multiplied by 3, but it must also be divided by 2.",
+          "D": "Only the 2 was used. Each jump is 2/3, so the 3 matters too."
+        }
+      },
+      {
+        "id": "1-4-q50",
+        "section": "math",
+        "question": "Which pair of numbers has a product of 1?",
+        "choices": {
+          "A": "5/8 and 5/8",
+          "B": "5/8 and 3/8",
+          "C": "5/8 and 1/8",
+          "D": "5/8 and 8/5"
+        },
+        "correctAnswer": "D",
+        "explanation": "5/8 × 8/5 = 40/40 = 1.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Two numbers have a product of 1 when each is the flipped version of the other. These are reciprocals.",
+          "Flip 5/8 to get 8/5.",
+          "Check: 5/8 × 8/5 = 40/40 = 1.",
+          "So the pair 5/8 and 8/5 has a product of 1."
+        ],
+        "check": "Check: multiply each pair. 5/8 × 8/5 = 1, but the other pairs give 25/64, 15/64 and 5/64.",
+        "mistakes": {
+          "A": "The same number was used twice. The product is 25/64. A reciprocal flips the number.",
+          "B": "Only the top number was changed. The product is 15/64. A reciprocal flips the top and the bottom.",
+          "C": "These two share a bottom number, but their product is 5/64. A reciprocal flips the top and the bottom."
+        }
+      },
+      {
+        "id": "1-4-q51",
+        "section": "math",
+        "question": "Which expression has the greatest value?",
+        "choices": {
+          "A": "6 ÷ 1 1/4",
+          "B": "6 ÷ 3/2",
+          "C": "6 ÷ 3",
+          "D": "6 ÷ 3/4"
+        },
+        "correctAnswer": "D",
+        "explanation": "6 ÷ 3/4 = 8, the only quotient bigger than 6.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a number less than 1 makes the answer bigger than the starting number.",
+          "Dividing by a number greater than 1 makes the answer smaller.",
+          "Only 3/4 is less than 1, so 6 ÷ 3/4 = 6 × 4/3 = 8 is the greatest.",
+          "The others are 6 ÷ 1 1/4 = 4 4/5, 6 ÷ 3/2 = 4 and 6 ÷ 3 = 2."
+        ],
+        "check": "Check: work out the others. 6 ÷ 1 1/4 = 4 4/5, 6 ÷ 3/2 = 4 and 6 ÷ 3 = 2. All of them are less than 8.",
+        "mistakes": {
+          "A": "1 1/4 is greater than 1, so this quotient is less than 6.",
+          "B": "3/2 is greater than 1, so this quotient is less than 6.",
+          "C": "3 is greater than 1, so this quotient is less than 6."
+        }
+      },
+      {
+        "id": "1-4-q52",
+        "section": "math",
+        "question": "Complete the sentence: 2/3 ÷ 4 = 2/3 × ?",
+        "choices": {
+          "A": "4",
+          "B": "1/4",
+          "C": "1 1/2",
+          "D": "3/8"
+        },
+        "correctAnswer": "B",
+        "explanation": "Dividing by 4 is multiplying by 1/4, so the missing number is 1/4.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "easy",
+        "steps": [
+          "Dividing by 4 is the same as multiplying by the reciprocal of 4.",
+          "Write 4 as 4/1. Flip it to get 1/4.",
+          "So 2/3 ÷ 4 = 2/3 × 1/4.",
+          "The missing number is 1/4."
+        ],
+        "check": "Check: 2/3 × 1/4 = 2/12 = 1/6, and 2/3 split into 4 equal parts is also 1/6.",
+        "mistakes": {
+          "A": "4 is the number you divide by, but the multiplier must be its reciprocal, which is flipped.",
+          "C": "The first fraction was flipped. Only the number you divide by (4) gets flipped."
         }
       }
     ]
@@ -5117,6 +6892,337 @@
           "A": "This is what you get by multiplying without flipping the second fraction first.",
           "C": "The wrong fraction was flipped. Flip only the second one."
         }
+      },
+      {
+        "id": "1-5-q41",
+        "section": "math",
+        "question": "A pan has 3/4 of a lasagna left. Each serving is 1/8 of a whole lasagna. How many servings are left?",
+        "choices": {
+          "A": "3/32",
+          "B": "6",
+          "C": "1/6",
+          "D": "5/8"
+        },
+        "correctAnswer": "B",
+        "explanation": "3/4 ÷ 1/8 = 3/4 × 8 = 24/4 = 6, so 6 servings are left.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The servings are how many 1/8 pieces fit in 3/4, so divide: 3/4 ÷ 1/8.",
+          "Keep 3/4, change ÷ to ×, and flip 1/8 to 8/1: 3/4 × 8/1.",
+          "Multiply the tops: 3 × 8 = 24. Multiply the bottoms: 4 × 1 = 4. That gives 24/4.",
+          "24 ÷ 4 = 6.",
+          "There are 6 servings left."
+        ],
+        "check": "Check: multiply back. 6 servings × 1/8 = 6/8 = 3/4.",
+        "mistakes": {
+          "A": "This multiplies 3/4 × 1/8. The servings are how many 1/8 pieces fit in 3/4, so divide.",
+          "C": "The fractions are the wrong way round. The 3/4 left is the amount being divided up, so it goes first.",
+          "D": "This subtracts 3/4 - 1/8. The number of servings is how many 1/8 fit in 3/4, so divide."
+        }
+      },
+      {
+        "id": "1-5-q42",
+        "section": "math",
+        "question": "A ribbon is 5/6 meter long. Each piece must be 5/18 meter long. How many pieces can be cut?",
+        "choices": {
+          "A": "25/108",
+          "B": "1/3",
+          "C": "5/9",
+          "D": "3"
+        },
+        "correctAnswer": "D",
+        "explanation": "5/6 ÷ 5/18 = 5/6 × 18/5 = 90/30 = 3, so 3 pieces can be cut.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The pieces are how many 5/18 lengths fit in 5/6, so divide: 5/6 ÷ 5/18.",
+          "Keep 5/6, change ÷ to ×, and flip 5/18 to 18/5: 5/6 × 18/5.",
+          "Multiply the tops: 5 × 18 = 90. Multiply the bottoms: 6 × 5 = 30. That gives 90/30.",
+          "90 ÷ 30 = 3.",
+          "She can cut 3 pieces."
+        ],
+        "check": "Check: multiply back. 3 pieces × 5/18 = 15/18 = 5/6.",
+        "mistakes": {
+          "A": "This multiplies 5/6 × 5/18. The pieces are how many 5/18 lengths fit in 5/6, so divide.",
+          "B": "The fractions are the wrong way round. The whole ribbon, 5/6, goes first.",
+          "C": "This subtracts 5/6 - 5/18. The number of pieces is how many 5/18 fit in 5/6, so divide."
+        }
+      },
+      {
+        "id": "1-5-q43",
+        "section": "math",
+        "question": "What number makes this true? ? × 2/9 = 4/15",
+        "choices": {
+          "A": "8/135",
+          "B": "5/6",
+          "C": "1 1/5",
+          "D": "2/45"
+        },
+        "correctAnswer": "C",
+        "explanation": "4/15 ÷ 2/9 = 4/15 × 9/2 = 36/30 = 6/5 = 1 1/5.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "To undo × 2/9, divide: 4/15 ÷ 2/9.",
+          "Keep 4/15, change ÷ to ×, and flip 2/9 to 9/2: 4/15 × 9/2.",
+          "Multiply the tops: 4 × 9 = 36. Multiply the bottoms: 15 × 2 = 30. That gives 36/30.",
+          "Divide top and bottom by 6: 36/30 = 6/5.",
+          "Change 6/5 to a mixed number: 1 1/5."
+        ],
+        "check": "Check: multiply back. 1 1/5 × 2/9 = 6/5 × 2/9 = 12/45 = 4/15.",
+        "mistakes": {
+          "A": "This multiplies 4/15 × 2/9. To undo a multiplication you divide.",
+          "B": "The fractions are the wrong way round. The product, 4/15, goes first when you divide.",
+          "D": "This subtracts 4/15 - 2/9. To undo a multiplication you divide."
+        }
+      },
+      {
+        "id": "1-5-q44",
+        "section": "math",
+        "question": "Which quotient is greater than 1?",
+        "choices": {
+          "A": "5/6 ÷ 2/3",
+          "B": "2/3 ÷ 4/5",
+          "C": "3/8 ÷ 3/4",
+          "D": "1/4 ÷ 3/8"
+        },
+        "correctAnswer": "A",
+        "explanation": "5/6 ÷ 2/3 = 5/4, which is greater than 1.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "A quotient is greater than 1 when the first fraction is bigger than the fraction you divide by.",
+          "In the other choices the first fraction is smaller than the second, so the quotient is less than 1.",
+          "In the last choice, 5/6 is bigger than 2/3 (5/6 and 4/6), so the quotient is greater than 1.",
+          "5/6 × 3/2 = 15/12 = 5/4. So 5/6 ÷ 2/3 is the quotient greater than 1."
+        ],
+        "check": "Check: work out the others. 2/3 ÷ 4/5 = 5/6, 3/8 ÷ 3/4 = 1/2 and 1/4 ÷ 3/8 = 2/3. All are less than 1.",
+        "mistakes": {
+          "B": "2/3 is smaller than 4/5, so the quotient is less than 1. It is 5/6.",
+          "C": "3/8 is smaller than 3/4, so the quotient is less than 1. It is 1/2.",
+          "D": "1/4 is smaller than 3/8, so the quotient is less than 1. It is 2/3."
+        }
+      },
+      {
+        "id": "1-5-q45",
+        "section": "math",
+        "question": "How many times as large as 1/6 is 3/4?",
+        "choices": {
+          "A": "1/8",
+          "B": "2/9",
+          "C": "4 1/2",
+          "D": "7/12"
+        },
+        "correctAnswer": "C",
+        "explanation": "3/4 ÷ 1/6 = 3/4 × 6 = 18/4 = 4 1/2.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "How many times as large asks how many 1/6 fit in 3/4, so divide: 3/4 ÷ 1/6.",
+          "Keep 3/4, change ÷ to ×, and flip 1/6 to 6/1: 3/4 × 6/1.",
+          "Multiply the tops: 3 × 6 = 18. Multiply the bottoms: 4 × 1 = 4. That gives 18/4.",
+          "Divide top and bottom by 2: 18/4 = 9/2. As a mixed number that is 4 1/2.",
+          "3/4 is 4 1/2 times as large as 1/6."
+        ],
+        "check": "Check: multiply back. 4 1/2 × 1/6 = 9/2 × 1/6 = 9/12 = 3/4.",
+        "mistakes": {
+          "A": "This multiplies 3/4 × 1/6. How many times as large asks how many 1/6 fit in 3/4, so divide.",
+          "B": "The fractions are the wrong way round. This finds how many times as large 1/6 is as 3/4.",
+          "D": "This subtracts 3/4 - 1/6. How many times as large asks for a quotient, so divide."
+        }
+      },
+      {
+        "id": "1-5-q46",
+        "section": "math",
+        "question": "A hiker takes steps of 3/8 meter on a path. How many steps does it take to walk 2 1/4 meters?",
+        "choices": {
+          "A": "27/32",
+          "B": "6",
+          "C": "1/6",
+          "D": "1 7/8"
+        },
+        "correctAnswer": "B",
+        "explanation": "9/4 ÷ 3/8 = 9/4 × 8/3 = 72/12 = 6, so it takes 6 steps.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "The steps are how many 3/8 meter lengths fit in 2 1/4, so divide: 2 1/4 ÷ 3/8.",
+          "Change 2 1/4 to an improper fraction: 2 × 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
+          "Keep 9/4, change ÷ to ×, and flip 3/8 to 8/3: 9/4 × 8/3.",
+          "Multiply the tops: 9 × 8 = 72. Multiply the bottoms: 4 × 3 = 12. That gives 72/12.",
+          "72 ÷ 12 = 6. It takes 6 steps."
+        ],
+        "check": "Check: count it. 6 steps of 3/8 meter is 6 × 3/8 = 18/8 = 2 1/4 meters.",
+        "mistakes": {
+          "A": "This multiplies 2 1/4 × 3/8. The steps are how many 3/8 lengths fit in 2 1/4, so divide.",
+          "C": "The numbers are the wrong way round. The distance, 2 1/4 meters, goes first.",
+          "D": "This subtracts 2 1/4 - 3/8. The number of steps is how many 3/8 fit in 2 1/4, so divide."
+        }
+      },
+      {
+        "id": "1-5-q47",
+        "section": "math",
+        "question": "Which multiplication fact is true because 3/5 ÷ 3/10 = 2?",
+        "choices": {
+          "A": "2 × 3/5 = 3/10",
+          "B": "2 + 3/10 = 3/5",
+          "C": "2 × 3/10 = 3/5",
+          "D": "3/10 × 3/5 = 2"
+        },
+        "correctAnswer": "C",
+        "explanation": "Multiplying the quotient by the divisor gives back the start: 2 × 3/10 = 3/5.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "A division fact can be checked by multiplying: quotient × divisor = the number you started with.",
+          "Here the quotient is 2, the divisor is 3/10, and the number you started with is 3/5.",
+          "So 2 × 3/10 = 3/5. Check: 2 × 3/10 = 6/10 = 3/5.",
+          "That matches the multiplication fact 2 × 3/10 = 3/5."
+        ],
+        "check": "Check: 2 × 3/10 = 6/10, and 6/10 = 3/5. The other facts do not work out.",
+        "mistakes": {
+          "A": "2 × 3/5 is 6/5, not 3/10. The divisor and the starting number were swapped.",
+          "B": "This adds. Division is checked by multiplying the quotient by the divisor, and 2 + 3/10 is 2 3/10, not 3/5.",
+          "D": "3/10 × 3/5 is 9/50, not 2. The starting number should be the answer to the multiplication."
+        }
+      },
+      {
+        "id": "1-5-q48",
+        "section": "math",
+        "question": "A snail moves 3/5 foot in 3/10 minute. How many feet does it move in 1 minute at that speed?",
+        "choices": {
+          "A": "1/2",
+          "B": "9/50",
+          "C": "9/10",
+          "D": "2"
+        },
+        "correctAnswer": "D",
+        "explanation": "3/5 ÷ 3/10 = 3/5 × 10/3 = 30/15 = 2, so the snail moves 2 feet per minute.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Feet in 1 minute is feet divided by minutes: 3/5 ÷ 3/10.",
+          "Keep 3/5, change ÷ to ×, and flip 3/10 to 10/3: 3/5 × 10/3.",
+          "Multiply the tops: 3 × 10 = 30. Multiply the bottoms: 5 × 3 = 15. That gives 30/15.",
+          "30 ÷ 15 = 2.",
+          "The snail moves 2 feet in 1 minute."
+        ],
+        "check": "Check: in 3/10 minute it moves 3/5 foot. In 1 minute, which is 10/3 times as long, it moves 10/3 × 3/5 = 2 feet.",
+        "mistakes": {
+          "A": "The fractions are the wrong way round. Feet per minute is feet divided by minutes.",
+          "B": "This multiplies 3/5 × 3/10. Feet per minute is feet divided by minutes.",
+          "C": "This adds 3/5 + 3/10. Feet per minute is feet divided by minutes."
+        }
+      },
+      {
+        "id": "1-5-q49",
+        "section": "math",
+        "question": "Which division has the same quotient as 2/3 ÷ 1/6?",
+        "choices": {
+          "A": "1/3 ÷ 1/6",
+          "B": "2/3 ÷ 4/6",
+          "C": "1/6 ÷ 2/3",
+          "D": "4/6 ÷ 1/6"
+        },
+        "correctAnswer": "D",
+        "explanation": "2/3 = 4/6, so 2/3 ÷ 1/6 = 4/6 ÷ 1/6 = 4.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "Write 2/3 in sixths: 2/3 = 4/6.",
+          "So 2/3 ÷ 1/6 is the same as 4/6 ÷ 1/6, which asks how many sixths are in 4 sixths.",
+          "The other choices have quotients 2, 1 and 1/4, so they do not match.",
+          "There are 4 sixths in 4/6, so 4/6 ÷ 1/6 has the same quotient, 4."
+        ],
+        "check": "Check: 2/3 ÷ 1/6 = 2/3 × 6 = 4, and 4/6 ÷ 1/6 = 4/6 × 6 = 4.",
+        "mistakes": {
+          "A": "1/3 is 2/6, so this asks how many sixths are in 2 sixths. The quotient is 2, not 4.",
+          "B": "4/6 is the same amount as 2/3, so this quotient is 1, not 4.",
+          "C": "The fractions are the wrong way round. This quotient is 1/4, not 4."
+        }
+      },
+      {
+        "id": "1-5-q50",
+        "section": "math",
+        "question": "A bowl holds 9/10 liter of soup. A ladle holds 3/20 liter. How many ladles does it take to fill the bowl?",
+        "choices": {
+          "A": "6",
+          "B": "1/6",
+          "C": "27/200",
+          "D": "3/4"
+        },
+        "correctAnswer": "A",
+        "explanation": "9/10 ÷ 3/20 = 9/10 × 20/3 = 180/30 = 6, so it takes 6 ladles.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The ladles are how many 3/20 liter scoops fit in 9/10 liter, so divide: 9/10 ÷ 3/20.",
+          "Keep 9/10, change ÷ to ×, and flip 3/20 to 20/3: 9/10 × 20/3.",
+          "Multiply the tops: 9 × 20 = 180. Multiply the bottoms: 10 × 3 = 30. That gives 180/30.",
+          "180 ÷ 30 = 6.",
+          "It takes 6 ladles."
+        ],
+        "check": "Check: multiply back. 6 ladles × 3/20 liter = 18/20 = 9/10 liter.",
+        "mistakes": {
+          "B": "The fractions are the wrong way round. The bowl, 9/10 liter, goes first.",
+          "C": "This multiplies 9/10 × 3/20. The ladles are how many 3/20 fit in 9/10, so divide.",
+          "D": "This subtracts 9/10 - 3/20. The number of ladles is how many 3/20 fit in 9/10, so divide."
+        }
+      },
+      {
+        "id": "1-5-q51",
+        "section": "math",
+        "question": "Complete the sentence: 5/12 ÷ 5/8 = 5/12 × ?",
+        "choices": {
+          "A": "12/5",
+          "B": "8/5",
+          "C": "5/8",
+          "D": "3/2"
+        },
+        "correctAnswer": "B",
+        "explanation": "The reciprocal of 5/8 is 8/5.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "easy",
+        "steps": [
+          "Dividing by 5/8 is the same as multiplying by its reciprocal.",
+          "To get the reciprocal, flip the fraction: swap the top and the bottom.",
+          "Flipping 5/8 gives 8/5.",
+          "So 5/12 ÷ 5/8 = 5/12 × 8/5, and the missing number is 8/5."
+        ],
+        "check": "Check: 5/12 × 8/5 = 40/60 = 2/3, and 5/12 ÷ 5/8 = 8/12 = 2/3 too, because 5/12 is 5 of the 12 parts and 5/8 is 5 of the 8 parts.",
+        "mistakes": {
+          "A": "The first fraction was flipped instead of the second. Only the number you divide by is flipped.",
+          "C": "The second fraction was not flipped. Dividing by 5/8 means multiplying by 8/5."
+        }
+      },
+      {
+        "id": "1-5-q52",
+        "section": "math",
+        "question": "A recipe uses 3/8 cup of oil for each batch. Jo has 3/4 cup of oil. How many batches can she make?",
+        "choices": {
+          "A": "2",
+          "B": "1/2",
+          "C": "9/32",
+          "D": "1 1/8"
+        },
+        "correctAnswer": "A",
+        "explanation": "3/4 ÷ 3/8 = 3/4 × 8/3 = 24/12 = 2, so Jo can make 2 batches.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "easy",
+        "steps": [
+          "The batches are how many 3/8 cups fit in 3/4 cup, so divide: 3/4 ÷ 3/8.",
+          "Keep 3/4, change ÷ to ×, and flip 3/8 to 8/3: 3/4 × 8/3.",
+          "Multiply the tops: 3 × 8 = 24. Multiply the bottoms: 4 × 3 = 12. That gives 24/12.",
+          "24 ÷ 12 = 2.",
+          "Jo can make 2 batches."
+        ],
+        "check": "Check: multiply back. 2 batches × 3/8 cup = 6/8 = 3/4 cup.",
+        "mistakes": {
+          "B": "The fractions are the wrong way round. The oil Jo has, 3/4 cup, goes first.",
+          "C": "This multiplies 3/4 × 3/8. The batches are how many 3/8 cups fit in 3/4 cup, so divide.",
+          "D": "This adds 3/4 + 3/8. The number of batches is how many 3/8 fit in 3/4, so divide."
+        }
       }
     ]
   },
@@ -6100,6 +8206,337 @@
           "60 ÷ 15 = 4, so the answer is 4."
         ],
         "check": "Check by multiplying back: 4 × 5/6 = 3 1/3."
+      },
+      {
+        "id": "1-6-q41",
+        "section": "math",
+        "question": "A 7 1/2-meter rope is cut into pieces that are each 1 1/4 meters long. How many pieces are there?",
+        "choices": {
+          "A": "9 3/8",
+          "B": "6 1/4",
+          "C": "1/6",
+          "D": "6"
+        },
+        "correctAnswer": "D",
+        "explanation": "15/2 ÷ 5/4 = 15/2 × 4/5 = 60/10 = 6, so there are 6 pieces.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The pieces are how many 1 1/4 meter lengths fit in 7 1/2 meters, so divide: 7 1/2 ÷ 1 1/4.",
+          "Change both to improper fractions: 7 1/2 = 15/2 and 1 1/4 = 5/4.",
+          "Keep 15/2, change ÷ to ×, and flip 5/4 to 4/5: 15/2 × 4/5.",
+          "Multiply the tops: 15 × 4 = 60. Multiply the bottoms: 2 × 5 = 10. That gives 60/10.",
+          "60 ÷ 10 = 6. There are 6 pieces."
+        ],
+        "check": "Check: multiply back. 6 pieces × 1 1/4 meters = 6 × 5/4 = 30/4 = 7 1/2 meters.",
+        "mistakes": {
+          "A": "This multiplies 7 1/2 × 1 1/4. The pieces are how many 1 1/4 lengths fit in 7 1/2, so divide.",
+          "B": "This subtracts 7 1/2 - 1 1/4. The number of pieces is how many 1 1/4 fit in 7 1/2, so divide.",
+          "C": "The numbers are the wrong way round. The whole rope, 7 1/2 meters, goes first."
+        }
+      },
+      {
+        "id": "1-6-q42",
+        "section": "math",
+        "question": "What is the reciprocal of 2 1/3?",
+        "choices": {
+          "A": "7/3",
+          "B": "3/2",
+          "C": "3/7",
+          "D": "1/3"
+        },
+        "correctAnswer": "C",
+        "explanation": "2 1/3 = 7/3, and flipping it gives 3/7.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Change 2 1/3 to an improper fraction: 2 × 3 = 6, then 6 + 1 = 7. So 2 1/3 = 7/3.",
+          "The reciprocal swaps the top and the bottom number.",
+          "Flip 7/3 to get 3/7.",
+          "The reciprocal is 3/7."
+        ],
+        "check": "Check: multiply. 7/3 × 3/7 = 21/21 = 1. A number times its reciprocal is 1.",
+        "mistakes": {
+          "A": "2 1/3 was changed to 7/3, but it was not flipped. A reciprocal swaps the top and the bottom.",
+          "B": "This flips only the 2 and the 3 and ignores the 1 in 1/3. First change 2 1/3 to 7/3, then flip it."
+        }
+      },
+      {
+        "id": "1-6-q43",
+        "section": "math",
+        "question": "A truck carries 2 1/2 tons each trip. How many trips does it take to carry 15 tons?",
+        "choices": {
+          "A": "37 1/2",
+          "B": "12 1/2",
+          "C": "7 1/2",
+          "D": "6"
+        },
+        "correctAnswer": "D",
+        "explanation": "15 ÷ 5/2 = 15 × 2/5 = 30/5 = 6, so it takes 6 trips.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The trips are how many 2 1/2 ton loads fit in 15 tons, so divide: 15 ÷ 2 1/2.",
+          "Change 2 1/2 to an improper fraction: 5/2. Write 15 as 15/1.",
+          "Keep 15/1, change ÷ to ×, and flip 5/2 to 2/5: 15/1 × 2/5.",
+          "Multiply the tops: 15 × 2 = 30. Multiply the bottoms: 1 × 5 = 5. That gives 30/5.",
+          "30 ÷ 5 = 6. It takes 6 trips."
+        ],
+        "check": "Check: multiply back. 6 trips × 2 1/2 tons = 15 tons.",
+        "mistakes": {
+          "A": "This multiplies 15 × 2 1/2. The trips are how many 2 1/2-ton loads fit in 15 tons, so divide.",
+          "B": "This subtracts 15 - 2 1/2. The number of trips is how many 2 1/2 fit in 15, so divide.",
+          "C": "Only the 2 was used. The 1/2 in 2 1/2 counts too, so 2 1/2 is 5/2."
+        }
+      },
+      {
+        "id": "1-6-q44",
+        "section": "math",
+        "question": "Which quotient is less than 4 1/2?",
+        "choices": {
+          "A": "4 1/2 ÷ 1 1/2",
+          "B": "4 1/2 ÷ 3/4",
+          "C": "4 1/2 ÷ 2/3",
+          "D": "4 1/2 ÷ 1/2"
+        },
+        "correctAnswer": "A",
+        "explanation": "4 1/2 ÷ 1 1/2 = 3, the only quotient less than 4 1/2.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Dividing by a number greater than 1 makes the answer smaller than the starting number.",
+          "Dividing by a number less than 1 makes the answer bigger.",
+          "1 1/2 is the only number greater than 1 here, so 4 1/2 ÷ 1 1/2 is the only quotient less than 4 1/2.",
+          "4 1/2 ÷ 1 1/2 = 9/2 × 2/3 = 3."
+        ],
+        "check": "Check: 3 × 1 1/2 = 4 1/2, so 4 1/2 ÷ 1 1/2 = 3, which is less than 4 1/2.",
+        "mistakes": {
+          "B": "3/4 is less than 1, so the quotient is bigger than 4 1/2. It is 6.",
+          "C": "2/3 is less than 1, so the quotient is bigger than 4 1/2. It is 6 3/4.",
+          "D": "1/2 is less than 1, so the quotient is bigger than 4 1/2. It is 9."
+        }
+      },
+      {
+        "id": "1-6-q45",
+        "section": "math",
+        "question": "Divide: 3 3/5 ÷ 1 4/5",
+        "choices": {
+          "A": "2",
+          "B": "1/2",
+          "C": "6 12/25",
+          "D": "1 4/5"
+        },
+        "correctAnswer": "A",
+        "explanation": "18/5 ÷ 9/5 = 18/5 × 5/9 = 90/45 = 2.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "Change both to improper fractions: 3 3/5 = 18/5 and 1 4/5 = 9/5.",
+          "Keep 18/5, change ÷ to ×, and flip 9/5 to 5/9: 18/5 × 5/9.",
+          "Multiply the tops: 18 × 5 = 90. Multiply the bottoms: 5 × 9 = 45. That gives 90/45.",
+          "90 ÷ 45 = 2.",
+          "The quotient is 2."
+        ],
+        "check": "Check: multiply back. 2 × 1 4/5 = 3 3/5.",
+        "mistakes": {
+          "B": "The numbers are the wrong way round. The first mixed number goes on top.",
+          "C": "This multiplies instead of dividing. To divide, flip the second number first.",
+          "D": "This subtracts 3 3/5 - 1 4/5. The question asks for the quotient, so divide."
+        }
+      },
+      {
+        "id": "1-6-q46",
+        "section": "math",
+        "question": "A jug holds 3 1/2 liters. A cup holds 7/8 liter. How many cups can be filled from the jug?",
+        "choices": {
+          "A": "3 1/16",
+          "B": "4",
+          "C": "2 5/8",
+          "D": "1/4"
+        },
+        "correctAnswer": "B",
+        "explanation": "7/2 ÷ 7/8 = 7/2 × 8/7 = 56/14 = 4, so the jug fills 4 cups.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The cups are how many 7/8 liter portions fit in 3 1/2 liters, so divide: 3 1/2 ÷ 7/8.",
+          "Change 3 1/2 to an improper fraction: 3 × 2 = 6, then 6 + 1 = 7. So 3 1/2 = 7/2.",
+          "Keep 7/2, change ÷ to ×, and flip 7/8 to 8/7: 7/2 × 8/7.",
+          "Multiply the tops: 7 × 8 = 56. Multiply the bottoms: 2 × 7 = 14. That gives 56/14.",
+          "56 ÷ 14 = 4. The jug fills 4 cups."
+        ],
+        "check": "Check: multiply back. 4 cups × 7/8 liter = 28/8 = 3 1/2 liters.",
+        "mistakes": {
+          "A": "This multiplies 3 1/2 × 7/8. The cups are how many 7/8-liter portions fit in 3 1/2 liters, so divide.",
+          "C": "This subtracts 3 1/2 - 7/8. The number of cups is how many 7/8 fit in 3 1/2, so divide."
+        }
+      },
+      {
+        "id": "1-6-q47",
+        "section": "math",
+        "question": "What number makes this true? ? × 1 1/3 = 6",
+        "choices": {
+          "A": "8",
+          "B": "7 1/3",
+          "C": "4 2/3",
+          "D": "4 1/2"
+        },
+        "correctAnswer": "D",
+        "explanation": "6 ÷ 4/3 = 6 × 3/4 = 18/4 = 4 1/2.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "To undo × 1 1/3, divide: 6 ÷ 1 1/3.",
+          "Change 1 1/3 to an improper fraction: 1 × 3 = 3, then 3 + 1 = 4. So 1 1/3 = 4/3.",
+          "Keep 6/1, change ÷ to ×, and flip 4/3 to 3/4: 6/1 × 3/4.",
+          "Multiply the tops: 6 × 3 = 18. Multiply the bottoms: 1 × 4 = 4. That gives 18/4.",
+          "Divide top and bottom by 2: 18/4 = 9/2. As a mixed number that is 4 1/2."
+        ],
+        "check": "Check: multiply back. 4 1/2 × 1 1/3 = 9/2 × 4/3 = 36/6 = 6.",
+        "mistakes": {
+          "A": "This multiplies 6 × 1 1/3. To undo a multiplication you divide.",
+          "B": "This adds 6 + 1 1/3. To undo a multiplication you divide.",
+          "C": "This subtracts 6 - 1 1/3. To undo a multiplication you divide."
+        }
+      },
+      {
+        "id": "1-6-q48",
+        "section": "math",
+        "question": "A fence is 18 feet long. Each panel is 2 1/4 feet wide. How many panels does the fence need?",
+        "choices": {
+          "A": "8",
+          "B": "40 1/2",
+          "C": "15 3/4",
+          "D": "1/8"
+        },
+        "correctAnswer": "A",
+        "explanation": "18 ÷ 9/4 = 18 × 4/9 = 72/9 = 8, so the fence needs 8 panels.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The panels are how many 2 1/4 foot widths fit in 18 feet, so divide: 18 ÷ 2 1/4.",
+          "Change 2 1/4 to an improper fraction: 2 × 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
+          "Keep 18/1, change ÷ to ×, and flip 9/4 to 4/9: 18/1 × 4/9.",
+          "Multiply the tops: 18 × 4 = 72. Multiply the bottoms: 1 × 9 = 9. That gives 72/9.",
+          "72 ÷ 9 = 8. The fence needs 8 panels."
+        ],
+        "check": "Check: multiply back. 8 panels × 2 1/4 feet = 8 × 9/4 = 72/4 = 18 feet.",
+        "mistakes": {
+          "B": "This multiplies 18 × 2 1/4. The panels are how many 2 1/4-foot widths fit in 18 feet, so divide.",
+          "C": "This subtracts 18 - 2 1/4. The number of panels is how many 2 1/4 fit in 18, so divide.",
+          "D": "The numbers are the wrong way round. The 18-foot fence goes first."
+        }
+      },
+      {
+        "id": "1-6-q49",
+        "section": "math",
+        "question": "Divide: 9 ÷ 2 1/4",
+        "choices": {
+          "A": "20 1/4",
+          "B": "6 3/4",
+          "C": "4",
+          "D": "1/4"
+        },
+        "correctAnswer": "C",
+        "explanation": "9 ÷ 9/4 = 9 × 4/9 = 36/9 = 4.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "easy",
+        "steps": [
+          "Change 2 1/4 to an improper fraction: 2 × 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
+          "Keep 9/1, change ÷ to ×, and flip 9/4 to 4/9: 9/1 × 4/9.",
+          "Multiply the tops: 9 × 4 = 36. Multiply the bottoms: 1 × 9 = 9. That gives 36/9.",
+          "36 ÷ 9 = 4.",
+          "The quotient is 4."
+        ],
+        "check": "Check: multiply back. 4 × 2 1/4 = 4 × 9/4 = 9.",
+        "mistakes": {
+          "A": "This multiplies 9 × 2 1/4. The question asks for the quotient, so divide.",
+          "B": "This subtracts 9 - 2 1/4. The question asks for the quotient, so divide."
+        }
+      },
+      {
+        "id": "1-6-q50",
+        "section": "math",
+        "question": "Tia has 5 1/4 cups of rice. Each meal uses 3/4 cup. How many meals can she make?",
+        "choices": {
+          "A": "3 15/16",
+          "B": "7",
+          "C": "4 1/2",
+          "D": "1/7"
+        },
+        "correctAnswer": "B",
+        "explanation": "21/4 ÷ 3/4 = 21/4 × 4/3 = 84/12 = 7, so she can make 7 meals.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "medium",
+        "steps": [
+          "The meals are how many 3/4 cup portions fit in 5 1/4 cups, so divide: 5 1/4 ÷ 3/4.",
+          "Change 5 1/4 to an improper fraction: 5 × 4 = 20, then 20 + 1 = 21. So 5 1/4 = 21/4.",
+          "Keep 21/4, change ÷ to ×, and flip 3/4 to 4/3: 21/4 × 4/3.",
+          "Multiply the tops: 21 × 4 = 84. Multiply the bottoms: 4 × 3 = 12. That gives 84/12.",
+          "84 ÷ 12 = 7. She can make 7 meals."
+        ],
+        "check": "Check: multiply back. 7 meals × 3/4 cup = 21/4 = 5 1/4 cups.",
+        "mistakes": {
+          "A": "This multiplies 5 1/4 × 3/4. The meals are how many 3/4-cup portions fit in 5 1/4 cups, so divide.",
+          "C": "This subtracts 5 1/4 - 3/4. The number of meals is how many 3/4 fit in 5 1/4, so divide.",
+          "D": "The numbers are the wrong way round. The rice she has, 5 1/4 cups, goes first."
+        }
+      },
+      {
+        "id": "1-6-q51",
+        "section": "math",
+        "question": "Divide: 8 2/5 ÷ 2 1/10",
+        "choices": {
+          "A": "1/4",
+          "B": "17 16/25",
+          "C": "4",
+          "D": "6 3/10"
+        },
+        "correctAnswer": "C",
+        "explanation": "42/5 ÷ 21/10 = 42/5 × 10/21 = 420/105 = 4.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "Change both to improper fractions: 8 2/5 = 42/5 and 2 1/10 = 21/10.",
+          "Keep 42/5, change ÷ to ×, and flip 21/10 to 10/21: 42/5 × 10/21.",
+          "Multiply the tops: 42 × 10 = 420. Multiply the bottoms: 5 × 21 = 105. That gives 420/105.",
+          "420 ÷ 105 = 4.",
+          "The quotient is 4."
+        ],
+        "check": "Check: multiply back. 4 × 2 1/10 = 8 4/10 = 8 2/5.",
+        "mistakes": {
+          "A": "The numbers are the wrong way round. The first mixed number goes on top.",
+          "B": "This multiplies instead of dividing. To divide, flip the second number first.",
+          "D": "This subtracts 8 2/5 - 2 1/10. The question asks for the quotient, so divide."
+        }
+      },
+      {
+        "id": "1-6-q52",
+        "section": "math",
+        "question": "Beth worked out 6 3/4 ÷ 2 1/4 by dividing the whole numbers (6 ÷ 2 = 3), then dividing the fractions (3/4 ÷ 1/4 = 3), and then adding: 3 + 3 = 6. What is the correct quotient?",
+        "choices": {
+          "A": "6",
+          "B": "3",
+          "C": "15 3/16",
+          "D": "1/3"
+        },
+        "correctAnswer": "B",
+        "explanation": "27/4 ÷ 9/4 = 27/4 × 4/9 = 108/36 = 3, so Beth's 6 was wrong.",
+        "standard": "MA.6.NSO.2.2",
+        "difficulty": "hard",
+        "steps": [
+          "Change both to improper fractions: 6 3/4 = 27/4 and 2 1/4 = 9/4.",
+          "Keep 27/4, change ÷ to ×, and flip 9/4 to 4/9: 27/4 × 4/9.",
+          "Multiply the tops: 27 × 4 = 108. Multiply the bottoms: 4 × 9 = 36. That gives 108/36.",
+          "108 ÷ 36 = 3.",
+          "The correct quotient is 3."
+        ],
+        "check": "Check: multiply back. 3 × 2 1/4 = 6 3/4.",
+        "mistakes": {
+          "A": "This is Beth's answer. Splitting the mixed numbers into parts does not work, because 2 1/4 is one amount. Check: 6 × 2 1/4 = 13 1/2, not 6 3/4.",
+          "C": "This multiplies instead of dividing. To divide, flip the second number first.",
+          "D": "The numbers are the wrong way round. The first mixed number goes on top."
+        }
       }
     ]
   },
@@ -7080,6 +9517,465 @@
         "check": "Check: 81.00 ÷ 6 = 13.50, the pay for one hour.",
         "mistakes": {
           "A": "This is 13 × 6 = 78. The $0.50 part of the hourly pay was left out."
+        }
+      },
+      {
+        "id": "1-7-q41",
+        "section": "math",
+        "question": "Maya buys 3 notebooks at $2.45 each and a pen for $1.30. She pays with a $10 bill. How much change does she get?",
+        "choices": {
+          "A": "$1.35",
+          "B": "$2.65",
+          "C": "$6.25",
+          "D": "$8.65"
+        },
+        "correctAnswer": "A",
+        "explanation": "She spends 3 × 2.45 + 1.30 = 8.65, so her change is 10 - 8.65 = $1.35.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "Find the cost of the notebooks: 3 × $2.45 = $7.35.",
+          "Add the pen: $7.35 + $1.30 = $8.65 spent in all.",
+          "Subtract from the $10 bill: $10.00 - $8.65 = $1.35.",
+          "Maya gets $1.35 in change."
+        ],
+        "check": "Check: add the change to the cost. $8.65 + $1.35 = $10.00.",
+        "mistakes": {
+          "B": "The pen was left out. Maya also paid $1.30 for the pen.",
+          "C": "Only 1 notebook was counted. Maya bought 3 notebooks.",
+          "D": "This is how much Maya spent. The question asks for the change from $10."
+        }
+      },
+      {
+        "id": "1-7-q42",
+        "section": "math",
+        "question": "A tank has 8.4 liters of water. Dad adds 3 jugs of 2.35 liters each, then pours out 5.5 liters. How many liters are in the tank now?",
+        "choices": {
+          "A": "5.25",
+          "B": "20.95",
+          "C": "15.45",
+          "D": "9.95"
+        },
+        "correctAnswer": "D",
+        "explanation": "8.4 + 3 × 2.35 - 5.5 = 9.95, so the tank has 9.95 liters.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "hard",
+        "steps": [
+          "Find the water in the 3 jugs: 3 × 2.35 = 7.05 liters.",
+          "Add it to the tank: 8.4 + 7.05 = 15.45 liters.",
+          "Pour out 5.5 liters: 15.45 - 5.5 = 9.95.",
+          "The tank now has 9.95 liters."
+        ],
+        "check": "Check: work backward. 9.95 + 5.5 = 15.45, and 15.45 - 7.05 = 8.4, which is where the tank started.",
+        "mistakes": {
+          "A": "Only 1 jug was added. Dad added 3 jugs.",
+          "B": "The 5.5 liters were added. Pouring water out means subtract.",
+          "C": "The last step was skipped. Dad also poured out 5.5 liters."
+        }
+      },
+      {
+        "id": "1-7-q43",
+        "section": "math",
+        "question": "Ben has 6 yards of rope. He cuts off 2 1/4 yards for a swing, then cuts the rest into 5 equal pieces. How long is each piece in yards?",
+        "choices": {
+          "A": "1 1/5",
+          "B": "3/4",
+          "C": "9/20",
+          "D": "18 3/4"
+        },
+        "correctAnswer": "B",
+        "explanation": "(6 - 2 1/4) ÷ 5 = 3 3/4 ÷ 5 = 3/4, so each piece is 3/4 yard.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "hard",
+        "steps": [
+          "Take away the swing piece: 6 - 2 1/4 = 3 3/4 yards are left.",
+          "Change 3 3/4 to an improper fraction: 15/4.",
+          "Cut into 5 equal pieces, so divide by 5: 15/4 ÷ 5 = 15/4 × 1/5 = 15/20.",
+          "Divide top and bottom by 5: 15/20 = 3/4.",
+          "Each piece is 3/4 yard long."
+        ],
+        "check": "Check: multiply back. 5 pieces × 3/4 = 15/4 = 3 3/4, and 3 3/4 + 2 1/4 = 6.",
+        "mistakes": {
+          "A": "The swing piece was not taken away first. Subtract 2 1/4 from 6 before cutting.",
+          "C": "The swing piece (2 1/4 yards) was cut into 5 pieces. The rest of the rope, 6 - 2 1/4, is what gets cut.",
+          "D": "The rest of the rope was multiplied by 5. Cutting into 5 equal pieces means dividing."
+        }
+      },
+      {
+        "id": "1-7-q44",
+        "section": "math",
+        "question": "A recipe uses 2/3 cup of sugar for each batch. Kai makes 4 batches and then uses 1 1/3 cups more to make a syrup. How many cups of sugar does he use in all?",
+        "choices": {
+          "A": "4",
+          "B": "2",
+          "C": "2 2/3",
+          "D": "8"
+        },
+        "correctAnswer": "A",
+        "explanation": "4 × 2/3 + 1 1/3 = 8/3 + 4/3 = 12/3 = 4, so Kai uses 4 cups.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "Sugar for 4 batches: 4 × 2/3 = 8/3 cups.",
+          "Change the syrup sugar to an improper fraction: 1 1/3 = 4/3 cups.",
+          "Add: 8/3 + 4/3 = 12/3.",
+          "12 ÷ 3 = 4.",
+          "Kai uses 4 cups of sugar in all."
+        ],
+        "check": "Check: 4 batches use 2 2/3 cups. Add the syrup: 2 2/3 + 1 1/3 = 4 cups.",
+        "mistakes": {
+          "B": "Only 1 batch was counted. Kai made 4 batches.",
+          "C": "The syrup was left out. Kai also used 1 1/3 cups for the syrup.",
+          "D": "The syrup sugar was multiplied by 4 too. Only the batches are made 4 times."
+        }
+      },
+      {
+        "id": "1-7-q45",
+        "section": "math",
+        "question": "A taxi charges $3.50 to start and $2.25 for each mile. How much does a 6-mile ride cost?",
+        "choices": {
+          "A": "$13.50",
+          "B": "$34.50",
+          "C": "$17.00",
+          "D": "$5.75"
+        },
+        "correctAnswer": "C",
+        "explanation": "3.50 + 6 × 2.25 = 17.00, so the ride costs $17.00.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "Cost of 6 miles: 6 × $2.25 = $13.50.",
+          "Add the starting charge, which is paid once: $13.50 + $3.50 = $17.00.",
+          "The ride costs $17.00."
+        ],
+        "check": "Check: take the start away. $17.00 - $3.50 = $13.50, and $13.50 ÷ 6 = $2.25 for each mile.",
+        "mistakes": {
+          "A": "The $3.50 starting charge was left out.",
+          "B": "The starting charge was added to every mile. It is paid only once.",
+          "D": "Only 1 mile was charged. The ride is 6 miles."
+        }
+      },
+      {
+        "id": "1-7-q46",
+        "section": "math",
+        "question": "Sofia ran 2.4 miles on Monday, 3.15 miles on Tuesday and 1.85 miles on Wednesday. She wants to run 10 miles this week. How many more miles does she need?",
+        "choices": {
+          "A": "7.4 miles",
+          "B": "2.6 miles",
+          "C": "4.45 miles",
+          "D": "17.4 miles"
+        },
+        "correctAnswer": "B",
+        "explanation": "2.4 + 3.15 + 1.85 = 7.4, and 10 - 7.4 = 2.6 miles.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "Add the three runs: 2.4 + 3.15 + 1.85 = 7.4 miles.",
+          "Subtract from her goal: 10 - 7.4 = 2.6.",
+          "Sofia needs 2.6 more miles."
+        ],
+        "check": "Check: add what she has run to what she needs. 7.4 + 2.6 = 10.",
+        "mistakes": {
+          "A": "This is how far Sofia has already run. The question asks how many more miles she needs.",
+          "C": "Wednesday's 1.85 miles were left out.",
+          "D": "The miles already run were added to 10. To find how many are left, subtract them from 10."
+        }
+      },
+      {
+        "id": "1-7-q47",
+        "section": "math",
+        "question": "Rosa has 3/4 of a pizza. She eats 1/3 of what she has. How much of the whole pizza is left?",
+        "choices": {
+          "A": "1/4",
+          "B": "5/12",
+          "C": "1/2",
+          "D": "1"
+        },
+        "correctAnswer": "C",
+        "explanation": "3/4 - (1/3 × 3/4) = 3/4 - 1/4 = 1/2.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "hard",
+        "steps": [
+          "Find how much she eats: 1/3 of 3/4 = 1/3 × 3/4 = 3/12 = 1/4 of the whole pizza.",
+          "Take that away from what she had: 3/4 - 1/4 = 2/4.",
+          "Divide top and bottom by 2: 2/4 = 1/2.",
+          "1/2 of the whole pizza is left."
+        ],
+        "check": "Check: she keeps 2/3 of what she had, and 2/3 × 3/4 = 6/12 = 1/2.",
+        "mistakes": {
+          "A": "This is how much Rosa ate. The question asks how much is left.",
+          "B": "1/3 of the whole pizza was taken away. Rosa ate 1/3 of what she had, which is 1/3 of 3/4.",
+          "D": "The amount she ate was added. Eating takes pizza away, so subtract."
+        }
+      },
+      {
+        "id": "1-7-q48",
+        "section": "math",
+        "question": "Five friends buy 3 pizzas at $11.60 each and 2 juices at $2.60 each. They split the bill equally. How much does each friend pay?",
+        "choices": {
+          "A": "$6.96",
+          "B": "$8.00",
+          "C": "$40.00",
+          "D": "$7.48"
+        },
+        "correctAnswer": "B",
+        "explanation": "(3 × 11.60 + 2 × 2.60) ÷ 5 = 40.00 ÷ 5 = $8.00.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "hard",
+        "steps": [
+          "Cost of the pizzas: 3 × $11.60 = $34.80.",
+          "Cost of the juices: 2 × $2.60 = $5.20.",
+          "The whole bill is $34.80 + $5.20 = $40.00.",
+          "Split among 5 friends: $40.00 ÷ 5 = $8.00.",
+          "Each friend pays $8.00."
+        ],
+        "check": "Check: 5 friends × $8.00 = $40.00, and $34.80 + $5.20 = $40.00.",
+        "mistakes": {
+          "A": "The juices were left out. The friends also paid for 2 juices.",
+          "C": "This is the whole bill. The question asks how much each friend pays after splitting it.",
+          "D": "Only 1 juice was counted. The friends bought 2 juices."
+        }
+      },
+      {
+        "id": "1-7-q49",
+        "section": "math",
+        "question": "A painter has 5 1/2 gallons of paint. He uses 3/4 gallon on each of 4 doors. How many gallons of paint are left?",
+        "choices": {
+          "A": "2 1/2 gallons",
+          "B": "4 3/4 gallons",
+          "C": "8 1/2 gallons",
+          "D": "3 gallons"
+        },
+        "correctAnswer": "A",
+        "explanation": "5 1/2 - 4 × 3/4 = 5 1/2 - 3 = 2 1/2 gallons.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "Paint used on 4 doors: 4 × 3/4 = 12/4 = 3 gallons.",
+          "Subtract from what he had: 5 1/2 - 3 = 2 1/2.",
+          "The painter has 2 1/2 gallons left."
+        ],
+        "check": "Check: add the paint used back. 2 1/2 + 3 = 5 1/2, which is the paint he started with.",
+        "mistakes": {
+          "B": "Only 1 door was counted. The painter painted 4 doors.",
+          "C": "The paint used was added. Using paint takes it away, so subtract.",
+          "D": "This is how much paint was used. The question asks how much is left."
+        }
+      },
+      {
+        "id": "1-7-q50",
+        "section": "math",
+        "question": "A gym charges a $24.95 sign-up fee and $18.50 a month. Leo pays for 6 months, then uses a $15.00 coupon on the total. How much does Leo pay in all?",
+        "choices": {
+          "A": "$135.95",
+          "B": "$150.95",
+          "C": "$120.95",
+          "D": "$28.45"
+        },
+        "correctAnswer": "C",
+        "explanation": "24.95 + 6 × 18.50 - 15.00 = 120.95, so Leo pays $120.95.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "hard",
+        "steps": [
+          "Cost of 6 months: 6 × $18.50 = $111.00.",
+          "Add the sign-up fee, paid once: $111.00 + $24.95 = $135.95.",
+          "Take off the coupon: $135.95 - $15.00 = $120.95.",
+          "Leo pays $120.95 in all."
+        ],
+        "check": "Check: add the coupon back. $120.95 + $15.00 = $135.95, and $135.95 - $24.95 = $111.00, which is 6 × $18.50.",
+        "mistakes": {
+          "A": "The coupon was not used. The $15.00 coupon comes off the total.",
+          "B": "The coupon was added. A coupon takes money off, so subtract.",
+          "D": "Only 1 month was counted. Leo pays for 6 months."
+        }
+      },
+      {
+        "id": "1-7-q51",
+        "section": "math",
+        "question": "A bakery uses 2 1/4 pounds of butter each day and is open 6 days a week. Each box holds 1 1/2 pounds of butter. How many boxes does it use in a week?",
+        "choices": {
+          "A": "13 1/2 boxes",
+          "B": "1 1/2 boxes",
+          "C": "9 boxes",
+          "D": "20 1/4 boxes"
+        },
+        "correctAnswer": "C",
+        "explanation": "6 × 2 1/4 = 13 1/2 pounds, and 13 1/2 ÷ 1 1/2 = 9 boxes.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "hard",
+        "steps": [
+          "Butter for 6 days: 6 × 2 1/4 = 6 × 9/4 = 54/4 = 13 1/2 pounds.",
+          "Boxes are how many 1 1/2 pound boxes fit in 13 1/2 pounds, so divide: 13 1/2 ÷ 1 1/2.",
+          "Change to improper fractions: 27/2 ÷ 3/2 = 27/2 × 2/3 = 54/6.",
+          "54 ÷ 6 = 9.",
+          "The bakery uses 9 boxes in a week."
+        ],
+        "check": "Check: multiply back. 9 boxes × 1 1/2 pounds = 13 1/2 pounds, and 6 × 2 1/4 = 13 1/2 pounds.",
+        "mistakes": {
+          "A": "This is the pounds of butter. The question asks for boxes, so divide by 1 1/2 pounds per box.",
+          "B": "This is the boxes for 1 day. The bakery is open 6 days.",
+          "D": "The pounds were multiplied by 1 1/2. Boxes are how many 1 1/2 pounds fit in the total, so divide."
+        }
+      },
+      {
+        "id": "1-7-q52",
+        "section": "math",
+        "question": "A recipe for 4 muffins uses 0.35 kilogram of flour. Pia makes 12 muffins from a 2-kilogram bag. How many kilograms of flour are left in the bag?",
+        "choices": {
+          "A": "0.95 kilograms",
+          "B": "1.05 kilograms",
+          "C": "1.65 kilograms",
+          "D": "3.05 kilograms"
+        },
+        "correctAnswer": "A",
+        "explanation": "3 × 0.35 = 1.05, and 2 - 1.05 = 0.95 kilograms.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "12 muffins is 12 ÷ 4 = 3 times the recipe.",
+          "Flour used: 3 × 0.35 = 1.05 kilograms.",
+          "Flour left: 2 - 1.05 = 0.95.",
+          "There are 0.95 kilograms left."
+        ],
+        "check": "Check: add the flour used to the flour left. 1.05 + 0.95 = 2.",
+        "mistakes": {
+          "B": "This is the flour used. The question asks how much is left in the bag.",
+          "C": "Only 4 muffins' worth of flour was taken away. Pia makes 12 muffins, which is 3 times the recipe.",
+          "D": "The flour used was added. Using flour takes it away, so subtract."
+        }
+      },
+      {
+        "id": "1-7-q53",
+        "section": "math",
+        "question": "A hiker walks 3 1/2 miles in the morning and then twice as far in the afternoon. The whole trail is 12 miles. How many miles are left to walk?",
+        "choices": {
+          "A": "5 miles",
+          "B": "8 1/2 miles",
+          "C": "10 1/2 miles",
+          "D": "1 1/2 miles"
+        },
+        "correctAnswer": "D",
+        "explanation": "3 1/2 + 7 = 10 1/2 walked, and 12 - 10 1/2 = 1 1/2 miles left.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "Afternoon walk: twice 3 1/2 = 2 × 3 1/2 = 7 miles.",
+          "Total walked: 3 1/2 + 7 = 10 1/2 miles.",
+          "Miles left: 12 - 10 1/2 = 1 1/2.",
+          "There are 1 1/2 miles left."
+        ],
+        "check": "Check: add the miles walked to the miles left. 10 1/2 + 1 1/2 = 12.",
+        "mistakes": {
+          "A": "The morning walk was left out. The hiker walked in the morning too.",
+          "B": "The afternoon walk was left out. The hiker walked twice as far in the afternoon.",
+          "C": "This is how far the hiker has walked. The question asks how many miles are left."
+        }
+      },
+      {
+        "id": "1-7-q54",
+        "section": "math",
+        "question": "Fresh Mart sells 3 cans of soup for $4.20. Corner Shop sells 5 cans for $6.75. How much cheaper is one can at Corner Shop than at Fresh Mart?",
+        "choices": {
+          "A": "$1.35",
+          "B": "$0.05",
+          "C": "$1.40",
+          "D": "$2.55"
+        },
+        "correctAnswer": "B",
+        "explanation": "4.20 ÷ 3 = 1.40 and 6.75 ÷ 5 = 1.35, so one can is $0.05 cheaper at Corner Shop.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "hard",
+        "steps": [
+          "Price of one can at Fresh Mart: $4.20 ÷ 3 = $1.40.",
+          "Price of one can at Corner Shop: $6.75 ÷ 5 = $1.35.",
+          "Find the difference: $1.40 - $1.35 = $0.05.",
+          "One can at Corner Shop is $0.05 cheaper."
+        ],
+        "check": "Check: add the difference to Corner Shop's price. $1.35 + $0.05 = $1.40, which is Fresh Mart's price.",
+        "mistakes": {
+          "A": "This is the price of one can at Corner Shop. The question asks how much cheaper it is than at Fresh Mart.",
+          "C": "This is the price of one can at Fresh Mart. The question asks how much cheaper Corner Shop is.",
+          "D": "The total prices were compared. The stores sell different numbers of cans, so compare the price of one can."
+        }
+      },
+      {
+        "id": "1-7-q55",
+        "section": "math",
+        "question": "A ribbon is 9 feet long. Ana cuts it into 3/4-foot pieces and uses 5 of the pieces for a craft. How many feet of ribbon are not used?",
+        "choices": {
+          "A": "5 1/4 feet",
+          "B": "4 feet",
+          "C": "3 3/4 feet",
+          "D": "8 1/4 feet"
+        },
+        "correctAnswer": "A",
+        "explanation": "9 - 5 × 3/4 = 9 - 3 3/4 = 5 1/4 feet.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "Ribbon used: 5 pieces × 3/4 foot = 15/4 = 3 3/4 feet.",
+          "Ribbon not used: 9 - 3 3/4 = 5 1/4.",
+          "5 1/4 feet are not used."
+        ],
+        "check": "Check: count the pieces. 9 ÷ 3/4 = 12 pieces, and 12 - 5 = 7 pieces left. 7 × 3/4 = 21/4 = 5 1/4 feet.",
+        "mistakes": {
+          "B": "5 was subtracted from 9 as if 5 pieces were 5 feet. Each piece is only 3/4 foot long.",
+          "C": "This is the ribbon used. The question asks how much is not used.",
+          "D": "Only 1 piece was counted as used. Ana used 5 pieces."
+        }
+      },
+      {
+        "id": "1-7-q56",
+        "section": "math",
+        "question": "A bottle holds 1.5 liters. Eli drinks 0.25 liter at each of 4 meals. Then he fills a 0.3-liter cup from what is left. How many liters are left in the bottle now?",
+        "choices": {
+          "A": "0.5",
+          "B": "1.2",
+          "C": "0.95",
+          "D": "0.2"
+        },
+        "correctAnswer": "D",
+        "explanation": "1.5 - 4 × 0.25 - 0.3 = 0.2 liter.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "hard",
+        "steps": [
+          "Drunk at 4 meals: 4 × 0.25 = 1 liter.",
+          "Left after the meals: 1.5 - 1 = 0.5 liter.",
+          "Fill the cup: 0.5 - 0.3 = 0.2.",
+          "There are 0.2 liter left."
+        ],
+        "check": "Check: add everything taken out. 1 + 0.3 + 0.2 = 1.5 liters, which is what the bottle held.",
+        "mistakes": {
+          "A": "The cup was left out. Eli also filled a 0.3-liter cup.",
+          "B": "The 4 meals were left out. Eli drank at 4 meals.",
+          "C": "Only 1 meal was counted. Eli drank at 4 meals."
+        }
+      },
+      {
+        "id": "1-7-q57",
+        "section": "math",
+        "question": "Mia buys 3 shirts at $12.50 each and uses a $5 coupon. Which expression shows what she pays?",
+        "choices": {
+          "A": "3 × (12.50 - 5)",
+          "B": "3 × 12.50 + 5",
+          "C": "(3 + 12.50) - 5",
+          "D": "3 × 12.50 - 5"
+        },
+        "correctAnswer": "D",
+        "explanation": "3 × 12.50 - 5 = 32.50, so the expression is 3 × 12.50 - 5.",
+        "standard": "MA.6.NSO.2.3",
+        "difficulty": "medium",
+        "steps": [
+          "Cost of the shirts: 3 shirts at $12.50 each is 3 × 12.50.",
+          "A coupon takes money off, so subtract 5 from that cost.",
+          "The other choices take the coupon off each shirt, add it, or add the number of shirts to the price.",
+          "So the expression is 3 × 12.50 - 5."
+        ],
+        "check": "Check: 3 × 12.50 = 37.50, and 37.50 - 5 = 32.50. The coupon only comes off the total once.",
+        "mistakes": {
+          "A": "The coupon was taken off each shirt, but it comes off the total once. This gives $22.50.",
+          "B": "A coupon takes money off, so this should be subtraction. This gives $42.50.",
+          "C": "The number of shirts was added to the price. The shirts are 3 groups of $12.50, so multiply. This gives $10.50."
         }
       }
     ]
