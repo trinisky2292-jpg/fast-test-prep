@@ -114,7 +114,7 @@
                 var w = d.walkthrough;
                 var wh = '<div class="card"><h2>📘 Worked Example — a prompt from blank page to finished essay</h2>' +
                     '<div class="promptbox">'+esc(w.prompt||w.promptTitle||'')+'</div>';
-                (w.sources||[]).forEach(function(s){ wh += '<div class="src"><h4>📄 '+esc(s.title)+'</h4>'+paras(s.text)+'</div>'; });
+                paraRun = 0; (w.sources||[]).forEach(function(s){ wh += '<div class="src"><h4>📄 '+esc(s.title)+'</h4>'+paras(s.text)+'</div>'; });
                 wh += '<ul class="steps">' + (w.steps||[]).map(function(st){
                     return '<li><b>'+esc(st.title)+'</b><span>'+esc(st.think||'')+'</span>' + (st.example ? '<div class="model" style="margin-top:.4rem;background:#E8F5E9;">'+esc(st.example)+'</div>' : '') + '</li>';
                 }).join('') + '</ul>';
@@ -129,7 +129,7 @@
                 html += '<div class="card prompt-card"><h2>✍️ '+esc(p.title)+'</h2><div style="font-size:.85rem;font-weight:700;color:#0b6bcb;margin:-.2rem 0 .5rem">'+(p.mode==='expository'?'Explain essay (expository)':'Argue essay (argumentative)')+' · '+(p.sources||[]).length+' sources</div>' +
                     '<button class="pbtn" data-open="'+p.id+'">Open this writing prompt</button>' +
                     '<div class="hidden" id="body-'+p.id+'">' +
-                        (p.sources||[]).map(function(s){ return '<div class="src"><h4>📄 '+esc(s.title)+'</h4>'+paras(s.text)+'</div>'; }).join('') +
+                        (paraRun = 0, p.sources||[]).map(function(s){ return '<div class="src"><h4>📄 '+esc(s.title)+'</h4>'+paras(s.text)+'</div>'; }).join('') +
                         '<div class="promptbox">'+esc(p.prompt)+'</div>' +
                         (p.planner ? '<div class="planner"><b>Plan it:</b> '+esc(p.planner.question||'')+'<br>'+(p.mode==='expository'?'':'One side: ')+esc(p.planner.sideA||'')+(p.mode==='expository'?'<br>':' · Other side: ')+esc(p.planner.sideB||'')+(p.planner.hint?'<br>'+esc(p.planner.hint):'')+'</div>' : '') +
                         '<h4 style="margin:.6rem 0 .3rem;">Write your essay here:</h4>' +
@@ -148,7 +148,8 @@
             document.getElementById('content').innerHTML = html;
 
             // Wire interactions (paras() is hoisted and used above)
-            function paras(x){ return String(x||'').split(/\s*(?=Paragraph \d+:)/).filter(Boolean).map(function(s){ var m=s.match(/^Paragraph (\d+):\s*([\s\S]*)$/); return m ? '<p style="margin:.5rem 0"><b style="color:#667;font-size:.8em">'+m[1]+'</b>&nbsp; '+esc(m[2])+'</p>' : '<p>'+esc(s)+'</p>'; }).join(''); }
+            var paraRun = 0;   // the state numbers paragraphs straight through all the sources of one prompt, so we do too
+            function paras(x){ return String(x||'').split(/\s*(?=Paragraph \d+:)/).filter(Boolean).map(function(s){ var m=s.match(/^Paragraph (\d+):\s*([\s\S]*)$/); return m ? '<p style="margin:.5rem 0"><b style="color:#667;font-size:.8em">'+(++paraRun)+'</b>&nbsp; '+esc(m[2])+'</p>' : '<p>'+esc(s)+'</p>'; }).join(''); }
             document.querySelectorAll('[data-open]').forEach(function(b){
                 b.addEventListener('click', function(){
                     var id=b.getAttribute('data-open'); var body=document.getElementById('body-'+id);
@@ -201,7 +202,7 @@
                 var d2=0, d2n=[];
                 if (evidenceCount>=1) d2++; else d2n.push('Use evidence FROM the sources — quote or paraphrase and write "According to Source 1...".');
                 if (evidenceCount>=2 && namedCount>=2) d2++; else d2n.push('Use evidence from at least TWO different sources, and name each one ("Source 1 says...", "According to Source 2..."). On the state test, an essay with no sources named cannot score above 2 of 4 for development.');
-                if (words>=250) d2++; else d2n.push('Develop your ideas more — aim for at least 300–400 words.');
+                if (words>=250) d2++; else d2n.push('Develop your ideas more. On the state test, essays that earn 3s are usually 350 to 750 words, and top essays are about 550 to 750 words in 5 paragraphs.');
                 if (evidenceCount>=2 && words>=320) d2++; else d2n.push(EXPO ? 'After each piece of evidence, EXPLAIN it in your own words and say how it supports your central idea.' : 'After each piece of evidence, EXPLAIN how it proves your claim (don’t just drop a quote).');
 
                 // Domain 3: Language/Conventions (0-4)
