@@ -84,7 +84,7 @@
             function stopVoice(){ sayRun++; if (HAS_VOICE) FastSpeak.stop(); resetListen(); hideBubble(); }
             // The teacher talks in short lines, one at a time, in a bubble next to her face. After a question she waits so the child can think.
             function hideBubble(){ var b = document.getElementById('teach-bubble'); if (b) b.remove(); }
-            function showBubble(line, thinkSecs){
+            function showBubble(line, thinkSecs, isExample){
                 var b = document.getElementById('teach-bubble');
                 if (!b) {
                     b = document.createElement('div'); b.id = 'teach-bubble';
@@ -94,7 +94,8 @@
                     document.body.appendChild(b);
                     b.querySelector('.tb-stop').addEventListener('click', stopVoice);
                 }
-                b.querySelector('.tb-line').textContent = line;
+                var tl = b.querySelector('.tb-line'); tl.textContent = (isExample ? '✏️ ' : '') + line;
+                tl.style.fontFamily = isExample ? '"Comic Sans MS","Marker Felt","Bradley Hand",cursive' : ''; tl.style.color = isExample ? '#1d3fbf' : '#10203F';
                 b.querySelector('.tb-think').textContent = thinkSecs ? '🤔 Think about it… ' + thinkSecs : '';
                 b.querySelector('img').src = thinkSecs ? 'img/coach-still.png' : 'img/coach.png';
             }
@@ -107,9 +108,9 @@
                 (function step(i){
                     if (mine !== sayRun) return;
                     if (i >= parts.length) { resetListen(); hideBubble(); return; }
-                    var p = parts[i], line = typeof p === 'string' ? p : p.ask, wait = (p && p.wait) || 0;
-                    if (talk) showBubble(line, 0);
-                    var count = function(s){ if (mine !== sayRun) return; if (s <= 0) { step(i+1); return; } showBubble(line, s); setTimeout(function(){ count(s-1); }, 1000); };
+                    var p = parts[i], ex = !!(p && p.example), line = typeof p === 'string' ? p : (p.ask || 'I would write: ' + p.example), wait = (p && p.wait) || 0;
+                    if (talk) showBubble(line, 0, ex);
+                    var count = function(s){ if (mine !== sayRun) return; if (s <= 0) { step(i+1); return; } showBubble(line, s, ex); setTimeout(function(){ count(s-1); }, 1000); };
                     var next = function(){ if (mine !== sayRun) return; if (wait) count(wait); else if (talk) setTimeout(function(){ step(i+1); }, 600); else step(i+1); };
                     if (!FastSpeak.say(line, next)) { resetListen(); hideBubble(); }
                 })(0);

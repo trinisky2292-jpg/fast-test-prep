@@ -471,12 +471,23 @@
         "There are only two kinds. Argue. Or explain.",
         "If the prompt says argue, you pick one side. Then you prove your side with facts from the sources.",
         "You can pick either side. You do not have to agree with what a source says. But you must pick one side, and stay on it.",
+        "Look at this. This is how I would do it. Say the prompt asks, should schools start later in the morning?",
+        "I pick a side. I say yes.",
+        {
+          "example": "Schools should start later, because students who get enough sleep learn better."
+        },
+        "See? One sentence. My side is clear, and I gave my reason.",
         {
           "ask": "So think about this. You get an argue essay, and you never pick a side. Did you follow the prompt? I will give you a few seconds to think about it.",
           "wait": 5
         },
         "No. You did not. And that essay gets a low score, however nicely it is written. That is how they grade you.",
         "Now the other kind. If the prompt says explain, you do not pick a side. You teach the reader about the topic, with facts from the sources.",
+        "Look at how I would do this one. Say the prompt asks, how do honeybees help provide our food?",
+        {
+          "example": "Honeybees help provide our food by carrying pollen from flower to flower, so plants can grow fruit."
+        },
+        "See? No side. No opinion. I only tell the reader how it works.",
         {
           "ask": "Think again. In an explain essay, should you write, I think this one is better? Take a few seconds.",
           "wait": 5
