@@ -20,8 +20,10 @@
     var r = result(right, total), near = !r.pass && r.pct >= 70, cls = r.pass ? r.tier.cls : near ? 'near' : 'fail';
     // Stars sit right under the score: 75% = 1, 80% = 2, 90% = 3 (same rule as js/stats.js).
     var got = r.pct >= 90 ? 3 : r.pct >= 80 ? 2 : r.pct >= 75 ? 1 : 0;
-    var stars = '<div class="stars" aria-label="' + got + ' of 3 stars">' + [0, 1, 2].map(function (i) { return '<i class="' + (i < got ? 'on' : '') + '">⭐</i>'; }).join('') + '</div>' +
-      '<p class="starline">' + (got === 3 ? 'You earned all 3 stars! Excellent.' : got ? 'You earned ' + got + (got === 1 ? ' star' : ' stars') + '. Keep going: score ' + (got === 1 ? 80 : 90) + '% next time for ' + (got + 1) + ', and 90% for all 3 and an Excellent.' : 'Score ' + PASS + '% to light up your first star.') + '</p>';
+    // Finishing a test always earns something: half a star below the pass mark.
+    var half = got === 0 && total > 0;
+    var stars = '<div class="stars" aria-label="' + (half ? 'half a star' : got + ' of 3 stars') + '">' + [0, 1, 2].map(function (i) { return i === 0 && half ? '<i class="half"><b>⭐</b><s>⭐</s></i>' : '<i class="' + (i < got ? 'on' : '') + '">⭐</i>'; }).join('') + '</div>' +
+      '<p class="starline">' + (got === 3 ? 'You earned all 3 stars! Excellent.' : got ? 'You earned ' + got + (got === 1 ? ' star' : ' stars') + '. Keep going: score ' + (got === 1 ? 80 : 90) + '% next time for ' + (got + 1) + ', and 90% for all 3 and an Excellent.' : 'Half a star for finishing! Score ' + PASS + '% to fill it up.') + '</p>';
     return '<div class="big ' + (r.pass ? 'pass' : near ? 'near' : 'fail') + '">' + r.pct + '%</div>' + stars +
       '<div class="badge ' + cls + '">' + (r.pass ? r.tier.badge : near ? 'Almost there' : 'Keep going') + '</div>' +
       '<p class="outof">' + right + ' of ' + total + ' correct</p><p>' + r.msg + '</p>';
