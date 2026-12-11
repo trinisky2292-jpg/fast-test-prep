@@ -18,12 +18,14 @@
   }
   function html(right, total) {
     var r = result(right, total), near = !r.pass && r.pct >= 70, cls = r.pass ? r.tier.cls : near ? 'near' : 'fail';
-    // Stars sit right under the score: 75% = 1, 80% = 2, 90% = 3 (same rule as js/stats.js).
-    var got = r.pct >= 90 ? 3 : r.pct >= 80 ? 2 : r.pct >= 75 ? 1 : 0;
-    // Finishing a test always earns something: half a star below the pass mark.
-    var half = got === 0 && total > 0;
-    var stars = '<div class="stars" aria-label="' + (half ? 'half a star' : got + ' of 3 stars') + '">' + [0, 1, 2].map(function (i) { return i === 0 && half ? '<i class="half"><b>⭐</b><s>⭐</s></i>' : '<i class="' + (i < got ? 'on' : '') + '">⭐</i>'; }).join('') + '</div>' +
-      '<p class="starline">' + (got === 3 ? 'You earned all 3 stars! Excellent.' : got ? 'You earned ' + got + (got === 1 ? ' star' : ' stars') + '. Keep going: score ' + (got === 1 ? 80 : 90) + '% next time for ' + (got + 1) + ', and 90% for all 3 and an Excellent.' : 'Half a star for finishing! Score ' + PASS + '% to fill it up.') + '</p>';
+    // Five stars right under the score, one for every 20 points, in halves; at least half a star for finishing.
+    // Same rule as js/stats.js (which counts them toward trophies).
+    var got = Math.max(0.5, Math.min(5, Math.round(r.pct / 10) / 2)), row = '';
+    for (var i = 0; i < 5; i++) row += got >= i + 1 ? '<i class="on">⭐</i>' : got > i ? '<i class="half"><b>⭐</b><s>⭐</s></i>' : '<i>⭐</i>';
+    var w = Math.floor(got), word = (w ? w + (got % 1 ? ' and a half' : '') : 'half a') + (got <= 1 ? ' star' : ' stars');
+    var need = Math.min(100, Math.ceil(((got + 0.5) * 20 - 5) / 5) * 5);
+    var stars = '<div class="stars" aria-label="' + word + ' of 5">' + row + '</div>' +
+      '<p class="starline">' + (got >= 5 ? 'All 5 stars! Excellent.' : 'You earned ' + word + '. Score ' + need + '% next time for more.') + '</p>';
     return '<div class="big ' + (r.pass ? 'pass' : near ? 'near' : 'fail') + '">' + r.pct + '%</div>' + stars +
       '<div class="badge ' + cls + '">' + (r.pass ? r.tier.badge : near ? 'Almost there' : 'Keep going') + '</div>' +
       '<p class="outof">' + right + ' of ' + total + ' correct</p><p>' + r.msg + '</p>';
