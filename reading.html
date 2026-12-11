@@ -242,7 +242,7 @@
     const blank = qs.filter((_, i) => !answered(i)).length;
     return `${timeUp ? `<p class="timeup">Time ran out. ${blank ? `${blank} ${blank === 1 ? 'question was' : 'questions were'} left blank and counted as missed.` : ''}</p>` : ''}
       <div class="areas">${['PP', 'IN', 'AG'].filter(c => areas[c]).map(c => `<div class="area"><b>${Math.round(areas[c].ok / areas[c].n * 100)}%</b><span>${esc(T.CATS[c])}</span><small>${areas[c].ok} of ${areas[c].n} correct</small></div>`).join('')}</div>
-      ${weak.length ? `<div class="todo"><h3>What to do next</h3><ol>${weak.map(([s, k]) => `<li><b>${esc(T.NAMES[s] || s)}</b>: missed ${k.miss} of ${k.n}. Read "How to find it" on ${k.miss === 1 ? 'that question' : 'those questions'} below, then practice a passage.</li>`).join('')}</ol><p>Your next test will bring these skills back with new questions.</p></div>` : ''}`;
+      ${weak.length ? `<div class="todo"><h3>What to do next</h3><ol>${weak.map(([s, k]) => `<li><b>${esc(T.NAMES[s] || s)}</b>: missed ${k.miss} of ${k.n}. Read "How to find it" on ${k.miss === 1 ? 'that question' : 'those questions'} below, then practice a passage.</li>`).join('')}</ol><p>Your next test will mix in some of these skills along with new ones.</p></div>` : ''}`;
   }
   function saveProgress() {
     if (!FULL || finished || !qs.length || store.get(DONE).t === startedAt) return;
@@ -325,7 +325,7 @@
     const s = st[idx], q = qs[idx];
     grade(idx); if (!s.correct) proof = findProof(q); if (proof) curPassage = proof.passage;
     render();
-    FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' ' + answerLines(q).join('. ').replace(/ — /g, ', ').replace(/ → /g, ' goes with ') + '.');
+    FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' ' + answerLines(q).join('. ').replace(/ — /g, ', ').replace(/[.!?]? → /g, ' goes with ') + '.');
     if (!s.correct && proof) { const el = document.querySelector('#passage [data-proof]'); const box = $('passage'); if (el && box) box.scrollTo({ top: el.offsetTop - 80 }); }
   }
 

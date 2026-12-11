@@ -2,9 +2,10 @@
  * 36 questions over 6 passage sets, in the state's published shares by reporting category:
  *   Reading Prose and Poetry 25-35%, Reading Informational Text 25-35%,
  *   Reading Across Genres and Vocabulary 35-50%.
- * Sets the child has not seen come first, and skills missed on an earlier test are brought back. */
+ * Sets the child has not seen come first. Each new test is a mix: mostly new material, with some of
+ * the skills missed on an earlier test (owner, 2026-12-11: a mix, not a retest of what was missed). */
 (function (global) {
-  var TOTAL = 36, TARGET = { PP: 11, IN: 11, AG: 14 }, PER_FILE = 2, SET_MIN = 4, SET_MAX = 8, MIN_SKILLS = 10, SKILL_MAX = 5;
+  var TOTAL = 36, TARGET = { PP: 11, IN: 11, AG: 14 }, PER_FILE = 2, SET_MIN = 4, SET_MAX = 8, MIN_SKILLS = 10, SKILL_MAX = 5, DUE_MAX = 9; // about one question in four may be on a skill missed before
   var NAMES = {
     'ELA.6.R.1.1': 'Plot, setting and characters', 'ELA.6.R.1.2': 'Theme', 'ELA.6.R.1.3': 'Point of view', 'ELA.6.R.1.4': 'Poetry forms',
     'ELA.6.R.2.1': 'Text structure and features', 'ELA.6.R.2.2': 'Central idea', 'ELA.6.R.2.3': "Author's purpose", 'ELA.6.R.2.4': 'Arguments and claims',
@@ -19,15 +20,15 @@
   function build(files, seen, due, rnd) {
     rnd = rnd || Math.random; seen = seen || {}; due = due || {};
     for (var attempt = 0; attempt < 400; attempt++) {
-      var sets = [];
-      files.forEach(function (f) {
+      var sets = [], pull = Math.floor(rnd() * files.length); // only one file pulls in a set with a missed skill; the rest stay new
+      files.forEach(function (f, fi) {
         var all = (f.sets || []).filter(function (s) { return s.questions && s.questions.length >= SET_MIN; });
         var fresh = shuffle(all.filter(function (s) { return !seen[s.id]; }), rnd);
         var old = all.filter(function (s) { return seen[s.id]; }).sort(function (a, b) { return seen[a.id] - seen[b.id]; });
         // One set that holds an owed skill moves to the front, so the skill can come back.
         var order = fresh.concat(old), at = -1;
         order.forEach(function (s, i) { if (at < 0 && s.questions.some(function (q) { return due[q.standard]; })) at = i; });
-        if (at > 0) order.unshift(order.splice(at, 1)[0]);
+        if (at > 0 && fi === pull) order.unshift(order.splice(at, 1)[0]);
         var reach = Math.min(order.length, PER_FILE + Math.floor(attempt / 4));
         sets = sets.concat(shuffle(order.slice(0, reach), rnd).slice(0, PER_FILE));
       });
@@ -44,7 +45,7 @@
 
   // Choose questions from the six sets so each category meets its target and every set is used fairly.
   function fill(sets, due, rnd) {
-    var picked = {}, perSet = {}, stdUsed = {}, n = 0;
+    var picked = {}, perSet = {}, stdUsed = {}, n = 0, dueUsed = 0;
     sets.forEach(function (s) { perSet[s.id] = 0; });
     var order = ['PP', 'IN', 'AG'];
     for (var c = 0; c < order.length; c++) {
@@ -54,12 +55,12 @@
           if (perSet[s.id] >= SET_MAX) return;
           s.questions.forEach(function (q) {
             if (picked[q.id] || cat(q.standard) !== order[c] || (stdUsed[q.standard] || 0) >= SKILL_MAX) return;
-            var score = -10 * perSet[s.id] + (due[q.standard] && (stdUsed[q.standard] || 0) < 2 ? 6 : 0) - 3 * (stdUsed[q.standard] || 0) + rnd();
+            var score = -10 * perSet[s.id] + (due[q.standard] ? (dueUsed >= DUE_MAX ? -8 : (stdUsed[q.standard] || 0) < 2 ? 6 : 0) : 0) - 3 * (stdUsed[q.standard] || 0) + rnd();
             if (score > bestScore) { bestScore = score; best = { s: s, q: q }; }
           });
         });
         if (!best) return null;
-        picked[best.q.id] = true; perSet[best.s.id]++; stdUsed[best.q.standard] = (stdUsed[best.q.standard] || 0) + 1; n++;
+        picked[best.q.id] = true; perSet[best.s.id]++; stdUsed[best.q.standard] = (stdUsed[best.q.standard] || 0) + 1; n++; if (due[best.q.standard]) dueUsed++;
       }
     }
     if (n !== TOTAL || Object.keys(stdUsed).length < MIN_SKILLS) return null;
