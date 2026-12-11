@@ -185,3 +185,10 @@ ol.steps{margin:0 0 0 1.3em;padding:0} ol.steps li{margin-bottom:.45em;padding-l
 .todo { border:1px solid #d9e0ea; border-radius:12px; padding:14px 18px; margin:0 0 16px; background:#f7f9fc; }
 .todo h3 { margin:0 0 6px; color:var(--navy,#1f3a5f); }
 .todo ol { margin:0 0 8px 18px; padding:0; } .todo li { margin:4px 0; } .todo p { margin:0; font-size:.9em; color:#5b6776; }
+/* pictures that go with a question */
+.figwrap{margin:14px 0 6px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.figwrap svg.fig{display:block;max-width:100%;height:auto}
+.figtable{border-collapse:collapse;font-size:1.02em;background:#fff}
+.figtable caption{font-weight:700;color:var(--navy);padding-bottom:6px;text-align:left}
+.figtable th,.figtable td{border:1.5px solid var(--text);padding:8px 16px;text-align:center}
+.figtable th{background:#e8eef6;color:var(--navy)}

@@ -38,6 +38,7 @@
   <div class="top"><h1 id="title">Past tests</h1><a id="up" href="index.html">← Home</a></div>
   <div id="main"></div>
 </div>
+<script src="js/figure.js"></script>
 <script>
 /* Lets a child or parent open any finished practice or test again and look at every question:
  * what was asked, what was answered, the right answer, and how to do it. Scores are shown as percentages only. */
@@ -82,7 +83,7 @@
         const yours = blank ? 'Left blank' : String(full(q, a.selected)).split(' | ').map(esc).join('<br>');
         const right = String(full(q, a.correct)).split(' | ').map(esc).join('<br>');
         const steps = q && q.steps && q.steps.length ? `<details><summary>How to do it</summary><ol>${q.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol></details>` : q && q.explanation ? `<details><summary>Why</summary><p style="margin-top:8px">${esc(q.explanation)}</p></details>` : '';
-        return `<div class="q${a.isCorrect ? '' : ' no'}"><h3>Question ${i + 1} · ${a.isCorrect ? 'Right' : blank ? 'Left blank' : 'Missed'}</h3><div class="text">${esc(a.questionText || (q && q.question) || '')}</div>
+        return `<div class="q${a.isCorrect ? '' : ' no'}"><h3>Question ${i + 1} · ${a.isCorrect ? 'Right' : blank ? 'Left blank' : 'Missed'}</h3><div class="text">${esc(a.questionText || (q && q.question) || '')}</div>${q && window.FastFigure ? FastFigure.html(q.figure) : ''}
           <div class="line yours${a.isCorrect ? '' : ' bad'}"><b>Your answer:</b> ${yours}</div>${a.isCorrect ? '' : `<div class="line right"><b>Right answer:</b> ${right}</div>`}${steps}</div>`; }).join('');
     window.scrollTo(0, 0);
   }

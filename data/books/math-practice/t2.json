@@ -669,7 +669,21 @@
           "Write the integers in order from left to right: -5, -4, -3.",
           "The number between -5 and -3 is -4."
         ],
-        "check": "Check: -5 < -4 and -4 < -3."
+        "check": "Check: -5 < -4 and -4 < -3.",
+        "figure": {
+          "type": "numberline",
+          "min": -7,
+          "max": -1,
+          "step": 1,
+          "points": [
+            {
+              "at": -5
+            },
+            {
+              "at": -3
+            }
+          ]
+        }
       },
       {
         "id": "2-1-q28",
@@ -865,6 +879,17 @@
         "check": "Check: counting left from -6 gives -7, -8, ... so -8 is two steps to the left.",
         "mistakes": {
           "A": "-5 has smaller digits than -6, but that makes it closer to zero. It is to the RIGHT of -6, not the left."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -9,
+          "max": -3,
+          "step": 1,
+          "points": [
+            {
+              "at": -6
+            }
+          ]
         }
       },
       {
@@ -1218,6 +1243,20 @@
           "A": "-3.5 is halfway between -4 and -3. P is between -3 and -2.",
           "B": "2.5 has lost the negative sign. P is left of 0.",
           "C": "-2 is one end of the pair, not the middle."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -5,
+          "max": 0,
+          "step": 1,
+          "points": [
+            {
+              "at": -3
+            },
+            {
+              "at": -2
+            }
+          ]
         }
       },
       {
@@ -1606,6 +1645,20 @@
         "mistakes": {
           "B": "0.5 is on the right of 0. Q is between 0 and -1, which is on the left.",
           "C": "-1 is one end of the pair, not the middle."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -3,
+          "max": 2,
+          "step": 1,
+          "points": [
+            {
+              "at": 0
+            },
+            {
+              "at": -1
+            }
+          ]
         }
       },
       {
@@ -1825,6 +1878,14 @@
           "A": "-1/4 is the first tick left of 0, not the second.",
           "C": "-3/4 is the third tick left of 0, not the second.",
           "D": "-1 is the fourth tick left of 0, not the second."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -2,
+          "max": 1,
+          "step": 0.25,
+          "labelEvery": 4,
+          "points": []
         }
       },
       {
@@ -3322,6 +3383,18 @@
         "mistakes": {
           "A": "That is the same point. A mirror image across 0 is on the other side.",
           "C": "Added the two distances, 4.5 + 4.5. The question asks for the position, not the total."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -7,
+          "max": 7,
+          "step": 0.5,
+          "points": [
+            {
+              "at": -4.5
+            }
+          ],
+          "labelEvery": 2
         }
       },
       {
@@ -4890,6 +4963,23 @@
         "mistakes": {
           "B": "-5 comes from 7 + (-12): the minus was changed to a plus, but -12 was not changed to its opposite.",
           "D": "-19 comes from taking 7 away from -12 instead of taking -12 away from 7. In subtraction the order matters."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -15,
+          "max": 10,
+          "step": 1,
+          "points": [
+            {
+              "at": -12,
+              "label": "−12"
+            },
+            {
+              "at": 7,
+              "label": "7"
+            }
+          ],
+          "labelEvery": 5
         }
       },
       {
@@ -5364,6 +5454,23 @@
         "mistakes": {
           "A": "5 comes from 8 + (-3): the minus was changed to a plus, but -3 was not changed to its opposite.",
           "C": "-11 comes from taking 8 away from -3 instead of taking -3 away from 8. In subtraction the order matters."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -5,
+          "max": 10,
+          "step": 1,
+          "points": [
+            {
+              "at": -3,
+              "label": "−3"
+            },
+            {
+              "at": 8,
+              "label": "8"
+            }
+          ],
+          "labelEvery": 1
         }
       },
       {
@@ -5656,6 +5763,23 @@
           "B": "-11 comes from taking -4 away from -15 instead of taking -15 away from -4. In subtraction the order matters.",
           "C": "19 comes from adding the sizes 4 + 15 without thinking about the signs.",
           "D": "-19 comes from -4 + (-15): the minus was changed to a plus, but -15 was not changed to its opposite."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -18,
+          "max": -1,
+          "step": 1,
+          "points": [
+            {
+              "at": -15,
+              "label": "−15"
+            },
+            {
+              "at": -4,
+              "label": "−4"
+            }
+          ],
+          "labelEvery": 1
         }
       },
       {
@@ -9140,6 +9264,19 @@
           "B": "1 3/4 is the same spot as point A. The opposite is on the other side of 0.",
           "C": "-3 1/2 is twice as far from 0. The opposite is the same distance from 0.",
           "D": "-3/4 leaves out the whole number 1. The opposite of 1 3/4 is -1 3/4."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -4,
+          "max": 4,
+          "step": 0.25,
+          "points": [
+            {
+              "at": 1.75,
+              "label": "A"
+            }
+          ],
+          "labelEvery": 4
         }
       },
       {
@@ -9167,6 +9304,19 @@
           "A": "1.5 units is only the distance from 0 to one point. The two points are on opposite sides of 0.",
           "C": "0 is what you get by putting -1.5 and 1.5 together. The question asks how far apart the points are, which is 1.5 + 1.5.",
           "D": "A distance is never negative. The points are 3 units apart."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -4,
+          "max": 4,
+          "step": 0.5,
+          "points": [
+            {
+              "at": -1.5,
+              "label": "C"
+            }
+          ],
+          "labelEvery": 2
         }
       },
       {
@@ -9549,6 +9699,18 @@
           "B": "-1 1/2 is halfway between P and 0, not between P and Q.",
           "C": "1 1/2 is halfway between 0 and Q, not between P and Q.",
           "D": "3 is point Q itself. Halfway between -3 and 3 is the middle, not an end."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "points": [
+            {
+              "at": -3,
+              "label": "P"
+            }
+          ]
         }
       },
       {
@@ -9776,6 +9938,23 @@
           "A": "7 units is the distance between the two points. Each point is only half of that from 0.",
           "B": "0 is the point the distance is measured from. Each point is 3.5 units away from it.",
           "D": "A distance is never negative. The point at -3.5 is 3.5 units from 0."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "points": [
+            {
+              "at": -3.5,
+              "label": "−3.5"
+            },
+            {
+              "at": 3.5,
+              "label": "3.5"
+            }
+          ],
+          "labelEvery": 2
         }
       },
       {
@@ -9852,6 +10031,18 @@
         "mistakes": {
           "A": "Right of 0 is positive. This point is on the left.",
           "C": "-5/3 flips the fraction. The point is 3/5 of a unit from 0, so the number is -3/5."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -2,
+          "max": 2,
+          "step": 0.2,
+          "labelEvery": 5,
+          "points": [
+            {
+              "at": -0.6
+            }
+          ]
         }
       },
       {
@@ -9878,6 +10069,19 @@
           "A": "-2 is 1/2 unit to the left of Rosa's point, not the right.",
           "B": "1 is positive, but Sam's point is still left of 0. 1/2 unit right of -1 1/2 is -1.",
           "D": "-1/2 is the size of the move. Sam's point is found by moving 1/2 unit from -1 1/2, not from 0."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -4,
+          "max": 3,
+          "step": 0.5,
+          "points": [
+            {
+              "at": -1.5,
+              "label": "Rosa"
+            }
+          ],
+          "labelEvery": 2
         }
       },
       {

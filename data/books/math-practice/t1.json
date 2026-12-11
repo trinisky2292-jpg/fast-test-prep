@@ -5723,6 +5723,17 @@
           "B": "This multiplies 3 × 3/5. The jumps are how many 3/5 lengths fit in 3, so divide.",
           "C": "The 3 was multiplied by 5, but it must also be divided by 3.",
           "D": "Only the 3 on top was used. Each jump is 3/5, so the 5 matters too."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "points": [
+            {
+              "at": 0
+            }
+          ]
         }
       },
       {

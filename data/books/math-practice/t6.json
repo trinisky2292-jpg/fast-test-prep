@@ -76,6 +76,11 @@
           "A": "3% comes from dividing 30 by 10. Out of 100, the number stays the same.",
           "C": "70% is the part that is left over (100 - 30), not the part the question asks about.",
           "D": "300% comes from multiplying 30 by 10. Out of 100, the number stays the same."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 30,
+          "total": 100
         }
       },
       {
@@ -155,6 +160,11 @@
         "check": "Check: 55% + 45% = 100%, so the two parts make the whole.",
         "mistakes": {
           "A": "55% is the part that was given in the problem. The question asks about the other part."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 55,
+          "total": 100
         }
       },
       {
@@ -312,6 +322,11 @@
           "A": "4.1% comes from dividing 41 by 10. Out of 100, the number stays the same.",
           "B": "59% is the part that is left over (100 - 41), not the part the question asks about.",
           "D": "410% comes from multiplying 41 by 10. Out of 100, the number stays the same."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 41,
+          "total": 100
         }
       },
       {
@@ -418,6 +433,11 @@
           "A": "50% comes from multiplying 5 by 10. Out of 100, the number stays the same.",
           "B": "0.5% comes from dividing 5 by 10. Out of 100, the number stays the same.",
           "D": "95% is the part that is left over (100 - 5), not the part the question asks about."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 5,
+          "total": 100
         }
       },
       {
@@ -551,6 +571,11 @@
           "A": "6.4% comes from dividing 64 by 10. Out of 100, the number stays the same.",
           "B": "36% is the part that is left over (100 - 64), not the part the question asks about.",
           "C": "640% comes from multiplying 64 by 10. Out of 100, the number stays the same."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 64,
+          "total": 100
         }
       },
       {
@@ -603,6 +628,11 @@
         "check": "Check: 38% + 62% = 100%, so the two parts make the whole.",
         "mistakes": {
           "A": "38% is the part that was given in the problem. The question asks about the other part."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 38,
+          "total": 100
         }
       },
       {
@@ -780,6 +810,11 @@
         "check": "Check: 55% + 45% = 100%, so the two parts make the whole.",
         "mistakes": {
           "A": "55% is the part that was given in the problem. The question asks about the other part."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 55,
+          "total": 100
         }
       },
       {
@@ -832,6 +867,11 @@
           "B": "10% would mean only 10 out of 100 squares are shaded. Here all 100 are shaded.",
           "C": "1% would mean only 1 out of 100 squares are shaded. Here all 100 are shaded.",
           "D": "99% would mean only 99 out of 100 squares are shaded. Here all 100 are shaded."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 100,
+          "total": 100
         }
       },
       {
@@ -909,6 +949,11 @@
         "mistakes": {
           "A": "100% uses the number 100 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
           "C": "200% uses the whole amount 200 as the percent. A percent compares the part to the whole."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 100,
+          "total": 200
         }
       },
       {
@@ -961,6 +1006,11 @@
         "mistakes": {
           "A": "50% uses the number 50 as the percent. The whole is 200, so it has to be changed to out of 100 first.",
           "D": "75% is the percent for the 150 left over, not for the 50 the question asks about."
+        },
+        "figure": {
+          "type": "grid100",
+          "shaded": 50,
+          "total": 200
         }
       },
       {

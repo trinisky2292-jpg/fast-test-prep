@@ -4514,6 +4514,23 @@
           "A": "That starts at 4 and moves left. The start must be -4.",
           "B": "You start at -4, not 6. Start at -4 and add the move.",
           "C": "Moving to the right means adding, not subtracting."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -6,
+          "max": 8,
+          "step": 1,
+          "points": [
+            {
+              "at": -4,
+              "label": "−4"
+            },
+            {
+              "at": 6,
+              "label": "6"
+            }
+          ],
+          "labelEvery": 1
         }
       },
       {
@@ -9766,6 +9783,17 @@
           "A": "x >= 1 would be drawn with a closed circle. This graph has an open circle.",
           "B": "x < 1 would be shaded to the left. This graph is shaded to the right.",
           "D": "x <= 1 would have a closed circle and shading to the left. This graph has an open circle and shading to the right."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -3,
+          "max": 5,
+          "step": 1,
+          "ray": {
+            "from": 1,
+            "dir": "right",
+            "open": true
+          }
         }
       },
       {
@@ -9793,6 +9821,17 @@
           "B": "x < 3 would be drawn with an open circle. This graph has a closed circle.",
           "C": "x > 3 would have an open circle and shading to the right. This graph has a closed circle and shading to the left.",
           "D": "x >= 3 would be shaded to the right. This graph is shaded to the left."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -1,
+          "max": 7,
+          "step": 1,
+          "ray": {
+            "from": 3,
+            "dir": "left",
+            "open": false
+          }
         }
       },
       {
@@ -9848,6 +9887,17 @@
           "A": "x > 0 would be shaded to the right. This graph is shaded to the left.",
           "B": "x <= 0 would be drawn with a closed circle. This graph has an open circle.",
           "C": "x >= 0 would have a closed circle and shading to the right. This graph has an open circle and shading to the left."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "ray": {
+            "from": 0,
+            "dir": "left",
+            "open": true
+          }
         }
       },
       {
@@ -9906,6 +9956,17 @@
           "A": "1 is smaller than 2, but x >= 2 needs numbers that are 2 or more.",
           "B": "0 is smaller than 2, but x >= 2 needs numbers that are 2 or more.",
           "D": "-3 is smaller than 2, but x >= 2 needs numbers that are 2 or more."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -2,
+          "max": 6,
+          "step": 1,
+          "ray": {
+            "from": 2,
+            "dir": "right",
+            "open": false
+          }
         }
       },
       {
@@ -10029,6 +10090,17 @@
           "A": "x >= 5 would be drawn with a closed circle. This graph has an open circle.",
           "B": "x < 5 would be shaded to the left. This graph is shaded to the right.",
           "D": "x <= 5 would have a closed circle and shading to the left. This graph has an open circle and shading to the right."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "ray": {
+            "from": 5,
+            "dir": "right",
+            "open": true
+          }
         }
       },
       {
@@ -10056,6 +10128,17 @@
           "B": "x < 4 would be drawn with an open circle. This graph has a closed circle.",
           "C": "x > 4 would have an open circle and shading to the right. This graph has a closed circle and shading to the left.",
           "D": "x >= 4 would be shaded to the right. This graph is shaded to the left."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "ray": {
+            "from": 4,
+            "dir": "left",
+            "open": false
+          }
         }
       },
       {
@@ -10111,6 +10194,17 @@
           "B": "x > 7 would be drawn with an open circle. This graph has a closed circle.",
           "C": "x <= 7 would be shaded to the left. This graph is shaded to the right.",
           "D": "x < 7 would have an open circle and shading to the left. This graph has a closed circle and shading to the right."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 3,
+          "max": 11,
+          "step": 1,
+          "ray": {
+            "from": 7,
+            "dir": "right",
+            "open": false
+          }
         }
       },
       {
@@ -10138,6 +10232,17 @@
           "A": "x > 6 would be shaded to the right. This graph is shaded to the left.",
           "B": "x <= 6 would be drawn with a closed circle. This graph has an open circle.",
           "D": "x >= 6 would have a closed circle and shading to the right. This graph has an open circle and shading to the left."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "ray": {
+            "from": 6,
+            "dir": "left",
+            "open": true
+          }
         }
       },
       {
@@ -10357,6 +10462,17 @@
           "A": "x = 3 is not a solution. > does not include 3 itself.",
           "B": "2 is smaller than 3, but x > 3 needs numbers that are more than 3.",
           "D": "1 is smaller than 3, but x > 3 needs numbers that are more than 3."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -1,
+          "max": 7,
+          "step": 1,
+          "ray": {
+            "from": 3,
+            "dir": "right",
+            "open": true
+          }
         }
       },
       {
@@ -10384,6 +10500,17 @@
           "B": "x > 0 would have an open circle and shading to the right. This graph has a closed circle and shading to the left.",
           "C": "x < 0 would be drawn with an open circle. This graph has a closed circle.",
           "D": "x >= 0 would be shaded to the right. This graph is shaded to the left."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "ray": {
+            "from": 0,
+            "dir": "left",
+            "open": false
+          }
         }
       },
       {
@@ -10437,6 +10564,17 @@
           "A": "x = 3 IS a solution, since 3 > 2 is true. The question asks for the value that is NOT a solution.",
           "B": "x = 5 IS a solution, since 5 > 2 is true. The question asks for the value that is NOT a solution.",
           "C": "x = 10 IS a solution, since 10 > 2 is true. The question asks for the value that is NOT a solution."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -2,
+          "max": 6,
+          "step": 1,
+          "ray": {
+            "from": 2,
+            "dir": "right",
+            "open": true
+          }
         }
       },
       {
@@ -10492,6 +10630,17 @@
           "A": "4 is smaller than 6, but x >= 6 needs numbers that are 6 or more.",
           "B": "5 is smaller than 6, but x >= 6 needs numbers that are 6 or more.",
           "D": "0 is smaller than 6, but x >= 6 needs numbers that are 6 or more."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "ray": {
+            "from": 6,
+            "dir": "right",
+            "open": false
+          }
         }
       },
       {
@@ -10543,6 +10692,17 @@
           "A": "x <= 4 would be drawn with a closed circle. This graph has an open circle.",
           "B": "x > 4 would be shaded to the right. This graph is shaded to the left.",
           "C": "x >= 4 would have a closed circle and shading to the right. This graph has an open circle and shading to the left."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "ray": {
+            "from": 4,
+            "dir": "left",
+            "open": true
+          }
         }
       },
       {
@@ -10624,6 +10784,17 @@
           "A": "x = 1 IS a solution, since 1 >= 1 is true. The question asks for the value that is NOT a solution.",
           "C": "x = 3 IS a solution, since 3 >= 1 is true. The question asks for the value that is NOT a solution.",
           "D": "x = 5 IS a solution, since 5 >= 1 is true. The question asks for the value that is NOT a solution."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -3,
+          "max": 5,
+          "step": 1,
+          "ray": {
+            "from": 1,
+            "dir": "right",
+            "open": false
+          }
         }
       },
       {
@@ -10677,6 +10848,17 @@
           "A": "x < 9 would be drawn with an open circle. This graph has a closed circle.",
           "B": "x >= 9 would be shaded to the right. This graph is shaded to the left.",
           "D": "x > 9 would have an open circle and shading to the right. This graph has a closed circle and shading to the left."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 5,
+          "max": 13,
+          "step": 1,
+          "ray": {
+            "from": 9,
+            "dir": "left",
+            "open": false
+          }
         }
       },
       {
@@ -10760,6 +10942,17 @@
           "A": "A closed circle means -5 is included, so the symbol needs the line under it.",
           "C": "The circle is at -5, not 5.",
           "D": "Shading to the left means smaller numbers, not bigger."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -9,
+          "max": -1,
+          "step": 1,
+          "ray": {
+            "from": -5,
+            "dir": "left",
+            "open": false
+          }
         }
       },
       {
@@ -10867,6 +11060,17 @@
         "mistakes": {
           "A": "6 counts only 0 through 5. The graph also covers -2 and -1.",
           "B": "The circle at -2 is closed, so -2 itself is shaded. Count it too."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "ray": {
+            "from": -2,
+            "dir": "right",
+            "open": false
+          }
         }
       },
       {
@@ -11076,6 +11280,17 @@
         "mistakes": {
           "B": "Fewer than 7 would shade to the left of 7.",
           "D": "More than 7 would have an open circle, since exactly 7 would not count."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 3,
+          "max": 11,
+          "step": 1,
+          "ray": {
+            "from": 7,
+            "dir": "right",
+            "open": false
+          }
         }
       },
       {
@@ -11157,6 +11372,17 @@
           "A": "A closed circle includes -4, so the symbol needs the line under it.",
           "B": "The circle is at -4, not 4.",
           "C": "Shading to the right means bigger numbers, so the symbol is >=."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": -8,
+          "max": 0,
+          "step": 1,
+          "ray": {
+            "from": -4,
+            "dir": "right",
+            "open": false
+          }
         }
       },
       {
@@ -11184,6 +11410,19 @@
           "B": "The circle is at 1 1/2, not 1/2.",
           "C": "Shading to the right means bigger numbers, so the symbol is >=.",
           "D": "A closed circle includes 1 1/2, so the symbol needs the line under it."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 0,
+          "max": 4,
+          "step": 0.5,
+          "ray": {
+            "from": 1.5,
+            "dir": "right",
+            "open": false
+          },
+          "fractions": true,
+          "labelEvery": 1
         }
       },
       {
@@ -11236,6 +11475,17 @@
         "mistakes": {
           "A": "9 is equal to 9, not greater. The reason is that < does not allow equal.",
           "C": "The shading for x < 9 goes to the left, and 9 is not shaded for another reason."
+        },
+        "figure": {
+          "type": "numberline",
+          "min": 5,
+          "max": 13,
+          "step": 1,
+          "ray": {
+            "from": 9,
+            "dir": "left",
+            "open": true
+          }
         }
       }
     ]

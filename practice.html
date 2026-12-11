@@ -27,6 +27,7 @@
 <div class="panel notes hidden" id="notes"><h4>Notes <button data-close="notes">✕</button></h4><textarea id="notetext" placeholder="Work it out here…"></textarea></div>
 <div class="modal hidden" id="modal"><div class="in"><p id="modaltext"></p><button class="btn" id="modalok">OK</button></div></div>
 
+<script src="js/figure.js"></script>
 <script src="js/savescore.js"></script>
 <script src="js/speak.js"></script>
 <script src="js/celebrate.js"></script>
@@ -157,7 +158,7 @@
       : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
     $('main').innerHTML = `<div class="card">
       <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Math</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span><span class="chip">${esc(FULL ? 'Full practice test' : lesson.title)}</span></div>
-      <div class="qtext">${esc(q.question)}</div>${body}${fb}
+      <div class="qtext">${esc(q.question)}</div>${FastFigure.html(q.figure)}${body}${fb}
       <div class="actions">${another || `<span class="hint">${strikeOn && q._type !== 'type' ? 'Cross out is on: tap a choice to rule it out.' : ''}</span>`}${primary}</div></div>`;
     renderBar();
   }
@@ -189,7 +190,7 @@
     const rows = qs.map((q, i) => {
       const s = st[i];
       const yours = q._type === 'type' ? esc(s.typed || '(blank)') : (s.pick ? `${s.pick} — ${esc(q.choices[s.pick])}` : '(blank)');
-      return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}</div>
+      return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}</div>${FastFigure.html(q.figure)}
         <span class="tag ${s.correct ? 'ok' : 'no'}">${s.correct ? 'Correct' : 'Missed'}</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span>
         <div class="yours">Your answer: ${yours}</div>${helpHtml(q, false, s)}</div>`;
     }).join('');

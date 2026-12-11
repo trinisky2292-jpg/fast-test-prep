@@ -1296,7 +1296,28 @@
           "So the missing number is 21."
         ],
         "check": "Check: multiply across. 2 × 21 = 42 and 7 × 6 = 42, which match.",
-        "mistakes": {}
+        "mistakes": {},
+        "figure": {
+          "type": "table",
+          "columns": [
+            "First number",
+            "Second number"
+          ],
+          "rows": [
+            [
+              "2",
+              "7"
+            ],
+            [
+              "4",
+              "14"
+            ],
+            [
+              "6",
+              "?"
+            ]
+          ]
+        }
       },
       {
         "id": "5-2-q9",
@@ -1922,6 +1943,23 @@
         "check": "Check: multiply across. 3 × 20 = 60 and 5 × 12 = 60, which match.",
         "mistakes": {
           "D": "12 is the number already written in the second ratio. The blank is a different number."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "First number",
+            "Second number"
+          ],
+          "rows": [
+            [
+              "3",
+              "5"
+            ],
+            [
+              "12",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -1947,6 +1985,23 @@
         "check": "Check: multiply across. 2 × 35 = 70 and 7 × 10 = 70, which match.",
         "mistakes": {
           "C": "10 is the number already written in the second ratio. The blank is a different number."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "First number",
+            "Second number"
+          ],
+          "rows": [
+            [
+              "2",
+              "7"
+            ],
+            [
+              "10",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -2384,6 +2439,23 @@
           "A": "2:3 matches 4:6 (both numbers × 2), so it is not the odd one out.",
           "B": "4:6 matches 2:3 (both numbers × 2), so it is not the odd one out.",
           "C": "6:8 does not match: 2 × 3 = 6 but 3 × 3 = 9, not 8."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Ratio"
+          ],
+          "rows": [
+            [
+              "2:3"
+            ],
+            [
+              "4:6"
+            ],
+            [
+              "6:8"
+            ]
+          ]
         }
       },
       {
@@ -2707,6 +2779,23 @@
           "A": "2:3 matches 4:6 (both numbers × 2), so it is not the odd one out.",
           "B": "4:6 matches 2:3 (both numbers × 2), so it is not the odd one out.",
           "D": "6:8 does not match: 2 × 3 = 6 but 3 × 3 = 9, not 8."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Ratio"
+          ],
+          "rows": [
+            [
+              "2:3"
+            ],
+            [
+              "4:6"
+            ],
+            [
+              "6:8"
+            ]
+          ]
         }
       },
       {
@@ -2734,6 +2823,23 @@
           "A": "3:5 matches 6:10 (both numbers × 2), so it is not the odd one out.",
           "C": "6:10 matches 3:5 (both numbers × 2), so it is not the odd one out.",
           "D": "9:14 does not match: 3 × 3 = 9 but 5 × 3 = 15, not 14."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Ratio"
+          ],
+          "rows": [
+            [
+              "3:5"
+            ],
+            [
+              "6:10"
+            ],
+            [
+              "9:14"
+            ]
+          ]
         }
       },
       {
@@ -3163,6 +3269,23 @@
           "A": "That adds 10 to the brownie number because 10 was added to the cookie number. A ratio table multiplies or divides instead.",
           "B": "15 is the number already written in Row 2. The blank is in the other column.",
           "D": "That multiplies 15 by 2. Row 1 was multiplied by 15 ÷ 5 = 3, so the brownies are 2 × 3."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Cookies",
+            "Brownies"
+          ],
+          "rows": [
+            [
+              "5",
+              "2"
+            ],
+            [
+              "15",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3189,6 +3312,27 @@
         "mistakes": {
           "B": "That has an extra zero. 8 × 3 = 24.",
           "C": "That adds 3 to 8. Each yard is worth 3 feet, so multiply."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Yards",
+            "Feet"
+          ],
+          "rows": [
+            [
+              "1",
+              "3"
+            ],
+            [
+              "2",
+              "6"
+            ],
+            [
+              "3",
+              "9"
+            ]
+          ]
         }
       },
       {
@@ -3215,6 +3359,23 @@
         "mistakes": {
           "A": "That adds 12 to the nuts number because 12 was added to the oats number. A ratio table multiplies or divides instead.",
           "D": "18 is the number already written in Row 2. The blank is in the other column."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Oats (cups)",
+            "Nuts (cups)"
+          ],
+          "rows": [
+            [
+              "6",
+              "5"
+            ],
+            [
+              "18",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3242,6 +3403,26 @@
           "A": "9 is the number already given in Row 2. The question asks about blue paint.",
           "B": "That is the new color amount for Row 2. The question asks for blue paint.",
           "C": "That adds 6 to the blue paint number because 6 was added to the yellow paint number. A ratio table multiplies or divides instead."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Yellow paint (ounces)",
+            "Blue paint (ounces)",
+            "New color (ounces)"
+          ],
+          "rows": [
+            [
+              "3",
+              "2",
+              "5"
+            ],
+            [
+              "9",
+              "?",
+              "15"
+            ]
+          ]
         }
       },
       {
@@ -3269,6 +3450,23 @@
           "A": "That is how much the lemon juice amount went up (20 - 4). A ratio table grows by multiplying, not adding.",
           "B": "That is how much the water amount went up (45 - 9). A ratio table grows by multiplying, not adding.",
           "D": "20 is the lemon juice amount in Row 2 itself, not the number it was multiplied by."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Lemon juice (cups)",
+            "Water (cups)"
+          ],
+          "rows": [
+            [
+              "4",
+              "9"
+            ],
+            [
+              "20",
+              "45"
+            ]
+          ]
         }
       },
       {
@@ -3321,6 +3519,23 @@
         "check": "Check: multiply across. 2.5 × 16 = 40 and 4 × 10 = 40, which match.",
         "mistakes": {
           "C": "10 is the number already written in Row 2. The blank is in the other column."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Blue paint (ounces)",
+            "White paint (ounces)"
+          ],
+          "rows": [
+            [
+              "2.5",
+              "4"
+            ],
+            [
+              "10",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3348,6 +3563,27 @@
           "B": "That subtracts 2 from 14. Each pint is worth 2 cups, so divide.",
           "C": "That has an extra zero. 14 ÷ 2 = 7.",
           "D": "That multiplies 14 by 2. Going to the bigger unit gives a smaller number, so divide."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Cups",
+            "Pints"
+          ],
+          "rows": [
+            [
+              "2",
+              "1"
+            ],
+            [
+              "4",
+              "2"
+            ],
+            [
+              "6",
+              "3"
+            ]
+          ]
         }
       },
       {
@@ -3375,6 +3611,26 @@
           "A": "10:15 does fit. Divide both numbers by 5 to get 2:3.",
           "B": "14:21 does fit. Divide both numbers by 7 to get 2:3.",
           "C": "4:6 does fit. Divide both numbers by 2 to get 2:3."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Ratio"
+          ],
+          "rows": [
+            [
+              "4:6"
+            ],
+            [
+              "10:15"
+            ],
+            [
+              "14:21"
+            ],
+            [
+              "18:28"
+            ]
+          ]
         }
       },
       {
@@ -3401,6 +3657,26 @@
         "mistakes": {
           "B": "8 is the number the row was multiplied by. Grape juice is 3 × 8.",
           "D": "That is the sparkling water amount for Row 2, not grape juice."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Grape juice (cups)",
+            "Sparkling water (cups)",
+            "Fizz (cups)"
+          ],
+          "rows": [
+            [
+              "3",
+              "2",
+              "5"
+            ],
+            [
+              "?",
+              "?",
+              "40"
+            ]
+          ]
         }
       },
       {
@@ -3428,6 +3704,23 @@
           "B": "5 is the number already written in Row 2. The blank is in the other column.",
           "C": "8 is the cocoa mix number in Row 1. Row 2 is smaller, so the number must be divided.",
           "D": "4 is the number the row was divided by (20 ÷ 5 = 4). The cocoa mix number is 8 ÷ 4."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Milk (cups)",
+            "Cocoa mix (cups)"
+          ],
+          "rows": [
+            [
+              "20",
+              "8"
+            ],
+            [
+              "5",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3455,6 +3748,26 @@
           "A": "16 is the number of tulips in Row 2, not daisies.",
           "C": "4 is the number the row was multiplied by. The daisy number is 5 × 4.",
           "D": "That adds 27 to the daisy number because 27 was added to the whole (9 to 36). A ratio table multiplies instead."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Tulips",
+            "Daisies",
+            "All flowers"
+          ],
+          "rows": [
+            [
+              "4",
+              "5",
+              "9"
+            ],
+            [
+              "?",
+              "?",
+              "36"
+            ]
+          ]
         }
       },
       {
@@ -3481,6 +3794,27 @@
         "mistakes": {
           "A": "That adds 4 to 7. Each gallon is worth 4 quarts, so multiply.",
           "B": "That divides 7 by 4. Going to the smaller unit gives a bigger number, so multiply."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Gallons",
+            "Quarts"
+          ],
+          "rows": [
+            [
+              "1",
+              "4"
+            ],
+            [
+              "2",
+              "8"
+            ],
+            [
+              "3",
+              "12"
+            ]
+          ]
         }
       },
       {
@@ -3509,6 +3843,27 @@
           "A": "The first number comes from adding 4 to 7 instead of multiplying. The second number is right.",
           "C": "The two numbers are right, but they are in the wrong order. Row 2 comes first.",
           "D": "The second number comes from adding 16 to 7 instead of multiplying. The first number is right."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Sand (buckets)",
+            "Soil (buckets)"
+          ],
+          "rows": [
+            [
+              "4",
+              "7"
+            ],
+            [
+              "8",
+              "?"
+            ],
+            [
+              "20",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3536,6 +3891,26 @@
           "B": "That is the red paint amount for Row 2. The question asks for pink paint.",
           "C": "That adds 9 to the pink paint number because 9 was added to the white paint number. A ratio table multiplies or divides instead.",
           "D": "12 is the number already given in Row 2. The question asks about pink paint."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Red paint (ounces)",
+            "White paint (ounces)",
+            "Pink paint (ounces)"
+          ],
+          "rows": [
+            [
+              "2",
+              "3",
+              "5"
+            ],
+            [
+              "?",
+              "12",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3562,6 +3937,27 @@
         "mistakes": {
           "B": "That adds 9 to the nuts number because 9 was added to the raisins number. A ratio table multiplies or divides instead.",
           "C": "12 is the number already written in Row 3. The blank is in the other column."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Nuts (cups)",
+            "Raisins (cups)"
+          ],
+          "rows": [
+            [
+              "5",
+              "3"
+            ],
+            [
+              "10",
+              "6"
+            ],
+            [
+              "?",
+              "12"
+            ]
+          ]
         }
       },
       {
@@ -3590,6 +3986,27 @@
           "A": "The second number comes from adding 24 to 4 instead of multiplying. The first number is right.",
           "B": "The first number comes from adding 8 to 6 instead of multiplying. The second number is right.",
           "D": "The two numbers are right, but they are in the wrong order. Row 2 comes first."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Juice (cups)",
+            "Soda (cups)"
+          ],
+          "rows": [
+            [
+              "4",
+              "6"
+            ],
+            [
+              "12",
+              "?"
+            ],
+            [
+              "?",
+              "30"
+            ]
+          ]
         }
       },
       {
@@ -3617,6 +4034,20 @@
           "A": "That adds 3 to both numbers of the last row. A ratio table multiplies, so the ratio changes.",
           "C": "Only the first number was changed. The second number must change by the same multiplier.",
           "D": "The numbers are in the wrong order. In every row the first number goes with 3 and the second goes with 7, so it must be 9:21."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Ratio"
+          ],
+          "rows": [
+            [
+              "3:7"
+            ],
+            [
+              "6:14"
+            ]
+          ]
         }
       },
       {
@@ -3643,6 +4074,27 @@
         "mistakes": {
           "B": "That adds 1,000 to 6. Each liter is worth 1,000 milliliters, so multiply.",
           "D": "That has an extra zero. 6 × 1,000 = 6,000."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Liters",
+            "Milliliters"
+          ],
+          "rows": [
+            [
+              "1",
+              "1,000"
+            ],
+            [
+              "2",
+              "2,000"
+            ],
+            [
+              "3",
+              "3,000"
+            ]
+          ]
         }
       },
       {
@@ -3669,6 +4121,23 @@
         "mistakes": {
           "A": "That adds 2 to 21 because 2 is the gap between 5 and 3. A ratio table scales by multiplying, not adding.",
           "B": "That multiplies 21 by 5 but forgets to divide by 3."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Red paint (ounces)",
+            "White paint (ounces)"
+          ],
+          "rows": [
+            [
+              "3",
+              "5"
+            ],
+            [
+              "21",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3696,6 +4165,26 @@
           "A": "21 is the number already given in Row 2. The question asks about juice.",
           "B": "That adds 14 to the juice number because 14 was added to the punch number. A ratio table multiplies or divides instead.",
           "D": "That is the soda amount for Row 2. The question asks for juice."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Juice (cups)",
+            "Soda (cups)",
+            "Punch (cups)"
+          ],
+          "rows": [
+            [
+              "4",
+              "3",
+              "7"
+            ],
+            [
+              "?",
+              "?",
+              "21"
+            ]
+          ]
         }
       },
       {
@@ -3722,6 +4211,23 @@
         "mistakes": {
           "C": "That adds 6 to the water number because 6 was added to the lemon juice number. A ratio table multiplies or divides instead.",
           "D": "8 is the number already written in Row 2. The blank is in the other column."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Lemon juice (cups)",
+            "Water (cups)"
+          ],
+          "rows": [
+            [
+              "2",
+              "7"
+            ],
+            [
+              "8",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3748,6 +4254,23 @@
         "mistakes": {
           "B": "That is how much the white paint amount went up (12 - 3). A ratio table grows by multiplying, not adding.",
           "C": "10 is the blue paint amount in Row 2 itself, not the number it was multiplied by."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Blue paint (ounces)",
+            "White paint (ounces)"
+          ],
+          "rows": [
+            [
+              "2.5",
+              "3"
+            ],
+            [
+              "10",
+              "12"
+            ]
+          ]
         }
       },
       {
@@ -3774,6 +4297,26 @@
         "mistakes": {
           "A": "That is the sand amount for Row 2, not cement.",
           "D": "36 is the mix amount already written in Row 2. The question asks for cement."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Sand (buckets)",
+            "Cement (buckets)",
+            "Mix (buckets)"
+          ],
+          "rows": [
+            [
+              "3",
+              "1",
+              "4"
+            ],
+            [
+              "?",
+              "?",
+              "36"
+            ]
+          ]
         }
       },
       {
@@ -3800,6 +4343,23 @@
         "mistakes": {
           "A": "That adds 9 to the pay number because 9 was added to the time number. A ratio table multiplies or divides instead.",
           "C": "12 is the number already written in Row 2. The blank is in the other column."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Time (hours)",
+            "Pay (dollars)"
+          ],
+          "rows": [
+            [
+              "3",
+              "42"
+            ],
+            [
+              "12",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3827,6 +4387,36 @@
           "A": "4 + 6 = 10, and the parts match the pattern of the other fitting rows, so this row fits.",
           "B": "12 + 18 = 30, and the parts match the pattern of the other fitting rows, so this row fits.",
           "D": "6 + 9 = 15, and the parts match the pattern of the other fitting rows, so this row fits."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Part",
+            "Part",
+            "Whole"
+          ],
+          "rows": [
+            [
+              "4",
+              "6",
+              "10"
+            ],
+            [
+              "6",
+              "9",
+              "15"
+            ],
+            [
+              "10",
+              "15",
+              "26"
+            ],
+            [
+              "12",
+              "18",
+              "30"
+            ]
+          ]
         }
       },
       {
@@ -3854,6 +4444,23 @@
           "B": "Only the pencil number was changed. The eraser number must change by the same multiplier.",
           "C": "The numbers are in the wrong order. In every row the pencils go with 5 and the erasers go with 4, so it must be 25 pencils and 20 erasers.",
           "D": "That adds 5 to both numbers of Row 2. A ratio table multiplies, so the ratio changes."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Pencils",
+            "Erasers"
+          ],
+          "rows": [
+            [
+              "5",
+              "4"
+            ],
+            [
+              "15",
+              "12"
+            ]
+          ]
         }
       },
       {
@@ -3879,6 +4486,27 @@
         "check": "Check: divide back. 42 ÷ 12 = 3.5.",
         "mistakes": {
           "A": "That has an extra zero. 3.5 × 12 = 42."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Feet",
+            "Inches"
+          ],
+          "rows": [
+            [
+              "1",
+              "12"
+            ],
+            [
+              "2",
+              "24"
+            ],
+            [
+              "3",
+              "36"
+            ]
+          ]
         }
       },
       {
@@ -3933,6 +4561,26 @@
           "A": "That adds 27 to the juice number because 27 was added to the punch number. A ratio table multiplies or divides instead.",
           "B": "That is the soda amount for Row 2. The question asks for juice.",
           "D": "36 is the number already given in Row 2. The question asks about juice."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Juice (cups)",
+            "Soda (cups)",
+            "Punch (cups)"
+          ],
+          "rows": [
+            [
+              "5",
+              "4",
+              "9"
+            ],
+            [
+              "?",
+              "?",
+              "36"
+            ]
+          ]
         }
       },
       {
@@ -3959,6 +4607,26 @@
         "mistakes": {
           "A": "15 is only the amount of popcorn in Row 2. The question asks for all of the party mix.",
           "D": "That multiplies 10 by 5, the whole in Row 1, but forgets to divide by 2."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Pretzels (cups)",
+            "Popcorn (cups)",
+            "Party mix (cups)"
+          ],
+          "rows": [
+            [
+              "2",
+              "3",
+              "5"
+            ],
+            [
+              "10",
+              "?",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -3987,6 +4655,27 @@
           "A": "The two numbers are right, but they are in the wrong order. Row 2 comes first.",
           "B": "The first number comes from taking 3 away from 10, because the blue paint went down by 3 (6 to 3). A ratio table divides instead. The second number is right.",
           "C": "The second number comes from adding 30 to 6 instead of multiplying. The first number is right."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Blue paint (ounces)",
+            "White paint (ounces)"
+          ],
+          "rows": [
+            [
+              "6",
+              "10"
+            ],
+            [
+              "3",
+              "?"
+            ],
+            [
+              "?",
+              "40"
+            ]
+          ]
         }
       },
       {
@@ -4014,6 +4703,27 @@
           "A": "That adds 4 to 60. Each hour is worth 60 minutes, so multiply.",
           "C": "That divides 60 by 4. Going to the smaller unit gives a bigger number, so multiply.",
           "D": "That multiplies 4 by 600. Each hour is 60 minutes, not 600."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Hours",
+            "Minutes"
+          ],
+          "rows": [
+            [
+              "1",
+              "60"
+            ],
+            [
+              "2",
+              "120"
+            ],
+            [
+              "3",
+              "180"
+            ]
+          ]
         }
       },
       {
@@ -4041,6 +4751,23 @@
           "A": "That adds 4 to the heart number because 4 was added to the star number. A ratio table multiplies or divides instead.",
           "B": "That adds 10, the star number in Row 2, to the heart number in Row 1. A ratio table multiplies or divides instead.",
           "D": "10 is the number already written in Row 2. The blank is in the other column."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Stars",
+            "Hearts"
+          ],
+          "rows": [
+            [
+              "6",
+              "9"
+            ],
+            [
+              "10",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -4068,6 +4795,26 @@
           "B": "That is the nuts amount for Row 2. The question asks for trail mix.",
           "C": "That adds 10 to the trail mix number because 10 was added to the raisins number. A ratio table multiplies or divides instead.",
           "D": "15 is the number already given in Row 2. The question asks about trail mix."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Nuts (cups)",
+            "Raisins (cups)",
+            "Trail mix (cups)"
+          ],
+          "rows": [
+            [
+              "3",
+              "5",
+              "8"
+            ],
+            [
+              "?",
+              "15",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -4094,6 +4841,20 @@
         "mistakes": {
           "B": "7 is the number of boxes. The question asks how much one box holds.",
           "C": "That shares 56 among only the 2 cleaner boxes. All 7 boxes hold the 56 liters."
+        },
+        "figure": {
+          "type": "tape",
+          "parts": [
+            {
+              "label": "Cleaner",
+              "units": 2
+            },
+            {
+              "label": "Water",
+              "units": 5
+            }
+          ],
+          "total": "56 liters"
         }
       },
       {
@@ -4120,6 +4881,23 @@
         "mistakes": {
           "C": "That adds 12 to the gravel number because 12 was added to the sand number. A ratio table multiplies or divides instead.",
           "D": "14 is the number already written in Row 2. The blank is in the other column."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Gravel (buckets)",
+            "Sand (buckets)"
+          ],
+          "rows": [
+            [
+              "3",
+              "2"
+            ],
+            [
+              "?",
+              "14"
+            ]
+          ]
         }
       },
       {
@@ -4147,6 +4925,27 @@
           "A": "That multiplies 450 by 100. Going to the bigger unit gives a smaller number, so divide.",
           "B": "That divides by 10 instead of 100. 450 ÷ 100 = 4.5.",
           "D": "That subtracts 100 from 450. Each meter is worth 100 centimeters, so divide."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Centimeters",
+            "Meters"
+          ],
+          "rows": [
+            [
+              "100",
+              "1"
+            ],
+            [
+              "200",
+              "2"
+            ],
+            [
+              "300",
+              "3"
+            ]
+          ]
         }
       },
       {
@@ -4174,6 +4973,23 @@
           "B": "That is how much the tomato amount went up (12 - 3). A ratio table grows by multiplying, not adding.",
           "C": "12 is the tomato amount in Row 2 itself, not the number it was multiplied by.",
           "D": "That is how much the basil amount went up (32 - 8). A ratio table grows by multiplying, not adding."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Tomato (plants)",
+            "Basil (plants)"
+          ],
+          "rows": [
+            [
+              "3",
+              "8"
+            ],
+            [
+              "12",
+              "32"
+            ]
+          ]
         }
       },
       {
@@ -4201,6 +5017,23 @@
           "A": "That multiplies 36 by 2 but forgets to divide by 9.",
           "B": "That uses the ratio upside down. It finds the water for 36 cups of concentrate.",
           "C": "That takes away 7 because Row 1 has 7 fewer cups of concentrate than water. A ratio table scales by multiplying, not subtracting."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Orange concentrate (cups)",
+            "Water (cups)"
+          ],
+          "rows": [
+            [
+              "2",
+              "9"
+            ],
+            [
+              "?",
+              "36"
+            ]
+          ]
         }
       },
       {
@@ -4228,6 +5061,26 @@
           "A": "That adds 9 to the yellow paint number because 9 was added to the blue paint number. A ratio table multiplies or divides instead.",
           "B": "12 is the number already given in Row 2. The question asks about yellow paint.",
           "D": "That is the new color amount for Row 2. The question asks for yellow paint."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Yellow paint (ounces)",
+            "Blue paint (ounces)",
+            "New color (ounces)"
+          ],
+          "rows": [
+            [
+              "2",
+              "3",
+              "5"
+            ],
+            [
+              "?",
+              "12",
+              "20"
+            ]
+          ]
         }
       },
       {
@@ -4255,6 +5108,26 @@
           "B": "That is the soda amount for Row 2. The question asks for punch.",
           "C": "That adds 15 to the punch number because 15 was added to the juice number. A ratio table multiplies or divides instead.",
           "D": "18 is the number already given in Row 2. The question asks about punch."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Juice (cups)",
+            "Soda (cups)",
+            "Punch (cups)"
+          ],
+          "rows": [
+            [
+              "3",
+              "2",
+              "5"
+            ],
+            [
+              "18",
+              "12",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -4282,6 +5155,26 @@
           "A": "28 is the number already given in Row 2. The question asks about cement.",
           "C": "That adds 21 to the cement number because 21 was added to the concrete mix number. A ratio table multiplies or divides instead.",
           "D": "That is the sand amount for Row 2. The question asks for cement."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Cement (buckets)",
+            "Sand (buckets)",
+            "Concrete mix (buckets)"
+          ],
+          "rows": [
+            [
+              "2",
+              "5",
+              "7"
+            ],
+            [
+              "?",
+              "20",
+              "28"
+            ]
+          ]
         }
       },
       {
@@ -4309,6 +5202,26 @@
           "A": "That is the trail mix amount for Row 2. The question asks for nuts.",
           "C": "18 is the number already given in Row 2. The question asks about nuts.",
           "D": "That adds 15 to the nuts number because 15 was added to the raisins number. A ratio table multiplies or divides instead."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Nuts (cups)",
+            "Raisins (cups)",
+            "Trail mix (cups)"
+          ],
+          "rows": [
+            [
+              "4",
+              "3",
+              "7"
+            ],
+            [
+              "?",
+              "18",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -4336,6 +5249,26 @@
           "B": "That is the water amount for Row 2. The question asks for cleaner.",
           "C": "35 is the number already given in Row 2. The question asks about cleaner.",
           "D": "That adds 30 to the cleaner number because 30 was added to the finished solution number. A ratio table multiplies or divides instead."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Cleaner (liters)",
+            "Water (liters)",
+            "Finished solution (liters)"
+          ],
+          "rows": [
+            [
+              "1",
+              "4",
+              "5"
+            ],
+            [
+              "?",
+              "?",
+              "35"
+            ]
+          ]
         }
       },
       {
@@ -4363,6 +5296,26 @@
           "A": "That is the new color amount for Row 2. The question asks for blue paint.",
           "B": "10 is the number already given in Row 2. The question asks about blue paint.",
           "C": "That adds 7.5 to the blue paint number because 7.5 was added to the yellow paint number. A ratio table multiplies or divides instead."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Yellow paint (ounces)",
+            "Blue paint (ounces)",
+            "New color (ounces)"
+          ],
+          "rows": [
+            [
+              "2.5",
+              "1.5",
+              "4"
+            ],
+            [
+              "10",
+              "?",
+              "16"
+            ]
+          ]
         }
       },
       {
@@ -4390,6 +5343,26 @@
           "A": "That divides the whole, 48, by 3 only. Row 1 was multiplied by 48 ÷ 8 = 6.",
           "B": "That is the white paint amount for Row 2, not red paint.",
           "D": "6 is the number the row was multiplied by. Red paint is 3 × 6."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Red paint (ounces)",
+            "White paint (ounces)",
+            "Pink paint (ounces)"
+          ],
+          "rows": [
+            [
+              "3",
+              "5",
+              "8"
+            ],
+            [
+              "?",
+              "?",
+              "48"
+            ]
+          ]
         }
       },
       {
@@ -4416,6 +5389,26 @@
         "mistakes": {
           "B": "That is the strawberry amount for Row 2, not yogurt.",
           "C": "7 is the number the row was multiplied by. Yogurt is 3 × 7."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Strawberries (cups)",
+            "Yogurt (cups)",
+            "Smoothie (cups)"
+          ],
+          "rows": [
+            [
+              "2",
+              "3",
+              "5"
+            ],
+            [
+              "?",
+              "?",
+              "35"
+            ]
+          ]
         }
       },
       {
@@ -4443,6 +5436,26 @@
           "A": "Both numbers come from adding 9 instead of multiplying, because 9 was added to the tomato number (8 + 9 and 14 + 9).",
           "C": "The two numbers are right, but they are in the wrong order. Cream comes first.",
           "D": "The second number comes from adding 15 to 14 instead of multiplying. The first number is right."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Tomatoes (cups)",
+            "Cream (cups)",
+            "Sauce (cups)"
+          ],
+          "rows": [
+            [
+              "6",
+              "8",
+              "14"
+            ],
+            [
+              "15",
+              "?",
+              "?"
+            ]
+          ]
         }
       },
       {
@@ -4470,6 +5483,26 @@
           "A": "8 is 2 times 4, so the second part should be 10 × 2 = 20, not 18.",
           "B": "12 is 3 times 4, so the second part should be 10 × 3 = 30, not 25.",
           "C": "10 is 2.5 times 4, so the second part should be 10 × 2.5 = 25, not 20."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Part",
+            "Part",
+            "Whole"
+          ],
+          "rows": [
+            [
+              "4",
+              "10",
+              "14"
+            ],
+            [
+              "6",
+              "15",
+              "21"
+            ]
+          ]
         }
       },
       {
@@ -4498,6 +5531,26 @@
           "A": "4 is the gap between the parts in Row 1. Row 2 was multiplied by 5.",
           "B": "That is the melon amount for Row 2, not how many more than grapes.",
           "D": "5 is the number the row was multiplied by. The gap is 4 × 5."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Grapes (cups)",
+            "Melon (cups)",
+            "Fruit salad (cups)"
+          ],
+          "rows": [
+            [
+              "3",
+              "7",
+              "10"
+            ],
+            [
+              "?",
+              "?",
+              "50"
+            ]
+          ]
         }
       },
       {
@@ -4523,6 +5576,26 @@
         "mistakes": {
           "B": "That is how much the pink paint amount went up. A ratio table grows by multiplying, not adding.",
           "C": "30 is the pink paint amount in Row 2 itself, not the number it was multiplied by."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Red paint (ounces)",
+            "White paint (ounces)",
+            "Pink paint (ounces)"
+          ],
+          "rows": [
+            [
+              "2",
+              "3",
+              "5"
+            ],
+            [
+              "?",
+              "?",
+              "30"
+            ]
+          ]
         }
       }
     ]
@@ -7647,6 +8720,20 @@
           "A": "9 is the number of boxes. The question asks how much one box holds.",
           "C": "That shares 72 among only the 2 syrup boxes. All 9 boxes hold the 72 cups.",
           "D": "16 cups is the amount of syrup (2 boxes of 8). The question asks how much one box holds."
+        },
+        "figure": {
+          "type": "tape",
+          "parts": [
+            {
+              "label": "Syrup",
+              "units": 2
+            },
+            {
+              "label": "Water",
+              "units": 7
+            }
+          ],
+          "total": "72 cups"
         }
       },
       {
@@ -7674,6 +8761,26 @@
           "A": "That adds 32 to the raisins number because 32 was added to the trail mix number. A ratio table multiplies or divides instead.",
           "B": "That is the nuts amount for Row 2. The question asks for raisins.",
           "D": "40 is the number already given in Row 2. The question asks about raisins."
+        },
+        "figure": {
+          "type": "table",
+          "columns": [
+            "Nuts (cups)",
+            "Raisins (cups)",
+            "Trail mix (cups)"
+          ],
+          "rows": [
+            [
+              "5",
+              "3",
+              "8"
+            ],
+            [
+              "?",
+              "?",
+              "40"
+            ]
+          ]
         }
       },
       {
