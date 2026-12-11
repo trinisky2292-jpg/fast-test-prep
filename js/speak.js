@@ -6,7 +6,7 @@
   function setOn(v) { try { localStorage.setItem(KEY, v ? 'on' : 'off'); } catch (e) {} if (!v) stop(); }
   var done = null, busy = false;
   function finish() { var f = done; done = null; busy = false; if (f) try { f(); } catch (e) {} }
-  function stop() { if (synth) try { synth.cancel(); } catch (e) {} finish(); }
+  function stop() { if (synth) try { synth.cancel(); } catch (e) {} if (player) { var a = player; player = null; try { a.pause(); } catch (e) {} } finish(); }
   function speaking() { return busy; }
   // Turn written math into words a voice reads properly.
   function spoken(t) {
@@ -20,7 +20,7 @@
       .replace(/\s\+\s/g, ' plus ')
       .replace(/\s=\s/g, ' equals ')
       .replace(/\s—\s/g, ', ')
-      .replace(/\s+/g, ' ').trim();
+      .replace(/\s+/g, ' ').replace(/ ([,.;:!?])/g, '$1').trim();
   }
   // Pick the most natural English voice the device has. Devices differ a lot, so try the best-known ones first.
   var GOOD = [/natural/i, /\(premium\)/i, /\(enhanced\)/i, /^google us english/i, /^(ava|allison|zoe|evan|nathan|joelle|noelle)\b/i, /^samantha/i, /^microsoft (aria|jenny|zira)/i];
@@ -35,12 +35,15 @@
     return voice;
   }
   if (synth) { pickVoice(); try { synth.addEventListener('voiceschanged', pickVoice); } catch (e) { synth.onvoiceschanged = pickVoice; } }
-  // onDone (optional) runs once when the reading ends, is stopped, or is replaced by another line.
-  function say(text, onDone) {
-    last = spoken(text);
-    if (!on() || !synth || !global.SpeechSynthesisUtterance || !last) return false;
+  // Recorded voice. Each recorded line is stored as audio/voice/<key>.mp3, where the key is made from the
+  // exact words spoken. A line with no recording (or a changed line) falls back to the device voice.
+  var clips = null, player = null;
+  function h32(bytes, seed) { var h = seed >>> 0; for (var i = 0; i < bytes.length; i++) { h ^= bytes[i]; h = Math.imul(h, 16777619) >>> 0; } return ('0000000' + h.toString(16)).slice(-8); }
+  function key(t) { var b; try { b = new TextEncoder().encode(t); } catch (e) { return ''; } return h32(b, 2166136261) + h32(b, 84696351); }
+  try { global.fetch('audio/voice/manifest.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (a) { clips = {}; (a || []).forEach(function (k) { clips[k] = 1; }); }).catch(function () {}); } catch (e) {}
+  function tts(onDone) {
+    if (!synth || !global.SpeechSynthesisUtterance) return false;
     try {
-      synth.cancel(); finish();
       var u = new SpeechSynthesisUtterance(last);
       u.rate = 0.95; u.lang = 'en-US';
       if (voice || pickVoice()) u.voice = voice;
@@ -50,5 +53,23 @@
       synth.speak(u); return true;
     } catch (e) { finish(); return false; }
   }
-  global.FastSpeak = { on: on, setOn: setOn, say: say, stop: stop, speaking: speaking, voiceName: function () { return voice ? voice.name : ''; }, spoken: spoken, supported: !!synth, last: function () { return last; } };
+  // onDone (optional) runs once when the reading ends, is stopped, or is replaced by another line.
+  function say(text, onDone) {
+    last = spoken(text);
+    if (!on() || !last) return false;
+    stop();
+    var k = clips && global.Audio ? key(last) : '';
+    if (k && clips[k]) {
+      try {
+        var a = new global.Audio('audio/voice/' + k + '.mp3'); player = a; done = onDone || null; busy = true;
+        a.onended = function () { if (player === a) { player = null; finish(); } };
+        var fallback = function () { if (player !== a) return; player = null; var f = done; done = null; busy = false; if (!tts(f) && f) f(); };
+        a.onerror = fallback;
+        var pr = a.play(); if (pr && pr.catch) pr.catch(fallback);
+        return true;
+      } catch (e) { player = null; busy = false; done = null; }
+    }
+    return tts(onDone);
+  }
+  global.FastSpeak = { on: on, setOn: setOn, say: say, stop: stop, speaking: speaking, voiceName: function () { return voice ? voice.name : ''; }, spoken: spoken, supported: !!synth || !!global.Audio, key: key, recorded: function () { return !!player; }, last: function () { return last; } };
 })(window);
