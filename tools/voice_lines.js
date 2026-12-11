@@ -9,7 +9,7 @@ const OK = m[1], NO = m[2], out = new Map();
 const add = (text, parts) => { const t = S.spoken(text); if (t) out.set(S.key(t), (parts || [text]).map(S.spoken)); };
 add(OK); add('Voice on.');
 // "reading" lists the lines the reading page speaks: the result line plus the right answer for every question.
-const lessons = process.argv.slice(2).filter(c => c !== 'reading');
+const lessons = process.argv.slice(2).filter(c => c !== 'reading' && c !== 'essay');
 if (process.argv.includes('reading')) {
   const rp = fs.readFileSync(path.join(root, 'reading.html'), 'utf8').match(/const OK_LINE = '([^']+)', NO_LINE = '([^']+)'/);
   if (!rp) throw new Error('OK_LINE / NO_LINE not found in reading.html');
@@ -31,6 +31,32 @@ for (const code of lessons) {
     const steps = q.steps && q.steps.length ? q.steps.map((x, i) => 'Step ' + (i + 1) + '. ' + x) : [q.explanation || ''];
     const all = steps.join(' ') + (q.check ? ' ' + q.check : '');
     add(all, steps.concat(q.check ? [q.check] : []));
+  }
+}
+// "essay" lists what the essay page speaks: every lesson, both step lists, and the helper's writing-board lines.
+// The board lines must be built the same way as showMeHow() in writing.html.
+if (process.argv.includes('essay')) {
+  const d = JSON.parse(fs.readFileSync(path.join(root, 'data/books/writing.json'), 'utf8'));
+  const chunks = s => s.split(/\n\n+/).filter(x => x.trim()).forEach(x => add(x));
+  const stepTalk = a => a.map((m, i) => 'Step ' + (i + 1) + '. ' + m.title + '. ' + m.do).join('\n\n');
+  for (const L of d.lessons || []) chunks(L.title + '.\n\n' + L.teach);
+  chunks('How to write an argue essay.\n\n' + stepTalk(d.method));
+  if (d.methodExplain) chunks('How to write an explain essay.\n\n' + stepTalk(d.methodExplain));
+  add('Now it is your turn. Do not copy my sentence. Write your own sentence in your essay box.');
+  add('Here is my whole essay. Look at how I did each part. Then write your own, in your own words.');
+  add('First, one big thing. This is an explain essay, so do not pick a side or give your opinion. Watch how I explain instead.');
+  add('First, one big thing. This is an argue essay, and I cannot tell which side you picked. Watch how I pick a side.');
+  for (const pr of d.prompts || []) {
+    if (!pr.model) continue;
+    const EXPO = pr.mode === 'expository', model = pr.model.split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
+    model.forEach((para, k) => {
+      const sents = para.replace(/([.!?]["”’]?)\s+(?=[A-Z“"])/g, '$1\u0001').split('\u0001').map(s => s.trim()).filter(Boolean);
+      let part, sentence, why;
+      if (k === 0) { part = 'the first paragraph'; sentence = sents[sents.length - 1]; why = ['It answers the question in the prompt in one sentence.', EXPO ? 'It tells the reader the points I will explain. It does not pick a side.' : 'It picks ONE side, so the reader knows what I will prove.', 'Everything else in my essay will connect back to it.']; }
+      else if (k === model.length - 1) { part = 'the conclusion'; sentence = sents[0]; why = ['It says my main idea again, in new words.', 'It adds no new facts. A conclusion only wraps up.']; }
+      else { part = 'body paragraph ' + k; sentence = sents.filter(s => /source|according to|passage/i.test(s))[0] || sents[0]; why = ['It names the source, so the reader knows where the fact came from. That is called citing.', 'It is in my own words. I did not copy the source.', 'My next sentence will explain why this fact matters.']; }
+      add('Watch how I write ' + part + '.'); add('I will write: ' + sentence); add('I wrote it this way because: ' + why.join(' '));
+    });
   }
 }
 process.stdout.write(JSON.stringify([...out].map(([key, parts]) => ({ key, parts }))));
