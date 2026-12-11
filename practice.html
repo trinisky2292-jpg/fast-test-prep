@@ -49,7 +49,7 @@
   const $ = id => document.getElementById(id);
   // The same words are shown on the screen and spoken, so they can never disagree.
   const OK_LINE = 'Correct. Nice work!', NO_LINE = 'Not quite. Here is the right answer.';
-  // Lesson practice gives two tries. The score counts the first try only.
+  // Lesson practice gives two tries, and a right answer on the second try counts as right (owner's rule). The FAST practice test gives one try.
   const RETRY_LINE = 'Not quite. Try one more time.', SECOND_LINE = 'Yes. You got it on the second try.', SHOW_LINE = 'Not quite. Tap Show me how to do it, and I will show you.', BOARD_LINE = 'Let me show you how to do it.', WHOLE_LINE = 'Now look at the whole problem, with the math written out.';
   const esc = s => String(s).replace(/>=/g, '≥').replace(/<=/g, '≤').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const isNum = s => /^-?\d+(\.\d+)?$/.test(String(s).replace(/,/g, '').trim());
@@ -192,7 +192,7 @@
   // Lesson practice: a wrong first answer gets one more try. A second wrong answer offers "Show me how to do it".
   function tryAnswer() {
     const s = st[idx], q = qs[idx];
-    if (isRight(idx)) { s.second = s.tries > 0; s.checked = true; s.correct = !s.second; render(); return FastSpeak.say(s.second ? SECOND_LINE : OK_LINE); }
+    if (isRight(idx)) { s.second = s.tries > 0; s.checked = true; s.correct = true; render(); return FastSpeak.say(s.second ? SECOND_LINE : OK_LINE); }
     if (!s.tries && q._type !== 'graph') { s.tries = 1; s.tried = q._type === 'type' ? s.typed : s.pick; s.pick = null; s.typed = ''; render(); return FastSpeak.say(RETRY_LINE); }
     s.tries++; s.checked = true; s.correct = false; render(); FastSpeak.say(SHOW_LINE);
   }
@@ -420,7 +420,7 @@
       // A state level is estimated only from a state-level test: Step 3, or a full test taken before any step was set.
       if (FULL && !START && (!stepNow || stepNow.step === 3) && window.FastScore) levelEst = FastScore.record(pctNow, 'math6');
       // The starting check is not saved as a score: a climbing test pulls every child toward the middle, so its percent would mislead.
-      const saved = START ? true : window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'graph' ? (FastGraph.answered(q, st[i]) ? FastGraph.given(q, st[i]) : '') : q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'graph' ? FastGraph.answerText(q) : q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })), { mode: FULL && roundMode !== 'step' ? '' : roundMode });
+      const saved = START ? true : window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'graph' ? (FastGraph.answered(q, st[i]) ? FastGraph.given(q, st[i]) : '') : q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'graph' ? FastGraph.answerText(q) : q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, secondTry: !!st[i].second, standard: q.standard || lesson.standard, questionText: q.question })), { mode: FULL && roundMode !== 'step' ? '' : roundMode });
       try { const lst = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').filter(x => x && x.section === 'math' && x.total < 30).sort((a, b) => (b.completedAt || 0) - (a.completedAt || 0)), mine = []; for (const x of lst.slice(0, 20)) { const d = JSON.parse(localStorage.getItem('fast-session-' + x.sessionId) || 'null'); if (d && d.answers && d.answers[0] && String(d.answers[0].questionId).indexOf(lessonCode + '-q') === 0) mine.push(x.percentage); if (mine.length === 2) break; } lowTwice = !FULL && mine.length === 2 && mine[0] < 50 && mine[1] < 50; } catch (e) {}
       if (MODE === 'test') {
         const seen = store.get(SEEN), due = store.get(DUE), now = Date.now(), res = {};
