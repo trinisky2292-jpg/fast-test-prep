@@ -126,19 +126,19 @@
             // Prompts
             (d.prompts||[]).forEach(function(p){
                 var key = 'fast-writing-' + p.id;
-                html += '<div class="card prompt-card"><h2>✍️ '+esc(p.title)+'</h2>' +
+                html += '<div class="card prompt-card"><h2>✍️ '+esc(p.title)+'</h2><div style="font-size:.85rem;font-weight:700;color:#0b6bcb;margin:-.2rem 0 .5rem">'+(p.mode==='expository'?'Explain essay (expository)':'Argue essay (argumentative)')+' · '+(p.sources||[]).length+' sources</div>' +
                     '<button class="pbtn" data-open="'+p.id+'">Open this writing prompt</button>' +
                     '<div class="hidden" id="body-'+p.id+'">' +
                         (p.sources||[]).map(function(s){ return '<div class="src"><h4>📄 '+esc(s.title)+'</h4><p>'+esc(s.text)+'</p></div>'; }).join('') +
                         '<div class="promptbox">'+esc(p.prompt)+'</div>' +
-                        (p.planner ? '<div class="planner"><b>Plan it:</b> '+esc(p.planner.question||'')+'<br>One side: '+esc(p.planner.sideA||'')+' · Other side: '+esc(p.planner.sideB||'')+(p.planner.hint?'<br>'+esc(p.planner.hint):'')+'</div>' : '') +
+                        (p.planner ? '<div class="planner"><b>Plan it:</b> '+esc(p.planner.question||'')+'<br>'+(p.mode==='expository'?'Central idea: ':'One side: ')+esc(p.planner.sideA||'')+(p.mode==='expository'?'<br>Main points: ':' · Other side: ')+esc(p.planner.sideB||'')+(p.planner.hint?'<br>'+esc(p.planner.hint):'')+'</div>' : '') +
                         '<h4 style="margin:.6rem 0 .3rem;">Write your essay here:</h4>' +
                         '<textarea id="ta-'+p.id+'" placeholder="Start with your hook and your claim..."></textarea>' +
                         '<div class="wc" id="wc-'+p.id+'">0 words · saved automatically</div>' +
                         '<button class="toggle" data-model="'+p.id+'">📗 Show / hide model essay</button>' +
                         '<button class="toggle" data-clear="'+p.id+'">🗑️ Clear my writing</button>' +
                         '<div class="model hidden" id="model-'+p.id+'">'+esc(p.model)+'</div>' +
-                        '<h4 style="margin:.8rem 0 .3rem;">📊 Writing Coach — score my essay &amp; how to improve</h4>' +
+                        '<h4 style="margin:.8rem 0 .3rem;">📊 Writing Coach — check my essay &amp; how to improve</h4>' +
                         '<button class="pbtn" data-coach="'+p.id+'">Check my essay</button>' +
                         '<div class="coach hidden" id="coach-'+p.id+'"></div>' +
                         '<h4 style="margin:.8rem 0 .3rem;">Check your own essay:</h4>' +
@@ -165,7 +165,8 @@
             // ---- Built-in Writing Coach (rule-based, instant, free) ----
             var RUBRIC = d.rubric || [];
             var TIPS = d.improveTips || {};
-            function analyzeEssay(text){
+            function analyzeEssay(text, mode){
+                var EXPO = mode === 'expository';
                 var t = (text||'').trim();
                 var lower = t.toLowerCase();
                 var words = t ? t.split(/\s+/).length : 0;
@@ -187,16 +188,16 @@
                 // Domain 1: Purpose/Structure (0-4)
                 var d1=0, d1n=[];
                 if (paras.length>=4) d1++; else d1n.push('Organize into at least 4 paragraphs: intro, 2 body paragraphs, and a conclusion.');
-                if (claim) d1++; else d1n.push('Add a clear THESIS in your intro that names the side you are arguing.');
+                if (EXPO ? (paras[0] && paras[0].split(/[.!?]+/).filter(function(s){return s.trim();}).length>=2) : claim) d1++; else d1n.push(EXPO ? 'Start with an introduction of at least two sentences that states your CENTRAL IDEA: the main thing your essay explains.' : 'Add a clear THESIS in your intro that names the side you are arguing.');
                 if (conclusion) d1++; else d1n.push('End with a conclusion that restates your claim and your reasons.');
-                if (counter && transitions>=2) d1++; else d1n.push('Add a paragraph that answers the OTHER side, and use transition words (First, In addition, Therefore).');
+                if (EXPO ? transitions>=3 : (counter && transitions>=2)) d1++; else d1n.push(EXPO ? 'Use transition words to connect your points (First, In addition, For example, As a result).' : 'Add a paragraph that answers the OTHER side, and use transition words (First, In addition, Therefore).');
 
                 // Domain 2: Development/Evidence (0-4)
                 var d2=0, d2n=[];
                 if (evidenceCount>=1) d2++; else d2n.push('Use evidence FROM the sources — quote or paraphrase and write "According to Source 1...".');
                 if (evidenceCount>=2) d2++; else d2n.push('Use evidence from BOTH sources (at least 2 pieces total).');
                 if (words>=250) d2++; else d2n.push('Develop your ideas more — aim for at least 300–400 words.');
-                if (evidenceCount>=2 && words>=320) d2++; else d2n.push('After each piece of evidence, EXPLAIN how it proves your claim (don’t just drop a quote).');
+                if (evidenceCount>=2 && words>=320) d2++; else d2n.push(EXPO ? 'After each piece of evidence, EXPLAIN it in your own words and say how it supports your central idea.' : 'After each piece of evidence, EXPLAIN how it proves your claim (don’t just drop a quote).');
 
                 // Domain 3: Language/Conventions (0-4)
                 var d3=0, d3n=[];
@@ -219,12 +220,12 @@
                 var text = ta.value || '';
                 if (text.trim().split(/\s+/).filter(Boolean).length < 25) {
                     box.classList.remove('hidden');
-                    box.innerHTML = '<b>Write a bit more first</b> — type at least a few sentences in the box above, then press “Check my essay” and I’ll score it and show you how to improve.';
+                    box.innerHTML = '<b>Write a bit more first</b> — type at least a few sentences in the box above, then press “Check my essay” and I’ll check it and show you how to improve.';
                     return;
                 }
-                var r = analyzeEssay(text);
+                var r = analyzeEssay(text, ((d.prompts||[]).filter(function(x){return x.id===pid;})[0]||{}).mode);
                 var msg = r.total>=10 ? '🌟 Great essay!' : r.total>=7 ? '👍 Good start — here’s how to score higher:' : '💪 Let’s make this stronger — here’s exactly how:';
-                var hh = '<div class="total">Score: '+r.total+' / 12</div><div style="font-size:.85rem;color:#777;">'+r.words+' words · '+msg+'</div>';
+                var hh = '<div class="total">Checklist: '+r.total+' of 12 boxes</div><div style="font-size:.82rem;color:#555;margin:.2rem 0">This is a quick computer checklist, not the state’s score. It looks for the parts a strong essay has. A parent or teacher reading the essay is the real test.</div><div style="font-size:.85rem;color:#777;">'+r.words+' words · '+msg+'</div>';
                 r.domains.forEach(function(dom){
                     var pct = (dom.score/4)*100;
                     hh += '<div class="dom"><h4>'+esc(dom.name)+': '+dom.score+'/4</h4><div class="bar"><div class="fill" style="width:'+pct+'%"></div></div>';
@@ -236,7 +237,7 @@
                     }
                     hh += '</div>';
                 });
-                hh += '<div style="font-size:.82rem;color:#777;margin-top:.4rem;">Fix the tips above, then press “Check my essay” again to watch your score go up. 📈</div>';
+                hh += '<div style="font-size:.82rem;color:#777;margin-top:.4rem;">Fix the tips above, then press “Check my essay” again to tick more boxes. 📈</div>';
                 box.classList.remove('hidden');
                 box.innerHTML = hh;
             }
