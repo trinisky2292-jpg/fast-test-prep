@@ -232,23 +232,28 @@
       {
         "id": "3-1-q10",
         "section": "math",
-        "question": "A number squared equals 49. What is the number?",
+        "question": "Evaluate 3^2 × 2^2.",
         "choices": {
-          "A": "7",
-          "B": "5",
-          "C": "6",
-          "D": "8"
+          "A": "36",
+          "B": "24",
+          "C": "13",
+          "D": "18"
         },
         "correctAnswer": "A",
-        "explanation": "We need a number times itself that equals 49. 7 × 7 = 49, so the number is 7.",
+        "explanation": "Powers come before multiplying: 3^2 = 9 and 2^2 = 4, and 9 × 4 = 36.",
         "standard": "MA.6.NSO.3.3",
         "difficulty": "hard",
         "steps": [
-          "We need a number n so that n × n = 49.",
-          "Try whole numbers: 5 × 5 = 25 (too small), 6 × 6 = 36 (too small), 7 × 7 = 49.",
-          "7 works, so the number is 7."
+          "Work out each power: 3^2 = 9 and 2^2 = 4.",
+          "Multiply: 9 × 4 = 36.",
+          "So the value is 36."
         ],
-        "check": "Check: 7^2 = 7 × 7 = 49."
+        "check": "Check: 36 ÷ 4 = 9, and 9 = 3^2.",
+        "mistakes": {
+          "B": "You multiplied each base by its exponent: 6 × 4.",
+          "C": "You added 9 + 4 instead of multiplying.",
+          "D": "You squared only the 3 and multiplied by 2."
+        }
       },
       {
         "id": "3-1-q11",
@@ -633,23 +638,28 @@
       {
         "id": "3-1-q26",
         "section": "math",
-        "question": "A number cubed equals 8. What is the number?",
+        "question": "Evaluate 2^5 − 2^4.",
         "choices": {
-          "A": "3",
-          "B": "4",
-          "C": "8",
-          "D": "2"
+          "A": "2",
+          "B": "48",
+          "C": "1",
+          "D": "16"
         },
         "correctAnswer": "D",
-        "explanation": "We need a number used 3 times. 2 × 2 × 2 = 8, so the number is 2.",
+        "explanation": "2^5 = 32 and 2^4 = 16, and 32 - 16 = 16.",
         "standard": "MA.6.NSO.3.3",
         "difficulty": "medium",
         "steps": [
-          "We need a number n so that n × n × n = 8.",
-          "Try whole numbers: 1 × 1 × 1 = 1 (too small), 2 × 2 × 2 = 8.",
-          "2 works, so the number is 2."
+          "Work out each power: 2^5 = 32 and 2^4 = 16.",
+          "Subtract: 32 - 16 = 16.",
+          "So the value is 16."
         ],
-        "check": "Check: 2^3 = 2 × 2 × 2 = 8."
+        "check": "Check: 16 + 16 = 32, which is 2^5.",
+        "mistakes": {
+          "A": "You multiplied each base by its exponent: 10 - 8.",
+          "B": "You added instead of subtracting.",
+          "C": "You subtracted the exponents only: 5 - 4."
+        }
       },
       {
         "id": "3-1-q27",
@@ -880,23 +890,28 @@
       {
         "id": "3-1-q36",
         "section": "math",
-        "question": "A number squared equals 144. What is the number?",
+        "question": "Evaluate 3^4 ÷ 3^2.",
         "choices": {
-          "A": "12",
-          "B": "11",
-          "C": "13",
-          "D": "14"
+          "A": "9",
+          "B": "2",
+          "C": "27",
+          "D": "40.5"
         },
         "correctAnswer": "A",
-        "explanation": "We need a number times itself equal to 144. 12 × 12 = 144, so the number is 12.",
+        "explanation": "3^4 = 81 and 3^2 = 9, and 81 ÷ 9 = 9.",
         "standard": "MA.6.NSO.3.3",
         "difficulty": "hard",
         "steps": [
-          "We need a number n so that n × n = 144.",
-          "Try whole numbers: 10 × 10 = 100 (too small), 11 × 11 = 121 (too small), 12 × 12 = 144.",
-          "12 works, so the number is 12."
+          "Work out each power: 3^4 = 81 and 3^2 = 9.",
+          "Divide: 81 ÷ 9 = 9.",
+          "So the value is 9."
         ],
-        "check": "Check: 12^2 = 12 × 12 = 144."
+        "check": "Check: 9 × 9 = 81.",
+        "mistakes": {
+          "B": "You divided the exponents: 4 ÷ 2.",
+          "C": "You divided 81 by 3 instead of by 9.",
+          "D": "You divided 81 by the exponent 2."
+        }
       },
       {
         "id": "3-1-q37",
@@ -979,25 +994,350 @@
       {
         "id": "3-1-q40",
         "section": "math",
-        "question": "A number cubed equals 64. What is the number?",
+        "question": "Evaluate 10^3 − 2^5.",
         "choices": {
-          "A": "3",
-          "B": "8",
-          "C": "16",
-          "D": "4"
+          "A": "20",
+          "B": "990",
+          "C": "1032",
+          "D": "968"
         },
         "correctAnswer": "D",
-        "explanation": "We need a number used 3 times equal to 64. 4 × 4 × 4 = 64, so the number is 4.",
+        "explanation": "10^3 = 1000 and 2^5 = 32, and 1000 - 32 = 968.",
         "standard": "MA.6.NSO.3.3",
         "difficulty": "hard",
         "steps": [
-          "We need a number n so that n × n × n = 64.",
-          "Try whole numbers: 2 × 2 × 2 = 8 (too small), 3 × 3 × 3 = 27 (too small), 4 × 4 × 4 = 64.",
-          "4 works, so the number is 4."
+          "Work out each power: 10^3 = 1000 and 2^5 = 32.",
+          "Subtract: 1000 - 32 = 968.",
+          "So the value is 968."
         ],
-        "check": "Check: 4^3 = 4 × 4 × 4 = 64.",
+        "check": "Check: 968 + 32 = 1000.",
         "mistakes": {
-          "B": "8 × 8 = 64 uses only two factors; cubed needs three."
+          "A": "You multiplied each base by its exponent: 30 - 10.",
+          "B": "You used 2^5 as 2 × 5 = 10.",
+          "C": "You added instead of subtracting."
+        }
+      },
+      {
+        "id": "3-1-q41",
+        "section": "math",
+        "question": "What is (1/2)^3?",
+        "choices": {
+          "A": "3/2",
+          "B": "1/6",
+          "C": "1/8",
+          "D": "3/8"
+        },
+        "correctAnswer": "C",
+        "explanation": "Both the top and the bottom of the fraction are raised to the power, so (1/2)^3 = 1^3/2^3 = 1/8.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "The exponent 3 means use 1/2 as a factor 3 times: 1/2 × 1/2 × 1/2.",
+          "Multiply the tops: 1 × 1 × 1 = 1.",
+          "Multiply the bottoms: 2 × 2 × 2 = 8.",
+          "So (1/2)^3 = 1/8."
+        ],
+        "check": "Check: 1/8 × 8 = 1, and 8 is the bottom of 1/2 used 3 times (2 × 2 × 2).",
+        "mistakes": {
+          "A": "You multiplied 1/2 by 3 instead of using 3 as the exponent.",
+          "B": "You cubed the top but multiplied the bottom by 3 instead of cubing it.",
+          "D": "You multiplied the top by 3 instead of cubing it."
+        }
+      },
+      {
+        "id": "3-1-q42",
+        "section": "math",
+        "question": "What is (2/3)^2?",
+        "choices": {
+          "A": "4/9",
+          "B": "4/3",
+          "C": "2/9",
+          "D": "4/6"
+        },
+        "correctAnswer": "A",
+        "explanation": "The top and the bottom are both squared: 2^2 = 4 and 3^2 = 9.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "Squared means use 2/3 as a factor 2 times: 2/3 × 2/3.",
+          "Multiply the tops: 2 × 2 = 4.",
+          "Multiply the bottoms: 3 × 3 = 9.",
+          "So (2/3)^2 = 4/9."
+        ],
+        "check": "Check: 4/9 is smaller than 2/3 (which is 6/9), as expected when you multiply 2/3 by a number less than 1.",
+        "mistakes": {
+          "B": "You squared only the top and left the bottom as 3.",
+          "C": "You squared only the bottom and left the top as 2.",
+          "D": "You squared the top but multiplied the bottom by 2 instead of squaring it."
+        }
+      },
+      {
+        "id": "3-1-q43",
+        "section": "math",
+        "question": "What is 0.3^2?",
+        "choices": {
+          "A": "0.6",
+          "B": "0.9",
+          "C": "9",
+          "D": "0.09"
+        },
+        "correctAnswer": "D",
+        "explanation": "Each 0.3 has one decimal place, so the product has two: 0.09.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "easy",
+        "steps": [
+          "Squared means 0.3 × 0.3.",
+          "Multiply as whole numbers: 3 × 3 = 9.",
+          "0.3 has 1 decimal place, so the answer needs 1 + 1 = 2 decimal places.",
+          "So 0.3^2 = 0.09."
+        ],
+        "check": "Check: 0.09 ÷ 0.3 = 0.3, so 0.3 × 0.3 = 0.09.",
+        "mistakes": {
+          "A": "You doubled 0.3 instead of squaring it.",
+          "B": "You squared 3 to get 9 but gave only one decimal place.",
+          "C": "You squared 3 and dropped the decimal point."
+        }
+      },
+      {
+        "id": "3-1-q44",
+        "section": "math",
+        "question": "A square tile has sides of 1.5 feet. Its area is 1.5^2 square feet. What is the area?",
+        "choices": {
+          "A": "2.25 sq ft",
+          "B": "3 sq ft",
+          "C": "1.25 sq ft",
+          "D": "22.5 sq ft"
+        },
+        "correctAnswer": "A",
+        "explanation": "Squaring a side gives the area, and 1.5 × 1.5 = 2.25.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "Area of a square = side × side = 1.5 × 1.5.",
+          "Multiply as whole numbers: 15 × 15 = 225.",
+          "Two decimal places in all, so 225 becomes 2.25.",
+          "So the area is 2.25 sq ft."
+        ],
+        "check": "Check: 1.5 × 1.5 is a little more than 1 × 2 = 2 and less than 2 × 2 = 4, and 2.25 fits.",
+        "mistakes": {
+          "B": "You doubled 1.5 instead of squaring it.",
+          "C": "You squared the 1 and the 0.5 separately and added them.",
+          "D": "You squared 15 to get 225 but put the decimal point in the wrong place."
+        }
+      },
+      {
+        "id": "3-1-q45",
+        "section": "math",
+        "question": "What is (-3)^2?",
+        "choices": {
+          "A": "-9",
+          "B": "-6",
+          "C": "6",
+          "D": "9"
+        },
+        "correctAnswer": "D",
+        "explanation": "Two negative factors give a positive product.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "easy",
+        "steps": [
+          "Squared means use -3 as a factor 2 times: (-3) × (-3).",
+          "Negative times negative gives positive.",
+          "3 × 3 = 9.",
+          "So (-3)^2 = 9."
+        ],
+        "check": "Check: 9 ÷ (-3) = -3, which is the number we squared.",
+        "mistakes": {
+          "A": "You multiplied 3 × 3 and kept the negative sign.",
+          "B": "You multiplied -3 by 2 instead of using 2 as the exponent.",
+          "C": "You multiplied 3 by 2 instead of using 2 as the exponent."
+        }
+      },
+      {
+        "id": "3-1-q46",
+        "section": "math",
+        "question": "What is (-2)^3?",
+        "choices": {
+          "A": "8",
+          "B": "-6",
+          "C": "-8",
+          "D": "6"
+        },
+        "correctAnswer": "C",
+        "explanation": "An odd number of negative factors gives a negative product.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "Cubed means use -2 as a factor 3 times: (-2) × (-2) × (-2).",
+          "First two factors: (-2) × (-2) = 4.",
+          "Then 4 × (-2) = -8.",
+          "So (-2)^3 = -8."
+        ],
+        "check": "Check: -8 ÷ (-2) = 4 and 4 = (-2) × (-2).",
+        "mistakes": {
+          "A": "You thought a negative times itself always gives a positive.",
+          "B": "You multiplied -2 by 3 instead of using 3 as the exponent.",
+          "D": "You multiplied 2 by 3 and dropped the negative sign."
+        }
+      },
+      {
+        "id": "3-1-q47",
+        "section": "math",
+        "question": "What is (-2)^5?",
+        "choices": {
+          "A": "32",
+          "B": "-32",
+          "C": "-10",
+          "D": "10"
+        },
+        "correctAnswer": "B",
+        "explanation": "Five negative factors is an odd number, so the answer is negative.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "Five factors of -2: (-2) × (-2) × (-2) × (-2) × (-2).",
+          "Pair them up: (-2) × (-2) = 4, twice, so 4 × 4 = 16.",
+          "One -2 is left over: 16 × (-2) = -32.",
+          "So (-2)^5 = -32."
+        ],
+        "check": "Check: 2^5 = 32, and an odd number of negative factors makes the answer negative.",
+        "mistakes": {
+          "A": "You dropped the negative sign.",
+          "C": "You multiplied -2 by 5 instead of using 5 as the exponent.",
+          "D": "You multiplied 2 by 5 and dropped the negative sign."
+        }
+      },
+      {
+        "id": "3-1-q48",
+        "section": "math",
+        "question": "Evaluate (-2)^4 + (-1)^3.",
+        "choices": {
+          "A": "17",
+          "B": "15",
+          "C": "-17",
+          "D": "-9"
+        },
+        "correctAnswer": "B",
+        "explanation": "Work out each power with its sign first, then add.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "(-2)^4 = (-2) × (-2) × (-2) × (-2) = 16, because four negatives give a positive.",
+          "(-1)^3 = -1, because three negatives give a negative.",
+          "Add: 16 + (-1) = 15.",
+          "So the value is 15."
+        ],
+        "check": "Check: 15 - 16 = -1, which is (-1)^3.",
+        "mistakes": {
+          "A": "You treated (-1)^3 as positive 1.",
+          "C": "You treated both powers as negative.",
+          "D": "You multiplied -2 by 4 to get -8, then added -1."
+        }
+      },
+      {
+        "id": "3-1-q49",
+        "section": "math",
+        "question": "In a rumor, each student who hears it tells 3 new students. In round 5, 3^5 students hear it for the first time. What is 3^5?",
+        "choices": {
+          "A": "15",
+          "B": "125",
+          "C": "243",
+          "D": "81"
+        },
+        "correctAnswer": "C",
+        "explanation": "Multiply 3 by itself 5 times.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "3^5 means 3 used as a factor 5 times.",
+          "3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81.",
+          "81 × 3 = 243.",
+          "So 3^5 = 243."
+        ],
+        "check": "Check: 243 ÷ 3 = 81, 81 ÷ 3 = 27, 27 ÷ 3 = 9, 9 ÷ 3 = 3, 3 ÷ 3 = 1. That is 5 divisions by 3.",
+        "mistakes": {
+          "A": "You multiplied 3 × 5 instead of using 5 as the exponent.",
+          "B": "You swapped the base and the exponent and found 5^3.",
+          "D": "You stopped one round early and found 3^4."
+        }
+      },
+      {
+        "id": "3-1-q50",
+        "section": "math",
+        "question": "A cube-shaped box has edges of 0.5 meter. Its volume is 0.5^3 cubic meters. What is the volume?",
+        "choices": {
+          "A": "1.5 cubic meters",
+          "B": "0.25 cubic meters",
+          "C": "0.0125 cubic meters",
+          "D": "0.125 cubic meters"
+        },
+        "correctAnswer": "D",
+        "explanation": "Multiply the edge by itself three times.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "Volume of a cube = edge × edge × edge = 0.5 × 0.5 × 0.5.",
+          "0.5 × 0.5 = 0.25.",
+          "0.25 × 0.5 = 0.125.",
+          "So the volume is 0.125 cubic meters."
+        ],
+        "check": "Check: 0.125 × 8 = 1, and 0.5 × 2 = 1 three times over (2 × 2 × 2 = 8).",
+        "mistakes": {
+          "A": "You multiplied 0.5 × 3 instead of using 3 as the exponent.",
+          "B": "You multiplied only two 0.5s.",
+          "C": "You cubed 5 to get 125 but put the decimal point too far to the left."
+        }
+      },
+      {
+        "id": "3-1-q51",
+        "section": "math",
+        "question": "What is 1.1^2?",
+        "choices": {
+          "A": "2.2",
+          "B": "1.21",
+          "C": "1.01",
+          "D": "1.2"
+        },
+        "correctAnswer": "B",
+        "explanation": "Each 1.1 has one decimal place, so the product has two.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "medium",
+        "steps": [
+          "Squared means 1.1 × 1.1.",
+          "Multiply as whole numbers: 11 × 11 = 121.",
+          "Two decimal places in all, so 121 becomes 1.21.",
+          "So 1.1^2 = 1.21."
+        ],
+        "check": "Check: 1.21 ÷ 1.1 = 1.1.",
+        "mistakes": {
+          "A": "You doubled 1.1 instead of squaring it.",
+          "C": "You squared the 1 and the 0.1 separately and added."
+        }
+      },
+      {
+        "id": "3-1-q52",
+        "section": "math",
+        "question": "Evaluate 4 + (-3)^2 × 2.",
+        "choices": {
+          "A": "22",
+          "B": "-14",
+          "C": "26",
+          "D": "13"
+        },
+        "correctAnswer": "A",
+        "explanation": "Order of operations: exponent, then multiply, then add.",
+        "standard": "MA.6.NSO.3.3",
+        "difficulty": "hard",
+        "steps": [
+          "Exponent first: (-3)^2 = 9.",
+          "Multiply next: 9 × 2 = 18.",
+          "Add last: 4 + 18 = 22.",
+          "So the value is 22."
+        ],
+        "check": "Check: 22 - 4 = 18, and 18 ÷ 2 = 9, which is (-3)^2.",
+        "mistakes": {
+          "B": "You treated (-3)^2 as -9.",
+          "C": "You added 4 + 9 before multiplying by 2.",
+          "D": "You forgot to multiply by 2."
         }
       }
     ]
@@ -3062,6 +3402,325 @@
           "A": "30 comes from adding instead of subtracting (3 × 2^3 + (10 - 4)): 10 - 4 = 6, then 2^3 = 2 × 2 × 2 = 8, then 3 × 8 = 24, then 24 + 6 = 30.",
           "B": "12 comes from treating 2^3 as 2 × 3 (3 × 2 × 3 - (10 - 4)): 10 - 4 = 6, then 3 × 2 = 6, then 6 × 3 = 18, then 18 - 6 = 12."
         }
+      },
+      {
+        "id": "3-3-q41",
+        "section": "math",
+        "question": "Evaluate 3x + 2 when x = -4.",
+        "choices": {
+          "A": "14",
+          "B": "-10",
+          "C": "-14",
+          "D": "10"
+        },
+        "correctAnswer": "B",
+        "explanation": "Multiply before you add.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace x with -4: 3 × (-4) + 2.",
+          "Multiply: 3 × (-4) = -12.",
+          "Add: -12 + 2 = -10.",
+          "So the value is -10."
+        ],
+        "check": "Check: -10 - 2 = -12, and -12 ÷ 3 = -4.",
+        "mistakes": {
+          "A": "You dropped the negative sign on x.",
+          "C": "You subtracted 2 instead of adding it."
+        }
+      },
+      {
+        "id": "3-3-q42",
+        "section": "math",
+        "question": "Evaluate 5 - 2n when n = -3.",
+        "choices": {
+          "A": "-1",
+          "B": "11",
+          "C": "-11",
+          "D": "6"
+        },
+        "correctAnswer": "B",
+        "explanation": "Subtracting a negative number is the same as adding its opposite.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace n with -3: 5 - 2 × (-3).",
+          "Multiply: 2 × (-3) = -6.",
+          "Subtract: 5 - (-6) = 5 + 6 = 11.",
+          "So the value is 11."
+        ],
+        "check": "Check: 11 - 5 = 6, and 6 = -(2 × (-3)).",
+        "mistakes": {
+          "A": "You used n = 3 instead of -3.",
+          "C": "You subtracted 6 from -5 instead of from 5."
+        }
+      },
+      {
+        "id": "3-3-q43",
+        "section": "math",
+        "question": "Evaluate x^2 - 4x when x = -3.",
+        "choices": {
+          "A": "3",
+          "B": "-3",
+          "C": "21",
+          "D": "-21"
+        },
+        "correctAnswer": "C",
+        "explanation": "Square first, then multiply, then subtract.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace x with -3: (-3)^2 - 4 × (-3).",
+          "Exponent: (-3)^2 = 9. Multiply: 4 × (-3) = -12.",
+          "Subtract: 9 - (-12) = 9 + 12 = 21.",
+          "So the value is 21."
+        ],
+        "check": "Check: 21 - 9 = 12, and 12 = -(4 × (-3)).",
+        "mistakes": {
+          "A": "You treated (-3)^2 as -9.",
+          "B": "You treated 4x as +12 and found 9 - 12.",
+          "D": "You made both parts negative: -9 - 12."
+        }
+      },
+      {
+        "id": "3-3-q44",
+        "section": "math",
+        "question": "Evaluate 3a^2 - b ÷ 4 when a = -2 and b = 20.",
+        "choices": {
+          "A": "17",
+          "B": "31",
+          "C": "7",
+          "D": "-17"
+        },
+        "correctAnswer": "C",
+        "explanation": "Exponent, then multiply and divide, then subtract.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace a with -2 and b with 20: 3 × (-2)^2 - 20 ÷ 4.",
+          "Exponent first: (-2)^2 = 4. Then 3 × 4 = 12, and 20 ÷ 4 = 5.",
+          "Subtract: 12 - 5 = 7.",
+          "So the value is 7."
+        ],
+        "check": "Check: 7 + 5 = 12, and 12 ÷ 3 = 4 = (-2)^2.",
+        "mistakes": {
+          "A": "You added the 5 instead of subtracting it.",
+          "B": "You squared 3a together: (-6)^2 = 36, then subtracted 5.",
+          "D": "You treated (-2)^2 as -4."
+        }
+      },
+      {
+        "id": "3-3-q45",
+        "section": "math",
+        "question": "A kayak rental costs 12h + 5 dollars for h hours. Mia rents a kayak for 3 hours and uses a $4 coupon on the total. How much does she pay?",
+        "choices": {
+          "A": "$41",
+          "B": "$32",
+          "C": "$45",
+          "D": "$37"
+        },
+        "correctAnswer": "D",
+        "explanation": "Find the rental cost first, then subtract the coupon.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace h with 3: 12 × 3 + 5.",
+          "Multiply: 12 × 3 = 36. Add: 36 + 5 = 41.",
+          "Take off the coupon: 41 - 4 = 37.",
+          "So Mia pays $37."
+        ],
+        "check": "Check: 37 + 4 = 41, and 41 - 5 = 36 = 12 × 3.",
+        "mistakes": {
+          "A": "You forgot to take off the coupon.",
+          "B": "You took off the coupon but forgot the $5 fee.",
+          "C": "You added the coupon instead of taking it off."
+        }
+      },
+      {
+        "id": "3-3-q46",
+        "section": "math",
+        "question": "Evaluate 2(x + 5) when x = -8.",
+        "choices": {
+          "A": "-6",
+          "B": "6",
+          "C": "-11",
+          "D": "-3"
+        },
+        "correctAnswer": "A",
+        "explanation": "Do the parentheses first, then multiply.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace x with -8: 2 × (-8 + 5).",
+          "Parentheses first: -8 + 5 = -3.",
+          "Multiply: 2 × (-3) = -6.",
+          "So the value is -6."
+        ],
+        "check": "Check: -6 ÷ 2 = -3, and -3 - 5 = -8.",
+        "mistakes": {
+          "B": "You dropped the negative sign.",
+          "C": "You multiplied only the x by 2 and then added 5.",
+          "D": "You forgot to multiply by 2."
+        }
+      },
+      {
+        "id": "3-3-q47",
+        "section": "math",
+        "question": "Evaluate (a + b) ÷ 3 when a = 9 and b = 15.",
+        "choices": {
+          "A": "8",
+          "B": "18",
+          "C": "24",
+          "D": "14"
+        },
+        "correctAnswer": "A",
+        "explanation": "The sum is divided by 3, so add first.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace a with 9 and b with 15: (9 + 15) ÷ 3.",
+          "Parentheses first: 9 + 15 = 24.",
+          "Divide: 24 ÷ 3 = 8.",
+          "So the value is 8."
+        ],
+        "check": "Check: 8 × 3 = 24, and 9 + 15 = 24.",
+        "mistakes": {
+          "B": "You divided only a by 3, then added b.",
+          "C": "You forgot to divide by 3.",
+          "D": "You divided only b by 3, then added a."
+        }
+      },
+      {
+        "id": "3-3-q48",
+        "section": "math",
+        "question": "Evaluate 2x^2 + 3y when x = 3 and y = -4.",
+        "choices": {
+          "A": "24",
+          "B": "30",
+          "C": "-30",
+          "D": "6"
+        },
+        "correctAnswer": "D",
+        "explanation": "Exponent first, then multiply, then add.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace x with 3 and y with -4: 2 × 3^2 + 3 × (-4).",
+          "Exponent: 3^2 = 9. Then 2 × 9 = 18, and 3 × (-4) = -12.",
+          "Add: 18 + (-12) = 6.",
+          "So the value is 6."
+        ],
+        "check": "Check: 6 - 18 = -12, and -12 ÷ 3 = -4.",
+        "mistakes": {
+          "A": "You squared 2x together: (2 × 3)^2 = 36, then added -12.",
+          "B": "You dropped the negative sign on y."
+        }
+      },
+      {
+        "id": "3-3-q49",
+        "section": "math",
+        "question": "Evaluate 10 + 4n when n = -2.",
+        "choices": {
+          "A": "2",
+          "B": "18",
+          "C": "-8",
+          "D": "-18"
+        },
+        "correctAnswer": "A",
+        "explanation": "Multiply before you add.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace n with -2: 10 + 4 × (-2).",
+          "Multiply: 4 × (-2) = -8.",
+          "Add: 10 + (-8) = 2.",
+          "So the value is 2."
+        ],
+        "check": "Check: 2 - 10 = -8, and -8 ÷ 4 = -2.",
+        "mistakes": {
+          "B": "You dropped the negative sign on n.",
+          "C": "You gave only 4n and left out the 10."
+        }
+      },
+      {
+        "id": "3-3-q50",
+        "section": "math",
+        "question": "A submarine's height compared with sea level, in feet, is -40 + 15m after m minutes of rising. What is its height after 4 minutes?",
+        "choices": {
+          "A": "-100 feet",
+          "B": "20 feet",
+          "C": "100 feet",
+          "D": "60 feet"
+        },
+        "correctAnswer": "B",
+        "explanation": "Multiply first, then add to the starting height.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace m with 4: -40 + 15 × 4.",
+          "Multiply: 15 × 4 = 60.",
+          "Add: -40 + 60 = 20.",
+          "So the height is 20 feet."
+        ],
+        "check": "Check: 20 - 60 = -40, which is the starting height.",
+        "mistakes": {
+          "A": "You subtracted 60 instead of adding it.",
+          "C": "You dropped the negative sign on 40.",
+          "D": "You left out the starting height of -40."
+        }
+      },
+      {
+        "id": "3-3-q51",
+        "section": "math",
+        "question": "Evaluate x ÷ 5 - y^2 when x = -30 and y = -2.",
+        "choices": {
+          "A": "-2",
+          "B": "2",
+          "C": "10",
+          "D": "-10"
+        },
+        "correctAnswer": "D",
+        "explanation": "Exponent and division first, then subtract.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace x with -30 and y with -2: -30 ÷ 5 - (-2)^2.",
+          "Divide: -30 ÷ 5 = -6. Square: (-2)^2 = 4.",
+          "Subtract: -6 - 4 = -10.",
+          "So the value is -10."
+        ],
+        "check": "Check: -10 + 4 = -6, and -6 × 5 = -30.",
+        "mistakes": {
+          "A": "You treated (-2)^2 as -4.",
+          "B": "You dropped the negative sign on x."
+        }
+      },
+      {
+        "id": "3-3-q52",
+        "section": "math",
+        "question": "The cost of 4 packs of pencils with a $3 coupon is 4p - 3 dollars, where p is the price of one pack. Ben's store has p = 5. Cleo's store has p = 7. How much more does Cleo pay than Ben?",
+        "choices": {
+          "A": "$2",
+          "B": "$25",
+          "C": "$8",
+          "D": "$17"
+        },
+        "correctAnswer": "C",
+        "explanation": "Find each cost with its own value of p, then compare.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Ben: 4 × 5 - 3 = 20 - 3 = 17.",
+          "Cleo: 4 × 7 - 3 = 28 - 3 = 25.",
+          "Subtract: 25 - 17 = 8.",
+          "So Cleo pays $8 more."
+        ],
+        "check": "Check: 17 + 8 = 25.",
+        "mistakes": {
+          "A": "You subtracted the pack prices, 7 - 5.",
+          "B": "You gave only Cleo's cost.",
+          "D": "You gave only Ben's cost."
+        }
       }
     ]
   },
@@ -4108,6 +4767,266 @@
           "B": "15m adds 5 and 10 and multiplies by m, but the 10 pages are done only once.",
           "D": "5 + 10 + m adds m instead of multiplying the minutes by 5."
         }
+      },
+      {
+        "id": "3-4-q41",
+        "section": "math",
+        "question": "Which words match the expression 3(n + 4)?",
+        "choices": {
+          "A": "3 times the sum of n and 4",
+          "B": "the sum of n and 4, divided by 3",
+          "C": "3 more than 4 times n",
+          "D": "the product of 3 and n, plus 4"
+        },
+        "correctAnswer": "A",
+        "explanation": "Parentheses mean \"the sum of\" is one group.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "In 3(n + 4), the parentheses show that n + 4 is worked out first.",
+          "Then the whole sum is multiplied by 3.",
+          "The words are: 3 times the sum of n and 4."
+        ],
+        "check": "Check: say it back as an expression: 3 times (n + 4) = 3(n + 4).",
+        "mistakes": {
+          "B": "You used dividing instead of multiplying.",
+          "C": "You wrote 4n + 3.",
+          "D": "You wrote 3n + 4."
+        }
+      },
+      {
+        "id": "3-4-q42",
+        "section": "math",
+        "question": "Which words match the expression 2x - 9?",
+        "choices": {
+          "A": "2 less than 9 times x",
+          "B": "9 less than twice a number x",
+          "C": "twice the difference of x and 9",
+          "D": "9 minus twice a number x"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Less than\" puts the number being taken away last.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "2x means twice a number x.",
+          "Then 9 is taken away.",
+          "The words are: 9 less than twice a number x."
+        ],
+        "check": "Check: try x = 10. Twice 10 is 20, and 9 less than 20 is 11. Also 2 × 10 - 9 = 11.",
+        "mistakes": {
+          "A": "You swapped the 2 and the 9.",
+          "C": "You wrote 2(x - 9).",
+          "D": "You wrote 9 - 2x, which is the other order."
+        }
+      },
+      {
+        "id": "3-4-q43",
+        "section": "math",
+        "question": "Which words match the expression 12 ÷ n?",
+        "choices": {
+          "A": "a number n divided by 12",
+          "B": "12 times a number n",
+          "C": "12 divided by a number n",
+          "D": "12 less than a number n"
+        },
+        "correctAnswer": "C",
+        "explanation": "The first number is the one being divided.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "easy",
+        "steps": [
+          "The symbol ÷ means divided by.",
+          "12 is first, so 12 is being divided.",
+          "The words are: 12 divided by a number n."
+        ],
+        "check": "Check: try n = 3. 12 ÷ 3 = 4, and \"12 divided by 3\" is 4.",
+        "mistakes": {
+          "A": "You swapped the order.",
+          "B": "You used multiplying instead of dividing.",
+          "D": "You used subtracting instead of dividing."
+        }
+      },
+      {
+        "id": "3-4-q44",
+        "section": "math",
+        "question": "A shop's daily profit in dollars is 7.5s - 30, where s is the number of scarves sold. Which sentence matches it?",
+        "choices": {
+          "A": "It makes $30 on each scarf sold and has $7.50 in costs each day.",
+          "B": "It makes $7.50 on each scarf sold and then adds $30 each day.",
+          "C": "It makes $7.50 on each scarf sold and has $30 in costs each day.",
+          "D": "It makes $7.50 in all and sells 30 scarves."
+        },
+        "correctAnswer": "C",
+        "explanation": "The number next to the variable is the amount per item.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "The 7.5 is multiplied by s, so $7.50 is earned on each scarf.",
+          "The 30 is taken away, so $30 is a cost each day.",
+          "So the sentence is: It makes $7.50 on each scarf sold and has $30 in costs each day."
+        ],
+        "check": "Check: sell 10 scarves. 7.5 × 10 - 30 = 45, which is $75 earned minus $30 of costs.",
+        "mistakes": {
+          "A": "You swapped the two numbers.",
+          "B": "You read the minus as a plus.",
+          "D": "You treated s as 30."
+        }
+      },
+      {
+        "id": "3-4-q45",
+        "section": "math",
+        "question": "Marcus's savings in dollars after w weeks is 50 + 8w. What does the 8 tell us?",
+        "choices": {
+          "A": "He started with $8.",
+          "B": "He has been saving for 8 weeks.",
+          "C": "He spends $8 each week.",
+          "D": "He saves $8 each week."
+        },
+        "correctAnswer": "D",
+        "explanation": "The number multiplied by the variable is the amount for each one.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "In 50 + 8w, the 8 is multiplied by w, the number of weeks.",
+          "So 8 dollars are added for each week.",
+          "The 8 means he saves $8 each week."
+        ],
+        "check": "Check: after 1 week, 50 + 8 × 1 = 58, which is $8 more than the start.",
+        "mistakes": {
+          "A": "The starting amount is the 50, not the 8.",
+          "B": "The number of weeks is w.",
+          "C": "The expression adds 8w, so the money goes up."
+        }
+      },
+      {
+        "id": "3-4-q46",
+        "section": "math",
+        "question": "Which words match the expression (x + 5) ÷ 2?",
+        "choices": {
+          "A": "x plus the quotient of 5 and 2",
+          "B": "2 divided by the sum of x and 5",
+          "C": "half of x, plus 5",
+          "D": "the sum of x and 5, divided by 2"
+        },
+        "correctAnswer": "D",
+        "explanation": "The parentheses make the sum one group.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "The parentheses show x + 5 is worked out first.",
+          "Then that sum is divided by 2.",
+          "The words are: the sum of x and 5, divided by 2."
+        ],
+        "check": "Check: try x = 7. The sum is 12, and 12 ÷ 2 = 6. Also (7 + 5) ÷ 2 = 6.",
+        "mistakes": {
+          "A": "You left out the parentheses, which gives x + 5 ÷ 2.",
+          "B": "You swapped the order of dividing.",
+          "C": "You wrote x ÷ 2 + 5."
+        }
+      },
+      {
+        "id": "3-4-q47",
+        "section": "math",
+        "question": "Which words match the expression 4 - 3k?",
+        "choices": {
+          "A": "the product of 3 and k, decreased by 4",
+          "B": "4 minus the product of 3 and k",
+          "C": "3 less than 4 times k",
+          "D": "4 plus the product of 3 and k"
+        },
+        "correctAnswer": "B",
+        "explanation": "In \"a minus b\", a is written first.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "3k is the product of 3 and k.",
+          "It is taken away from 4, so 4 comes first.",
+          "The words are: 4 minus the product of 3 and k."
+        ],
+        "check": "Check: try k = 1. 4 - 3 × 1 = 1, and 4 minus 3 is 1.",
+        "mistakes": {
+          "A": "You wrote 3k - 4.",
+          "C": "You wrote 4k - 3.",
+          "D": "You read the minus as a plus."
+        }
+      },
+      {
+        "id": "3-4-q48",
+        "section": "math",
+        "question": "Which words match the expression 6(a - 1)?",
+        "choices": {
+          "A": "6 times the difference of a and 1",
+          "B": "6 times a, then subtract 1",
+          "C": "a minus 6 minus 1",
+          "D": "6 plus the difference of a and 1"
+        },
+        "correctAnswer": "A",
+        "explanation": "\"The difference of\" makes a - 1 one group.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "The parentheses show a - 1 is worked out first.",
+          "Then the difference is multiplied by 6.",
+          "The words are: 6 times the difference of a and 1."
+        ],
+        "check": "Check: try a = 3. The difference is 2, and 6 × 2 = 12. Also 6(3 - 1) = 12.",
+        "mistakes": {
+          "B": "You left out the parentheses, which gives 6a - 1.",
+          "C": "You subtracted both numbers from a.",
+          "D": "You used adding instead of multiplying."
+        }
+      },
+      {
+        "id": "3-4-q49",
+        "section": "math",
+        "question": "A club buys 3 notebooks. Each notebook costs p dollars plus $2 tax. The total is 3(p + 2). What does p + 2 stand for?",
+        "choices": {
+          "A": "the cost of one notebook with tax",
+          "B": "the cost of all 3 notebooks",
+          "C": "the tax on 3 notebooks",
+          "D": "the price p with $2 taken off"
+        },
+        "correctAnswer": "A",
+        "explanation": "Look at what the 3 multiplies.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "The total is 3 times (p + 2), so (p + 2) is what 1 notebook costs.",
+          "p is the price and 2 is the tax on that one notebook.",
+          "So p + 2 is the cost of one notebook with tax."
+        ],
+        "check": "Check: if p = 5, one notebook costs 5 + 2 = 7 dollars. Three notebooks cost 3 × 7 = 21.",
+        "mistakes": {
+          "B": "The 3 is what turns one notebook into 3 notebooks.",
+          "C": "The tax is only the 2, and it is for one notebook.",
+          "D": "The 2 is added, not taken off."
+        }
+      },
+      {
+        "id": "3-4-q50",
+        "section": "math",
+        "question": "Which expression means \"half of the sum of m and 10\"?",
+        "choices": {
+          "A": "m + 10 ÷ 2",
+          "B": "(m + 10) ÷ 2",
+          "C": "m ÷ 2 + 10",
+          "D": "2(m + 10)"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Half of the sum\" divides the whole sum.",
+        "standard": "MA.6.AR.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "\"The sum of m and 10\" is m + 10.",
+          "Half of it means divide by 2.",
+          "Use parentheses so the whole sum is divided: (m + 10) ÷ 2."
+        ],
+        "check": "Check: try m = 6. The sum is 16 and half of 16 is 8. Also (6 + 10) ÷ 2 = 8.",
+        "mistakes": {
+          "A": "You left out the parentheses.",
+          "C": "You halved only m.",
+          "D": "You doubled the sum instead of halving it."
+        }
       }
     ]
   },
@@ -5122,6 +6041,325 @@
           "So 50 texts cost $20."
         ],
         "check": "Check the last step backwards: 20 - 5 = 15."
+      },
+      {
+        "id": "3-5-q41",
+        "section": "math",
+        "question": "Evaluate x + 8 when x = -3.",
+        "choices": {
+          "A": "5",
+          "B": "11",
+          "C": "-11",
+          "D": "-5"
+        },
+        "correctAnswer": "A",
+        "explanation": "Adding a positive number moves right on the number line.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "easy",
+        "steps": [
+          "Replace x with -3: -3 + 8.",
+          "Start at -3 on the number line and move 8 to the right.",
+          "You land on 5.",
+          "So the value is 5."
+        ],
+        "check": "Check: 5 - 8 = -3.",
+        "mistakes": {
+          "B": "You dropped the negative sign on x.",
+          "C": "You subtracted 8 instead of adding it."
+        }
+      },
+      {
+        "id": "3-5-q42",
+        "section": "math",
+        "question": "Evaluate 4y when y = -6.",
+        "choices": {
+          "A": "24",
+          "B": "-10",
+          "C": "10",
+          "D": "-24"
+        },
+        "correctAnswer": "D",
+        "explanation": "4y means 4 times y.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace y with -6: 4 × (-6).",
+          "Positive times negative gives negative.",
+          "4 × 6 = 24, so the answer is -24.",
+          "So the value is -24."
+        ],
+        "check": "Check: -24 ÷ 4 = -6.",
+        "mistakes": {
+          "A": "You dropped the negative sign.",
+          "B": "You added 4 and -6 instead of multiplying.",
+          "C": "You added 4 and 6."
+        }
+      },
+      {
+        "id": "3-5-q43",
+        "section": "math",
+        "question": "Evaluate 7 - m when m = -5.",
+        "choices": {
+          "A": "12",
+          "B": "2",
+          "C": "-12",
+          "D": "-2"
+        },
+        "correctAnswer": "A",
+        "explanation": "Taking away a negative makes the result bigger.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace m with -5: 7 - (-5).",
+          "Subtracting a negative is the same as adding its opposite.",
+          "7 + 5 = 12.",
+          "So the value is 12."
+        ],
+        "check": "Check: 12 - 7 = 5, the opposite of -5.",
+        "mistakes": {
+          "B": "You used m = 5 instead of -5.",
+          "C": "You made both numbers negative."
+        }
+      },
+      {
+        "id": "3-5-q44",
+        "section": "math",
+        "question": "Evaluate a^2 + 2a when a = -4.",
+        "choices": {
+          "A": "24",
+          "B": "8",
+          "C": "-24",
+          "D": "-8"
+        },
+        "correctAnswer": "B",
+        "explanation": "Square first, then multiply, then add.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace a with -4: (-4)^2 + 2 × (-4).",
+          "Exponent: (-4)^2 = 16. Multiply: 2 × (-4) = -8.",
+          "Add: 16 + (-8) = 8.",
+          "So the value is 8."
+        ],
+        "check": "Check: 8 + 8 = 16, which is (-4)^2.",
+        "mistakes": {
+          "A": "You treated 2a as positive 8 and added.",
+          "C": "You treated (-4)^2 as -16."
+        }
+      },
+      {
+        "id": "3-5-q45",
+        "section": "math",
+        "question": "Evaluate 2m^2 - n ÷ 6 when m = -3 and n = 18.",
+        "choices": {
+          "A": "15",
+          "B": "33",
+          "C": "21",
+          "D": "-21"
+        },
+        "correctAnswer": "A",
+        "explanation": "Exponent first, then multiply and divide, then subtract.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace m with -3 and n with 18: 2 × (-3)^2 - 18 ÷ 6.",
+          "Exponent: (-3)^2 = 9. Then 2 × 9 = 18, and 18 ÷ 6 = 3.",
+          "Subtract: 18 - 3 = 15.",
+          "So the value is 15."
+        ],
+        "check": "Check: 15 + 3 = 18, and 18 ÷ 2 = 9 = (-3)^2.",
+        "mistakes": {
+          "B": "You squared 2m together: (-6)^2 = 36, then subtracted 3.",
+          "C": "You added the 3 instead of subtracting it.",
+          "D": "You treated (-3)^2 as -9."
+        }
+      },
+      {
+        "id": "3-5-q46",
+        "section": "math",
+        "question": "Evaluate (x - 6) × 3 when x = -2.",
+        "choices": {
+          "A": "-20",
+          "B": "-8",
+          "C": "-24",
+          "D": "12"
+        },
+        "correctAnswer": "C",
+        "explanation": "Work inside the parentheses first.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace x with -2: (-2 - 6) × 3.",
+          "Parentheses first: -2 - 6 = -8.",
+          "Multiply: -8 × 3 = -24.",
+          "So the value is -24."
+        ],
+        "check": "Check: -24 ÷ 3 = -8, and -8 + 6 = -2.",
+        "mistakes": {
+          "A": "You left out the parentheses: -2 - 6 × 3.",
+          "B": "You forgot to multiply by 3.",
+          "D": "You treated -2 - 6 as 4."
+        }
+      },
+      {
+        "id": "3-5-q47",
+        "section": "math",
+        "question": "At 6 a.m. the temperature is -4 degrees. The expression t + 3h gives the temperature after h hours, where t is the starting temperature. What is the temperature after 5 hours?",
+        "choices": {
+          "A": "19 degrees",
+          "B": "11 degrees",
+          "C": "-19 degrees",
+          "D": "1 degree"
+        },
+        "correctAnswer": "B",
+        "explanation": "Multiply before you add.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace t with -4 and h with 5: -4 + 3 × 5.",
+          "Multiply: 3 × 5 = 15.",
+          "Add: -4 + 15 = 11.",
+          "So the temperature is 11 degrees."
+        ],
+        "check": "Check: 11 - 15 = -4, the starting temperature.",
+        "mistakes": {
+          "A": "You dropped the negative sign on the starting temperature.",
+          "C": "You subtracted 15 from -4.",
+          "D": "You added 5 instead of 3 × 5."
+        }
+      },
+      {
+        "id": "3-5-q48",
+        "section": "math",
+        "question": "Evaluate 2(a - b) + a when a = 5 and b = -3.",
+        "choices": {
+          "A": "9",
+          "B": "16",
+          "C": "21",
+          "D": "11"
+        },
+        "correctAnswer": "C",
+        "explanation": "Parentheses, then multiply, then add.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace a with 5 and b with -3: 2 × (5 - (-3)) + 5.",
+          "Parentheses: 5 - (-3) = 8.",
+          "Multiply: 2 × 8 = 16. Add: 16 + 5 = 21.",
+          "So the value is 21."
+        ],
+        "check": "Check: 21 - 5 = 16, and 16 ÷ 2 = 8 = 5 + 3.",
+        "mistakes": {
+          "A": "You used b = 3 instead of -3.",
+          "B": "You forgot to add a at the end."
+        }
+      },
+      {
+        "id": "3-5-q49",
+        "section": "math",
+        "question": "Evaluate 100 ÷ x + y when x = -4 and y = 7.",
+        "choices": {
+          "A": "32",
+          "B": "-18",
+          "C": "-32",
+          "D": "18"
+        },
+        "correctAnswer": "B",
+        "explanation": "Divide first, then add.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace x with -4 and y with 7: 100 ÷ (-4) + 7.",
+          "Divide: 100 ÷ (-4) = -25.",
+          "Add: -25 + 7 = -18.",
+          "So the value is -18."
+        ],
+        "check": "Check: -18 - 7 = -25, and -25 × (-4) = 100.",
+        "mistakes": {
+          "A": "You dropped the negative sign on x.",
+          "C": "You made 100 ÷ (-4) = -25 and then subtracted 7."
+        }
+      },
+      {
+        "id": "3-5-q50",
+        "section": "math",
+        "question": "A rectangular garden is 12 feet long and 7 feet wide. The perimeter is P = 2l + 2w. What is P?",
+        "choices": {
+          "A": "19 feet",
+          "B": "31 feet",
+          "C": "26 feet",
+          "D": "38 feet"
+        },
+        "correctAnswer": "D",
+        "explanation": "Both pairs of sides are counted.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Replace l with 12 and w with 7: 2 × 12 + 2 × 7.",
+          "Multiply: 2 × 12 = 24 and 2 × 7 = 14.",
+          "Add: 24 + 14 = 38.",
+          "So the perimeter is 38 feet."
+        ],
+        "check": "Check: walk around: 12 + 7 + 12 + 7 = 38.",
+        "mistakes": {
+          "A": "You added the length and width but did not double.",
+          "B": "You doubled only the length.",
+          "C": "You doubled only the width."
+        }
+      },
+      {
+        "id": "3-5-q51",
+        "section": "math",
+        "question": "Ava has $90 in an account. The expression 90 - 15d gives her money left after d days of spending $15 a day. How much does she have left after 4 days?",
+        "choices": {
+          "A": "$300",
+          "B": "$150",
+          "C": "$30",
+          "D": "$75"
+        },
+        "correctAnswer": "C",
+        "explanation": "Multiply before you subtract.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace d with 4: 90 - 15 × 4.",
+          "Multiply first: 15 × 4 = 60.",
+          "Subtract: 90 - 60 = 30.",
+          "So she has $30 left."
+        ],
+        "check": "Check: 30 + 60 = 90, her starting money.",
+        "mistakes": {
+          "A": "You subtracted first: (90 - 15) × 4.",
+          "B": "You added 15 × 4 instead of subtracting it.",
+          "D": "You subtracted 15 only once."
+        }
+      },
+      {
+        "id": "3-5-q52",
+        "section": "math",
+        "question": "Evaluate x^3 - 2x when x = -2.",
+        "choices": {
+          "A": "-12",
+          "B": "4",
+          "C": "12",
+          "D": "-4"
+        },
+        "correctAnswer": "D",
+        "explanation": "Do the exponent and the multiplying before you subtract.",
+        "standard": "MA.6.AR.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Replace x with -2: (-2)^3 - 2 × (-2).",
+          "Exponent: (-2)^3 = -8. Multiply: 2 × (-2) = -4.",
+          "Subtract: -8 - (-4) = -8 + 4 = -4.",
+          "So the value is -4."
+        ],
+        "check": "Check: -4 - 4 = -8, which is (-2)^3.",
+        "mistakes": {
+          "A": "You treated 2x as +4 and subtracted: -8 - 4.",
+          "B": "You treated (-2)^3 as positive 8.",
+          "C": "You treated both parts as positive."
+        }
       }
     ]
   },
@@ -6206,6 +7444,434 @@
           "B": "3(4x + 18) takes 3 out of 12x only; the 18 is left as it was, so it does not equal 12x + 18.",
           "C": "6(x + 3) divides 12x by 12 instead of by 6, so the number in front of x is lost."
         }
+      },
+      {
+        "id": "3-6-q41",
+        "section": "math",
+        "question": "Use the distributive property: -2(x + 5)",
+        "choices": {
+          "A": "-2x - 10",
+          "B": "-2x + 10",
+          "C": "-2x + 5",
+          "D": "2x - 10"
+        },
+        "correctAnswer": "A",
+        "explanation": "Negative times positive gives negative.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Multiply -2 by each term inside the parentheses.",
+          "-2 × x = -2x.",
+          "-2 × 5 = -10.",
+          "So the expression is -2x - 10."
+        ],
+        "check": "Check: let x = 1. -2(1 + 5) = -12, and -2(1) - 10 = -12.",
+        "mistakes": {
+          "B": "You made -2 × 5 positive.",
+          "C": "You multiplied only the first term.",
+          "D": "You made -2 × x positive."
+        }
+      },
+      {
+        "id": "3-6-q42",
+        "section": "math",
+        "question": "Use the distributive property: -3(x - 4)",
+        "choices": {
+          "A": "-3x - 12",
+          "B": "-3x + 12",
+          "C": "-3x + 4",
+          "D": "3x - 12"
+        },
+        "correctAnswer": "B",
+        "explanation": "Two negative signs make a positive.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Multiply -3 by each term inside the parentheses.",
+          "-3 × x = -3x.",
+          "-3 × (-4) = 12, because a negative times a negative is positive.",
+          "So the expression is -3x + 12."
+        ],
+        "check": "Check: let x = 2. -3(2 - 4) = 6, and -3(2) + 12 = 6.",
+        "mistakes": {
+          "A": "You made -3 × (-4) negative.",
+          "C": "You did not multiply the second term.",
+          "D": "You made -3 × x positive."
+        }
+      },
+      {
+        "id": "3-6-q43",
+        "section": "math",
+        "question": "Use the distributive property: -4(2x + 3)",
+        "choices": {
+          "A": "-8x - 12",
+          "B": "-8x + 12",
+          "C": "-8x + 3",
+          "D": "8x - 12"
+        },
+        "correctAnswer": "A",
+        "explanation": "Every term inside gets multiplied by -4.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Multiply -4 by each term inside the parentheses.",
+          "-4 × 2x = -8x.",
+          "-4 × 3 = -12.",
+          "So the expression is -8x - 12."
+        ],
+        "check": "Check: let x = 1. -4(2 + 3) = -20, and -8 - 12 = -20.",
+        "mistakes": {
+          "B": "You made -4 × 3 positive.",
+          "C": "You multiplied only the first term.",
+          "D": "You made -4 × 2x positive."
+        }
+      },
+      {
+        "id": "3-6-q44",
+        "section": "math",
+        "question": "Use the distributive property: -5(3x - 2y)",
+        "choices": {
+          "A": "-15x - 10y",
+          "B": "-15x + 2y",
+          "C": "15x - 10y",
+          "D": "-15x + 10y"
+        },
+        "correctAnswer": "D",
+        "explanation": "Negative times negative gives positive.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Multiply -5 by each term inside the parentheses.",
+          "-5 × 3x = -15x.",
+          "-5 × (-2y) = 10y.",
+          "So the expression is -15x + 10y."
+        ],
+        "check": "Check: let x = 1 and y = 1. -5(3 - 2) = -5, and -15 + 10 = -5.",
+        "mistakes": {
+          "A": "You made -5 × (-2y) negative.",
+          "B": "You did not multiply the second term.",
+          "C": "You made -5 × 3x positive."
+        }
+      },
+      {
+        "id": "3-6-q45",
+        "section": "math",
+        "question": "Which pair of expressions is equivalent?",
+        "choices": {
+          "A": "2(x - 5) and 2x - 5",
+          "B": "4(x + 1) and 4x + 1",
+          "C": "6(x - 2) and 6x + 12",
+          "D": "3(x + 4) and 3x + 12"
+        },
+        "correctAnswer": "D",
+        "explanation": "Equivalent expressions give the same value for every x.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Expand the first expression in each pair.",
+          "3(x + 4) = 3x + 12, which matches the second expression.",
+          "The other pairs do not match when expanded.",
+          "So the equivalent pair is 3(x + 4) and 3x + 12."
+        ],
+        "check": "Check: let x = 1. 3(1 + 4) = 15 and 3(1) + 12 = 15.",
+        "mistakes": {
+          "A": "You did not multiply the 5 by 2.",
+          "B": "You did not multiply the 1 by 4.",
+          "C": "You made 6 × (-2) positive."
+        }
+      },
+      {
+        "id": "3-6-q46",
+        "section": "math",
+        "question": "Which pair of expressions is equivalent?",
+        "choices": {
+          "A": "-3(x - 1) and -3x - 1",
+          "B": "-2(x + 4) and -2x - 8",
+          "C": "-(x + 5) and -x + 5",
+          "D": "-4(x - 2) and -4x - 8"
+        },
+        "correctAnswer": "B",
+        "explanation": "Test one value of x in both expressions.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Expand the first expression in each pair.",
+          "-2(x + 4) = -2x - 8, which matches the second expression.",
+          "The other pairs do not match when expanded.",
+          "So the equivalent pair is -2(x + 4) and -2x - 8."
+        ],
+        "check": "Check: let x = 1. -2(1 + 4) = -10 and -2(1) - 8 = -10.",
+        "mistakes": {
+          "A": "You did not multiply the -1 by -3.",
+          "C": "You changed only the sign of x.",
+          "D": "You made -4 × (-2) negative."
+        }
+      },
+      {
+        "id": "3-6-q47",
+        "section": "math",
+        "question": "Which expression is equivalent to 5 + 3x?",
+        "choices": {
+          "A": "5x + 3",
+          "B": "8x",
+          "C": "3x + 5",
+          "D": "3x - 5"
+        },
+        "correctAnswer": "C",
+        "explanation": "Terms can switch places when they are added.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Adding can be done in any order.",
+          "5 + 3x is the same as 3x + 5.",
+          "This is the commutative property of addition.",
+          "So the equivalent expression is 3x + 5."
+        ],
+        "check": "Check: let x = 2. 5 + 6 = 11 and 6 + 5 = 11.",
+        "mistakes": {
+          "A": "You swapped the 5 and the 3.",
+          "B": "You added unlike terms.",
+          "D": "You changed the plus to a minus."
+        }
+      },
+      {
+        "id": "3-6-q48",
+        "section": "math",
+        "question": "Which property lets us write 3 × (4 × x) as (3 × 4) × x?",
+        "choices": {
+          "A": "the commutative property of multiplication",
+          "B": "the associative property of multiplication",
+          "C": "the distributive property",
+          "D": "the associative property of addition"
+        },
+        "correctAnswer": "B",
+        "explanation": "Grouping changes: associative. Order changes: commutative.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Look at what changed: the order 3, 4, x stayed the same.",
+          "Only the grouping moved, from (4 × x) to (3 × 4).",
+          "Changing the grouping when multiplying is the associative property of multiplication."
+        ],
+        "check": "Check: both ways give 12x, since 3 × 4x = 12x and 12 × x = 12x.",
+        "mistakes": {
+          "A": "That property changes the order, but here only the grouping changes.",
+          "C": "That property multiplies a sum, and there is no sum here.",
+          "D": "That property is for adding, and here we multiply."
+        }
+      },
+      {
+        "id": "3-6-q49",
+        "section": "math",
+        "question": "Which property lets us write 8 + x as x + 8?",
+        "choices": {
+          "A": "the associative property of addition",
+          "B": "the distributive property",
+          "C": "the commutative property of addition",
+          "D": "the commutative property of multiplication"
+        },
+        "correctAnswer": "C",
+        "explanation": "Order changes: commutative.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Look at what changed: 8 and x swapped places.",
+          "The order changed and the operation is adding.",
+          "Changing the order when adding is the commutative property of addition."
+        ],
+        "check": "Check: try x = 5. 8 + 5 = 13 and 5 + 8 = 13.",
+        "mistakes": {
+          "A": "That property changes the grouping, and here the order changes.",
+          "B": "That property multiplies a sum, and there is no multiplying here.",
+          "D": "That is for multiplying, and here we add."
+        }
+      },
+      {
+        "id": "3-6-q50",
+        "section": "math",
+        "question": "Use the associative property to simplify 5 × (2 × x).",
+        "choices": {
+          "A": "7x",
+          "B": "52x",
+          "C": "10x",
+          "D": "10 + x"
+        },
+        "correctAnswer": "C",
+        "explanation": "Multiply the plain numbers first.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Regroup: 5 × (2 × x) = (5 × 2) × x.",
+          "Multiply the numbers: 5 × 2 = 10.",
+          "So the expression is 10x."
+        ],
+        "check": "Check: let x = 3. 5 × (2 × 3) = 30 and 10 × 3 = 30.",
+        "mistakes": {
+          "A": "You added 5 and 2.",
+          "B": "You wrote the 5 and the 2 side by side.",
+          "D": "You added x instead of multiplying."
+        }
+      },
+      {
+        "id": "3-6-q51",
+        "section": "math",
+        "question": "Which expression is equivalent to 12 + (x + 7)?",
+        "choices": {
+          "A": "19x",
+          "B": "x + 19",
+          "C": "x + 5",
+          "D": "12x + 7"
+        },
+        "correctAnswer": "B",
+        "explanation": "Group the plain numbers together.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Adding can be regrouped, so 12 + (x + 7) = x + (12 + 7).",
+          "Add the plain numbers: 12 + 7 = 19.",
+          "So the expression is x + 19."
+        ],
+        "check": "Check: let x = 1. 12 + (1 + 7) = 20 and 1 + 19 = 20.",
+        "mistakes": {
+          "A": "You added the plain numbers and put x on the total.",
+          "C": "You subtracted 7 from 12.",
+          "D": "You multiplied 12 by x."
+        }
+      },
+      {
+        "id": "3-6-q52",
+        "section": "math",
+        "question": "A tank loses 3 gallons every minute. Over the next m + 4 minutes, the change in gallons is -3(m + 4). Which expression is the same, expanded?",
+        "choices": {
+          "A": "-3m - 12",
+          "B": "-3m + 12",
+          "C": "3m - 12",
+          "D": "-3m - 4"
+        },
+        "correctAnswer": "A",
+        "explanation": "The tank loses water, so the change is negative.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Multiply -3 by each term inside the parentheses.",
+          "-3 × m = -3m.",
+          "-3 × 4 = -12.",
+          "So the expanded expression is -3m - 12."
+        ],
+        "check": "Check: let m = 1. -3(1 + 4) = -15 and -3(1) - 12 = -15.",
+        "mistakes": {
+          "B": "You made -3 × 4 positive.",
+          "C": "You made -3 × m positive.",
+          "D": "You did not multiply the 4 by -3."
+        }
+      },
+      {
+        "id": "3-6-q53",
+        "section": "math",
+        "question": "Three friends write the cost of 3 shirts and 3 hats. Ana writes 3(s + h). Ben writes 3s + 3h. Cara writes 3s + h. Who has an expression equal to the others?",
+        "choices": {
+          "A": "Ana and Ben",
+          "B": "Ana and Cara",
+          "C": "Ben and Cara",
+          "D": "All three"
+        },
+        "correctAnswer": "A",
+        "explanation": "Test numbers in each expression.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Expand Ana: 3(s + h) = 3s + 3h.",
+          "Ben wrote 3s + 3h, the same.",
+          "Cara wrote 3s + h, which has only one hat.",
+          "So Ana and Ben match."
+        ],
+        "check": "Check: let s = 2 and h = 1. Ana 3(3) = 9, Ben 6 + 3 = 9, Cara 6 + 1 = 7.",
+        "mistakes": {
+          "B": "Cara multiplied only the shirts by 3.",
+          "C": "Cara multiplied only the shirts by 3.",
+          "D": "Cara's expression is not equal to the other two."
+        }
+      },
+      {
+        "id": "3-6-q54",
+        "section": "math",
+        "question": "Which expression is equivalent to 2(x - 3) + 6?",
+        "choices": {
+          "A": "2x + 3",
+          "B": "2x - 12",
+          "C": "2x",
+          "D": "2x + 12"
+        },
+        "correctAnswer": "C",
+        "explanation": "Expand first, then combine the plain numbers.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Expand: 2(x - 3) = 2x - 6.",
+          "Add 6: 2x - 6 + 6.",
+          "-6 + 6 = 0, so only 2x is left.",
+          "So the expression is 2x."
+        ],
+        "check": "Check: let x = 4. 2(4 - 3) + 6 = 8 and 2(4) = 8.",
+        "mistakes": {
+          "A": "You multiplied only the x by 2: 2x - 3 + 6.",
+          "B": "You made 6 negative.",
+          "D": "You made -6 positive and added 6 as well."
+        }
+      },
+      {
+        "id": "3-6-q55",
+        "section": "math",
+        "question": "The common factor -3 is taken out of -6x - 9. Which expression is equivalent?",
+        "choices": {
+          "A": "-3(2x - 3)",
+          "B": "3(2x + 3)",
+          "C": "-3(2x + 9)",
+          "D": "-3(2x + 3)"
+        },
+        "correctAnswer": "D",
+        "explanation": "Multiply back to see if you get the start.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Divide each term by -3.",
+          "-6x ÷ (-3) = 2x.",
+          "-9 ÷ (-3) = 3.",
+          "So the expression is -3(2x + 3)."
+        ],
+        "check": "Check: expand -3(2x + 3) = -6x - 9.",
+        "mistakes": {
+          "A": "You made -9 ÷ (-3) negative.",
+          "B": "You made the whole thing positive.",
+          "C": "You divided only the first term."
+        }
+      },
+      {
+        "id": "3-6-q56",
+        "section": "math",
+        "question": "Which expression is equivalent to -(2x - 7)?",
+        "choices": {
+          "A": "-2x - 7",
+          "B": "2x - 7",
+          "C": "2x + 7",
+          "D": "-2x + 7"
+        },
+        "correctAnswer": "D",
+        "explanation": "Every term changes sign.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "The negative sign in front means multiply by -1.",
+          "-1 × 2x = -2x.",
+          "-1 × (-7) = 7.",
+          "So the expression is -2x + 7."
+        ],
+        "check": "Check: let x = 1. -(2 - 7) = 5 and -2 + 7 = 5.",
+        "mistakes": {
+          "A": "You changed the sign of only the first term.",
+          "B": "You did not apply the negative sign.",
+          "C": "You changed the sign of only the second term."
+        }
       }
     ]
   },
@@ -7239,6 +8905,330 @@
           "A": "9a + 4b comes from adding b instead of subtracting it.",
           "B": "5a + 2b comes from subtracting 2a instead of adding it.",
           "C": "11ab adds all the numbers in front and joins the letters, but unlike terms cannot be combined."
+        }
+      },
+      {
+        "id": "3-7-q41",
+        "section": "math",
+        "question": "Simplify: 3x - 7x",
+        "choices": {
+          "A": "4x",
+          "B": "-4x",
+          "C": "-10x",
+          "D": "-4"
+        },
+        "correctAnswer": "B",
+        "explanation": "Subtract the coefficients and keep the variable.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "The terms are like terms, so combine the coefficients: 3 - 7.",
+          "3 - 7 = -4.",
+          "Keep the x.",
+          "So 3x - 7x = -4x."
+        ],
+        "check": "Check: let x = 1. 3 - 7 = -4, and -4x = -4.",
+        "mistakes": {
+          "A": "You gave the size of the difference but lost the negative sign.",
+          "C": "You added the coefficients.",
+          "D": "You dropped the x."
+        }
+      },
+      {
+        "id": "3-7-q42",
+        "section": "math",
+        "question": "Simplify: -5y + 2y",
+        "choices": {
+          "A": "-7y",
+          "B": "-3y",
+          "C": "3y",
+          "D": "-3"
+        },
+        "correctAnswer": "B",
+        "explanation": "Combine the coefficients with their signs.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "The terms are like terms, so combine the coefficients: -5 + 2.",
+          "-5 + 2 = -3.",
+          "Keep the y.",
+          "So -5y + 2y = -3y."
+        ],
+        "check": "Check: let y = 2. -10 + 4 = -6, and -3 × 2 = -6.",
+        "mistakes": {
+          "A": "You added 5 and 2 and kept the negative sign.",
+          "C": "You dropped the negative sign.",
+          "D": "You dropped the y."
+        }
+      },
+      {
+        "id": "3-7-q43",
+        "section": "math",
+        "question": "Simplify: -4a - 6a",
+        "choices": {
+          "A": "10a",
+          "B": "-2a",
+          "C": "-24a",
+          "D": "-10a"
+        },
+        "correctAnswer": "D",
+        "explanation": "Both coefficients are negative, so the sum is negative.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "The terms are like terms, so combine the coefficients: -4 - 6.",
+          "-4 - 6 = -10.",
+          "Keep the a.",
+          "So -4a - 6a = -10a."
+        ],
+        "check": "Check: let a = 1. -4 - 6 = -10.",
+        "mistakes": {
+          "A": "You dropped the negative sign.",
+          "B": "You subtracted the coefficients instead of adding them.",
+          "C": "You multiplied the coefficients."
+        }
+      },
+      {
+        "id": "3-7-q44",
+        "section": "math",
+        "question": "Simplify: 2x - 8 - 5x + 3",
+        "choices": {
+          "A": "-3x - 5",
+          "B": "3x - 5",
+          "C": "-3x - 11",
+          "D": "-7x - 5"
+        },
+        "correctAnswer": "A",
+        "explanation": "Keep each sign with its term.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Group like terms: (2x - 5x) and (-8 + 3).",
+          "2x - 5x = -3x.",
+          "-8 + 3 = -5.",
+          "So the expression is -3x - 5."
+        ],
+        "check": "Check: let x = 1. 2 - 8 - 5 + 3 = -8, and -3 - 5 = -8.",
+        "mistakes": {
+          "B": "You made 2x - 5x positive.",
+          "C": "You subtracted 3 instead of adding it.",
+          "D": "You added 2x and 5x as 7x with a negative sign."
+        }
+      },
+      {
+        "id": "3-7-q45",
+        "section": "math",
+        "question": "Simplify: -2(x + 4) + 5x",
+        "choices": {
+          "A": "3x + 8",
+          "B": "7x - 8",
+          "C": "3x - 4",
+          "D": "3x - 8"
+        },
+        "correctAnswer": "D",
+        "explanation": "Distribute first, then combine like terms.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Distribute: -2(x + 4) = -2x - 8.",
+          "Now the expression is -2x - 8 + 5x.",
+          "Combine -2x + 5x = 3x.",
+          "So the expression is 3x - 8."
+        ],
+        "check": "Check: let x = 1. -2(5) + 5 = -5, and 3 - 8 = -5.",
+        "mistakes": {
+          "A": "You made -2 × 4 positive.",
+          "B": "You added 2x and 5x instead of combining -2x and 5x.",
+          "C": "You did not multiply the 4 by -2."
+        }
+      },
+      {
+        "id": "3-7-q46",
+        "section": "math",
+        "question": "Simplify: 6x - 3(x - 2)",
+        "choices": {
+          "A": "3x - 6",
+          "B": "3x - 2",
+          "C": "3x + 6",
+          "D": "9x + 6"
+        },
+        "correctAnswer": "C",
+        "explanation": "Negative times negative gives positive.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Distribute: -3(x - 2) = -3x + 6.",
+          "Now the expression is 6x - 3x + 6.",
+          "Combine 6x - 3x = 3x.",
+          "So the expression is 3x + 6."
+        ],
+        "check": "Check: let x = 2. 12 - 3(0) = 12, and 6 + 6 = 12.",
+        "mistakes": {
+          "A": "You made -3 × (-2) negative.",
+          "B": "You did not multiply the 2 by -3.",
+          "D": "You added 6x and 3x."
+        }
+      },
+      {
+        "id": "3-7-q47",
+        "section": "math",
+        "question": "A bake sale sells muffins for $4 each and cookies for $1 each. The club sells the same number n of each. Which simplified expression gives the total money?",
+        "choices": {
+          "A": "5n",
+          "B": "4n + 1",
+          "C": "5 + n",
+          "D": "4n^2"
+        },
+        "correctAnswer": "A",
+        "explanation": "Same number of each, so combine like terms.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Muffins bring in 4n dollars and cookies bring in 1n dollars.",
+          "Add the like terms: 4n + n.",
+          "4 + 1 = 5.",
+          "So the total is 5n dollars."
+        ],
+        "check": "Check: let n = 10. 10 muffins and 10 cookies cost $40 + $10 = $50, and 5 × 10 = 50.",
+        "mistakes": {
+          "B": "You multiplied only the muffins by n.",
+          "C": "You added the prices but did not multiply by n.",
+          "D": "You multiplied the two prices and squared n."
+        }
+      },
+      {
+        "id": "3-7-q48",
+        "section": "math",
+        "question": "A pool loses 6 gallons a minute through one drain and 4 gallons a minute through another. The change in gallons after m minutes is -6m - 4m. Simplify.",
+        "choices": {
+          "A": "-2m",
+          "B": "10m",
+          "C": "-10m",
+          "D": "-24m"
+        },
+        "correctAnswer": "C",
+        "explanation": "The pool loses water, so the change is negative.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Both terms are like terms in m.",
+          "Combine the coefficients: -6 - 4 = -10.",
+          "Keep the m.",
+          "So the change is -10m gallons."
+        ],
+        "check": "Check: let m = 1. -6 - 4 = -10.",
+        "mistakes": {
+          "A": "You subtracted the coefficients.",
+          "B": "You dropped the negative sign.",
+          "D": "You multiplied the coefficients."
+        }
+      },
+      {
+        "id": "3-7-q49",
+        "section": "math",
+        "question": "Simplify: -x + 5x",
+        "choices": {
+          "A": "4x",
+          "B": "6x",
+          "C": "-4x",
+          "D": "5x"
+        },
+        "correctAnswer": "A",
+        "explanation": "Plain x has an invisible 1 in front of it.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "-x means -1x, so the coefficients are -1 and 5.",
+          "Combine: -1 + 5 = 4.",
+          "Keep the x.",
+          "So -x + 5x = 4x."
+        ],
+        "check": "Check: let x = 2. -2 + 10 = 8, and 4 × 2 = 8.",
+        "mistakes": {
+          "B": "You ignored the negative sign on -x.",
+          "C": "You kept the negative sign on the answer.",
+          "D": "You forgot that -x counts as -1x."
+        }
+      },
+      {
+        "id": "3-7-q50",
+        "section": "math",
+        "question": "Simplify: 3a - 2b - 5a + 6b",
+        "choices": {
+          "A": "2a + 4b",
+          "B": "-2a + 4b",
+          "C": "-2a + 8b",
+          "D": "-8a + 4b"
+        },
+        "correctAnswer": "B",
+        "explanation": "Keep each sign with its term.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Group like terms: (3a - 5a) and (-2b + 6b).",
+          "3a - 5a = -2a.",
+          "-2b + 6b = 4b.",
+          "So the expression is -2a + 4b."
+        ],
+        "check": "Check: let a = 1 and b = 1. 3 - 2 - 5 + 6 = 2, and -2 + 4 = 2.",
+        "mistakes": {
+          "A": "You made 3a - 5a positive.",
+          "C": "You added 2b and 6b.",
+          "D": "You added 3a and 5a."
+        }
+      },
+      {
+        "id": "3-7-q51",
+        "section": "math",
+        "question": "A fence uses 3 long boards that are each (2x - 1) feet and 2 short boards that are each x feet. Which simplified expression gives the total length?",
+        "choices": {
+          "A": "8x - 1",
+          "B": "8x + 3",
+          "C": "12x - 3",
+          "D": "8x - 3"
+        },
+        "correctAnswer": "D",
+        "explanation": "Distribute first, then combine like terms.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Total = 3(2x - 1) + 2x.",
+          "Distribute: 6x - 3 + 2x.",
+          "Combine: 6x + 2x = 8x.",
+          "So the total is 8x - 3."
+        ],
+        "check": "Check: let x = 2. 3(3) + 4 = 13, and 8(2) - 3 = 13.",
+        "mistakes": {
+          "A": "You did not multiply the 1 by 3.",
+          "B": "You made 3 × (-1) positive.",
+          "C": "You multiplied the short boards by 3 as well."
+        }
+      },
+      {
+        "id": "3-7-q52",
+        "section": "math",
+        "question": "Which expression is equivalent to 7 - 4x - 2 + x?",
+        "choices": {
+          "A": "-5x + 5",
+          "B": "3x + 5",
+          "C": "-3x + 5",
+          "D": "-3x + 9"
+        },
+        "correctAnswer": "C",
+        "explanation": "Keep each sign with its term.",
+        "standard": "MA.6.AR.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Group like terms: (-4x + x) and (7 - 2).",
+          "-4x + x = -3x.",
+          "7 - 2 = 5.",
+          "So the expression is -3x + 5."
+        ],
+        "check": "Check: let x = 1. 7 - 4 - 2 + 1 = 2, and -3 + 5 = 2.",
+        "mistakes": {
+          "A": "You treated +x as -x.",
+          "B": "You dropped the negative sign.",
+          "D": "You added the 2 instead of subtracting it."
         }
       }
     ]
