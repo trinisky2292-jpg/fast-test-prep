@@ -14,7 +14,7 @@
   var KEY = 'fast-levels-';
 
   function estimate(pct, test) {
-    var r = RANGES[test || 'math6'], i = 4; pct = Math.max(0, Math.min(100, pct));
+    var r = RANGES[test || 'math6'], i = 4; pct = isFinite(pct) ? Math.max(0, Math.min(100, pct)) : 0;
     while (i > 0 && pct < BANDS[i]) i--;
     var lo = r[i][0], hi = r[i][1], f = (pct - BANDS[i]) / (BANDS[i + 1] - BANDS[i]);
     return { level: i + 1, lo: lo, hi: hi, about: Math.min(hi, Math.round(lo + f * (hi - lo))), name: NAMES[i], pct: pct, three: r[2][0] };
@@ -24,9 +24,11 @@
   function record(pct, test) {
     var e = estimate(pct, test), list = [];
     try { list = JSON.parse(localStorage.getItem(KEY + (test || 'math6')) || '[]'); } catch (x) {}
+    if (!Array.isArray(list)) list = [];
+    list = list.filter(function (x) { return x && typeof x.level === 'number'; });
     e.first = list.length ? list[0].level : null; e.last = list.length ? list[list.length - 1].level : null;
     list.push({ at: Date.now(), level: e.level, about: e.about, pct: e.pct });
-    try { localStorage.setItem(KEY + (test || 'math6'), JSON.stringify(list.slice(-60))); } catch (x) {}
+    try { localStorage.setItem(KEY + (test || 'math6'), JSON.stringify(list.length > 60 ? [list[0]].concat(list.slice(-59)) : list)); } catch (x) {}
     return e;
   }
 
@@ -40,7 +42,7 @@
       : 'That is the best there is. You do not need more practice here.';
     return climb + m;
   }
-  function spoken(e) { return 'If you took the FAST today, you would score about ' + e.about + '. That is Level ' + e.level + '. ' + message(e); }
+  function spoken(e) { return 'If you took the FAST today, you would score about ' + e.about + '. That is Level ' + e.level + '. This is our estimate from this practice test. ' + message(e); }
 
   function html(e) {
     var ok = e.level >= 3, col = ok ? '#1f8a4c' : '#c0392b';

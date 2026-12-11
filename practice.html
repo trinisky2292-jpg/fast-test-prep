@@ -217,8 +217,9 @@
       ? `<div class="wrongwhy"><b>Where you went wrong:</b> ${esc(q.mistakes[s.pick])}</div>` : '';
     const tip = lesson.teach ? `<div class="tip"><b>Remember:</b> ${esc(lesson.teach)}</div>` : '';
     const vid = L(q).videoId ? `<button class="vidbtn" data-video="${esc(L(q).videoId)}"><span class="play">▶</span>Watch a short lesson: ${esc(L(q).videoTitle || L(q).title)}</button><div class="vidslot"></div>` : '';
+    const lc = L(q).code || (FULL ? '' : lessonCode), learn = open && lc ? `<a style="display:block;margin-top:10px;padding:12px 14px;border:2px solid #0b6bcb;border-radius:12px;color:#0b6bcb;font-weight:700;text-decoration:none;background:#f2f8ff" target="_blank" rel="noopener" href="lesson.html?subject=math&lesson=${encodeURIComponent(lc)}">📖 Learn this: ${esc(L(q).title || 'the lesson')}<span style="display:block;font-weight:400;font-size:.85em;color:#456">Opens in a new tab. Your place here is kept.</span></a>` : '';
     return `<div class="ansbox"><b>Answer</b><span>${ansText(q)}</span></div>${why}
-      <details class="how"${open ? ' open' : ''}><summary>How to do it</summary><div class="body">${MODE === 'learn' && FastSpeak.supported && FastSpeak.on() ? `<button class="saybtn" data-say="${qs.indexOf(q)}">🔊 Read the steps to me</button>` : ''}${steps}${tip}</div></details>${vid}`;
+      <details class="how"${open ? ' open' : ''}><summary>How to do it</summary><div class="body">${MODE === 'learn' && FastSpeak.supported && FastSpeak.on() ? `<button class="saybtn" data-say="${qs.indexOf(q)}">🔊 Read the steps to me</button>` : ''}${steps}${tip}</div></details>${vid}${learn}`;
   }
 
   function render() {

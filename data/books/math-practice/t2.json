@@ -9030,6 +9030,198 @@
           "A": "Thought +4 is farther because +4 is greater than -7. Distance from normal uses absolute value.",
           "B": "Added 7 and 4. 'By how many inches' asks for the difference."
         }
+      },
+      {
+        "id": "2-8-q49",
+        "section": "math",
+        "question": "A fish swims at -6 feet. That is 6 feet below the surface of the water. How many feet is the fish from the surface?",
+        "choices": {
+          "A": "0 feet",
+          "B": "6 feet",
+          "C": "-6 feet",
+          "D": "12 feet"
+        },
+        "correctAnswer": "B",
+        "explanation": "Distance is the absolute value. |-6| = 6, so the fish is 6 feet from the surface.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "easy",
+        "steps": [
+          "The surface is 0. Distance from 0 is the absolute value.",
+          "|-6| = 6.",
+          "So the fish is 6 feet from the surface."
+        ],
+        "check": "Check: count on a number line from -6 up to 0. That is 6 steps.",
+        "mistakes": {
+          "C": "-6 tells where the fish is. A distance is never negative, so the distance is 6 feet."
+        }
+      },
+      {
+        "id": "2-8-q50",
+        "section": "math",
+        "question": "What is the distance between -9 and 0 on a number line?",
+        "choices": {
+          "A": "9",
+          "B": "-9",
+          "C": "0",
+          "D": "18"
+        },
+        "correctAnswer": "A",
+        "explanation": "The distance from a number to 0 is its absolute value. |-9| = 9.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "easy",
+        "steps": [
+          "Distance from 0 is the absolute value.",
+          "|-9| = 9.",
+          "So the distance is 9."
+        ],
+        "check": "Check: count from -9 to 0 on a number line. That is 9 steps.",
+        "mistakes": {
+          "B": "A distance is never negative. |-9| = 9."
+        }
+      },
+      {
+        "id": "2-8-q51",
+        "section": "math",
+        "question": "The temperature is -4 degrees. How many degrees is it from 0 degrees?",
+        "choices": {
+          "A": "-4 degrees",
+          "B": "0 degrees",
+          "C": "8 degrees",
+          "D": "4 degrees"
+        },
+        "correctAnswer": "D",
+        "explanation": "Distance from 0 is the absolute value. |-4| = 4, so it is 4 degrees from 0.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "easy",
+        "steps": [
+          "Distance from 0 is the absolute value.",
+          "|-4| = 4.",
+          "So the temperature is 4 degrees from 0."
+        ],
+        "check": "Check: count from -4 up to 0. That is 4 degrees.",
+        "mistakes": {
+          "A": "-4 is the temperature. The distance from 0 is never negative, so it is 4 degrees."
+        }
+      },
+      {
+        "id": "2-8-q52",
+        "section": "math",
+        "question": "Maya owes her brother 5 dollars, so her balance is -5 dollars. What is the size of her debt?",
+        "choices": {
+          "A": "-5 dollars",
+          "B": "0 dollars",
+          "C": "5 dollars",
+          "D": "10 dollars"
+        },
+        "correctAnswer": "C",
+        "explanation": "The size of a debt is the absolute value of the balance. |-5| = 5, so she owes 5 dollars.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "easy",
+        "steps": [
+          "The size of a debt is the absolute value of the balance.",
+          "|-5| = 5.",
+          "So her debt is 5 dollars."
+        ],
+        "check": "Check: she must pay 5 dollars to get back to 0.",
+        "mistakes": {
+          "A": "-5 is her balance. The size of the debt is a positive amount, 5 dollars."
+        }
+      },
+      {
+        "id": "2-8-q53",
+        "section": "math",
+        "question": "Which number is the same distance from 0 as -3?",
+        "choices": {
+          "A": "0",
+          "B": "3",
+          "C": "-6",
+          "D": "6"
+        },
+        "correctAnswer": "B",
+        "explanation": "|-3| = 3 and |3| = 3. Both are 3 units from 0.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "easy",
+        "steps": [
+          "-3 is 3 units from 0, because |-3| = 3.",
+          "The number 3 is also 3 units from 0.",
+          "So 3 is the same distance from 0 as -3."
+        ],
+        "check": "Check: on a number line, -3 and 3 are both 3 steps from 0, on opposite sides.",
+        "mistakes": {
+          "D": "6 is the distance from -3 to 3. The question asks for a number that is 3 units from 0."
+        }
+      },
+      {
+        "id": "2-8-q54",
+        "section": "math",
+        "question": "An elevator is on floor -2. That is 2 floors below the ground floor, floor 0. How many floors is the elevator from the ground floor?",
+        "choices": {
+          "A": "2 floors",
+          "B": "-2 floors",
+          "C": "0 floors",
+          "D": "4 floors"
+        },
+        "correctAnswer": "A",
+        "explanation": "Distance is the absolute value. |-2| = 2, so the elevator is 2 floors from the ground floor.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "easy",
+        "steps": [
+          "The ground floor is 0. Distance from 0 is the absolute value.",
+          "|-2| = 2.",
+          "So the elevator is 2 floors from the ground floor."
+        ],
+        "check": "Check: go up from floor -2 to -1, then to 0. That is 2 floors.",
+        "mistakes": {
+          "B": "-2 is the floor number. A distance is never negative, so it is 2 floors."
+        }
+      },
+      {
+        "id": "2-8-q55",
+        "section": "math",
+        "question": "A submarine is at -7 meters. That is 7 meters below sea level. What is |-7|, its distance from sea level?",
+        "choices": {
+          "A": "-7 meters",
+          "B": "0 meters",
+          "C": "14 meters",
+          "D": "7 meters"
+        },
+        "correctAnswer": "D",
+        "explanation": "|-7| = 7, so the submarine is 7 meters from sea level.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "easy",
+        "steps": [
+          "Sea level is 0. Distance from 0 is the absolute value.",
+          "|-7| = 7.",
+          "So the submarine is 7 meters from sea level."
+        ],
+        "check": "Check: count from -7 up to 0. That is 7 meters.",
+        "mistakes": {
+          "A": "An absolute value is never negative. |-7| = 7."
+        }
+      },
+      {
+        "id": "2-8-q56",
+        "section": "math",
+        "question": "Jon's score in a game is -12 points. How many points is his score from 0?",
+        "choices": {
+          "A": "-12 points",
+          "B": "24 points",
+          "C": "12 points",
+          "D": "0 points"
+        },
+        "correctAnswer": "C",
+        "explanation": "Distance from 0 is the absolute value. |-12| = 12.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "easy",
+        "steps": [
+          "Distance from 0 is the absolute value.",
+          "|-12| = 12.",
+          "So his score is 12 points from 0."
+        ],
+        "check": "Check: he needs 12 points to get back to 0.",
+        "mistakes": {
+          "A": "-12 is his score. The distance from 0 is never negative, so it is 12 points."
+        }
       }
     ]
   },
