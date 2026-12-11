@@ -61,7 +61,7 @@
         const topicNum = code.split('-')[0];
         document.getElementById('back').href = 'book.html?subject=' + subject;
         if (window.FastGrade && FastGrade.get() !== '6') FastGrade.set('6');
-        function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+        function esc(s){ return (s||'').replace(/>=/g,'≥').replace(/<=/g,'≤').replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
 
         Promise.all([
             fetch('data/books/' + subject + '.json').then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),

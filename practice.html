@@ -40,7 +40,7 @@
   const $ = id => document.getElementById(id);
   // The same words are shown on the screen and spoken, so they can never disagree.
   const OK_LINE = 'Correct. Nice work!', NO_LINE = 'Not quite. Here is the right answer.';
-  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const esc = s => String(s).replace(/>=/g, '≥').replace(/<=/g, '≤').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const isNum = s => /^-?\d+(\.\d+)?$/.test(String(s).replace(/,/g, '').trim());
   const norm = s => { const n = parseFloat(String(s).replace(/,/g, '').trim()); return isNaN(n) ? null : n; };
 
