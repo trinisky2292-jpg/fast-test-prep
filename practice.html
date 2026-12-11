@@ -57,29 +57,51 @@
   $('modepill').classList.toggle('test', MODE === 'test');
   $('modehelp').textContent = MODE === 'test' ? 'No help until the end, just like test day.' : 'Tap an answer to see right away if you got it.';
 
-  // Lesson practice is mixed by how the last try at this lesson went, easiest questions first, so a child who
-  // struggled gets some wins and comes back. The full practice test is never eased: that score has to stay true.
-  const MIXES = { lift: [5, 4, 1], steady: [3, 5, 2], stretch: [1, 4, 5] };
-  function lastLessonScore() {
+  // Lesson practice is built from how this child has really been doing on this lesson. We measure how often they
+  // get easy, medium and hard questions right, then pick the hardest mix that should still land at the goal
+  // (yellow to green). A child who is failing gets more easy ones and some wins; as they improve the mix gets
+  // harder by itself. Easiest questions come first. The full practice test is never eased: that score stays true.
+  const MIX = { goal: 0.75, start: { easy: 0.9, medium: 0.75, hard: 0.55 }, weight: 4, maxEasy: 0.9, minMedium: 0.1, minHard: 0, maxHard: 0.5, sessions: 6 };
+  function lessonRates() {
+    const seen = { easy: [0, 0], medium: [0, 0], hard: [0, 0] }, level = {}; pool.forEach(q => { level[q.id] = q.difficulty; });
     try {
       const list = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').filter(s => s && s.section === 'math' && s.total && s.total < 30).sort((x, y) => (y.completedAt || 0) - (x.completedAt || 0));
-      for (const s of list.slice(0, 25)) {
+      let used = 0;
+      for (const s of list.slice(0, 40)) {
         const d = JSON.parse(localStorage.getItem('fast-session-' + s.sessionId) || 'null');
-        if (d && d.answers && d.answers[0] && String(d.answers[0].questionId || '').startsWith(lessonCode + '-q')) return s.percentage != null ? s.percentage : Math.round(s.score / s.total * 100);
+        if (!d || !d.answers || !d.answers[0] || !String(d.answers[0].questionId || '').startsWith(lessonCode + '-q')) continue;
+        d.answers.forEach(a => { const k = seen[level[a.questionId]]; if (k && a.selected != null && a.selected !== '') { k[1]++; if (a.isCorrect) k[0]++; } });
+        if (++used >= MIX.sessions) break;
       }
     } catch (e) {}
-    return null;
+    // Start from a typical child and move toward this child's own numbers as answers come in.
+    const rate = { answers: 0 }; for (const d in seen) { rate[d] = (seen[d][0] + MIX.start[d] * MIX.weight) / (seen[d][1] + MIX.weight); rate.answers += seen[d][1]; }
+    return rate;
+  }
+  function chooseMix(rate, have, fresh) {
+    const n = COUNT, r = x => Math.round(x * n), fits = c => c.easy <= have.easy && c.medium <= have.medium && c.hard <= have.hard;
+    const first = { easy: r(0.3), hard: r(0.2) }; first.medium = n - first.easy - first.hard;
+    if (fresh && fits(first)) return first;                      // nothing measured yet: a balanced first try
+    const maxE = Math.min(have.easy, r(MIX.maxEasy)), maxH = Math.min(have.hard, r(MIX.maxHard)), minM = Math.min(have.medium, r(MIX.minMedium));
+    const search = minH => {
+      let best = null, top = null;
+      for (let e = Math.min(1, have.easy); e <= maxE; e++) for (let h = minH; h <= Math.min(maxH, n - e); h++) {
+        const m = n - e - h; if (m < minM || m > have.medium) continue;
+        const c = { easy: e, medium: m, hard: h, expect: (e * rate.easy + m * rate.medium + h * rate.hard) / n, tough: m + 2 * h };
+        if (!top || c.expect > top.expect) top = c;                // the kindest mix we can make
+        if (c.expect >= MIX.goal - 1e-9 && (!best || c.tough > best.tough || (c.tough === best.tough && m > best.medium))) best = c;   // the hardest mix that still reaches the goal
+      }
+      return { best, top };
+    };
+    const a = search(Math.min(1, have.hard)); if (a.best) return a.best;
+    const b = search(0); return b.best || b.top || a.top;          // a struggling child may get no hard questions at all
   }
   function buildLesson() {
-    const last = lastLessonScore(), mix = MIXES[last == null ? 'steady' : last < 70 ? 'lift' : last >= 90 ? 'stretch' : 'steady'];
     const by = { easy: [], medium: [], hard: [] };
     shuffle(pool.slice()).forEach(q => (by[q.difficulty] || by.medium).push(q));
-    const want = mix.map(n => Math.round(n * COUNT / 10)), names = ['easy', 'medium', 'hard'], out = [[], [], []];
-    names.forEach((d, i) => { out[i] = by[d].splice(0, want[i]); });
-    // If one level runs short, fill from the nearest level so the practice is still full length.
-    let need = COUNT - out.reduce((n, a) => n + a.length, 0);
-    for (const i of [1, 0, 2]) { while (need > 0 && by[names[i]].length) { out[i].push(by[names[i]].shift()); need--; } }
-    return out[0].concat(out[1], out[2]).slice(0, COUNT);
+    const rate = lessonRates(), mix = chooseMix(rate, { easy: by.easy.length, medium: by.medium.length, hard: by.hard.length }, !rate.answers);
+    if (!mix) return shuffle(pool.slice()).slice(0, COUNT);
+    return by.easy.slice(0, mix.easy).concat(by.medium.slice(0, mix.medium), by.hard.slice(0, mix.hard));
   }
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
