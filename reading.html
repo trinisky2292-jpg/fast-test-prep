@@ -29,6 +29,7 @@
 <script src="js/savescore.js"></script>
 <script src="js/stats.js"></script>
 <script src="js/speak.js"></script>
+<script src="js/howboard.js"></script>
 <script src="js/celebrate.js"></script>
 <script src="js/fastscore.js"></script>
 <script src="js/readingtest.js"></script>
@@ -45,6 +46,19 @@
   const $ = id => document.getElementById(id);
   // The same words are shown on the screen and spoken, so they can never disagree.
   const OK_LINE = 'Correct. Nice work!', NO_LINE = 'Not quite. Here is the right answer.';
+  // Passage practice (Learn as you go, not the full test) gives two tries; a right second try counts. Then the teacher shows how.
+  const TWO = MODE === 'learn' && !FULL;
+  const RETRY_LINE = 'Not quite. Try one more time.', SECOND_LINE = 'Yes. You got it on the second try.', SHOW_LINE = 'Not quite. Tap Show me how to do it, and I will show you.', BOARD_LINE = 'Let me show you how to do it.', WHOLE_Q_LINE = 'Now look at the question and the answer together.';
+  let howQ = -1;
+  function showHow(i) {
+    const q = qs[i], ans = answerLines(q).join('. ').replace(/ — /g, ', ').replace(/[.!?]? → /g, ' goes with ');
+    const found = findProof(q); if (found) showProof(i, true); howQ = i;
+    const lines = ['Read the question again. ' + q.question + (q.partB ? ' Then: ' + q.partB.question : '')]
+      .concat(found ? ['Go back to the passage. I marked the part that answers it.'] : ['Go back to the passage and find the part that answers it.'])
+      .concat(['The right answer is ' + ans + '.']).concat(q.explanation ? ['Here is why. ' + q.explanation] : []).map((x, k) => 'Step ' + (k + 1) + '. ' + x);
+    FastHowBoard.show({ intro: BOARD_LINE, lines: lines, endLine: WHOLE_Q_LINE,
+      whole: [{ label: 'The question', text: q.question + (q.partB ? ' / ' + q.partB.question : '') }, { label: 'The answer', text: answerLines(q).join(' · ') }].concat(q.explanation ? [{ label: 'Why', text: q.explanation }] : []) });
+  }
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
   let set = null, qs = [], st = [], idx = 0, strikeOn = false, zoom = 1, finished = false;
@@ -181,8 +195,9 @@
       if (locked) { if (good(L)) c += ' right'; else if (has(L)) c += ' wrong'; }
       else if (has(L)) c += ' sel';
       if (s.struck.has(k + L) && !locked) c += ' struck';
-      const mark = !locked ? '' : good(L) ? '<span class="mark ok">✓</span>' : has(L) ? '<span class="mark no">✕</span>' : '';
-      return `<button class="${c}" data-pick="${L}" data-part="${k}"${locked ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
+      const tried1 = !locked && s.tried === k + L; if (tried1) c += ' wrong';
+      const mark = tried1 ? '<span class="mark no">✕</span>' : !locked ? '' : good(L) ? '<span class="mark ok">✓</span>' : has(L) ? '<span class="mark no">✕</span>' : '';
+      return `<button class="${c}" data-pick="${L}" data-part="${k}"${locked || tried1 ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
     }).join('');
   }
 
@@ -197,13 +212,16 @@
   }
 
   function render() {
+    if (howQ !== -1 && (finished || howQ !== idx)) { howQ = -1; FastHowBoard.close(); }
     if (finished) return renderResults();
     const q = qs[idx], s = st[idx], locked = s.checked && MODE === 'learn';
     const body = q.table ? `<div class="qtext">${esc(q.question)}</div>${tableHtml(q, s, locked)}`
       : (q.partB ? '<div class="twoparts">This question has two parts. First, answer Part A. Then, answer Part B.</div>' : '') +
         parts(q).map((p, k) => `${q.partB ? `<div class="partlab">Part ${'AB'[k]}</div>` : ''}<div class="qtext">${esc(p.question)}</div>${isMulti(p) ? `<div class="pickn">Choose ${NUM[need(p)] || need(p)} answers.</div>` : ''}${choicesHtml(p, k, s, locked)}`).join('');
     let fb = '';
-    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? OK_LINE : NO_LINE}</h3>${helpHtml(q, !s.correct, idx)}</div>`;
+    const showBtn = TWO && !s.correct ? '<button class="btn" id="showhow" style="display:block;width:100%;margin:6px 0 12px;font-size:1.05rem;padding:14px">👩‍🏫 Show me how to do it</button>' : '';
+    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? (s.second ? SECOND_LINE : OK_LINE) : NO_LINE}</h3>${showBtn}${helpHtml(q, !s.correct && !TWO, idx)}</div>`;
+    else if (TWO && s.tries) fb = `<div class="fb no"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark no">✕</span>${RETRY_LINE}</h3><div style="font-size:.95rem">Go back to the passage and look again.</div></div>`;
     const last = idx === qs.length - 1;
     const primary = MODE === 'learn' && !s.checked
       ? (simple(q) ? '<span class="hint">Tap an answer to see if you are right.</span>' : '<button class="btn" id="check">Check my answer</button>')
@@ -330,6 +348,18 @@
   // Learn mode: mark the question, show the proof in the passage, and say the same words that are on the screen.
   function checkNow() {
     const s = st[idx], q = qs[idx];
+    if (TWO) {
+      grade(idx);
+      if (!s.correct && !s.tries) {   // first miss: clear the answer and let the child try once more
+        s.tries = 1; s.checked = false; s.correct = null;
+        if (simple(q)) s.tried = '0' + s.picks[0];
+        s.picks = parts(q).map(p => isMulti(p) ? [] : null); s.rows = [];
+        render(); return FastSpeak.say(RETRY_LINE);
+      }
+      if (s.correct && s.tries) { s.second = true; render(); return FastSpeak.say(SECOND_LINE); }
+      if (!s.correct) { proof = findProof(q); if (proof) curPassage = proof.passage; render(); FastSpeak.say(SHOW_LINE); const el0 = document.querySelector('#passage [data-proof]'), box0 = $('passage'); if (el0 && box0) box0.scrollTo({ top: el0.offsetTop - 80 }); return; }
+      render(); return FastSpeak.say(OK_LINE);
+    }
     grade(idx); if (!s.correct) proof = findProof(q); if (proof) curPassage = proof.passage;
     render();
     FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' ' + answerLines(q).join('. ').replace(/ — /g, ', ').replace(/[.!?]? → /g, ' goes with ') + '.');
@@ -358,6 +388,7 @@
     }
     if (t.dataset.row !== undefined) { s.rows[+t.dataset.row] = +t.dataset.col; return render(); }
     if (t.id === 'check') { if (!answered(idx)) return ask('Answer every part first.'); return checkNow(); }
+    if (t.id === 'showhow') return showHow(idx);
     if (t.id === 'go' || t.id === 't-next') return next();
     if (t.id === 't-back') { if (idx > 0) { idx--; goPassage(); render(); } return; }
     if (t.id === 't-flag') { s.flag = !s.flag; return render(); }
