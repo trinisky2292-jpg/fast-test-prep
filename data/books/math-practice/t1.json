@@ -1155,8 +1155,8 @@
         ],
         "check": "Check: 2.75 pounds is about 3 pounds, and 3 × $4.80 = $14.40. So $13.20 is a sensible price, a bit less than $14.40.",
         "mistakes": {
-          "A": "The digits are right, but the decimal point is two places too far right. The factors have 2 + 1 = 3 decimal places.",
-          "C": "The digits are right, but the decimal point is one place too far left. The factors have 2 + 1 = 3 decimal places.",
+          "A": "The digits are right, but the decimal point is one place too far right. The factors have 2 + 2 = 4 decimal places.",
+          "C": "The digits are right, but the decimal point is one place too far left. The factors have 2 + 2 = 4 decimal places.",
           "D": "This adds 2.75 + 4.80. The cost is the price per pound times the number of pounds, so multiply."
         }
       },
@@ -2649,7 +2649,7 @@
         "check": "Check: multiply back. 0.84 × 0.9 = 0.756.",
         "mistakes": {
           "A": "The point in 0.756 was moved but the point in 0.9 was not. Move both the same number of places.",
-          "C": "The quotient has its point one place too far left. 0.9 is less than 1, so the quotient is more than 0.756.",
+          "C": "Only the point in 0.9 was moved, which gives 0.756 ÷ 9 = 0.084. Move the point in 0.756 one place right as well.",
           "D": "The point in 0.756 was moved 3 places but the point in 0.9 only 1. Move both the same number of places."
         }
       },
@@ -2976,7 +2976,7 @@
         "mistakes": {
           "A": "The point is one place too far left. Dividing by 0.3 gives 200, not 20.",
           "B": "The point is one place too far right. 2,000 × 0.31 is 620, far more than 59.8.",
-          "C": "Dividing by a number less than 1 makes the answer bigger than 59.8, not about the same."
+          "C": "This treats dividing by 0.31 like dividing by 1, so the answer stayed near 59.8. Dividing by a number less than 1 makes the answer bigger: 60 ÷ 0.3 = 200."
         }
       },
       {
@@ -4353,7 +4353,7 @@
       {
         "id": "1-3-q50",
         "section": "math",
-        "question": "Luis walks 1 1/4 miles to school each day. How far does he walk in 3 1/2 days of school?",
+        "question": "A trail loop is 1 1/4 miles long. Luis walks around the loop 3 1/2 times. How far does he walk?",
         "choices": {
           "A": "3 1/8 miles",
           "B": "4 3/4 miles",
@@ -4365,16 +4365,16 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "Miles each day times days: 1 1/4 × 3 1/2.",
+          "Miles in one loop times the number of loops: 1 1/4 × 3 1/2.",
           "Change both to improper fractions: 1 1/4 = 5/4 and 3 1/2 = 7/2.",
           "Multiply the tops: 5 × 7 = 35. Multiply the bottoms: 4 × 2 = 8. That gives 35/8.",
           "Change 35/8 to a mixed number: 35 ÷ 8 = 4 with 3 left over. So 4 3/8.",
           "Luis walks 4 3/8 miles."
         ],
-        "check": "Check: 1 1/4 miles × 3 is 3 3/4, and a half day more is half of 1 1/4, which is 5/8. 3 3/4 + 5/8 = 4 3/8.",
+        "check": "Check: 3 loops is 3 × 1 1/4 = 3 3/4 miles, and half a loop more is half of 1 1/4, which is 5/8. 3 3/4 + 5/8 = 4 3/8.",
         "mistakes": {
           "A": "The whole numbers and the fractions were multiplied separately. A mixed number is one amount, so change it to an improper fraction first.",
-          "B": "This adds 1 1/4 + 3 1/2. Miles each day for several days means multiply.",
+          "B": "This adds 1 1/4 + 3 1/2. Miles for several loops means multiply.",
           "D": "The tops were multiplied but only one bottom number was used. Multiply the tops together AND the bottoms together."
         }
       },
@@ -4565,13 +4565,13 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
-          "This asks how many pieces of size 1/2 fit in 4. That is 4 ÷ 1/2.",
+          "This asks how many pieces of size 1/2 fit in 4. That is 4 ÷ (1/2).",
           "Each cup holds 2 pieces of size 1/2.",
           "There are 4 cups, so multiply: 4 × 2 = 8."
         ],
         "check": "Check: 8 pieces of 1/2 make 4, because 8 ÷ 2 = 4.",
         "mistakes": {
-          "D": "This is 1/2 ÷ 4 = 1/8. The numbers were divided in the wrong order. The question asks for 4 ÷ 1/2."
+          "D": "This is 1/2 ÷ 4 = 1/8. The numbers were divided in the wrong order. The question asks for 4 ÷ (1/2)."
         }
       },
       {
@@ -4616,7 +4616,7 @@
         ],
         "check": "Check: there are 18 pieces of size 1/3 in 6.",
         "mistakes": {
-          "C": "This is 1/3 ÷ 6 = 1/18. The numbers were divided in the wrong order. The question asks for 6 ÷ 1/3."
+          "C": "This is 1/3 ÷ 6 = 1/18. The numbers were divided in the wrong order. The question asks for 6 ÷ (1/3)."
         }
       },
       {
@@ -4678,13 +4678,13 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
-          "This asks how many pieces of size 1/4 fit in 2. That is 2 ÷ 1/4.",
+          "This asks how many pieces of size 1/4 fit in 2. That is 2 ÷ (1/4).",
           "Each whole holds 4 pieces of size 1/4.",
           "There are 2 wholes, so multiply: 2 × 4 = 8."
         ],
         "check": "Check: 8 pieces of 1/4 make 2, because 8 ÷ 4 = 2.",
         "mistakes": {
-          "D": "This is 1/4 ÷ 2 = 1/8. The numbers were divided in the wrong order. The question asks for 2 ÷ 1/4."
+          "D": "This is 1/4 ÷ 2 = 1/8. The numbers were divided in the wrong order. The question asks for 2 ÷ (1/4)."
         }
       },
       {
@@ -4708,7 +4708,7 @@
         ],
         "check": "Check: there are 10 pieces of size 1/2 in 5.",
         "mistakes": {
-          "D": "This is 1/2 ÷ 5 = 1/10. The numbers were divided in the wrong order. The question asks for 5 ÷ 1/2."
+          "D": "This is 1/2 ÷ 5 = 1/10. The numbers were divided in the wrong order. The question asks for 5 ÷ (1/2)."
         }
       },
       {
@@ -4755,7 +4755,7 @@
         ],
         "check": "Check: there are 6 pieces of size 1/6 in 1.",
         "mistakes": {
-          "A": "This is 1/6 ÷ 1 = 1/6. The numbers were divided in the wrong order. The question asks for 1 ÷ 1/6."
+          "A": "This is 1/6 ÷ 1 = 1/6. The numbers were divided in the wrong order. The question asks for 1 ÷ (1/6)."
         }
       },
       {
@@ -4778,7 +4778,7 @@
           "So dividing by 1/4 is the same as multiplying by 4.",
           "So the answer is bigger because you multiply by the reciprocal 4, and many small pieces fit in each whole."
         ],
-        "check": "Check with 3 ÷ 1/4: 3 × 4 = 12, and twelve quarters fit in 3 wholes. 12 is bigger than 3."
+        "check": "Check with 3 ÷ (1/4): 3 × 4 = 12, and twelve quarters fit in 3 wholes. 12 is bigger than 3."
       },
       {
         "id": "1-4-q11",
@@ -4795,13 +4795,13 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
-          "This asks how many pieces of size 1/3 fit in 3. That is 3 ÷ 1/3.",
+          "This asks how many pieces of size 1/3 fit in 3. That is 3 ÷ (1/3).",
           "Each cup holds 3 pieces of size 1/3.",
           "There are 3 cups, so multiply: 3 × 3 = 9."
         ],
         "check": "Check: 9 pieces of 1/3 make 3, because 9 ÷ 3 = 3.",
         "mistakes": {
-          "D": "This is 1/3 ÷ 3 = 1/9. The numbers were divided in the wrong order. The question asks for 3 ÷ 1/3."
+          "D": "This is 1/3 ÷ 3 = 1/9. The numbers were divided in the wrong order. The question asks for 3 ÷ (1/3)."
         }
       },
       {
@@ -4825,7 +4825,7 @@
         ],
         "check": "Check: there are 16 pieces of size 1/4 in 4.",
         "mistakes": {
-          "D": "This is 1/4 ÷ 4 = 1/16. The numbers were divided in the wrong order. The question asks for 4 ÷ 1/4."
+          "D": "This is 1/4 ÷ 4 = 1/16. The numbers were divided in the wrong order. The question asks for 4 ÷ (1/4)."
         }
       },
       {
@@ -4872,7 +4872,7 @@
         ],
         "check": "Check: there are 10 pieces of size 1/5 in 2.",
         "mistakes": {
-          "D": "This is 1/5 ÷ 2 = 1/10. The numbers were divided in the wrong order. The question asks for 2 ÷ 1/5."
+          "D": "This is 1/5 ÷ 2 = 1/10. The numbers were divided in the wrong order. The question asks for 2 ÷ (1/5)."
         }
       },
       {
@@ -4890,7 +4890,7 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "This asks how many pieces of size 1/6 fit in 3. That is 3 ÷ 1/6.",
+          "This asks how many pieces of size 1/6 fit in 3. That is 3 ÷ (1/6).",
           "Each whole holds 6 pieces of size 1/6.",
           "There are 3 wholes, so multiply: 3 × 6 = 18."
         ],
@@ -4940,7 +4940,7 @@
         ],
         "check": "Check: there are 14 pieces of size 1/2 in 7.",
         "mistakes": {
-          "D": "This is 1/2 ÷ 7 = 1/14. The numbers were divided in the wrong order. The question asks for 7 ÷ 1/2."
+          "D": "This is 1/2 ÷ 7 = 1/14. The numbers were divided in the wrong order. The question asks for 7 ÷ (1/2)."
         }
       },
       {
@@ -4964,7 +4964,7 @@
         ],
         "check": "Check: there are 12 pieces of size 1/3 in 4.",
         "mistakes": {
-          "D": "This is 1/3 ÷ 4 = 1/12. The numbers were divided in the wrong order. The question asks for 4 ÷ 1/3."
+          "D": "This is 1/3 ÷ 4 = 1/12. The numbers were divided in the wrong order. The question asks for 4 ÷ (1/3)."
         }
       },
       {
@@ -4982,13 +4982,13 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
-          "This asks how many pieces of size 1/8 fit in 1. That is 1 ÷ 1/8.",
+          "This asks how many pieces of size 1/8 fit in 1. That is 1 ÷ (1/8).",
           "Each whole holds 8 pieces of size 1/8.",
           "There are 1 whole, so multiply: 1 × 8 = 8."
         ],
         "check": "Check: 8 pieces of 1/8 make 1, because 8 ÷ 8 = 1.",
         "mistakes": {
-          "D": "This is 1/8 ÷ 1 = 1/8. The numbers were divided in the wrong order. The question asks for 1 ÷ 1/8."
+          "D": "This is 1/8 ÷ 1 = 1/8. The numbers were divided in the wrong order. The question asks for 1 ÷ (1/8)."
         }
       },
       {
@@ -5035,7 +5035,7 @@
         ],
         "check": "Check: there are 18 pieces of size 1/6 in 3.",
         "mistakes": {
-          "C": "This is 1/6 ÷ 3 = 1/18. The numbers were divided in the wrong order. The question asks for 3 ÷ 1/6."
+          "C": "This is 1/6 ÷ 3 = 1/18. The numbers were divided in the wrong order. The question asks for 3 ÷ (1/6)."
         }
       },
       {
@@ -5059,7 +5059,7 @@
         ],
         "check": "Check: there are 20 pieces of size 1/4 in 5.",
         "mistakes": {
-          "D": "This is 1/4 ÷ 5 = 1/20. The numbers were divided in the wrong order. The question asks for 5 ÷ 1/4."
+          "D": "This is 1/4 ÷ 5 = 1/20. The numbers were divided in the wrong order. The question asks for 5 ÷ (1/4)."
         }
       },
       {
@@ -5100,13 +5100,13 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
-          "This asks how many pieces of size 1/2 fit in 6. That is 6 ÷ 1/2.",
+          "This asks how many pieces of size 1/2 fit in 6. That is 6 ÷ (1/2).",
           "Each cup holds 2 pieces of size 1/2.",
           "There are 6 cups, so multiply: 6 × 2 = 12."
         ],
         "check": "Check: 12 pieces of 1/2 make 6, because 12 ÷ 2 = 6.",
         "mistakes": {
-          "C": "This is 1/2 ÷ 6 = 1/12. The numbers were divided in the wrong order. The question asks for 6 ÷ 1/2."
+          "C": "This is 1/2 ÷ 6 = 1/12. The numbers were divided in the wrong order. The question asks for 6 ÷ (1/2)."
         }
       },
       {
@@ -5130,7 +5130,7 @@
         ],
         "check": "Check: there are 20 pieces of size 1/2 in 10.",
         "mistakes": {
-          "D": "This is 1/2 ÷ 10 = 1/20. The numbers were divided in the wrong order. The question asks for 10 ÷ 1/2."
+          "D": "This is 1/2 ÷ 10 = 1/20. The numbers were divided in the wrong order. The question asks for 10 ÷ (1/2)."
         }
       },
       {
@@ -5177,7 +5177,7 @@
         ],
         "check": "Check: there are 32 pieces of size 1/4 in 8.",
         "mistakes": {
-          "C": "This is 1/4 ÷ 8 = 1/32. The numbers were divided in the wrong order. The question asks for 8 ÷ 1/4."
+          "C": "This is 1/4 ÷ 8 = 1/32. The numbers were divided in the wrong order. The question asks for 8 ÷ (1/4)."
         }
       },
       {
@@ -5218,7 +5218,7 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "This asks how many pieces of size 1/5 fit in 4. That is 4 ÷ 1/5.",
+          "This asks how many pieces of size 1/5 fit in 4. That is 4 ÷ (1/5).",
           "Each whole holds 5 pieces of size 1/5.",
           "There are 4 wholes, so multiply: 4 × 5 = 20."
         ],
@@ -5241,7 +5241,7 @@
         "steps": [
           "Dividing by a fraction is the same as multiplying by its reciprocal.",
           "The reciprocal of 1/3 is 3/1.",
-          "So 6 ÷ 1/3 becomes 6 × 3/1.",
+          "So 6 ÷ (1/3) becomes 6 × 3/1.",
           "So the correct step is to multiply 6 by the reciprocal 3/1."
         ],
         "check": "Check: 6 × 3 = 18, and there are 18 pieces of size 1/3 in 6."
@@ -5267,7 +5267,7 @@
         ],
         "check": "Check: there are 10 pieces of size 1/10 in 1.",
         "mistakes": {
-          "B": "This is 1/10 ÷ 1 = 1/10. The numbers were divided in the wrong order. The question asks for 1 ÷ 1/10."
+          "B": "This is 1/10 ÷ 1 = 1/10. The numbers were divided in the wrong order. The question asks for 1 ÷ (1/10)."
         }
       },
       {
@@ -5314,7 +5314,7 @@
         ],
         "check": "Check: there are 12 pieces of size 1/2 in 6.",
         "mistakes": {
-          "D": "This is 1/2 ÷ 6 = 1/12. The numbers were divided in the wrong order. The question asks for 6 ÷ 1/2."
+          "D": "This is 1/2 ÷ 6 = 1/12. The numbers were divided in the wrong order. The question asks for 6 ÷ (1/2)."
         }
       },
       {
@@ -5332,7 +5332,7 @@
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "This asks how many pieces of size 1/7 fit in 2. That is 2 ÷ 1/7.",
+          "This asks how many pieces of size 1/7 fit in 2. That is 2 ÷ (1/7).",
           "Each whole holds 7 pieces of size 1/7.",
           "There are 2 wholes, so multiply: 2 × 7 = 14."
         ],
@@ -5359,7 +5359,7 @@
         ],
         "check": "Check: there are 27 pieces of size 1/3 in 9.",
         "mistakes": {
-          "D": "This is 1/3 ÷ 9 = 1/27. The numbers were divided in the wrong order. The question asks for 9 ÷ 1/3."
+          "D": "This is 1/3 ÷ 9 = 1/27. The numbers were divided in the wrong order. The question asks for 9 ÷ (1/3)."
         }
       },
       {
@@ -5406,7 +5406,7 @@
         ],
         "check": "Check: there are 24 pieces of size 1/2 in 12.",
         "mistakes": {
-          "D": "This is 1/2 ÷ 12 = 1/24. The numbers were divided in the wrong order. The question asks for 12 ÷ 1/2."
+          "D": "This is 1/2 ÷ 12 = 1/24. The numbers were divided in the wrong order. The question asks for 12 ÷ (1/2)."
         }
       },
       {
@@ -5428,7 +5428,7 @@
           "Many small pieces fit in each whole. Five pieces of 1/5 fit in 1.",
           "So the answer is larger than the whole number."
         ],
-        "check": "Check with 2 ÷ 1/5: 2 × 5 = 10, and 10 is larger than 2."
+        "check": "Check with 2 ÷ (1/5): 2 × 5 = 10, and 10 is larger than 2."
       },
       {
         "id": "1-4-q39",
@@ -5474,7 +5474,7 @@
         ],
         "check": "Check: there are 25 pieces of size 1/5 in 5.",
         "mistakes": {
-          "D": "This is 1/5 ÷ 5 = 1/25. The numbers were divided in the wrong order. The question asks for 5 ÷ 1/5."
+          "D": "This is 1/5 ÷ 5 = 1/25. The numbers were divided in the wrong order. The question asks for 5 ÷ (1/5)."
         }
       },
       {
@@ -5534,7 +5534,7 @@
       {
         "id": "1-4-q43",
         "section": "math",
-        "question": "Divide: 4 ÷ 2/3",
+        "question": "Divide: 4 ÷ (2/3)",
         "choices": {
           "A": "6",
           "B": "2 2/3",
@@ -5542,7 +5542,7 @@
           "D": "12"
         },
         "correctAnswer": "A",
-        "explanation": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6.",
+        "explanation": "4 ÷ (2/3) = 4 × 3/2 = 12/2 = 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -5570,11 +5570,11 @@
           "D": "8"
         },
         "correctAnswer": "D",
-        "explanation": "6 ÷ 3/4 = 6 × 4/3 = 24/3 = 8, so 8 cups can be filled.",
+        "explanation": "6 ÷ (3/4) = 6 × 4/3 = 24/3 = 8, so 8 cups can be filled.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The cups are how many 3/4 liter portions fit in 6 liters, so divide: 6 ÷ 3/4.",
+          "The cups are how many 3/4 liter portions fit in 6 liters, so divide: 6 ÷ (3/4).",
           "Dividing by 3/4 is the same as multiplying by its reciprocal, 4/3.",
           "Write 6 as 6/1 and multiply: 6/1 × 4/3 = 24/3.",
           "24 ÷ 3 = 8.",
@@ -5598,11 +5598,11 @@
           "D": "1/6"
         },
         "correctAnswer": "B",
-        "explanation": "5 ÷ 5/6 = 5 × 6/5 = 30/5 = 6, so she can make 6 bows.",
+        "explanation": "5 ÷ (5/6) = 5 × 6/5 = 30/5 = 6, so she can make 6 bows.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The bows are how many 5/6 meter pieces fit in 5 meters, so divide: 5 ÷ 5/6.",
+          "The bows are how many 5/6 meter pieces fit in 5 meters, so divide: 5 ÷ (5/6).",
           "Dividing by 5/6 is the same as multiplying by its reciprocal, 6/5.",
           "Write 5 as 5/1 and multiply: 5/1 × 6/5 = 30/5.",
           "30 ÷ 5 = 6.",
@@ -5653,11 +5653,11 @@
           "D": "1 1/8"
         },
         "correctAnswer": "A",
-        "explanation": "1 1/2 ÷ 3/8 = 3/2 × 8/3 = 24/6 = 4.",
+        "explanation": "1 1/2 ÷ (3/8) = 3/2 × 8/3 = 24/6 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
-          "To undo × 3/8, divide: 1 1/2 ÷ 3/8.",
+          "To undo × 3/8, divide: 1 1/2 ÷ (3/8).",
           "Change 1 1/2 to an improper fraction: 3/2. Flip 3/8 to 8/3.",
           "Multiply: 3/2 × 8/3 = 24/6.",
           "24 ÷ 6 = 4.",
@@ -5700,29 +5700,29 @@
       {
         "id": "1-4-q49",
         "section": "math",
-        "question": "A number line is marked from 0 to 4. A frog jumps 2/3 of a unit each time, starting at 0. How many jumps does it take to land exactly on 4?",
+        "question": "A number line is marked from 0 to 3. A frog jumps 3/5 of a unit each time, starting at 0. How many jumps does it take to land exactly on 3?",
         "choices": {
-          "A": "6",
-          "B": "2 2/3",
-          "C": "12",
-          "D": "2"
+          "A": "5",
+          "B": "1 4/5",
+          "C": "15",
+          "D": "1"
         },
         "correctAnswer": "A",
-        "explanation": "4 ÷ 2/3 = 4 × 3/2 = 12/2 = 6, so it takes 6 jumps.",
+        "explanation": "3 ÷ (3/5) = 3 × 5/3 = 15/3 = 5, so it takes 5 jumps.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The jumps are how many 2/3 lengths fit in 4, so divide: 4 ÷ 2/3.",
-          "Dividing by 2/3 is the same as multiplying by 3/2.",
-          "Multiply: 4/1 × 3/2 = 12/2.",
-          "12 ÷ 2 = 6.",
-          "The frog needs 6 jumps."
+          "The jumps are how many 3/5 lengths fit in 3, so divide: 3 ÷ (3/5).",
+          "Dividing by 3/5 is the same as multiplying by 5/3.",
+          "Multiply: 3/1 × 5/3 = 15/3.",
+          "15 ÷ 3 = 5.",
+          "The frog needs 5 jumps."
         ],
-        "check": "Check: count it. 6 jumps of 2/3 each is 6 × 2/3 = 12/3 = 4.",
+        "check": "Check: count it. 5 jumps of 3/5 each is 5 × 3/5 = 15/5 = 3.",
         "mistakes": {
-          "B": "This multiplies 4 × 2/3. The jumps are how many 2/3 lengths fit in 4, so divide.",
-          "C": "The 4 was multiplied by 3, but it must also be divided by 2.",
-          "D": "Only the 2 was used. Each jump is 2/3, so the 3 matters too."
+          "B": "This multiplies 3 × 3/5. The jumps are how many 3/5 lengths fit in 3, so divide.",
+          "C": "The 3 was multiplied by 5, but it must also be divided by 3.",
+          "D": "Only the 3 on top was used. Each jump is 3/5, so the 5 matters too."
         }
       },
       {
@@ -5757,22 +5757,22 @@
         "section": "math",
         "question": "Which expression has the greatest value?",
         "choices": {
-          "A": "6 ÷ 1 1/4",
-          "B": "6 ÷ 3/2",
+          "A": "6 ÷ (1 1/4)",
+          "B": "6 ÷ (3/2)",
           "C": "6 ÷ 3",
-          "D": "6 ÷ 3/4"
+          "D": "6 ÷ (3/4)"
         },
         "correctAnswer": "D",
-        "explanation": "6 ÷ 3/4 = 8, the only quotient bigger than 6.",
+        "explanation": "6 ÷ (3/4) = 8, the only quotient bigger than 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
           "Dividing by a number less than 1 makes the answer bigger than the starting number.",
           "Dividing by a number greater than 1 makes the answer smaller.",
-          "Only 3/4 is less than 1, so 6 ÷ 3/4 = 6 × 4/3 = 8 is the greatest.",
-          "The others are 6 ÷ 1 1/4 = 4 4/5, 6 ÷ 3/2 = 4 and 6 ÷ 3 = 2."
+          "The others are 6 ÷ (1 1/4) = 4 4/5, 6 ÷ (3/2) = 4 and 6 ÷ 3 = 2.",
+          "Only 3/4 is less than 1, so 6 ÷ (3/4) = 6 × 4/3 = 8 is the greatest. The answer is 6 ÷ (3/4)."
         ],
-        "check": "Check: work out the others. 6 ÷ 1 1/4 = 4 4/5, 6 ÷ 3/2 = 4 and 6 ÷ 3 = 2. All of them are less than 8.",
+        "check": "Check: multiply back. 8 × 3/4 = 24/4 = 6, so 6 ÷ (3/4) really is 8. That is more than 6, and every other quotient is less than 6.",
         "mistakes": {
           "A": "1 1/4 is greater than 1, so this quotient is less than 6.",
           "B": "3/2 is greater than 1, so this quotient is less than 6.",
@@ -5810,12 +5810,12 @@
   "1-5": {
     "title": "Divide fractions by fractions",
     "standard": "MA.6.NSO.2.2",
-    "learn": "HOW TO DIVIDE A FRACTION BY A FRACTION (KEEP-CHANGE-FLIP)\n\nKeep the first fraction, Change the divide sign to multiply, and Flip the second fraction. Then multiply across and simplify.\n\nExample 1 — Divide 1/2 ÷ 1/4\nStep 1: Keep 1/2.\nStep 2: Change / to x.\nStep 3: Flip 1/4 to 4/1.\nStep 4: Multiply: 1/2 × 4/1 = 4/2 = 2.\nAnswer: 1/2 ÷ 1/4 = 2\n\nExample 2 — Divide 2/3 ÷ 1/6\nStep 1: Keep 2/3, Change to x, Flip 1/6 to 6/1.\nStep 2: Multiply: 2/3 × 6/1 = 12/3 = 4.\nAnswer: 2/3 ÷ 1/6 = 4\n\nExample 3 — Divide 2/5 ÷ 4/5\nStep 1: Keep 2/5, Change to x, Flip 4/5 to 5/4.\nStep 2: Multiply: 2/5 × 5/4 = 10/20.\nStep 3: Simplify 10/20 to 1/2.\nAnswer: 2/5 ÷ 4/5 = 1/2",
+    "learn": "HOW TO DIVIDE A FRACTION BY A FRACTION (KEEP-CHANGE-FLIP)\n\nKeep the first fraction, Change the divide sign to multiply, and Flip the second fraction. Then multiply across and simplify.\n\nExample 1 — Divide 1/2 ÷ (1/4)\nStep 1: Keep 1/2.\nStep 2: Change / to x.\nStep 3: Flip 1/4 to 4/1.\nStep 4: Multiply: 1/2 × 4/1 = 4/2 = 2.\nAnswer: 1/2 ÷ (1/4) = 2\n\nExample 2 — Divide 2/3 ÷ (1/6)\nStep 1: Keep 2/3, Change to x, Flip 1/6 to 6/1.\nStep 2: Multiply: 2/3 × 6/1 = 12/3 = 4.\nAnswer: 2/3 ÷ (1/6) = 4\n\nExample 3 — Divide 2/5 ÷ (4/5)\nStep 1: Keep 2/5, Change to x, Flip 4/5 to 5/4.\nStep 2: Multiply: 2/5 × 5/4 = 10/20.\nStep 3: Simplify 10/20 to 1/2.\nAnswer: 2/5 ÷ (4/5) = 1/2",
     "questions": [
       {
         "id": "1-5-q1",
         "section": "math",
-        "question": "Divide: 1/2 ÷ 1/4",
+        "question": "Divide: 1/2 ÷ (1/4)",
         "choices": {
           "A": "2",
           "B": "1/8",
@@ -5842,7 +5842,7 @@
       {
         "id": "1-5-q2",
         "section": "math",
-        "question": "Divide: 2/3 ÷ 1/6",
+        "question": "Divide: 2/3 ÷ (1/6)",
         "choices": {
           "A": "1/9",
           "B": "2",
@@ -5869,7 +5869,7 @@
       {
         "id": "1-5-q3",
         "section": "math",
-        "question": "Divide: 3/4 ÷ 1/8",
+        "question": "Divide: 3/4 ÷ (1/8)",
         "choices": {
           "A": "3/32",
           "B": "3",
@@ -5896,7 +5896,7 @@
       {
         "id": "1-5-q4",
         "section": "math",
-        "question": "Divide: 5/6 ÷ 5/12",
+        "question": "Divide: 5/6 ÷ (5/12)",
         "choices": {
           "A": "1/2",
           "B": "2",
@@ -5923,7 +5923,7 @@
       {
         "id": "1-5-q5",
         "section": "math",
-        "question": "Divide: 2/5 ÷ 4/5",
+        "question": "Divide: 2/5 ÷ (4/5)",
         "choices": {
           "A": "1/2",
           "B": "8/25",
@@ -5950,7 +5950,7 @@
       {
         "id": "1-5-q6",
         "section": "math",
-        "question": "Divide: 1/2 ÷ 1/3",
+        "question": "Divide: 1/2 ÷ (1/3)",
         "choices": {
           "A": "1/6",
           "B": "1 1/2",
@@ -5978,7 +5978,7 @@
       {
         "id": "1-5-q7",
         "section": "math",
-        "question": "Divide: 3/4 ÷ 3/4",
+        "question": "Divide: 3/4 ÷ (3/4)",
         "choices": {
           "A": "0",
           "B": "9/16",
@@ -6004,7 +6004,7 @@
       {
         "id": "1-5-q8",
         "section": "math",
-        "question": "Divide: 7/8 ÷ 1/4",
+        "question": "Divide: 7/8 ÷ (1/4)",
         "choices": {
           "A": "7/32",
           "B": "2",
@@ -6031,7 +6031,7 @@
       {
         "id": "1-5-q9",
         "section": "math",
-        "question": "Divide: 4/5 ÷ 2/15",
+        "question": "Divide: 4/5 ÷ (2/15)",
         "choices": {
           "A": "8/75",
           "B": "2/3",
@@ -6057,7 +6057,7 @@
       {
         "id": "1-5-q10",
         "section": "math",
-        "question": "Divide: 1/3 ÷ 2/3",
+        "question": "Divide: 1/3 ÷ (2/3)",
         "choices": {
           "A": "1/2",
           "B": "2",
@@ -6084,7 +6084,7 @@
       {
         "id": "1-5-q11",
         "section": "math",
-        "question": "Divide: 1/2 ÷ 1/8",
+        "question": "Divide: 1/2 ÷ (1/8)",
         "choices": {
           "A": "1/16",
           "B": "4",
@@ -6111,7 +6111,7 @@
       {
         "id": "1-5-q12",
         "section": "math",
-        "question": "Divide: 1/4 ÷ 1/8",
+        "question": "Divide: 1/4 ÷ (1/8)",
         "choices": {
           "A": "1/2",
           "B": "32",
@@ -6138,7 +6138,7 @@
       {
         "id": "1-5-q13",
         "section": "math",
-        "question": "Divide: 2/3 ÷ 1/3",
+        "question": "Divide: 2/3 ÷ (1/3)",
         "choices": {
           "A": "1/2",
           "B": "2/9",
@@ -6165,7 +6165,7 @@
       {
         "id": "1-5-q14",
         "section": "math",
-        "question": "Divide: 3/5 ÷ 1/5",
+        "question": "Divide: 3/5 ÷ (1/5)",
         "choices": {
           "A": "3",
           "B": "1/3",
@@ -6192,7 +6192,7 @@
       {
         "id": "1-5-q15",
         "section": "math",
-        "question": "Divide: 5/8 ÷ 1/4. Give the answer as a mixed number.",
+        "question": "Divide: 5/8 ÷ (1/4). Give the answer as a mixed number.",
         "choices": {
           "A": "5/32",
           "B": "2",
@@ -6220,7 +6220,7 @@
       {
         "id": "1-5-q16",
         "section": "math",
-        "question": "Divide: 4/9 ÷ 2/3",
+        "question": "Divide: 4/9 ÷ (2/3)",
         "choices": {
           "A": "3/2",
           "B": "2/3",
@@ -6247,7 +6247,7 @@
       {
         "id": "1-5-q17",
         "section": "math",
-        "question": "Divide: 3/8 ÷ 3/4",
+        "question": "Divide: 3/8 ÷ (3/4)",
         "choices": {
           "A": "1/2",
           "B": "1/4",
@@ -6274,7 +6274,7 @@
       {
         "id": "1-5-q18",
         "section": "math",
-        "question": "Divide: 5/6 ÷ 1/2. Give the answer as a mixed number.",
+        "question": "Divide: 5/6 ÷ (1/2). Give the answer as a mixed number.",
         "choices": {
           "A": "5/12",
           "B": "5/3",
@@ -6302,7 +6302,7 @@
       {
         "id": "1-5-q19",
         "section": "math",
-        "question": "Divide: 7/10 ÷ 1/5. Give the answer as a mixed number.",
+        "question": "Divide: 7/10 ÷ (1/5). Give the answer as a mixed number.",
         "choices": {
           "A": "7/50",
           "B": "7/2",
@@ -6330,7 +6330,7 @@
       {
         "id": "1-5-q20",
         "section": "math",
-        "question": "Divide: 2/3 ÷ 4/9. Give the answer as a mixed number.",
+        "question": "Divide: 2/3 ÷ (4/9). Give the answer as a mixed number.",
         "choices": {
           "A": "8/27",
           "B": "1 1/2",
@@ -6358,7 +6358,7 @@
       {
         "id": "1-5-q21",
         "section": "math",
-        "question": "Divide: 1/2 ÷ 1/2",
+        "question": "Divide: 1/2 ÷ (1/2)",
         "choices": {
           "A": "0",
           "B": "1",
@@ -6384,7 +6384,7 @@
       {
         "id": "1-5-q22",
         "section": "math",
-        "question": "Divide: 9/10 ÷ 3/5. Give the answer as a mixed number.",
+        "question": "Divide: 9/10 ÷ (3/5). Give the answer as a mixed number.",
         "choices": {
           "A": "3/2",
           "B": "27/50",
@@ -6413,7 +6413,7 @@
       {
         "id": "1-5-q23",
         "section": "math",
-        "question": "Divide: 3/4 ÷ 1/2. Give the answer as a mixed number.",
+        "question": "Divide: 3/4 ÷ (1/2). Give the answer as a mixed number.",
         "choices": {
           "A": "3/8",
           "B": "2",
@@ -6441,7 +6441,7 @@
       {
         "id": "1-5-q24",
         "section": "math",
-        "question": "Divide: 1/4 ÷ 1/2",
+        "question": "Divide: 1/4 ÷ (1/2)",
         "choices": {
           "A": "1/2",
           "B": "2",
@@ -6485,12 +6485,12 @@
           "Flip the second fraction, so its top and bottom trade places.",
           "So you flip the second fraction."
         ],
-        "check": "Check with 1/2 ÷ 1/4: flip the second fraction to get 1/2 × 4/1 = 4/2 = 2, and 2 × 1/4 = 1/2."
+        "check": "Check with 1/2 ÷ (1/4): flip the second fraction to get 1/2 × 4/1 = 4/2 = 2, and 2 × 1/4 = 1/2."
       },
       {
         "id": "1-5-q26",
         "section": "math",
-        "question": "Divide: 5/12 ÷ 5/6",
+        "question": "Divide: 5/12 ÷ (5/6)",
         "choices": {
           "A": "25/72",
           "B": "2",
@@ -6517,7 +6517,7 @@
       {
         "id": "1-5-q27",
         "section": "math",
-        "question": "Divide: 2/3 ÷ 2/3",
+        "question": "Divide: 2/3 ÷ (2/3)",
         "choices": {
           "A": "1",
           "B": "0",
@@ -6543,7 +6543,7 @@
       {
         "id": "1-5-q28",
         "section": "math",
-        "question": "Divide: 7/8 ÷ 1/2. Give the answer as a mixed number.",
+        "question": "Divide: 7/8 ÷ (1/2). Give the answer as a mixed number.",
         "choices": {
           "A": "7/16",
           "B": "7/4",
@@ -6571,7 +6571,7 @@
       {
         "id": "1-5-q29",
         "section": "math",
-        "question": "Divide: 3/10 ÷ 3/5",
+        "question": "Divide: 3/10 ÷ (3/5)",
         "choices": {
           "A": "2",
           "B": "1/2",
@@ -6598,7 +6598,7 @@
       {
         "id": "1-5-q30",
         "section": "math",
-        "question": "Divide: 4/5 ÷ 2/5",
+        "question": "Divide: 4/5 ÷ (2/5)",
         "choices": {
           "A": "1/2",
           "B": "4",
@@ -6625,7 +6625,7 @@
       {
         "id": "1-5-q31",
         "section": "math",
-        "question": "Divide: 1/6 ÷ 1/3",
+        "question": "Divide: 1/6 ÷ (1/3)",
         "choices": {
           "A": "1/9",
           "B": "2",
@@ -6652,7 +6652,7 @@
       {
         "id": "1-5-q32",
         "section": "math",
-        "question": "Divide: 5/6 ÷ 1/3. Give the answer as a mixed number.",
+        "question": "Divide: 5/6 ÷ (1/3). Give the answer as a mixed number.",
         "choices": {
           "A": "2 1/2",
           "B": "5/18",
@@ -6680,7 +6680,7 @@
       {
         "id": "1-5-q33",
         "section": "math",
-        "question": "Divide: 1/2 ÷ 1/6",
+        "question": "Divide: 1/2 ÷ (1/6)",
         "choices": {
           "A": "1/12",
           "B": "1/3",
@@ -6707,7 +6707,7 @@
       {
         "id": "1-5-q34",
         "section": "math",
-        "question": "Divide: 8/9 ÷ 4/9",
+        "question": "Divide: 8/9 ÷ (4/9)",
         "choices": {
           "A": "1/2",
           "B": "2",
@@ -6734,7 +6734,7 @@
       {
         "id": "1-5-q35",
         "section": "math",
-        "question": "Divide: 1/5 ÷ 1/10",
+        "question": "Divide: 1/5 ÷ (1/10)",
         "choices": {
           "A": "1/2",
           "B": "1/50",
@@ -6761,34 +6761,35 @@
       {
         "id": "1-5-q36",
         "section": "math",
-        "question": "Divide: 3/4 ÷ 1/8",
+        "question": "Divide: 3/4 ÷ (1/12)",
         "choices": {
-          "A": "6",
-          "B": "3/32",
-          "C": "3",
-          "D": "1/6"
+          "A": "9",
+          "B": "1/16",
+          "C": "1/9",
+          "D": "2/3"
         },
         "correctAnswer": "A",
-        "explanation": "3/4 × 8/1 = 24/4 = 6.",
+        "explanation": "3/4 × 12/1 = 36/4 = 9.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "Keep the first fraction, change ÷ to ×, and flip the second fraction: 3/4 × 8/1.",
-          "Multiply the tops: 3 × 8 = 24.",
+          "Keep the first fraction, change ÷ to ×, and flip the second fraction: 3/4 × 12/1.",
+          "Multiply the tops: 3 × 12 = 36.",
           "Multiply the bottoms: 4 × 1 = 4.",
-          "That gives 24/4.",
-          "24 ÷ 4 = 6, so the answer is 6."
+          "That gives 36/4.",
+          "36 ÷ 4 = 9, so the answer is 9."
         ],
-        "check": "Check by multiplying back: 6 × 1/8 = 3/4.",
+        "check": "Check by multiplying back: 9 × 1/12 = 9/12 = 3/4.",
         "mistakes": {
           "B": "This is what you get by multiplying without flipping the second fraction first.",
-          "D": "The wrong fraction was flipped. Flip only the second one."
+          "C": "The wrong fraction was flipped. Flip only the second one.",
+          "D": "This subtracts 3/4 - 1/12 = 2/3. To divide, keep the first fraction, change ÷ to ×, and flip the second."
         }
       },
       {
         "id": "1-5-q37",
         "section": "math",
-        "question": "Divide: 2/7 ÷ 4/7",
+        "question": "Divide: 2/7 ÷ (4/7)",
         "choices": {
           "A": "1/2",
           "B": "2",
@@ -6815,7 +6816,7 @@
       {
         "id": "1-5-q38",
         "section": "math",
-        "question": "Divide: 5/8 ÷ 5/8",
+        "question": "Divide: 5/8 ÷ (5/8)",
         "choices": {
           "A": "0",
           "B": "25/64",
@@ -6841,7 +6842,7 @@
       {
         "id": "1-5-q39",
         "section": "math",
-        "question": "Divide: 9/10 ÷ 1/5. Give the answer as a mixed number.",
+        "question": "Divide: 9/10 ÷ (1/5). Give the answer as a mixed number.",
         "choices": {
           "A": "9/50",
           "B": "9/2",
@@ -6869,7 +6870,7 @@
       {
         "id": "1-5-q40",
         "section": "math",
-        "question": "Divide: 4/5 ÷ 1/10",
+        "question": "Divide: 4/5 ÷ (1/10)",
         "choices": {
           "A": "4/50",
           "B": "8",
@@ -6896,29 +6897,29 @@
       {
         "id": "1-5-q41",
         "section": "math",
-        "question": "A pan has 3/4 of a lasagna left. Each serving is 1/8 of a whole lasagna. How many servings are left?",
+        "question": "A pan has 5/6 of a lasagna left. Each serving is 1/12 of a whole lasagna. How many servings are left?",
         "choices": {
-          "A": "3/32",
-          "B": "6",
-          "C": "1/6",
-          "D": "5/8"
+          "A": "5/72",
+          "B": "10",
+          "C": "1/10",
+          "D": "3/4"
         },
         "correctAnswer": "B",
-        "explanation": "3/4 ÷ 1/8 = 3/4 × 8 = 24/4 = 6, so 6 servings are left.",
+        "explanation": "5/6 ÷ (1/12) = 5/6 × 12 = 60/6 = 10, so 10 servings are left.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The servings are how many 1/8 pieces fit in 3/4, so divide: 3/4 ÷ 1/8.",
-          "Keep 3/4, change ÷ to ×, and flip 1/8 to 8/1: 3/4 × 8/1.",
-          "Multiply the tops: 3 × 8 = 24. Multiply the bottoms: 4 × 1 = 4. That gives 24/4.",
-          "24 ÷ 4 = 6.",
-          "There are 6 servings left."
+          "The servings are how many 1/12 pieces fit in 5/6, so divide: 5/6 ÷ (1/12).",
+          "Keep 5/6, change ÷ to ×, and flip 1/12 to 12/1: 5/6 × 12/1.",
+          "Multiply the tops: 5 × 12 = 60. Multiply the bottoms: 6 × 1 = 6. That gives 60/6.",
+          "60 ÷ 6 = 10.",
+          "There are 10 servings left."
         ],
-        "check": "Check: multiply back. 6 servings × 1/8 = 6/8 = 3/4.",
+        "check": "Check: multiply back. 10 servings × 1/12 = 10/12 = 5/6.",
         "mistakes": {
-          "A": "This multiplies 3/4 × 1/8. The servings are how many 1/8 pieces fit in 3/4, so divide.",
-          "C": "The fractions are the wrong way round. The 3/4 left is the amount being divided up, so it goes first.",
-          "D": "This subtracts 3/4 - 1/8. The number of servings is how many 1/8 fit in 3/4, so divide."
+          "A": "This multiplies 5/6 × 1/12. The servings are how many 1/12 pieces fit in 5/6, so divide.",
+          "C": "The fractions are the wrong way round. The 5/6 left is the amount being divided up, so it goes first.",
+          "D": "This subtracts 5/6 - 1/12. The number of servings is how many 1/12 fit in 5/6, so divide."
         }
       },
       {
@@ -6932,15 +6933,15 @@
           "D": "3"
         },
         "correctAnswer": "D",
-        "explanation": "5/6 ÷ 5/18 = 5/6 × 18/5 = 90/30 = 3, so 3 pieces can be cut.",
+        "explanation": "5/6 ÷ (5/18) = 5/6 × 18/5 = 90/30 = 3, so 3 pieces can be cut.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The pieces are how many 5/18 lengths fit in 5/6, so divide: 5/6 ÷ 5/18.",
+          "The pieces are how many 5/18 lengths fit in 5/6, so divide: 5/6 ÷ (5/18).",
           "Keep 5/6, change ÷ to ×, and flip 5/18 to 18/5: 5/6 × 18/5.",
           "Multiply the tops: 5 × 18 = 90. Multiply the bottoms: 6 × 5 = 30. That gives 90/30.",
           "90 ÷ 30 = 3.",
-          "She can cut 3 pieces."
+          "3 pieces can be cut."
         ],
         "check": "Check: multiply back. 3 pieces × 5/18 = 15/18 = 5/6.",
         "mistakes": {
@@ -6960,11 +6961,11 @@
           "D": "2/45"
         },
         "correctAnswer": "C",
-        "explanation": "4/15 ÷ 2/9 = 4/15 × 9/2 = 36/30 = 6/5 = 1 1/5.",
+        "explanation": "4/15 ÷ (2/9) = 4/15 × 9/2 = 36/30 = 6/5 = 1 1/5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
-          "To undo × 2/9, divide: 4/15 ÷ 2/9.",
+          "To undo × 2/9, divide: 4/15 ÷ (2/9).",
           "Keep 4/15, change ÷ to ×, and flip 2/9 to 9/2: 4/15 × 9/2.",
           "Multiply the tops: 4 × 9 = 36. Multiply the bottoms: 15 × 2 = 30. That gives 36/30.",
           "Divide top and bottom by 6: 36/30 = 6/5.",
@@ -6982,22 +6983,22 @@
         "section": "math",
         "question": "Which quotient is greater than 1?",
         "choices": {
-          "A": "5/6 ÷ 2/3",
-          "B": "2/3 ÷ 4/5",
-          "C": "3/8 ÷ 3/4",
-          "D": "1/4 ÷ 3/8"
+          "A": "5/6 ÷ (2/3)",
+          "B": "2/3 ÷ (4/5)",
+          "C": "3/8 ÷ (3/4)",
+          "D": "1/4 ÷ (3/8)"
         },
         "correctAnswer": "A",
-        "explanation": "5/6 ÷ 2/3 = 5/4, which is greater than 1.",
+        "explanation": "5/6 ÷ (2/3) = 5/4, which is greater than 1.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "A quotient is greater than 1 when the first fraction is bigger than the fraction you divide by.",
-          "In the other choices the first fraction is smaller than the second, so the quotient is less than 1.",
-          "In the last choice, 5/6 is bigger than 2/3 (5/6 and 4/6), so the quotient is greater than 1.",
-          "5/6 × 3/2 = 15/12 = 5/4. So 5/6 ÷ 2/3 is the quotient greater than 1."
+          "A quotient is greater than 1 when the number you divide is bigger than the number you divide by.",
+          "In 5/6 ÷ (2/3), 5/6 is bigger than 2/3 (5/6 and 4/6), so the quotient is greater than 1.",
+          "In 2/3 ÷ (4/5), 3/8 ÷ (3/4) and 1/4 ÷ (3/8) the first fraction is the smaller one, so those quotients are less than 1.",
+          "5/6 × 3/2 = 15/12 = 5/4. So 5/6 ÷ (2/3) is the quotient greater than 1."
         ],
-        "check": "Check: work out the others. 2/3 ÷ 4/5 = 5/6, 3/8 ÷ 3/4 = 1/2 and 1/4 ÷ 3/8 = 2/3. All are less than 1.",
+        "check": "Check: work out the others. 2/3 ÷ (4/5) = 5/6, 3/8 ÷ (3/4) = 1/2 and 1/4 ÷ (3/8) = 2/3. All are less than 1.",
         "mistakes": {
           "B": "2/3 is smaller than 4/5, so the quotient is less than 1. It is 5/6.",
           "C": "3/8 is smaller than 3/4, so the quotient is less than 1. It is 1/2.",
@@ -7015,11 +7016,11 @@
           "D": "7/12"
         },
         "correctAnswer": "C",
-        "explanation": "3/4 ÷ 1/6 = 3/4 × 6 = 18/4 = 4 1/2.",
+        "explanation": "3/4 ÷ (1/6) = 3/4 × 6 = 18/4 = 4 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "How many times as large asks how many 1/6 fit in 3/4, so divide: 3/4 ÷ 1/6.",
+          "How many times as large asks how many 1/6 fit in 3/4, so divide: 3/4 ÷ (1/6).",
           "Keep 3/4, change ÷ to ×, and flip 1/6 to 6/1: 3/4 × 6/1.",
           "Multiply the tops: 3 × 6 = 18. Multiply the bottoms: 4 × 1 = 4. That gives 18/4.",
           "Divide top and bottom by 2: 18/4 = 9/2. As a mixed number that is 4 1/2.",
@@ -7043,11 +7044,11 @@
           "D": "1 7/8"
         },
         "correctAnswer": "B",
-        "explanation": "9/4 ÷ 3/8 = 9/4 × 8/3 = 72/12 = 6, so it takes 6 steps.",
+        "explanation": "9/4 ÷ (3/8) = 9/4 × 8/3 = 72/12 = 6, so it takes 6 steps.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
-          "The steps are how many 3/8 meter lengths fit in 2 1/4, so divide: 2 1/4 ÷ 3/8.",
+          "The steps are how many 3/8 meter lengths fit in 2 1/4, so divide: 2 1/4 ÷ (3/8).",
           "Change 2 1/4 to an improper fraction: 2 × 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
           "Keep 9/4, change ÷ to ×, and flip 3/8 to 8/3: 9/4 × 8/3.",
           "Multiply the tops: 9 × 8 = 72. Multiply the bottoms: 4 × 3 = 12. That gives 72/12.",
@@ -7063,7 +7064,7 @@
       {
         "id": "1-5-q47",
         "section": "math",
-        "question": "Which multiplication fact is true because 3/5 ÷ 3/10 = 2?",
+        "question": "Which multiplication fact is true because 3/5 ÷ (3/10) = 2?",
         "choices": {
           "A": "2 × 3/5 = 3/10",
           "B": "2 + 3/10 = 3/5",
@@ -7090,56 +7091,56 @@
       {
         "id": "1-5-q48",
         "section": "math",
-        "question": "A snail moves 3/5 foot in 3/10 minute. How many feet does it move in 1 minute at that speed?",
+        "question": "A snail moves 3/8 foot in 1/8 minute. How many feet does it move in 1 minute at that speed?",
         "choices": {
-          "A": "1/2",
-          "B": "9/50",
-          "C": "9/10",
-          "D": "2"
+          "A": "1/3",
+          "B": "3/64",
+          "C": "1/2",
+          "D": "3"
         },
         "correctAnswer": "D",
-        "explanation": "3/5 ÷ 3/10 = 3/5 × 10/3 = 30/15 = 2, so the snail moves 2 feet per minute.",
+        "explanation": "3/8 ÷ (1/8) = 3/8 × 8/1 = 24/8 = 3, so the snail moves 3 feet per minute.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "Feet in 1 minute is feet divided by minutes: 3/5 ÷ 3/10.",
-          "Keep 3/5, change ÷ to ×, and flip 3/10 to 10/3: 3/5 × 10/3.",
-          "Multiply the tops: 3 × 10 = 30. Multiply the bottoms: 5 × 3 = 15. That gives 30/15.",
-          "30 ÷ 15 = 2.",
-          "The snail moves 2 feet in 1 minute."
+          "Feet in 1 minute is feet divided by minutes: 3/8 ÷ (1/8).",
+          "Keep 3/8, change ÷ to ×, and flip 1/8 to 8/1: 3/8 × 8/1.",
+          "Multiply the tops: 3 × 8 = 24. Multiply the bottoms: 8 × 1 = 8. That gives 24/8.",
+          "24 ÷ 8 = 3.",
+          "The snail moves 3 feet in 1 minute."
         ],
-        "check": "Check: in 3/10 minute it moves 3/5 foot. In 1 minute, which is 10/3 times as long, it moves 10/3 × 3/5 = 2 feet.",
+        "check": "Check: multiply back. 3 feet per minute × 1/8 minute = 3/8 foot.",
         "mistakes": {
           "A": "The fractions are the wrong way round. Feet per minute is feet divided by minutes.",
-          "B": "This multiplies 3/5 × 3/10. Feet per minute is feet divided by minutes.",
-          "C": "This adds 3/5 + 3/10. Feet per minute is feet divided by minutes."
+          "B": "This multiplies 3/8 × 1/8. Feet per minute is feet divided by minutes.",
+          "C": "This adds 3/8 + 1/8. Feet per minute is feet divided by minutes."
         }
       },
       {
         "id": "1-5-q49",
         "section": "math",
-        "question": "Which division has the same quotient as 2/3 ÷ 1/6?",
+        "question": "Which division has the same quotient as 3/5 ÷ (1/10)?",
         "choices": {
-          "A": "1/3 ÷ 1/6",
-          "B": "2/3 ÷ 4/6",
-          "C": "1/6 ÷ 2/3",
-          "D": "4/6 ÷ 1/6"
+          "A": "3/10 ÷ (1/10)",
+          "B": "3/5 ÷ (6/10)",
+          "C": "1/10 ÷ (3/5)",
+          "D": "6/10 ÷ (1/10)"
         },
         "correctAnswer": "D",
-        "explanation": "2/3 = 4/6, so 2/3 ÷ 1/6 = 4/6 ÷ 1/6 = 4.",
+        "explanation": "3/5 = 6/10, so 3/5 ÷ (1/10) = 6/10 ÷ (1/10) = 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
-          "Write 2/3 in sixths: 2/3 = 4/6.",
-          "So 2/3 ÷ 1/6 is the same as 4/6 ÷ 1/6, which asks how many sixths are in 4 sixths.",
-          "The other choices have quotients 2, 1 and 1/4, so they do not match.",
-          "There are 4 sixths in 4/6, so 4/6 ÷ 1/6 has the same quotient, 4."
+          "Write 3/5 in tenths: 3/5 = 6/10.",
+          "So 3/5 ÷ (1/10) is the same as 6/10 ÷ (1/10), which asks how many tenths are in 6 tenths.",
+          "The other choices have quotients 3, 1 and 1/6, so they do not match.",
+          "There are 6 tenths in 6/10, so 6/10 ÷ (1/10) has the same quotient, 6."
         ],
-        "check": "Check: 2/3 ÷ 1/6 = 2/3 × 6 = 4, and 4/6 ÷ 1/6 = 4/6 × 6 = 4.",
+        "check": "Check: 3/5 ÷ (1/10) = 3/5 × 10 = 6, and 6/10 ÷ (1/10) = 6/10 × 10 = 6.",
         "mistakes": {
-          "A": "1/3 is 2/6, so this asks how many sixths are in 2 sixths. The quotient is 2, not 4.",
-          "B": "4/6 is the same amount as 2/3, so this quotient is 1, not 4.",
-          "C": "The fractions are the wrong way round. This quotient is 1/4, not 4."
+          "A": "3/10 is 3 tenths, so this asks how many tenths are in 3 tenths. The quotient is 3, not 6.",
+          "B": "6/10 is the same amount as 3/5, so this quotient is 1, not 6.",
+          "C": "The fractions are the wrong way round. This quotient is 1/6, not 6."
         }
       },
       {
@@ -7153,11 +7154,11 @@
           "D": "3/4"
         },
         "correctAnswer": "A",
-        "explanation": "9/10 ÷ 3/20 = 9/10 × 20/3 = 180/30 = 6, so it takes 6 ladles.",
+        "explanation": "9/10 ÷ (3/20) = 9/10 × 20/3 = 180/30 = 6, so it takes 6 ladles.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The ladles are how many 3/20 liter scoops fit in 9/10 liter, so divide: 9/10 ÷ 3/20.",
+          "The ladles are how many 3/20 liter scoops fit in 9/10 liter, so divide: 9/10 ÷ (3/20).",
           "Keep 9/10, change ÷ to ×, and flip 3/20 to 20/3: 9/10 × 20/3.",
           "Multiply the tops: 9 × 20 = 180. Multiply the bottoms: 10 × 3 = 30. That gives 180/30.",
           "180 ÷ 30 = 6.",
@@ -7173,7 +7174,7 @@
       {
         "id": "1-5-q51",
         "section": "math",
-        "question": "Complete the sentence: 5/12 ÷ 5/8 = 5/12 × ?",
+        "question": "Complete the sentence: 5/12 ÷ (5/8) = 5/12 × ?",
         "choices": {
           "A": "12/5",
           "B": "8/5",
@@ -7188,9 +7189,9 @@
           "Dividing by 5/8 is the same as multiplying by its reciprocal.",
           "To get the reciprocal, flip the fraction: swap the top and the bottom.",
           "Flipping 5/8 gives 8/5.",
-          "So 5/12 ÷ 5/8 = 5/12 × 8/5, and the missing number is 8/5."
+          "So 5/12 ÷ (5/8) = 5/12 × 8/5, and the missing number is 8/5."
         ],
-        "check": "Check: 5/12 × 8/5 = 40/60 = 2/3, and 5/12 ÷ 5/8 = 8/12 = 2/3 too, because 5/12 is 5 of the 12 parts and 5/8 is 5 of the 8 parts.",
+        "check": "Check: multiply back. 2/3 × 5/8 = 10/24 = 5/12, so 5/12 ÷ (5/8) = 2/3. And 5/12 × 8/5 = 40/60 = 2/3 too.",
         "mistakes": {
           "A": "The first fraction was flipped instead of the second. Only the number you divide by is flipped.",
           "C": "The second fraction was not flipped. Dividing by 5/8 means multiplying by 8/5."
@@ -7207,11 +7208,11 @@
           "D": "1 1/8"
         },
         "correctAnswer": "A",
-        "explanation": "3/4 ÷ 3/8 = 3/4 × 8/3 = 24/12 = 2, so Jo can make 2 batches.",
+        "explanation": "3/4 ÷ (3/8) = 3/4 × 8/3 = 24/12 = 2, so Jo can make 2 batches.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
-          "The batches are how many 3/8 cups fit in 3/4 cup, so divide: 3/4 ÷ 3/8.",
+          "The batches are how many 3/8 cups fit in 3/4 cup, so divide: 3/4 ÷ (3/8).",
           "Keep 3/4, change ÷ to ×, and flip 3/8 to 8/3: 3/4 × 8/3.",
           "Multiply the tops: 3 × 8 = 24. Multiply the bottoms: 4 × 3 = 12. That gives 24/12.",
           "24 ÷ 12 = 2.",
@@ -7229,12 +7230,12 @@
   "1-6": {
     "title": "Divide mixed numbers",
     "standard": "MA.6.NSO.2.2",
-    "learn": "HOW TO DIVIDE MIXED NUMBERS\n\nFirst change each mixed number into an improper fraction. Then use Keep-Change-Flip just like dividing regular fractions.\n\nTo make an improper fraction: multiply the whole number by the denominator, add the numerator, and keep the same denominator. Example: 2 1/2 = (2x2+1)/2 = 5/2.\n\nExample 1 — Divide 2 1/2 ÷ 1 1/4\nStep 1: Convert: 2 1/2 = 5/2 and 1 1/4 = 5/4.\nStep 2: Keep-Change-Flip: 5/2 × 4/5.\nStep 3: Multiply: 20/10 = 2.\nAnswer: 2 1/2 ÷ 1 1/4 = 2\n\nExample 2 — Divide 3 1/3 ÷ 1 2/3\nStep 1: Convert: 3 1/3 = 10/3 and 1 2/3 = 5/3.\nStep 2: Keep-Change-Flip: 10/3 × 3/5.\nStep 3: Multiply: 30/15 = 2.\nAnswer: 3 1/3 ÷ 1 2/3 = 2\n\nExample 3 — Divide 4 1/2 ÷ 1 1/2\nStep 1: Convert: 4 1/2 = 9/2 and 1 1/2 = 3/2.\nStep 2: Keep-Change-Flip: 9/2 × 2/3.\nStep 3: Multiply: 18/6 = 3.\nAnswer: 4 1/2 ÷ 1 1/2 = 3",
+    "learn": "HOW TO DIVIDE MIXED NUMBERS\n\nFirst change each mixed number into an improper fraction. Then use Keep-Change-Flip just like dividing regular fractions.\n\nTo make an improper fraction: multiply the whole number by the denominator, add the numerator, and keep the same denominator. Example: 2 1/2 = (2x2+1)/2 = 5/2.\n\nExample 1 — Divide 2 1/2 ÷ (1 1/4)\nStep 1: Convert: 2 1/2 = 5/2 and 1 1/4 = 5/4.\nStep 2: Keep-Change-Flip: 5/2 × 4/5.\nStep 3: Multiply: 20/10 = 2.\nAnswer: 2 1/2 ÷ (1 1/4) = 2\n\nExample 2 — Divide 3 1/3 ÷ (1 2/3)\nStep 1: Convert: 3 1/3 = 10/3 and 1 2/3 = 5/3.\nStep 2: Keep-Change-Flip: 10/3 × 3/5.\nStep 3: Multiply: 30/15 = 2.\nAnswer: 3 1/3 ÷ (1 2/3) = 2\n\nExample 3 — Divide 4 1/2 ÷ (1 1/2)\nStep 1: Convert: 4 1/2 = 9/2 and 1 1/2 = 3/2.\nStep 2: Keep-Change-Flip: 9/2 × 2/3.\nStep 3: Multiply: 18/6 = 3.\nAnswer: 4 1/2 ÷ (1 1/2) = 3",
     "questions": [
       {
         "id": "1-6-q1",
         "section": "math",
-        "question": "Divide: 2 1/2 ÷ 1 1/4",
+        "question": "Divide: 2 1/2 ÷ (1 1/4)",
         "choices": {
           "A": "3",
           "B": "2",
@@ -7242,7 +7243,7 @@
           "D": "4"
         },
         "correctAnswer": "B",
-        "explanation": "5/2 ÷ 5/4 = 5/2 × 4/5 = 20/10 = 2.",
+        "explanation": "5/2 ÷ (5/4) = 5/2 × 4/5 = 20/10 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7257,7 +7258,7 @@
       {
         "id": "1-6-q2",
         "section": "math",
-        "question": "Divide: 3 1/3 ÷ 1 2/3",
+        "question": "Divide: 3 1/3 ÷ (1 2/3)",
         "choices": {
           "A": "2",
           "B": "1 1/2",
@@ -7265,7 +7266,7 @@
           "D": "5"
         },
         "correctAnswer": "A",
-        "explanation": "10/3 ÷ 5/3 = 10/3 × 3/5 = 30/15 = 2.",
+        "explanation": "10/3 ÷ (5/3) = 10/3 × 3/5 = 30/15 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7280,7 +7281,7 @@
       {
         "id": "1-6-q3",
         "section": "math",
-        "question": "Divide: 4 1/2 ÷ 1 1/2",
+        "question": "Divide: 4 1/2 ÷ (1 1/2)",
         "choices": {
           "A": "2",
           "B": "6",
@@ -7288,7 +7289,7 @@
           "D": "3"
         },
         "correctAnswer": "D",
-        "explanation": "9/2 ÷ 3/2 = 9/2 × 2/3 = 18/6 = 3.",
+        "explanation": "9/2 ÷ (3/2) = 9/2 × 2/3 = 18/6 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
@@ -7303,7 +7304,7 @@
       {
         "id": "1-6-q4",
         "section": "math",
-        "question": "Divide: 2 1/4 ÷ 1 1/2",
+        "question": "Divide: 2 1/4 ÷ (1 1/2)",
         "choices": {
           "A": "2",
           "B": "3/4",
@@ -7311,7 +7312,7 @@
           "D": "3"
         },
         "correctAnswer": "C",
-        "explanation": "9/4 ÷ 3/2 = 9/4 × 2/3 = 18/12 = 3/2 = 1 1/2.",
+        "explanation": "9/4 ÷ (3/2) = 9/4 × 2/3 = 18/12 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7354,7 +7355,7 @@
       {
         "id": "1-6-q6",
         "section": "math",
-        "question": "Divide: 5 ÷ 1 1/4",
+        "question": "Divide: 5 ÷ (1 1/4)",
         "choices": {
           "A": "5",
           "B": "4",
@@ -7362,7 +7363,7 @@
           "D": "1/4"
         },
         "correctAnswer": "B",
-        "explanation": "5 ÷ 5/4 = 5 × 4/5 = 20/5 = 4.",
+        "explanation": "5 ÷ (5/4) = 5 × 4/5 = 20/5 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7408,7 +7409,7 @@
       {
         "id": "1-6-q8",
         "section": "math",
-        "question": "Divide: 3 3/4 ÷ 1 1/4",
+        "question": "Divide: 3 3/4 ÷ (1 1/4)",
         "choices": {
           "A": "2",
           "B": "4 1/2",
@@ -7416,7 +7417,7 @@
           "D": "5"
         },
         "correctAnswer": "C",
-        "explanation": "15/4 ÷ 5/4 = 15/4 × 4/5 = 60/20 = 3.",
+        "explanation": "15/4 ÷ (5/4) = 15/4 × 4/5 = 60/20 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7431,7 +7432,7 @@
       {
         "id": "1-6-q9",
         "section": "math",
-        "question": "Divide: 2 2/5 ÷ 1 1/5",
+        "question": "Divide: 2 2/5 ÷ (1 1/5)",
         "choices": {
           "A": "1 1/2",
           "B": "3",
@@ -7439,7 +7440,7 @@
           "D": "2 1/5"
         },
         "correctAnswer": "C",
-        "explanation": "12/5 ÷ 6/5 = 12/5 × 5/6 = 60/30 = 2.",
+        "explanation": "12/5 ÷ (6/5) = 12/5 × 5/6 = 60/30 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7454,7 +7455,7 @@
       {
         "id": "1-6-q10",
         "section": "math",
-        "question": "Divide: 1 2/3 ÷ 5/6",
+        "question": "Divide: 1 2/3 ÷ (5/6)",
         "choices": {
           "A": "2",
           "B": "1/2",
@@ -7462,7 +7463,7 @@
           "D": "25/18"
         },
         "correctAnswer": "A",
-        "explanation": "5/3 ÷ 5/6 = 5/3 × 6/5 = 30/15 = 2.",
+        "explanation": "5/3 ÷ (5/6) = 5/3 × 6/5 = 30/15 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7482,7 +7483,7 @@
       {
         "id": "1-6-q11",
         "section": "math",
-        "question": "Divide: 3 ÷ 1 1/2",
+        "question": "Divide: 3 ÷ (1 1/2)",
         "choices": {
           "A": "1 1/2",
           "B": "2",
@@ -7490,7 +7491,7 @@
           "D": "4 1/2"
         },
         "correctAnswer": "B",
-        "explanation": "3 ÷ 3/2 = 3 × 2/3 = 6/3 = 2.",
+        "explanation": "3 ÷ (3/2) = 3 × 2/3 = 6/3 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
@@ -7508,7 +7509,7 @@
       {
         "id": "1-6-q12",
         "section": "math",
-        "question": "Divide: 2 1/2 ÷ 1/2",
+        "question": "Divide: 2 1/2 ÷ (1/2)",
         "choices": {
           "A": "1 1/4",
           "B": "2 1/2",
@@ -7516,7 +7517,7 @@
           "D": "5"
         },
         "correctAnswer": "D",
-        "explanation": "5/2 ÷ 1/2 = 5/2 × 2/1 = 10/2 = 5.",
+        "explanation": "5/2 ÷ (1/2) = 5/2 × 2/1 = 10/2 = 5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
@@ -7556,7 +7557,7 @@
       {
         "id": "1-6-q14",
         "section": "math",
-        "question": "Divide: 4 ÷ 2 1/2",
+        "question": "Divide: 4 ÷ (2 1/2)",
         "choices": {
           "A": "1 1/2",
           "B": "2",
@@ -7564,7 +7565,7 @@
           "D": "1 3/5"
         },
         "correctAnswer": "D",
-        "explanation": "4 ÷ 5/2 = 4 × 2/5 = 8/5 = 1 3/5.",
+        "explanation": "4 ÷ (5/2) = 4 × 2/5 = 8/5 = 1 3/5.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7583,7 +7584,7 @@
       {
         "id": "1-6-q15",
         "section": "math",
-        "question": "Divide: 2 1/2 ÷ 1 1/2",
+        "question": "Divide: 2 1/2 ÷ (1 1/2)",
         "choices": {
           "A": "1 2/3",
           "B": "1 1/2",
@@ -7591,7 +7592,7 @@
           "D": "3"
         },
         "correctAnswer": "A",
-        "explanation": "5/2 ÷ 3/2 = 5/2 × 2/3 = 10/6 = 5/3 = 1 2/3.",
+        "explanation": "5/2 ÷ (3/2) = 5/2 × 2/3 = 10/6 = 5/3 = 1 2/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7607,7 +7608,7 @@
       {
         "id": "1-6-q16",
         "section": "math",
-        "question": "Divide: 3 1/2 ÷ 1 3/4",
+        "question": "Divide: 3 1/2 ÷ (1 3/4)",
         "choices": {
           "A": "1 1/2",
           "B": "2",
@@ -7615,7 +7616,7 @@
           "D": "3"
         },
         "correctAnswer": "B",
-        "explanation": "7/2 ÷ 7/4 = 7/2 × 4/7 = 28/14 = 2.",
+        "explanation": "7/2 ÷ (7/4) = 7/2 × 4/7 = 28/14 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7630,7 +7631,7 @@
       {
         "id": "1-6-q17",
         "section": "math",
-        "question": "Divide: 1 1/2 ÷ 3/4",
+        "question": "Divide: 1 1/2 ÷ (3/4)",
         "choices": {
           "A": "1 1/8",
           "B": "2",
@@ -7638,7 +7639,7 @@
           "D": "1/2"
         },
         "correctAnswer": "B",
-        "explanation": "3/2 ÷ 3/4 = 3/2 × 4/3 = 12/6 = 2.",
+        "explanation": "3/2 ÷ (3/4) = 3/2 × 4/3 = 12/6 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7658,7 +7659,7 @@
       {
         "id": "1-6-q18",
         "section": "math",
-        "question": "Divide: 5 ÷ 2 1/2",
+        "question": "Divide: 5 ÷ (2 1/2)",
         "choices": {
           "A": "2",
           "B": "2 1/2",
@@ -7666,7 +7667,7 @@
           "D": "3"
         },
         "correctAnswer": "A",
-        "explanation": "5 ÷ 5/2 = 5 × 2/5 = 10/5 = 2.",
+        "explanation": "5 ÷ (5/2) = 5 × 2/5 = 10/5 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
@@ -7684,7 +7685,7 @@
       {
         "id": "1-6-q19",
         "section": "math",
-        "question": "Divide: 4 1/2 ÷ 2 1/4",
+        "question": "Divide: 4 1/2 ÷ (2 1/4)",
         "choices": {
           "A": "1 1/2",
           "B": "3",
@@ -7692,7 +7693,7 @@
           "D": "2"
         },
         "correctAnswer": "D",
-        "explanation": "9/2 ÷ 9/4 = 9/2 × 4/9 = 36/18 = 2.",
+        "explanation": "9/2 ÷ (9/4) = 9/2 × 4/9 = 36/18 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7707,7 +7708,7 @@
       {
         "id": "1-6-q20",
         "section": "math",
-        "question": "Divide: 2 2/3 ÷ 1 1/3",
+        "question": "Divide: 2 2/3 ÷ (1 1/3)",
         "choices": {
           "A": "1 1/2",
           "B": "3",
@@ -7715,7 +7716,7 @@
           "D": "2 1/3"
         },
         "correctAnswer": "C",
-        "explanation": "8/3 ÷ 4/3 = 8/3 × 3/4 = 24/12 = 2.",
+        "explanation": "8/3 ÷ (4/3) = 8/3 × 3/4 = 24/12 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7751,7 +7752,7 @@
       {
         "id": "1-6-q22",
         "section": "math",
-        "question": "Divide: 3 1/3 ÷ 1 1/9",
+        "question": "Divide: 3 1/3 ÷ (1 1/9)",
         "choices": {
           "A": "2",
           "B": "3",
@@ -7759,7 +7760,7 @@
           "D": "2 1/3"
         },
         "correctAnswer": "B",
-        "explanation": "10/3 ÷ 10/9 = 10/3 × 9/10 = 90/30 = 3.",
+        "explanation": "10/3 ÷ (10/9) = 10/3 × 9/10 = 90/30 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7774,7 +7775,7 @@
       {
         "id": "1-6-q23",
         "section": "math",
-        "question": "Divide: 1 1/4 ÷ 5/8",
+        "question": "Divide: 1 1/4 ÷ (5/8)",
         "choices": {
           "A": "2",
           "B": "1 1/2",
@@ -7782,7 +7783,7 @@
           "D": "1/2"
         },
         "correctAnswer": "A",
-        "explanation": "5/4 ÷ 5/8 = 5/4 × 8/5 = 40/20 = 2.",
+        "explanation": "5/4 ÷ (5/8) = 5/4 × 8/5 = 40/20 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7801,7 +7802,7 @@
       {
         "id": "1-6-q24",
         "section": "math",
-        "question": "Divide: 6 ÷ 1 1/2",
+        "question": "Divide: 6 ÷ (1 1/2)",
         "choices": {
           "A": "3",
           "B": "9",
@@ -7809,7 +7810,7 @@
           "D": "5"
         },
         "correctAnswer": "C",
-        "explanation": "6 ÷ 3/2 = 6 × 2/3 = 12/3 = 4.",
+        "explanation": "6 ÷ (3/2) = 6 × 2/3 = 12/3 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
@@ -7854,7 +7855,7 @@
       {
         "id": "1-6-q26",
         "section": "math",
-        "question": "Divide: 7 1/2 ÷ 2 1/2",
+        "question": "Divide: 7 1/2 ÷ (2 1/2)",
         "choices": {
           "A": "2",
           "B": "4",
@@ -7862,7 +7863,7 @@
           "D": "5"
         },
         "correctAnswer": "C",
-        "explanation": "15/2 ÷ 5/2 = 15/2 × 2/5 = 30/10 = 3.",
+        "explanation": "15/2 ÷ (5/2) = 15/2 × 2/5 = 30/10 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7877,7 +7878,7 @@
       {
         "id": "1-6-q27",
         "section": "math",
-        "question": "Divide: 3 3/4 ÷ 2 1/2",
+        "question": "Divide: 3 3/4 ÷ (2 1/2)",
         "choices": {
           "A": "2",
           "B": "1 1/4",
@@ -7885,7 +7886,7 @@
           "D": "1 1/2"
         },
         "correctAnswer": "D",
-        "explanation": "15/4 ÷ 5/2 = 15/4 × 2/5 = 30/20 = 3/2 = 1 1/2.",
+        "explanation": "15/4 ÷ (5/2) = 15/4 × 2/5 = 30/20 = 3/2 = 1 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7923,7 +7924,7 @@
       {
         "id": "1-6-q29",
         "section": "math",
-        "question": "Divide: 4 4/5 ÷ 1 1/5",
+        "question": "Divide: 4 4/5 ÷ (1 1/5)",
         "choices": {
           "A": "4",
           "B": "3",
@@ -7931,7 +7932,7 @@
           "D": "5"
         },
         "correctAnswer": "A",
-        "explanation": "24/5 ÷ 6/5 = 24/5 × 5/6 = 120/30 = 4.",
+        "explanation": "24/5 ÷ (6/5) = 24/5 × 5/6 = 120/30 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7946,7 +7947,7 @@
       {
         "id": "1-6-q30",
         "section": "math",
-        "question": "Divide: 2 1/4 ÷ 3/4",
+        "question": "Divide: 2 1/4 ÷ (3/4)",
         "choices": {
           "A": "2",
           "B": "1 1/2",
@@ -7954,7 +7955,7 @@
           "D": "3"
         },
         "correctAnswer": "D",
-        "explanation": "9/4 ÷ 3/4 = 9/4 × 4/3 = 36/12 = 3.",
+        "explanation": "9/4 ÷ (3/4) = 9/4 × 4/3 = 36/12 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -7970,7 +7971,7 @@
       {
         "id": "1-6-q31",
         "section": "math",
-        "question": "Divide: 5 1/4 ÷ 1 3/4",
+        "question": "Divide: 5 1/4 ÷ (1 3/4)",
         "choices": {
           "A": "2",
           "B": "2 1/2",
@@ -7978,7 +7979,7 @@
           "D": "4"
         },
         "correctAnswer": "C",
-        "explanation": "21/4 ÷ 7/4 = 21/4 × 4/7 = 84/28 = 3.",
+        "explanation": "21/4 ÷ (7/4) = 21/4 × 4/7 = 84/28 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -7993,7 +7994,7 @@
       {
         "id": "1-6-q32",
         "section": "math",
-        "question": "Divide: 1 1/3 ÷ 2/3",
+        "question": "Divide: 1 1/3 ÷ (2/3)",
         "choices": {
           "A": "1 1/2",
           "B": "2",
@@ -8001,7 +8002,7 @@
           "D": "3"
         },
         "correctAnswer": "B",
-        "explanation": "4/3 ÷ 2/3 = 4/3 × 3/2 = 12/6 = 2.",
+        "explanation": "4/3 ÷ (2/3) = 4/3 × 3/2 = 12/6 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -8068,7 +8069,7 @@
       {
         "id": "1-6-q35",
         "section": "math",
-        "question": "Divide: 6 ÷ 2 1/4",
+        "question": "Divide: 6 ÷ (2 1/4)",
         "choices": {
           "A": "1 1/2",
           "B": "2 2/3",
@@ -8076,7 +8077,7 @@
           "D": "2"
         },
         "correctAnswer": "B",
-        "explanation": "6 ÷ 9/4 = 6 × 4/9 = 24/9 = 8/3 = 2 2/3.",
+        "explanation": "6 ÷ (9/4) = 6 × 4/9 = 24/9 = 8/3 = 2 2/3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -8092,30 +8093,35 @@
       {
         "id": "1-6-q36",
         "section": "math",
-        "question": "Divide: 2 1/2 ÷ 1 1/4",
+        "question": "Divide: 5 1/2 ÷ (2 3/4)",
         "choices": {
-          "A": "1 1/2",
-          "B": "2 1/4",
+          "A": "1/2",
+          "B": "2 3/4",
           "C": "2",
-          "D": "3"
+          "D": "15 1/8"
         },
         "correctAnswer": "C",
-        "explanation": "5/2 ÷ 5/4 = 5/2 × 4/5 = 20/10 = 2.",
+        "explanation": "11/2 ÷ (11/4) = 11/2 × 4/11 = 44/22 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
-          "Change 2 1/2 to an improper fraction: 2 × 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
-          "Change 1 1/4 to an improper fraction: 1 × 4 = 4, then 4 + 1 = 5. So 1 1/4 = 5/4.",
-          "Keep the first fraction, change ÷ to ×, and flip the second fraction: 5/2 × 4/5.",
-          "Multiply the tops: 5 × 4 = 20. Multiply the bottoms: 2 × 5 = 10. That gives 20/10.",
-          "20 ÷ 10 = 2, so the answer is 2."
+          "Change 5 1/2 to an improper fraction: 5 × 2 = 10, then 10 + 1 = 11. So 5 1/2 = 11/2.",
+          "Change 2 3/4 to an improper fraction: 2 × 4 = 8, then 8 + 3 = 11. So 2 3/4 = 11/4.",
+          "Keep the first fraction, change ÷ to ×, and flip the second fraction: 11/2 × 4/11.",
+          "Multiply the tops: 11 × 4 = 44. Multiply the bottoms: 2 × 11 = 22. That gives 44/22.",
+          "44 ÷ 22 = 2, so the answer is 2."
         ],
-        "check": "Check by multiplying back: 2 × 1 1/4 = 2 1/2."
+        "check": "Check by multiplying back: 2 × 2 3/4 = 5 1/2.",
+        "mistakes": {
+          "A": "The numbers are the wrong way round. The first mixed number goes on top.",
+          "B": "This subtracts 5 1/2 - 2 3/4. The question asks for the quotient, so divide.",
+          "D": "This multiplies instead of dividing. To divide, flip the second number first."
+        }
       },
       {
         "id": "1-6-q37",
         "section": "math",
-        "question": "Divide: 4 1/2 ÷ 3/4",
+        "question": "Divide: 4 1/2 ÷ (3/4)",
         "choices": {
           "A": "6",
           "B": "5",
@@ -8123,7 +8129,7 @@
           "D": "7"
         },
         "correctAnswer": "A",
-        "explanation": "9/2 ÷ 3/4 = 9/2 × 4/3 = 36/6 = 6.",
+        "explanation": "9/2 ÷ (3/4) = 9/2 × 4/3 = 36/6 = 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -8139,7 +8145,7 @@
       {
         "id": "1-6-q38",
         "section": "math",
-        "question": "Divide: 1 7/8 ÷ 5/8",
+        "question": "Divide: 1 7/8 ÷ (5/8)",
         "choices": {
           "A": "2",
           "B": "3",
@@ -8147,7 +8153,7 @@
           "D": "4"
         },
         "correctAnswer": "B",
-        "explanation": "15/8 ÷ 5/8 = 15/8 × 8/5 = 120/40 = 3.",
+        "explanation": "15/8 ÷ (5/8) = 15/8 × 8/5 = 120/40 = 3.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -8163,7 +8169,7 @@
       {
         "id": "1-6-q39",
         "section": "math",
-        "question": "Divide: 8 ÷ 1 1/3",
+        "question": "Divide: 8 ÷ (1 1/3)",
         "choices": {
           "A": "5",
           "B": "7",
@@ -8171,7 +8177,7 @@
           "D": "6"
         },
         "correctAnswer": "D",
-        "explanation": "8 ÷ 4/3 = 8 × 3/4 = 24/4 = 6.",
+        "explanation": "8 ÷ (4/3) = 8 × 3/4 = 24/4 = 6.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -8186,7 +8192,7 @@
       {
         "id": "1-6-q40",
         "section": "math",
-        "question": "Divide: 3 1/3 ÷ 5/6",
+        "question": "Divide: 3 1/3 ÷ (5/6)",
         "choices": {
           "A": "2",
           "B": "3",
@@ -8194,7 +8200,7 @@
           "D": "5"
         },
         "correctAnswer": "C",
-        "explanation": "10/3 ÷ 5/6 = 10/3 × 6/5 = 60/15 = 4.",
+        "explanation": "10/3 ÷ (5/6) = 10/3 × 6/5 = 60/15 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -8218,11 +8224,11 @@
           "D": "6"
         },
         "correctAnswer": "D",
-        "explanation": "15/2 ÷ 5/4 = 15/2 × 4/5 = 60/10 = 6, so there are 6 pieces.",
+        "explanation": "15/2 ÷ (5/4) = 15/2 × 4/5 = 60/10 = 6, so there are 6 pieces.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The pieces are how many 1 1/4 meter lengths fit in 7 1/2 meters, so divide: 7 1/2 ÷ 1 1/4.",
+          "The pieces are how many 1 1/4 meter lengths fit in 7 1/2 meters, so divide: 7 1/2 ÷ (1 1/4).",
           "Change both to improper fractions: 7 1/2 = 15/2 and 1 1/4 = 5/4.",
           "Keep 15/2, change ÷ to ×, and flip 5/4 to 4/5: 15/2 × 4/5.",
           "Multiply the tops: 15 × 4 = 60. Multiply the bottoms: 2 × 5 = 10. That gives 60/10.",
@@ -8272,11 +8278,11 @@
           "D": "6"
         },
         "correctAnswer": "D",
-        "explanation": "15 ÷ 5/2 = 15 × 2/5 = 30/5 = 6, so it takes 6 trips.",
+        "explanation": "15 ÷ (5/2) = 15 × 2/5 = 30/5 = 6, so it takes 6 trips.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The trips are how many 2 1/2 ton loads fit in 15 tons, so divide: 15 ÷ 2 1/2.",
+          "The trips are how many 2 1/2 ton loads fit in 15 tons, so divide: 15 ÷ (2 1/2).",
           "Change 2 1/2 to an improper fraction: 5/2. Write 15 as 15/1.",
           "Keep 15/1, change ÷ to ×, and flip 5/2 to 2/5: 15/1 × 2/5.",
           "Multiply the tops: 15 × 2 = 30. Multiply the bottoms: 1 × 5 = 5. That gives 30/5.",
@@ -8294,22 +8300,22 @@
         "section": "math",
         "question": "Which quotient is less than 4 1/2?",
         "choices": {
-          "A": "4 1/2 ÷ 1 1/2",
-          "B": "4 1/2 ÷ 3/4",
-          "C": "4 1/2 ÷ 2/3",
-          "D": "4 1/2 ÷ 1/2"
+          "A": "4 1/2 ÷ (1 1/2)",
+          "B": "4 1/2 ÷ (3/4)",
+          "C": "4 1/2 ÷ (2/3)",
+          "D": "4 1/2 ÷ (1/2)"
         },
         "correctAnswer": "A",
-        "explanation": "4 1/2 ÷ 1 1/2 = 3, the only quotient less than 4 1/2.",
+        "explanation": "4 1/2 ÷ (1 1/2) = 3, the only quotient less than 4 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
           "Dividing by a number greater than 1 makes the answer smaller than the starting number.",
           "Dividing by a number less than 1 makes the answer bigger.",
-          "1 1/2 is the only number greater than 1 here, so 4 1/2 ÷ 1 1/2 is the only quotient less than 4 1/2.",
-          "4 1/2 ÷ 1 1/2 = 9/2 × 2/3 = 3."
+          "1 1/2 is the only number greater than 1 here, so 4 1/2 ÷ (1 1/2) is the only quotient less than 4 1/2.",
+          "4 1/2 ÷ (1 1/2) = 9/2 × 2/3 = 3, which is less than 4 1/2. The answer is 4 1/2 ÷ (1 1/2)."
         ],
-        "check": "Check: 3 × 1 1/2 = 4 1/2, so 4 1/2 ÷ 1 1/2 = 3, which is less than 4 1/2.",
+        "check": "Check: 3 × 1 1/2 = 4 1/2, so 4 1/2 ÷ (1 1/2) = 3, which is less than 4 1/2.",
         "mistakes": {
           "B": "3/4 is less than 1, so the quotient is bigger than 4 1/2. It is 6.",
           "C": "2/3 is less than 1, so the quotient is bigger than 4 1/2. It is 6 3/4.",
@@ -8319,7 +8325,7 @@
       {
         "id": "1-6-q45",
         "section": "math",
-        "question": "Divide: 3 3/5 ÷ 1 4/5",
+        "question": "Divide: 3 3/5 ÷ (1 4/5)",
         "choices": {
           "A": "2",
           "B": "1/2",
@@ -8327,7 +8333,7 @@
           "D": "1 4/5"
         },
         "correctAnswer": "A",
-        "explanation": "18/5 ÷ 9/5 = 18/5 × 5/9 = 90/45 = 2.",
+        "explanation": "18/5 ÷ (9/5) = 18/5 × 5/9 = 90/45 = 2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
@@ -8355,11 +8361,11 @@
           "D": "1/4"
         },
         "correctAnswer": "B",
-        "explanation": "7/2 ÷ 7/8 = 7/2 × 8/7 = 56/14 = 4, so the jug fills 4 cups.",
+        "explanation": "7/2 ÷ (7/8) = 7/2 × 8/7 = 56/14 = 4, so the jug fills 4 cups.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The cups are how many 7/8 liter portions fit in 3 1/2 liters, so divide: 3 1/2 ÷ 7/8.",
+          "The cups are how many 7/8 liter portions fit in 3 1/2 liters, so divide: 3 1/2 ÷ (7/8).",
           "Change 3 1/2 to an improper fraction: 3 × 2 = 6, then 6 + 1 = 7. So 3 1/2 = 7/2.",
           "Keep 7/2, change ÷ to ×, and flip 7/8 to 8/7: 7/2 × 8/7.",
           "Multiply the tops: 7 × 8 = 56. Multiply the bottoms: 2 × 7 = 14. That gives 56/14.",
@@ -8368,7 +8374,8 @@
         "check": "Check: multiply back. 4 cups × 7/8 liter = 28/8 = 3 1/2 liters.",
         "mistakes": {
           "A": "This multiplies 3 1/2 × 7/8. The cups are how many 7/8-liter portions fit in 3 1/2 liters, so divide.",
-          "C": "This subtracts 3 1/2 - 7/8. The number of cups is how many 7/8 fit in 3 1/2, so divide."
+          "C": "This subtracts 3 1/2 - 7/8. The number of cups is how many 7/8 fit in 3 1/2, so divide.",
+          "D": "The numbers are the wrong way round. The jug's 3 1/2 liters goes first."
         }
       },
       {
@@ -8382,13 +8389,13 @@
           "D": "4 1/2"
         },
         "correctAnswer": "D",
-        "explanation": "6 ÷ 4/3 = 6 × 3/4 = 18/4 = 4 1/2.",
+        "explanation": "6 ÷ (4/3) = 6 × 3/4 = 18/4 = 4 1/2.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
-          "To undo × 1 1/3, divide: 6 ÷ 1 1/3.",
+          "To undo × 1 1/3, divide: 6 ÷ (1 1/3).",
           "Change 1 1/3 to an improper fraction: 1 × 3 = 3, then 3 + 1 = 4. So 1 1/3 = 4/3.",
-          "Keep 6/1, change ÷ to ×, and flip 4/3 to 3/4: 6/1 × 3/4.",
+          "Write 6 as 6/1, change ÷ to ×, and flip 4/3 to 3/4: 6/1 × 3/4.",
           "Multiply the tops: 6 × 3 = 18. Multiply the bottoms: 1 × 4 = 4. That gives 18/4.",
           "Divide top and bottom by 2: 18/4 = 9/2. As a mixed number that is 4 1/2."
         ],
@@ -8410,13 +8417,13 @@
           "D": "1/8"
         },
         "correctAnswer": "A",
-        "explanation": "18 ÷ 9/4 = 18 × 4/9 = 72/9 = 8, so the fence needs 8 panels.",
+        "explanation": "18 ÷ (9/4) = 18 × 4/9 = 72/9 = 8, so the fence needs 8 panels.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The panels are how many 2 1/4 foot widths fit in 18 feet, so divide: 18 ÷ 2 1/4.",
+          "The panels are how many 2 1/4 foot widths fit in 18 feet, so divide: 18 ÷ (2 1/4).",
           "Change 2 1/4 to an improper fraction: 2 × 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
-          "Keep 18/1, change ÷ to ×, and flip 9/4 to 4/9: 18/1 × 4/9.",
+          "Write 18 as 18/1, change ÷ to ×, and flip 9/4 to 4/9: 18/1 × 4/9.",
           "Multiply the tops: 18 × 4 = 72. Multiply the bottoms: 1 × 9 = 9. That gives 72/9.",
           "72 ÷ 9 = 8. The fence needs 8 panels."
         ],
@@ -8430,28 +8437,29 @@
       {
         "id": "1-6-q49",
         "section": "math",
-        "question": "Divide: 9 ÷ 2 1/4",
+        "question": "Divide: 10 ÷ (2 1/2)",
         "choices": {
-          "A": "20 1/4",
-          "B": "6 3/4",
+          "A": "25",
+          "B": "7 1/2",
           "C": "4",
           "D": "1/4"
         },
         "correctAnswer": "C",
-        "explanation": "9 ÷ 9/4 = 9 × 4/9 = 36/9 = 4.",
+        "explanation": "10 ÷ (5/2) = 10 × 2/5 = 20/5 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "easy",
         "steps": [
-          "Change 2 1/4 to an improper fraction: 2 × 4 = 8, then 8 + 1 = 9. So 2 1/4 = 9/4.",
-          "Keep 9/1, change ÷ to ×, and flip 9/4 to 4/9: 9/1 × 4/9.",
-          "Multiply the tops: 9 × 4 = 36. Multiply the bottoms: 1 × 9 = 9. That gives 36/9.",
-          "36 ÷ 9 = 4.",
+          "Change 2 1/2 to an improper fraction: 2 × 2 = 4, then 4 + 1 = 5. So 2 1/2 = 5/2.",
+          "Write 10 as 10/1, change ÷ to ×, and flip 5/2 to 2/5: 10/1 × 2/5.",
+          "Multiply the tops: 10 × 2 = 20. Multiply the bottoms: 1 × 5 = 5. That gives 20/5.",
+          "20 ÷ 5 = 4.",
           "The quotient is 4."
         ],
-        "check": "Check: multiply back. 4 × 2 1/4 = 4 × 9/4 = 9.",
+        "check": "Check: multiply back. 4 × 2 1/2 = 4 × 5/2 = 10.",
         "mistakes": {
-          "A": "This multiplies 9 × 2 1/4. The question asks for the quotient, so divide.",
-          "B": "This subtracts 9 - 2 1/4. The question asks for the quotient, so divide."
+          "A": "This multiplies 10 × 2 1/2. The question asks for the quotient, so divide.",
+          "B": "This subtracts 10 - 2 1/2. The question asks for the quotient, so divide.",
+          "D": "The numbers are the wrong way round. The 10 goes first."
         }
       },
       {
@@ -8465,11 +8473,11 @@
           "D": "1/7"
         },
         "correctAnswer": "B",
-        "explanation": "21/4 ÷ 3/4 = 21/4 × 4/3 = 84/12 = 7, so she can make 7 meals.",
+        "explanation": "21/4 ÷ (3/4) = 21/4 × 4/3 = 84/12 = 7, so she can make 7 meals.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "medium",
         "steps": [
-          "The meals are how many 3/4 cup portions fit in 5 1/4 cups, so divide: 5 1/4 ÷ 3/4.",
+          "The meals are how many 3/4 cup portions fit in 5 1/4 cups, so divide: 5 1/4 ÷ (3/4).",
           "Change 5 1/4 to an improper fraction: 5 × 4 = 20, then 20 + 1 = 21. So 5 1/4 = 21/4.",
           "Keep 21/4, change ÷ to ×, and flip 3/4 to 4/3: 21/4 × 4/3.",
           "Multiply the tops: 21 × 4 = 84. Multiply the bottoms: 4 × 3 = 12. That gives 84/12.",
@@ -8485,7 +8493,7 @@
       {
         "id": "1-6-q51",
         "section": "math",
-        "question": "Divide: 8 2/5 ÷ 2 1/10",
+        "question": "Divide: 8 2/5 ÷ (2 1/10)",
         "choices": {
           "A": "1/4",
           "B": "17 16/25",
@@ -8493,7 +8501,7 @@
           "D": "6 3/10"
         },
         "correctAnswer": "C",
-        "explanation": "42/5 ÷ 21/10 = 42/5 × 10/21 = 420/105 = 4.",
+        "explanation": "42/5 ÷ (21/10) = 42/5 × 10/21 = 420/105 = 4.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -8513,7 +8521,7 @@
       {
         "id": "1-6-q52",
         "section": "math",
-        "question": "Beth worked out 6 3/4 ÷ 2 1/4 by dividing the whole numbers (6 ÷ 2 = 3), then dividing the fractions (3/4 ÷ 1/4 = 3), and then adding: 3 + 3 = 6. What is the correct quotient?",
+        "question": "Beth worked out 6 3/4 ÷ (2 1/4) by dividing the whole numbers (6 ÷ 2 = 3), then dividing the fractions (3/4 ÷ (1/4) = 3), and then adding: 3 + 3 = 6. What is the correct quotient?",
         "choices": {
           "A": "6",
           "B": "3",
@@ -8521,7 +8529,7 @@
           "D": "1/3"
         },
         "correctAnswer": "B",
-        "explanation": "27/4 ÷ 9/4 = 27/4 × 4/9 = 108/36 = 3, so Beth's 6 was wrong.",
+        "explanation": "27/4 ÷ (9/4) = 27/4 × 4/9 = 108/36 = 3, so Beth's 6 was wrong.",
         "standard": "MA.6.NSO.2.2",
         "difficulty": "hard",
         "steps": [
@@ -8543,7 +8551,7 @@
   "1-7": {
     "title": "Solve problems with rational numbers",
     "standard": "MA.6.NSO.2.3",
-    "learn": "HOW TO SOLVE WORD PROBLEMS WITH RATIONAL NUMBERS\n\nRead carefully, decide which operation the problem needs, then compute with your decimals or fractions. Clue words help: 'total/in all' = add; 'how much more/left' = subtract; 'each/per group' or 'of' = multiply or divide.\n\nExample 1 — A ribbon is 3/4 meter long. You cut it into pieces that are each 1/8 meter. How many pieces?\nStep 1: 'How many pieces fit' means divide: 3/4 ÷ 1/8.\nStep 2: Keep-Change-Flip: 3/4 × 8/1 = 24/4 = 6.\nAnswer: 6 pieces\n\nExample 2 — Apples cost $1.25 each. How much do 4 apples cost?\nStep 1: 'Each' repeated means multiply: 1.25 × 4.\nStep 2: 125 × 4 = 500, with 2 decimal places: 5.00.\nAnswer: $5.00\n\nExample 3 — You have $20.00 and spend $7.45. How much is left?\nStep 1: 'How much left' means subtract: 20.00 - 7.45.\nStep 2: Line up the decimals and subtract: 20.00 - 7.45 = 12.55.\nAnswer: $12.55",
+    "learn": "HOW TO SOLVE WORD PROBLEMS WITH RATIONAL NUMBERS\n\nRead carefully, decide which operation the problem needs, then compute with your decimals or fractions. Clue words help: 'total/in all' = add; 'how much more/left' = subtract; 'each/per group' or 'of' = multiply or divide.\n\nExample 1 — A ribbon is 3/4 meter long. You cut it into pieces that are each 1/8 meter. How many pieces?\nStep 1: 'How many pieces fit' means divide: 3/4 ÷ (1/8).\nStep 2: Keep-Change-Flip: 3/4 × 8/1 = 24/4 = 6.\nAnswer: 6 pieces\n\nExample 2 — Apples cost $1.25 each. How much do 4 apples cost?\nStep 1: 'Each' repeated means multiply: 1.25 × 4.\nStep 2: 125 × 4 = 500, with 2 decimal places: 5.00.\nAnswer: $5.00\n\nExample 3 — You have $20.00 and spend $7.45. How much is left?\nStep 1: 'How much left' means subtract: 20.00 - 7.45.\nStep 2: Line up the decimals and subtract: 20.00 - 7.45 = 12.55.\nAnswer: $12.55",
     "questions": [
       {
         "id": "1-7-q1",
@@ -8556,11 +8564,11 @@
           "D": "4"
         },
         "correctAnswer": "C",
-        "explanation": "Divide: 3/4 ÷ 1/8 = 3/4 × 8/1 = 24/4 = 6 pieces.",
+        "explanation": "Divide: 3/4 ÷ (1/8) = 3/4 × 8/1 = 24/4 = 6 pieces.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
         "steps": [
-          "How many pieces fit means divide the ribbon by one piece: 3/4 ÷ 1/8.",
+          "How many pieces fit means divide the ribbon by one piece: 3/4 ÷ (1/8).",
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 3/4 × 8/1.",
           "Multiply the tops: 3 × 8 = 24. Multiply the bottoms: 4 × 1 = 4. That gives 24/4.",
           "Divide: 24 ÷ 4 = 6.",
@@ -8680,12 +8688,12 @@
           "D": "7"
         },
         "correctAnswer": "B",
-        "explanation": "Divide: 9/2 ÷ 3/4 = 9/2 × 4/3 = 36/6 = 6 servings.",
+        "explanation": "Divide: 9/2 ÷ (3/4) = 9/2 × 4/3 = 36/6 = 6 servings.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
         "steps": [
           "Write 4 1/2 as a fraction: 4 × 2 + 1 = 9, so it is 9/2.",
-          "How many servings means divide: 9/2 ÷ 3/4.",
+          "How many servings means divide: 9/2 ÷ (3/4).",
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 9/2 × 4/3.",
           "Multiply the tops: 9 × 4 = 36. Multiply the bottoms: 2 × 3 = 6. That gives 36/6.",
           "Divide: 36 ÷ 6 = 6.",
@@ -8804,7 +8812,7 @@
         "standard": "MA.6.NSO.2.3",
         "difficulty": "medium",
         "steps": [
-          "How many slices fit in 2 pizzas means divide: 2 ÷ 1/8.",
+          "How many slices fit in 2 pizzas means divide: 2 ÷ (1/8).",
           "Keep 2, change ÷ to ×, and flip 1/8 to 8/1: 2 × 8/1.",
           "Multiply: 2 × 8 = 16.",
           "So there are 16 slices."
@@ -8929,7 +8937,7 @@
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
         "steps": [
-          "How many bags means divide: 6 ÷ 3/4.",
+          "How many bags means divide: 6 ÷ (3/4).",
           "Keep 6, change ÷ to ×, and flip 3/4 to 4/3: 6 × 4/3.",
           "Multiply the tops: 6 × 4 = 24. The bottom stays 3. That gives 24/3.",
           "Divide: 24 ÷ 3 = 8.",
@@ -9080,7 +9088,7 @@
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
         "steps": [
-          "How many posters fit means divide: 2 1/2 ÷ 1/2.",
+          "How many posters fit means divide: 2 1/2 ÷ (1/2).",
           "Write 2 1/2 as a fraction: 2 × 2 + 1 = 5, so it is 5/2.",
           "Keep 5/2, change ÷ to ×, and flip 1/2 to 2/1: 5/2 × 2/1.",
           "Multiply the tops: 5 × 2 = 10. Multiply the bottoms: 2 × 1 = 2. That gives 10/2.",
@@ -9089,7 +9097,7 @@
         ],
         "check": "Check: 5 × 1/2 = 5/2, which is 2 1/2 meters, the height of the wall.",
         "mistakes": {
-          "A": "This divides only the 2 whole meters: 2 ÷ 1/2 = 4. The extra 1/2 meter holds one more poster."
+          "A": "This divides only the 2 whole meters: 2 ÷ (1/2) = 4. The extra 1/2 meter holds one more poster."
         }
       },
       {
@@ -9234,7 +9242,7 @@
         "difficulty": "hard",
         "steps": [
           "Write 5 1/4 as a fraction: 5 × 4 + 1 = 21, so it is 21/4.",
-          "How many pieces means divide: 21/4 ÷ 3/4.",
+          "How many pieces means divide: 21/4 ÷ (3/4).",
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 21/4 × 4/3.",
           "Multiply the tops: 21 × 4 = 84. Multiply the bottoms: 4 × 3 = 12. That gives 84/12.",
           "Divide: 84 ÷ 12 = 7.",
@@ -9306,7 +9314,7 @@
         "difficulty": "easy",
         "steps": [
           "The question asks how many 1/2 cup scoops fit into 3 cups.",
-          "How many fit means divide the total by the size of one scoop: 3 ÷ 1/2.",
+          "How many fit means divide the total by the size of one scoop: 3 ÷ (1/2).",
           "Keep 3, change ÷ to ×, and flip 1/2 to 2/1: 3 × 2/1 = 6, so there are 6 scoops.",
           "So the operation is division."
         ],
@@ -9486,7 +9494,7 @@
         "difficulty": "hard",
         "steps": [
           "Write 2 1/4 as a fraction: 2 × 4 + 1 = 9, so it is 9/4.",
-          "How many cups means divide: 9/4 ÷ 3/8.",
+          "How many cups means divide: 9/4 ÷ (3/8).",
           "Keep the first fraction, change ÷ to ×, and flip the second fraction: 9/4 × 8/3.",
           "Multiply the tops: 9 × 8 = 72. Multiply the bottoms: 4 × 3 = 12. That gives 72/12.",
           "Divide: 72 ÷ 12 = 6.",
@@ -9800,13 +9808,13 @@
           "D": "20 1/4 boxes"
         },
         "correctAnswer": "C",
-        "explanation": "6 × 2 1/4 = 13 1/2 pounds, and 13 1/2 ÷ 1 1/2 = 9 boxes.",
+        "explanation": "6 × 2 1/4 = 13 1/2 pounds, and 13 1/2 ÷ (1 1/2) = 9 boxes.",
         "standard": "MA.6.NSO.2.3",
         "difficulty": "hard",
         "steps": [
           "Butter for 6 days: 6 × 2 1/4 = 6 × 9/4 = 54/4 = 13 1/2 pounds.",
-          "Boxes are how many 1 1/2 pound boxes fit in 13 1/2 pounds, so divide: 13 1/2 ÷ 1 1/2.",
-          "Change to improper fractions: 27/2 ÷ 3/2 = 27/2 × 2/3 = 54/6.",
+          "Boxes are how many 1 1/2 pound boxes fit in 13 1/2 pounds, so divide: 13 1/2 ÷ (1 1/2).",
+          "Change to improper fractions: 27/2 ÷ (3/2) = 27/2 × 2/3 = 54/6.",
           "54 ÷ 6 = 9.",
           "The bakery uses 9 boxes in a week."
         ],
@@ -9917,7 +9925,7 @@
           "Ribbon not used: 9 - 3 3/4 = 5 1/4.",
           "5 1/4 feet are not used."
         ],
-        "check": "Check: count the pieces. 9 ÷ 3/4 = 12 pieces, and 12 - 5 = 7 pieces left. 7 × 3/4 = 21/4 = 5 1/4 feet.",
+        "check": "Check: count the pieces. 9 ÷ (3/4) = 12 pieces, and 12 - 5 = 7 pieces left. 7 × 3/4 = 21/4 = 5 1/4 feet.",
         "mistakes": {
           "B": "5 was subtracted from 9 as if 5 pieces were 5 feet. Each piece is only 3/4 foot long.",
           "C": "This is the ribbon used. The question asks how much is not used.",
