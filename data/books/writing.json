@@ -479,7 +479,12 @@
         "See? One sentence. My side is clear, and I gave my reason.",
         {
           "ask": "So think about this. You get an argue essay, and you never pick a side. Did you follow the prompt? I will give you a few seconds to think about it.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "Yes",
+            "No"
+          ],
+          "right": 1
         },
         "No. You did not. And that essay gets a low score, however nicely it is written. That is how they grade you.",
         "Now the other kind. If the prompt says explain, you do not pick a side. You teach the reader about the topic, with facts from the sources.",
@@ -490,7 +495,12 @@
         "See? No side. No opinion. I only tell the reader how it works.",
         {
           "ask": "Think again. In an explain essay, should you write, I think this one is better? Take a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "Yes",
+            "No"
+          ],
+          "right": 1
         },
         "No. An explain essay has no opinion. You only explain.",
         "I am going to say the main thing again, because it is so important.",
@@ -517,7 +527,13 @@
         },
         {
           "ask": "So think about this. What did I add to make it an argument? I will give you a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "A reason and proof",
+            "A longer sentence",
+            "My feelings"
+          ],
+          "right": 0
         },
         "I added a reason, and I added proof from a source.",
         "And remember, on this test you do not make up facts. Your proof comes from the sources.",
@@ -541,7 +557,12 @@
         "Then I ask one thing. Which side does this fact help? I write that next to it.",
         {
           "ask": "Think about this. You read only one source and skip the others. Can you use all the sources in your essay? Take a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "Yes",
+            "No"
+          ],
+          "right": 1
         },
         "No. You cannot. And the prompt tells you to use them all.",
         "So here it is again. Read the prompt twice. Read every source. Mark the facts, and note which side each fact helps.",
@@ -563,7 +584,13 @@
         },
         {
           "ask": "Think about it. Which side is that writer on? I will give you a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "For uniforms",
+            "Against uniforms",
+            "You cannot tell"
+          ],
+          "right": 2
         },
         "You cannot tell. So it is not a claim.",
         "Now look at how I would write it.",
@@ -573,7 +600,9 @@
         "See? You know my side, and you know my reason.",
         "I will say it again, because it matters so much. One sentence. Your side. Your reason. At the end of the first paragraph.",
         "That is the main thing. The rest of this lesson is on the screen."
-      ]
+      ],
+      "video": "D0lR_j3_t94",
+      "videoTitle": "What is a claim? (Roble Education, 2 min)"
     },
     {
       "n": 4,
@@ -597,7 +626,13 @@
         },
         {
           "ask": "Now think. Which of the three parts do students forget the most? Take a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "Reason",
+            "Evidence",
+            "Explain"
+          ],
+          "right": 2
         },
         "The last one. Explain. And that is the part that earns the most points.",
         "So say it with me. Reason. Evidence. Explain. One reason for each body paragraph.",
@@ -623,12 +658,19 @@
         },
         {
           "ask": "Think about this. If you write a fact and do not explain it, does the reader know why it matters? I will give you a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "Yes",
+            "No"
+          ],
+          "right": 1
         },
         "No. The reader does not. You have to tell them.",
         "Here it is again. Name the source. Give the fact. Then explain why it matters. And use every source.",
         "That is the main thing. The rest of this lesson is on the screen."
-      ]
+      ],
+      "video": "SB7BttT27_Y",
+      "videoTitle": "Claim, evidence and reasoning (TolentinoTeaching, 4 min)"
     },
     {
       "n": 6,
@@ -648,12 +690,19 @@
         },
         {
           "ask": "Think about it. After I say the other side's point, do I change my side? Take a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "Yes",
+            "No"
+          ],
+          "right": 1
         },
         "No. I stay on my side. I only show that I thought about theirs, and why mine is still stronger.",
         "So again. Say their best point. Say however. Then answer it with a fact or a reason.",
         "That is the main thing. The rest of this lesson is on the screen."
-      ]
+      ],
+      "video": "zN4fF9jIoic",
+      "videoTitle": "The other side and your answer to it (Ms. Clark's Classroom, 3 min)"
     },
     {
       "n": 7,
@@ -674,7 +723,12 @@
         },
         {
           "ask": "Now think. Should you put a new fact in your conclusion? I will give you a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "Yes",
+            "No"
+          ],
+          "right": 1
         },
         "No. No new facts. The conclusion only wraps up.",
         "Here it is again. Start with a hook, some background, and your claim. End by saying your claim in new words.",
@@ -704,7 +758,12 @@
         },
         {
           "ask": "Think about it. Which one sounds like it belongs on a test? Take a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "The first one",
+            "The second one"
+          ],
+          "right": 1
         },
         "The second one.",
         "Three. Save five minutes at the end. Reread your essay and fix what you find.",
@@ -731,7 +790,13 @@
         },
         {
           "ask": "Think about it. What is missing from my sentence, that was in the first one? I will give you a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "The words I think",
+            "A fact",
+            "A source"
+          ],
+          "right": 0
         },
         "The words, I think. In an explain essay, keep yourself out of it.",
         "So again. You teach. You give facts from the sources. No side, and no I think.",
@@ -753,7 +818,13 @@
         },
         {
           "ask": "Now think. How many points did I list in that sentence? Take a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "right": 1
         },
         "Three. And those three points become my three body paragraphs, in the same order.",
         "One more tip. Try to use a different source in each body paragraph. Then you are sure to use them all.",
@@ -780,7 +851,13 @@
         },
         {
           "ask": "Think about it. Which three words started my explanation? I will give you a few seconds.",
-          "wait": 5
+          "wait": 10,
+          "choices": [
+            "This matters because",
+            "According to Source",
+            "Bees carry pollen"
+          ],
+          "right": 0
         },
         "This matters because. You can use those words every time.",
         "And do not copy long sentences from a source. Say it the way you would tell a friend.",

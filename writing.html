@@ -90,13 +90,13 @@
                     b = document.createElement('div'); b.id = 'teach-bubble';
                     b.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:9998;display:flex;align-items:flex-end;justify-content:center;gap:.3rem;padding:.6rem;background:linear-gradient(transparent,rgba(16,32,63,.5) 40%);pointer-events:none';
                     b.innerHTML = '<img src="img/coach-still.png" alt="Your writing teacher" style="width:120px;height:120px;flex:0 0 auto">' +
-                        '<div style="pointer-events:auto;flex:1 1 auto;max-width:520px;background:#fff;border:4px solid #10203F;border-radius:16px;padding:.7rem .9rem;box-shadow:0 8px 30px rgba(0,0,0,.35)"><div class="tb-line" style="font-size:1.15rem;line-height:1.45;font-weight:600;color:#10203F"></div><div class="tb-think" style="margin-top:.4rem;font-weight:700;color:#b54708;min-height:1.3em"></div><button type="button" class="tb-stop" style="margin-top:.3rem;border:0;background:#10203F;color:#fff;border-radius:999px;padding:.35rem .9rem;font-weight:700;cursor:pointer">⏹ Stop</button></div>';
+                        '<div style="pointer-events:auto;flex:1 1 auto;max-width:520px;background:#fff;border:4px solid #10203F;border-radius:16px;padding:.7rem .9rem;box-shadow:0 8px 30px rgba(0,0,0,.35)"><div class="tb-line" style="font-size:1.15rem;line-height:1.45;font-weight:600;color:#10203F"></div><div class="tb-choices" style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem"></div><div class="tb-think" style="margin-top:.4rem;font-weight:700;color:#b54708;min-height:1.3em"></div><button type="button" class="tb-stop" style="margin-top:.3rem;border:0;background:#10203F;color:#fff;border-radius:999px;padding:.35rem .9rem;font-weight:700;cursor:pointer">⏹ Stop</button></div>';
                     document.body.appendChild(b);
                     b.querySelector('.tb-stop').addEventListener('click', stopVoice);
                 }
                 var tl = b.querySelector('.tb-line'); tl.textContent = (isExample ? '✏️ ' : '') + line;
                 tl.style.fontFamily = isExample ? '"Comic Sans MS","Marker Felt","Bradley Hand",cursive' : ''; tl.style.color = isExample ? '#1d3fbf' : '#10203F';
-                b.querySelector('.tb-think').textContent = thinkSecs ? '🤔 Think about it… ' + thinkSecs : '';
+                b.querySelector('.tb-think').textContent = thinkSecs ? '🤔 Think about it, then tap your answer… ' + thinkSecs : '';
                 b.querySelector('img').src = thinkSecs ? 'img/coach-still.png' : 'img/coach.png';
             }
             function readAloud(k){
@@ -110,8 +110,15 @@
                     if (i >= parts.length) { resetListen(); hideBubble(); return; }
                     var p = parts[i], ex = !!(p && p.example), line = typeof p === 'string' ? p : (p.ask || p.example), wait = (p && p.wait) || 0;
                     if (talk) showBubble(line, 0, ex);
-                    var count = function(s){ if (mine !== sayRun) return; if (s <= 0) { step(i+1); return; } showBubble(line, s, ex); setTimeout(function(){ count(s-1); }, 1000); };
-                    var next = function(){ if (mine !== sayRun) return; if (wait) count(wait); else if (talk) setTimeout(function(){ step(i+1); }, 600); else step(i+1); };
+                    var answered = false, OKL = 'Yes. You got it.', NOL = 'Not quite. Listen to this.';
+                    var clearChoices = function(){ var c = document.querySelector('#teach-bubble .tb-choices'); if (c) c.innerHTML = ''; };
+                    var offer = function(){ var c = document.querySelector('#teach-bubble .tb-choices'); if (!c || !p.choices) return;
+                        p.choices.forEach(function(lab, ix){ var b = document.createElement('button'); b.type = 'button'; b.textContent = lab; b.style.cssText = 'border:2px solid #2F6BFF;background:#fff;color:#10203F;border-radius:999px;padding:.45rem 1rem;font-weight:700;font-size:1rem;cursor:pointer';
+                            b.addEventListener('click', function(){ if (mine !== sayRun || answered) return; answered = true; clearChoices(); var said = ix === p.right ? OKL : NOL; showBubble((ix === p.right ? '✅ ' : '🤔 ') + said, 0);
+                                if (!FastSpeak.say(said, function(){ if (mine === sayRun) step(i+1); })) step(i+1); });
+                            c.appendChild(b); }); };
+                    var count = function(s){ if (mine !== sayRun || answered) return; if (s <= 0) { clearChoices(); step(i+1); return; } showBubble(line, s, ex); setTimeout(function(){ count(s-1); }, 1000); };
+                    var next = function(){ if (mine !== sayRun) return; if (wait) { offer(); count(wait); } else if (talk) setTimeout(function(){ step(i+1); }, 600); else step(i+1); };
                     if (!FastSpeak.say(line, next)) { resetListen(); hideBubble(); }
                 })(0);
                 return true;
@@ -158,7 +165,7 @@
                         return '<h3 style="margin:.8rem 0 .3rem">'+g[1]+'</h3>' + ls.map(function(L){
                             SAY['lesson'+L.n] = L.talk || (L.title + '.\n\n' + L.teach);
                             return '<button class="toggle" data-lesson="'+L.n+'" style="display:block;width:100%;text-align:left;margin:.3rem 0;">📖 '+esc(L.title)+'</button>' +
-                                '<div class="model hidden" id="lesson-'+L.n+'" style="background:#FFF3E0;">'+listenBtn('lesson'+L.n)+esc(L.teach)+'</div>';
+                                '<div class="model hidden" id="lesson-'+L.n+'" style="background:#FFF3E0;">'+listenBtn('lesson'+L.n)+(L.video ? '<button type="button" class="vbtn" data-vid="'+esc(L.video)+'" style="display:block;margin:.2rem 0 .6rem;border:0;background:#c62828;color:#fff;border-radius:999px;padding:.4rem .9rem;font-weight:700;cursor:pointer;white-space:normal">▶ Watch a teacher: '+esc(L.videoTitle||'video')+'</button><div class="vslot" style="white-space:normal"></div>' : '')+esc(L.teach)+'</div>';
                         }).join('');
                     }).join('') + '</div>';
             }
@@ -434,6 +441,8 @@
                 box.classList.remove('hidden');
                 box.innerHTML = hh;
             }
+            document.querySelectorAll('.vbtn').forEach(function(b){ b.addEventListener('click', function(){ var s = b.nextElementSibling; if (s.innerHTML) { s.innerHTML = ''; return; } stopVoice();
+                s.innerHTML = '<div style="position:relative;padding-top:56.25%;margin:.2rem 0 .8rem;border-radius:10px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.getAttribute('data-vid')) + '?rel=0&modestbranding=1&playsinline=1" allow="encrypted-media; picture-in-picture" allowfullscreen title="Lesson video" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>'; }); });
             document.querySelectorAll('[data-show]').forEach(function(b){ b.addEventListener('click', function(){ showMeHow(b.getAttribute('data-show')); }); });
             document.querySelectorAll('[data-help]').forEach(function(b){ b.addEventListener('click', function(){ helpMe(b.getAttribute('data-help')); }); });
             document.querySelectorAll('[data-coach]').forEach(function(b){

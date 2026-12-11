@@ -43,6 +43,7 @@ if (process.argv.includes('essay')) {
   chunks('How to write an argue essay.\n\n' + stepTalk(d.method));
   if (d.methodExplain) chunks('How to write an explain essay.\n\n' + stepTalk(d.methodExplain));
   add('Now it is your turn. Do not copy my sentence. Write your own sentence in your essay box.');
+  add('Yes. You got it.'); add('Not quite. Listen to this.');
   add('Here is my whole essay. Look at how I did each part. Then write your own, in your own words.');
   add('First, one big thing. This is an explain essay, so do not pick a side or give your opinion. Watch how I explain instead.');
   add('First, one big thing. This is an argue essay, and I cannot tell which side you picked. Watch how I pick a side.');
