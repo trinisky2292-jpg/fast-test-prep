@@ -17,7 +17,9 @@
     return { pct: pct, pass: !!tier, tier: tier, msg: msg };
   }
   function html(right, total, opts) {
-    var r = result(right, total), near = !r.pass && r.pct >= 70, cls = r.pass ? r.tier.cls : near ? 'near' : 'fail';
+    // On a state-level test the estimated state level sets the mood (opts.level): Level 3 or higher is never a brain freeze.
+    var lv = opts && opts.level, lvOk = lv >= 3;
+    var r = result(right, total), near = !r.pass && (r.pct >= 70 || lvOk), cls = r.pass ? r.tier.cls : near ? 'near' : 'fail';
     // Five stars right under the score, one for every 20 points, in halves; at least half a star for finishing.
     // Same rule as js/stats.js (which counts them toward trophies).
     var got = Math.max(0.5, Math.min(5, Math.round(r.pct / 10) / 2)), row = '';
@@ -29,14 +31,14 @@
     // Trophies by score (owner's rule, same as js/stats.js): 80 to 89% = 1, 90% and up = 2, 100% adds the Super Brain.
     var soft = opts && opts.noTrophy, cups = soft ? 0 : r.pct >= 90 ? 2 : r.pct >= 80 ? 1 : 0, sb = !soft && r.pct >= 100;
     stars += (cups ? '<div class="cups">' + (sb ? '<i>🧠</i>' : '') + (cups === 2 ? '<i>🏆</i><i>🏆</i>' : '<i>🏆</i>') + '</div>' : '') +
-      '<p class="cupline">' + (soft ? (r.pct >= 70 ? (soft === 'same' ? 'A retry of the same questions earns stars only.' : 'A warm-up round earns stars only.') + ' Take a quiz at full level to win a trophy 🏆.' : '') : sb ? 'Super Brain! A perfect score wins 2 trophies and the Super Brain.' : cups === 2 ? 'You won 2 trophies! Score 100% for the Super Brain.' : cups === 1 ? 'You won a trophy! Score 90% next time for 2.' : r.pct >= 70 ? 'Score 80% to win a trophy 🏆.' : '') + '</p>';
+      '<p class="cupline">' + (soft ? (r.pct >= 70 ? (soft === 'step' ? 'Step 1 and Step 2 tests earn stars. Trophies 🏆 come at Step 3, the state level.' : (soft === 'same' ? 'A retry of the same questions earns stars only.' : 'A warm-up round earns stars only.') + ' Take a quiz at full level to win a trophy 🏆.') : '') : sb ? 'Super Brain! A perfect score wins 2 trophies and the Super Brain.' : cups === 2 ? 'You won 2 trophies! Score 100% for the Super Brain.' : cups === 1 ? 'You won a trophy! Score 90% next time for 2.' : r.pct >= 70 ? 'Score 80% to win a trophy 🏆.' : '') + '</p>';
     // Under 70% (red): a brain-freeze animation and a plain, kind push toward the lesson. Never a dead end:
     // the lesson and quiz buttons sit just below (js/stats.js nextStep).
-    if (r.pct < 70) stars += '<div class="freeze" aria-hidden="true"><span class="spray"><b>❄️</b><b>❄️</b><b>❄️</b><b>❄️</b></span><i class="fbrain">🧠</i><span class="frost">🧊</span></div>' +
+    if (r.pct < 70 && !lvOk) stars += '<div class="freeze" aria-hidden="true"><span class="spray"><b>❄️</b><b>❄️</b><b>❄️</b><b>❄️</b></span><i class="fbrain">🧠</i><span class="frost">🧊</span></div>' +
       '<p class="coldline">Brain freeze! This area needs a lot more work.</p><p class="coldsub">Do the lesson, then come back and try the practice again. That is how you thaw it out.</p>';
     return '<div class="big ' + (r.pass ? 'pass' : near ? 'near' : 'fail') + '">' + r.pct + '%</div>' + stars +
-      '<div class="badge ' + cls + '">' + (r.pass ? r.tier.badge : near ? 'Almost there' : 'Keep going') + '</div>' +
-      '<p class="outof">' + right + ' of ' + total + ' correct</p>' + (r.pct < 70 ? '' : '<p>' + r.msg + '</p>');
+      '<div class="badge ' + cls + '">' + (r.pass ? r.tier.badge : lvOk ? 'On grade level' : near ? 'Almost there' : 'Keep going') + '</div>' +
+      '<p class="outof">' + right + ' of ' + total + ' correct</p>' + (r.pct < 70 || (lv && !r.pass) ? '' : '<p>' + r.msg + '</p>');
   }
   function confetti(count) {
     if (global.matchMedia && global.matchMedia('(prefers-reduced-motion: reduce)').matches) return false;

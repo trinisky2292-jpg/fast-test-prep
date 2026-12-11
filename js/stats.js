@@ -29,7 +29,7 @@
     var soft = !!last.mode, won = soft ? 0 : trophies(p), wonLine = !soft && brain(p) ? '🧠 Super Brain! 🏆🏆 A perfect score wins 2 trophies and the Super Brain.' : won === 2 ? '🏆🏆 You just won 2 trophies!' : won === 1 ? '🏆 You just won a trophy!' : '';
     var earned = 'This test earned ' + starWord(got) + (won ? ' and ' + won + (won === 1 ? ' trophy' : ' trophies') : '') + '.';
     var have = 'You have ' + count(total) + ' ' + name + (total <= 1 ? ' star' : ' stars') + (cups ? (brains ? ', ' : ' and ') + cups + (cups === 1 ? ' trophy 🏆' : ' trophies 🏆') : '') + (brains ? ' and ' + brains + (brains === 1 ? ' Super Brain 🧠' : ' Super Brains 🧠') : '') + '.';
-    var next = soft ? (last.mode === 'same' ? 'That was a retry of the same questions, so it earns stars only.' : 'That was a warm-up round, so it earns stars only.') + ' Trophies come from a quiz at full level.' : p >= 100 ? 'That is the best score there is. Do it again!' : p >= 90 ? 'Score 100% to win the Super Brain 🧠.' : p >= 80 ? 'Score 90% or more next time to win 2 trophies 🏆🏆.' : 'Score 80% or more next time to win a trophy 🏆.';
+    var next = soft ? (last.mode === 'step' ? 'Step 1 and Step 2 tests earn stars. Trophies come at Step 3, the state level.' : (last.mode === 'same' ? 'That was a retry of the same questions, so it earns stars only.' : 'That was a warm-up round, so it earns stars only.') + ' Trophies come from a quiz at full level.') : p >= 100 ? 'That is the best score there is. Do it again!' : p >= 90 ? 'Score 100% to win the Super Brain 🧠.' : p >= 80 ? 'Score 90% or more next time to win 2 trophies 🏆🏆.' : 'Score 80% or more next time to win a trophy 🏆.';
     return '<div class="st-reward">' + (opts && opts.noStars ? '' : starRow(got, 'st-stars')) + (wonLine ? '<p class="st-won">' + wonLine + '</p>' : '') + '<p><b>' + earned + '</b> ' + have + '</p><p>' + next + '</p></div>';
   }
   var SUBJECTS = { math: 'Math', reading: 'Reading' }, COLOR = { math: '#1f3a5f', reading: '#2e7d5b' };
@@ -46,7 +46,7 @@
   // Every finished practice and test, oldest first, for one subject or all.
   function sessions(section) {
     return read('fast-sessions-list', []).filter(function (s) { return s && s.sessionId && s.total && SUBJECTS[s.section] && (!section || s.section === section); })
-      .map(function (s) { return { id: s.sessionId, section: s.section, total: s.total, pct: s.percentage != null ? s.percentage : pct(s.score, s.total), at: s.completedAt || 0, full: s.total >= 30, mode: s.mode || '' }; })
+      .map(function (s) { return { id: s.sessionId, section: s.section, total: s.total, pct: s.percentage != null ? s.percentage : pct(s.score, s.total), at: s.completedAt || 0, full: s.total >= 30 && s.mode !== 'step', step: s.mode === 'step', mode: s.mode || '' }; })
       .sort(function (a, b) { return a.at - b.at; });
   }
 
@@ -108,8 +108,8 @@
   // "Up 8 points from your last full math test."
   function gain(list, section) {
     var mine = list.filter(function (s) { return s.section === section; }); if (!mine.length) return '';
-    var last = mine[mine.length - 1], kind = last.full ? 'full ' + SUBJECTS[section].toLowerCase() + ' test' : SUBJECTS[section].toLowerCase() + ' practice';
-    var prev = mine.slice(0, -1).filter(function (s) { return s.full === last.full; }).pop();
+    var last = mine[mine.length - 1], kind = last.full ? 'full ' + SUBJECTS[section].toLowerCase() + ' test' : last.step ? SUBJECTS[section].toLowerCase() + ' step test' : SUBJECTS[section].toLowerCase() + ' practice';
+    var prev = mine.slice(0, -1).filter(function (s) { return s.full === last.full && s.step === last.step; }).pop();
     if (!prev) return 'This is your first ' + kind + '. Do another one and your progress will show here.';
     var d = last.pct - prev.pct;
     return d > 0 ? 'Up ' + d + (d === 1 ? ' point' : ' points') + ' from your last ' + kind + '. Nice work.' : d < 0 ? 'Down ' + (-d) + (-d === 1 ? ' point' : ' points') + ' from your last ' + kind + '. The areas below will help.' : 'The same score as your last ' + kind + '.';
@@ -199,7 +199,7 @@
         return '<div class="st-row ' + (p < WEAK ? 'weak' : p < STRONG ? 'mid' : 'strong') + '"><div class="st-name"><b>' + esc(n) + '</b><span>' + SUBJECTS[a.section] + ' · ' + a.total + ' recent answers</span></div><div class="st-bar"><i style="width:' + Math.max(4, p) + '%"></i></div><div class="st-pct st-t-' + tone(p) + '">' + p + '%</div></div>'; }).join('') + '</div>';
       var recent = all.slice(-6).reverse();
       html += '<div class="st-box"><h3>Latest tests</h3>' + recent.map(function (s) { var d = new Date(s.at);
-        return '<a class="st-past" href="past.html?s=' + encodeURIComponent(s.id) + '"><b class="st-t-' + tone(s.pct) + '">' + s.pct + '%</b><span>' + SUBJECTS[s.section] + (s.full ? ' full test' : ' practice') + ' · ' + s.total + ' questions · ' + (isNaN(d) ? '' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })) + '</span><i>Look again →</i></a>'; }).join('') +
+        return '<a class="st-past" href="past.html?s=' + encodeURIComponent(s.id) + '"><b class="st-t-' + tone(s.pct) + '">' + s.pct + '%</b><span>' + SUBJECTS[s.section] + (s.full ? ' full test' : s.step ? ' step test' : ' practice') + ' · ' + s.total + ' questions · ' + (isNaN(d) ? '' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })) + '</span><i>Look again →</i></a>'; }).join('') +
         '<p class="st-more"><a href="past.html">All past tests →</a></p></div>';
       el.innerHTML = html;
     });

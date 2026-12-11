@@ -31,13 +31,16 @@
 <script src="js/figure.js"></script>
 <script src="js/savescore.js"></script>
 <script src="js/retry.js"></script>
+<script src="js/climb.js"></script>
+<script src="js/fastscore.js"></script>
 <script src="js/stats.js"></script>
 <script src="js/speak.js"></script>
 <script src="js/celebrate.js"></script>
 <script>
 (() => {
   const P = new URLSearchParams(location.search);
-  const FULL = P.get('lesson') === 'full';
+  const START = P.get('lesson') === 'start';                    // the starting check (js/climb.js)
+  const FULL = P.get('lesson') === 'full' || START;
   const lessonCode = FULL ? 'full' : (P.get('lesson') || '1-1').replace(/[^0-9-]/g, '');
   const MODE = FULL || P.get('mode') === 'test' ? 'test' : 'learn';
   const COUNT = Math.min(40, Math.max(3, parseInt(P.get('n') || '10', 10) || 10));
@@ -54,7 +57,7 @@
   // per question: {pick, typed, checked, correct, flag, struck:Set}
   let st = [];
 
-  $('modepill').textContent = MODE === 'test' ? 'Real test' : 'Learn as you go';
+  $('modepill').textContent = START ? 'Starting check' : MODE === 'test' ? 'Real test' : 'Learn as you go';
   $('modepill').classList.toggle('test', MODE === 'test');
   $('modehelp').textContent = MODE === 'test' ? 'No help until the end, just like test day.' : 'Tap an answer to see right away if you got it.';
 
@@ -118,7 +121,7 @@
     const seen = store.get(SEEN), due = store.get(DUE), out = [], used = new Set();
     const fresh = list => { const c = list.filter(q => !used.has(q.id)); if (!c.length) return null; const un = c.filter(q => !seen[q.id]); const q = un.length ? un[Math.floor(Math.random() * un.length)] : c.slice().sort((a, b) => seen[a.id] - seen[b.id])[0]; used.add(q.id); return q; };
     for (const [c, n] of Object.entries(SHARES)) {
-      const inCat = pool.filter(q => cat(q) === c), byStd = {};
+      const inCat = pool.filter(q => cat(q) === c && (!stepNow || FastClimb.allowed(stepNow.step)[q.difficulty])), byStd = {};
       inCat.forEach(q => (byStd[q.standard] = byStd[q.standard] || []).push(q));
       const dueStd = shuffle(Object.keys(byStd).filter(s => due[s])), back = Math.min(dueStd.length ? Math.max(1, Math.round(n / 4)) : 0, n);
       for (let i = 0; i < back; i++) { const q = fresh(byStd[dueStd[i % dueStd.length]]); if (q) { q._back = true; out.push(q); } }
@@ -128,6 +131,12 @@
     return shuffle(out);
   }
   let roundMode = '', lowTwice = false;
+  // The starting check grows one question at a time; a step practice test uses only that step's levels.
+  let climb = null, placed = null, stepNow = null, stepMove = null, numericSeen = 0, levelEst = null;
+  const STEP = () => (!START && FULL && window.FastClimb && FastClimb.read()) || null;
+  const blank = () => ({ pick: null, typed: '', checked: false, correct: null, flag: false, struck: new Set() });
+  // Some number questions become type-in answers, as on the state test.
+  function setType(q) { q._type = 'mc'; if (Object.values(q.choices).every(isNum)) { numericSeen++; if (numericSeen % 2 === 0) q._type = 'type'; } }
   function build() {
     // "Retry the same questions": ?again=1 brings back the questions of the last quiz on this lesson, same order.
     const KEEP = 'fast-last-qs-' + lessonCode;
@@ -152,16 +161,23 @@
         }
       } catch (e) {}
     }
-    qs = FULL ? buildFull() : same || buildLesson();
+    stepNow = STEP(); stepMove = null; placed = null; numericSeen = 0; levelEst = null;
+    if (FULL) $('modehelp').textContent = START ? 'This finds where to begin. It starts on the first level and gets harder when you are right. You cannot go back, and leaving the page starts it over, so take your time. It is not a state score.'
+      : stepNow && stepNow.step === 1 ? 'Step 1 of 3: Foundations. These are the first-level Grade 6 questions, not yet what the state test asks. Score 75% to move up to Step 2.'
+      : stepNow && stepNow.step === 2 ? 'Step 2 of 3: Building. First-level and middle-level Grade 6 questions, not yet the full state test. Score 75% to move up to Step 3.'
+      : stepNow ? 'Step 3 of 3: State level. The whole grade, in the same mix as the state test. No help until the end.'
+      : 'The whole grade, in the same mix as the state test. No help until the end.';
+    // One starting check per child: once a step exists, the practice tests move it, not a second check.
+    if (START && FastClimb.read()) { const n = FastClimb.read().step; finished = true; qs = []; st = [];
+      $('main').innerHTML = `<div class="card"><div class="score"><div style="font-size:2.2em">🧭</div><h2 style="margin:6px 0;color:var(--navy)">You already have your starting point</h2><p>You are on Step ${n} of 3 · ${FastClimb.NAMES[n]}. Every practice test you take moves your step.</p></div><div class="actions" style="justify-content:center"><a class="btn green" href="practice.html?lesson=full" style="text-decoration:none">Take my Step ${n} practice test</a><a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">All lessons</a></div></div>`;
+      $('count').textContent = 'Starting check'; $('dots').innerHTML = ''; return; }
+    if (START) { climb = FastClimb.start(); const q0 = FastClimb.pick(climb, pool, store.get(SEEN)); qs = q0 ? [q0] : []; }
+    else qs = FULL ? buildFull() : same || buildLesson();
+    if (FULL && !START && stepNow && stepNow.step < 3) roundMode = 'step';   // a Step 1 or 2 test earns stars, not trophies
     if (!FULL && !same && qs.filter(q => q.difficulty === 'easy').length > qs.length / 2) roundMode = 'eased';   // a mostly-easy mix is a warm-up
     if (!FULL) { try { localStorage.setItem(KEEP, JSON.stringify(qs.map(q => q.id))); } catch (e) {} }
-    let numericSeen = 0;
-    qs.forEach(q => {
-      // Some number questions become type-in answers, as on the state test.
-      q._type = 'mc';
-      if (Object.values(q.choices).every(isNum)) { numericSeen++; if (numericSeen % 2 === 0) q._type = 'type'; }
-    });
-    st = qs.map(() => ({ pick: null, typed: '', checked: false, correct: null, flag: false, struck: new Set() }));
+    qs.forEach(setType);
+    st = qs.map(blank);
     idx = 0; finished = false; render();
   }
 
@@ -173,7 +189,7 @@
   }
 
   function renderBar() {
-    $('count').textContent = finished ? 'Review' : `Question ${idx + 1} of ${qs.length}`;
+    $('count').textContent = finished ? 'Review' : `Question ${idx + 1} of ${START ? FastClimb.TOTAL : qs.length}`;
     $('dots').innerHTML = qs.map((q, i) => {
       const s = st[i]; let c = 'dot';
       if (!finished && i === idx) c += ' cur';
@@ -181,7 +197,7 @@
       if (s.flag) c += ' flagged';
       return `<button class="${c}" data-go="${i}" aria-label="Question ${i + 1}"></button>`;
     }).join('');
-    $('t-back').disabled = finished || idx === 0;
+    $('t-back').disabled = finished || idx === 0 || START;
     $('t-next').disabled = finished;
     $('t-flag').classList.toggle('on', !finished && st[idx].flag);
     $('t-strike').classList.toggle('on', strikeOn);
@@ -226,13 +242,13 @@
     }
     let fb = '';
     if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? OK_LINE : NO_LINE}</h3>${helpHtml(q, !s.correct, s)}${missNote(q, s)}</div>`;
-    const last = idx === qs.length - 1;
+    const last = START ? idx === FastClimb.TOTAL - 1 : idx === qs.length - 1;
     const another = locked && !s.correct && spare(q).length ? '<button class="btn ghost" id="another">Try another one like this</button>' : '';
     const primary = MODE === 'learn' && !s.checked
       ? (q._type === 'type' ? `<button class="btn" id="check"${answered(idx) ? '' : ' disabled'}>Check answer</button>` : '<span class="hint">Tap an answer to see if you are right.</span>')
       : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
     $('main').innerHTML = `<div class="card">
-      <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Math</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span><span class="chip">${esc(FULL ? 'Full practice test' : lesson.title)}</span></div>
+      <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Math</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span><span class="chip">${esc(START ? 'Starting check' : FULL ? (stepNow ? `Step ${stepNow.step} of 3 · ${FastClimb.NAMES[stepNow.step]}` : 'Full practice test') : lesson.title)}</span></div>
       <div class="qtext">${esc(q.question)}</div>${FastFigure.html(q.figure)}${body}${fb}
       <div class="actions">${another || `<span class="hint">${strikeOn && q._type !== 'type' ? 'Cross out is on: tap a choice to rule it out.' : ''}</span>`}${primary}</div></div>`;
     renderBar();
@@ -267,7 +283,7 @@
       const yours = q._type === 'type' ? esc(s.typed || '(blank)') : (s.pick ? `${s.pick} — ${esc(q.choices[s.pick])}` : '(blank)');
       return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}</div>${FastFigure.html(q.figure)}
         <span class="tag ${s.correct ? 'ok' : 'no'}">${s.correct ? 'Correct' : 'Missed'}</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span>
-        <div class="yours">Your answer: ${yours}</div>${helpHtml(q, false, s)}</div>`;
+        <div class="yours">Your answer: ${yours}</div>${helpHtml(q, !s.correct, s)}</div>`;
     }).join('');
     // What to do next: the skills missed, worst first, three at most.
     const by = {};
@@ -275,11 +291,42 @@
     const weak = Object.values(by).filter(g => g.missed).sort((a, b) => b.missed / b.total - a.missed / a.total || b.missed - a.missed).slice(0, 3);
     weak.forEach(g => { g.teach = g.missed >= 2 && g.missed / g.total >= 0.5; g.href = g.teach ? `lesson.html?subject=math&lesson=${encodeURIComponent(g.code)}` : `practice.html?lesson=${encodeURIComponent(g.code)}`; });
     const nextHtml = MODE !== 'test' ? '' : weak.length ? `<div class="nextbox"><h3>What to do next</h3>${weak.map(g => `<div class="nextrow"><div><b>${esc(g.les.title)}</b><span>Missed ${g.missed} of ${g.total}</span></div><a class="btn" href="${g.href}" style="text-decoration:none">${g.teach ? 'Do this lesson' : 'Practice this skill'}</a></div>`).join('')}<p class="nexthint">Your next test will bring these skills back with new questions.</p></div>` : `<div class="nextbox"><h3>What to do next</h3><p>Nothing missed. Take another test to keep it sharp.</p></div>`;
-    $('main').innerHTML = `<div class="card"><div class="score">${FastCelebrate.html(right, qs.length, { noTrophy: roundMode })}<p style="font-size:.85em">${savedNote}</p></div>
+    const together = st.some(s => !s.correct) ? '<p class="nexthint" style="margin:4px 0 10px">Each missed question shows how to solve it, step by step. Parents: go through these together.</p>' : '';
+    if (START) return renderStart(right, weak, rows, together);
+    // A step practice test says plainly which step it was, and whether the child moved.
+    const sName = n => `Step ${n} of 3 · ${FastClimb.NAMES[n]}`;
+    const stepHtml = !(FULL && stepNow && stepMove) ? '' : `<div class="nextbox" style="text-align:left"><h3>${stepMove.moved === 'up' ? '⬆️ You moved up to ' + sName(stepMove.step) : stepMove.moved === 'down' ? 'Back to ' + sName(stepMove.step) + ' to make it solid' : sName(stepMove.step)}</h3><p>${
+      stepMove.was < 3 ? `This test used ${stepMove.was === 1 ? 'the first-level' : 'first-level and middle-level'} Grade 6 questions. It is not yet the score the state test would give. ` : ''}${
+      stepMove.moved === 'up' ? (stepMove.step === 3 ? 'Your next test is at state level: the same mix the state test uses.' : 'Your next test adds harder questions.')
+      : stepMove.moved === 'down' ? 'Your next test goes one step easier. Do the lessons below first.'
+      : stepMove.was < 3 ? 'Score 75% to move up a step.' : 'This is the level the state test asks for.'}</p></div>`;
+    $('main').innerHTML = `<div class="card"><div class="score">${FastCelebrate.html(right, qs.length, { noTrophy: roundMode, level: levelEst ? levelEst.level : 0 })}<p style="font-size:.85em">${savedNote}</p></div>${levelEst ? FastScore.html(levelEst) : ''}${stepHtml}
       <div class="actions" style="justify-content:center">${MODE === 'test' && weak.length ? `<a class="btn green" href="${weak[0].href}" style="text-decoration:none">Start my first lesson</a>` : ''}<button class="btn${MODE === 'test' && weak.length ? '' : ' green'}" id="newtest">${MODE === 'test' ? 'Take another test' : 'New practice'}</button><a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">Back to lessons</a></div>
-      ${nextHtml}<h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}<div id="mini"></div></div>`;
+      ${nextHtml}<h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${together}${rows}<div id="mini"></div></div>`;
     window.FastStats && FastStats.mini('math', $('mini'), { lesson: FULL ? null : lessonCode, low2: lowTwice });
     window._celebrated = FastCelebrate.celebrate(right, qs.length, FastSpeak.on());
+    if (levelEst && !levelEst.said && FastSpeak.on()) { levelEst.said = true; try { FastSpeak.say(FastScore.spoken(levelEst)); } catch (e) {} }
+    renderBar(); window.scrollTo(0, 0);
+  }
+
+  // The starting check's own result: no percent, no stars, no pass or fail. It opens with what went right,
+  // names the step the child starts on, then the lessons, and keeps the question-by-question review one tap away.
+  function renderStart(right, weak, rows, together) {
+    const p = placed, n = p.step, M = { strong: ['Strong', '#1f8a4c'], close: ['Getting there', '#b7791f'], start: ['Start here', '#1f3a5f'] };
+    const ladder = [1, 2, 3].map(i => `<div style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-weight:700;border:2px solid ${i === n ? '#1f8a4c' : '#d5dbe3'};background:${i === n ? '#e8f6ee' : '#fff'};color:${i === n ? '#14653a' : '#6b7785'}">Step ${i}<br><span style="font-weight:600;font-size:.85em">${FastClimb.NAMES[i]}</span>${i === n ? '<br><span style="font-size:.8em">You start here</span>' : ''}</div>`).join('');
+    const say = n === 3 ? 'You start at Step 3, state level. Your practice tests use the same mix the state test uses.'
+      : n === 2 ? (p.easyOk ? 'You start at Step 2, Building. You have the first level down. Next we build up to state level.' : 'You start at Step 2, Building. We firm up the first level and build up to state level.')
+      : 'You start at Step 1, Foundations. We make the first level solid, then climb to state level.';
+    const areas = Object.keys(FastClimb.SHARES).filter(c => p.areas[c]).map(c => { const m = M[p.areas[c].mark]; return `<div class="nextrow"><div><b>${FastClimb.AREAS[c]}</b></div><span style="font-weight:700;color:${m[1]}">${m[0]}</span></div>`; }).join('');
+    const lessons = weak.length ? weak.map(g => `<div class="nextrow"><div><b>${esc(g.les.title)}</b></div><a class="btn" href="${g.href}" style="text-decoration:none">${g.teach ? 'Do this lesson' : 'Practice this skill'}</a></div>`).join('') : '<p>Nothing missed. Go straight to your practice test.</p>';
+    $('main').innerHTML = `<div class="card"><div class="score"><div style="font-size:2.2em">🧭</div><h2 style="margin:6px 0;color:var(--navy)">You got ${right} right. Here is where you start.</h2>
+      <div style="display:flex;gap:8px;margin:14px 0">${ladder}</div><p>${say}</p>
+      <p style="font-size:.9em;color:#555">This check started on the first level and got harder each time you were right, so it is not a state score. Every practice test you take from now on moves your step again.</p></div>
+      <div class="actions" style="justify-content:center">${weak.length ? `<a class="btn green" href="${weak[0].href}" style="text-decoration:none">Start my first lesson</a>` : ''}<a class="btn${weak.length ? '' : ' green'}" href="practice.html?lesson=full" style="text-decoration:none">Take my Step ${n} practice test</a><a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">All lessons</a></div>
+      <div class="nextbox"><h3>How each area went</h3>${areas}</div>
+      <div class="nextbox"><h3>Lessons to do first</h3>${lessons}</div>
+      <details style="margin-top:18px"><summary style="font-weight:700;color:var(--navy);cursor:pointer;padding:10px 0">Look at every question and how to solve it</summary>${together}${rows}</details></div>`;
+    if (FastSpeak.on()) try { FastSpeak.say(`You got ${right} right. ${say}`); } catch (e) {}
     renderBar(); window.scrollTo(0, 0);
   }
 
@@ -289,20 +336,30 @@
     if (finished) return;
     if (MODE === 'test' && !answered(idx)) return ask('You must answer this question before moving to the next one.');
     if (MODE === 'learn' && !st[idx].checked) return ask(qs[idx]._type === 'type' ? 'Type your answer, then tap "Check answer".' : 'Choose an answer first.');
+    if (START && idx === qs.length - 1 && climb.hist.length === idx) {     // answer locked in: move that area's level, draw the next question
+      grade(idx); FastClimb.record(climb, qs[idx], st[idx].correct);
+      if (qs.length < FastClimb.TOTAL) { const nq = FastClimb.pick(climb, pool, store.get(SEEN)); if (nq) { setType(nq); qs.push(nq); st.push(blank()); } }
+    }
     if (idx < qs.length - 1) { idx++; render(); window.scrollTo(0, 0); }
     else {
       if (MODE === 'test') qs.forEach((_, i) => grade(i));
       finished = true;
-      const saved = window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })), { mode: FULL ? '' : roundMode });
+      const pctNow = Math.round(st.filter(s => s.correct).length / qs.length * 100);
+      if (START) { placed = FastClimb.place(climb.hist); FastClimb.setFromStart(placed); }
+      else if (FULL && stepNow) stepMove = FastClimb.afterTest(pctNow);
+      // A state level is estimated only from a state-level test: Step 3, or a full test taken before any step was set.
+      if (FULL && !START && (!stepNow || stepNow.step === 3) && window.FastScore) levelEst = FastScore.record(pctNow, 'math6');
+      // The starting check is not saved as a score: a climbing test pulls every child toward the middle, so its percent would mislead.
+      const saved = START ? true : window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })), { mode: FULL && roundMode !== 'step' ? '' : roundMode });
       try { const lst = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').filter(x => x && x.section === 'math' && x.total < 30).sort((a, b) => (b.completedAt || 0) - (a.completedAt || 0)), mine = []; for (const x of lst.slice(0, 20)) { const d = JSON.parse(localStorage.getItem('fast-session-' + x.sessionId) || 'null'); if (d && d.answers && d.answers[0] && String(d.answers[0].questionId).indexOf(lessonCode + '-q') === 0) mine.push(x.percentage); if (mine.length === 2) break; } lowTwice = !FULL && mine.length === 2 && mine[0] < 50 && mine[1] < 50; } catch (e) {}
       if (MODE === 'test') {
         const seen = store.get(SEEN), due = store.get(DUE), now = Date.now(), res = {};
         qs.forEach((q, i) => { seen[q.id] = now; const k = q.standard || lesson.standard; res[k] = (res[k] === undefined ? true : res[k]) && !!st[i].correct; });
         // A missed skill comes back until it is right on two tests in a row.
-        Object.entries(res).forEach(([k, allRight]) => { if (!allRight) due[k] = 2; else if (due[k]) { due[k]--; if (!due[k]) delete due[k]; } });
+        if (!START) Object.entries(res).forEach(([k, allRight]) => { if (!allRight) due[k] = 2; else if (due[k]) { due[k]--; if (!due[k]) delete due[k]; } });
         store.set(SEEN, seen); store.set(DUE, due);
       }
-      savedNote = saved ? 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>' : 'Your score could not be saved on this device.';
+      savedNote = START ? '' : saved ? 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>' : 'Your score could not be saved on this device.';
       render();
     }
   }
@@ -315,7 +372,7 @@
     if (t.dataset.video) { const slot = t.nextElementSibling; slot.innerHTML = slot.innerHTML ? '' : `<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(t.dataset.video)}?rel=0&modestbranding=1&playsinline=1" allow="encrypted-media; picture-in-picture" allowfullscreen title="Lesson video"></iframe></div>`; return; }
     if (finished) return;
     const s = st[idx], q = qs[idx];
-    if (t.dataset.go !== undefined) { const g = +t.dataset.go; if (MODE === 'test' ? (g <= idx || answered(idx)) : (g <= idx || s.checked)) { idx = g; render(); } return; }
+    if (t.dataset.go !== undefined) { if (START) return; const g = +t.dataset.go; if (MODE === 'test' ? (g <= idx || answered(idx)) : (g <= idx || s.checked)) { idx = g; render(); } return; }
     if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); if (MODE === 'learn') { grade(idx); render(); return speakResult(); } } return render(); }
     if (t.dataset.k) { const k = t.dataset.k; if (k === 'del') s.typed = s.typed.slice(0, -1); else if (k === '−') s.typed = s.typed.startsWith('-') ? s.typed.slice(1) : '-' + s.typed; else if (!(k === '.' && s.typed.includes('.')) && s.typed.length < 12) s.typed += k; return render(); }
     if (t.id === 'check') { grade(idx); render(); return speakResult(); }
@@ -328,7 +385,7 @@
       idx++; render(); window.scrollTo(0, 0); return;
     }
     if (t.id === 'go' || t.id === 't-next') return next();
-    if (t.id === 't-back') { if (idx > 0) { idx--; render(); } return; }
+    if (t.id === 't-back') { if (idx > 0 && !START) { idx--; render(); } return; }
     if (t.id === 't-flag') { s.flag = !s.flag; return renderBar(); }
     if (t.id === 't-strike') { strikeOn = !strikeOn; return render(); }
   });
@@ -365,8 +422,7 @@
       const info = {}; for (const t of book.topics || []) for (const l of t.lessons || []) info[l.code] = l;
       pool = [];
       prac.forEach(file => Object.entries(file).forEach(([code, set]) => (set.questions || []).forEach(q => { q._lesson = Object.assign({ code, title: set.title || code, videoId: '' }, info[code] || {}); q.standard = q.standard || q._lesson.standard; pool.push(q); })));
-      lesson.title = 'Full practice test'; document.title = 'Full practice test — FAST Practice';
-      $('modehelp').textContent = 'The whole grade, in the same mix as the state test. No help until the end.';
+      lesson.title = START ? 'Starting check' : 'Full practice test'; document.title = lesson.title + ' — FAST Practice';
       return build();
     }
     for (const t of book.topics || []) for (const l of t.lessons || []) if (l.code === lessonCode) lesson = Object.assign(lesson, l);
