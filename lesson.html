@@ -36,6 +36,9 @@
         .actions{display:flex;gap:10px;flex-wrap:wrap}
         .btn{display:inline-block;background:var(--navy);color:#fff;border:2px solid var(--navy);border-radius:10px;padding:12px 22px;font-weight:700;font-size:1em;text-decoration:none;cursor:pointer}
         .btn.practice{background:var(--green);border-color:var(--green)}
+        .btn.big{font-size:1.15em;padding:16px 26px;flex:1 1 100%;text-align:center}
+        .actions.small{margin-top:10px}.actions.small .btn{font-size:.9em;padding:8px 16px}
+        .card.quiznow{border:2px solid var(--green)}
         .btn.sheet,.btn.ghost{background:#fff;color:var(--navy)}
         .muted{color:var(--muted);font-size:.95rem}
         .hint{color:var(--muted);font-size:.92rem;margin-top:10px}
@@ -118,9 +121,20 @@
             }
 
             var pHref = (subject === 'math' ? 'practice.html?lesson=' : 'quiz.html?subject=' + subject + '&lesson=') + encodeURIComponent(code);
-            html += '<div class="card">' + sec('Now you try') + '<div class="actions">' +
-                '<a class="btn practice" href="' + pHref + '">Practice 10 questions</a>' +
-                (subject === 'math' ? '<a class="btn" href="practice.html?mode=test&lesson=' + encodeURIComponent(code) + '">Take a short test</a>' : '') +
+            // One clear next step when the lesson ends: quiz on it now. The other choices stay, smaller.
+            var lastPct = null;
+            try {
+                var past = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').filter(function (s) { return s && s.section === 'math' && s.total && s.total < 30; }).sort(function (x, y) { return (y.completedAt || 0) - (x.completedAt || 0); }).slice(0, 25);
+                for (var pi = 0; subject === 'math' && pi < past.length && lastPct === null; pi++) {
+                    var pd = JSON.parse(localStorage.getItem('fast-session-' + past[pi].sessionId) || 'null');
+                    if (pd && pd.answers && pd.answers[0] && String(pd.answers[0].questionId || '').indexOf(code + '-q') === 0) lastPct = past[pi].percentage != null ? past[pi].percentage : Math.round(past[pi].score / past[pi].total * 100);
+                }
+            } catch (e) {}
+            html += '<div class="card quiznow">' + sec('You finished the lesson. Now quiz yourself.') +
+                '<p class="hint" style="margin:0 0 .8rem">' + (lastPct === null ? '10 questions on this lesson. You see your score, your stars and how to do each one.' : 'Last time you scored <b>' + lastPct + '%</b> on this lesson. See if you can beat it.') + '</p>' +
+                '<div class="actions"><a class="btn practice big" href="' + pHref + '">Do the quiz now and see how you do →</a></div>' +
+                '<div class="actions small">' +
+                (subject === 'math' ? '<a class="btn ghost" href="practice.html?mode=test&lesson=' + encodeURIComponent(code) + '">Short test with no help</a>' : '') +
                 '<a class="btn sheet" href="worksheet.html?subject=' + subject + '&lesson=' + encodeURIComponent(code) + '">Print a worksheet</a>' +
                 '</div>' + (hasPractice ? '<p class="hint">Practice shows the answer and the steps after each question. ' + (p.questions.length > 10 ? 'There are ' + p.questions.length + ' questions, so each practice is different.' : '') + '</p>' : '<p class="muted" style="margin-top:.6rem;">Practice questions for this lesson are being prepared.</p>') + '</div>';
 

@@ -251,7 +251,7 @@
     $('main').innerHTML = `<div class="card"><div class="score">${FastCelebrate.html(right, qs.length)}<p style="font-size:.85em">${savedNote}</p></div>
       <div class="actions" style="justify-content:center">${MODE === 'test' && weak.length ? `<a class="btn green" href="${weak[0].href}" style="text-decoration:none">Start my first lesson</a>` : ''}<button class="btn${MODE === 'test' && weak.length ? '' : ' green'}" id="newtest">${MODE === 'test' ? 'Take another test' : 'New practice'}</button><a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">Back to lessons</a></div>
       ${nextHtml}<h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}<div id="mini"></div></div>`;
-    window.FastStats && FastStats.mini('math', $('mini'));
+    window.FastStats && FastStats.mini('math', $('mini'), { lesson: FULL ? null : lessonCode });
     window._celebrated = FastCelebrate.celebrate(right, qs.length, FastSpeak.on());
     renderBar(); window.scrollTo(0, 0);
   }

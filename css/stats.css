@@ -34,3 +34,5 @@
 .st-reward{background:#fffaf0;border:1px solid #f1d98a;border-radius:12px;padding:10px 14px;margin:8px 0 12px}.st-reward p{margin:4px 0;font-size:.95rem}.st-won{font-weight:800;font-size:1.1rem!important;color:#8a6100}
 .st-stars i{font-style:normal;font-size:2rem;line-height:1;color:#d5dbe3;margin-right:4px}.st-stars i.on{color:#f5b301}
 .st-start{border:2px solid var(--navy);margin:0 0 18px}
+.st-next{background:#eef6f1;border:2px solid var(--green);border-radius:14px;padding:16px 18px;margin:18px 0 0;text-align:left}.st-next h3{color:var(--navy);font-size:1.15rem;margin-bottom:10px}
+.st-nextbtns{display:flex;flex-direction:column;gap:8px;align-items:flex-start}.st-nextbtns .st-go{white-space:normal;font-size:1rem;padding:11px 18px}.st-go.st-alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}

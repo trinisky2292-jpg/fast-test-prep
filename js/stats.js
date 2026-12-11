@@ -113,13 +113,41 @@
   }
   var worst = function (a, b) { return a.pct - b.pct || b.total - a.total; };
 
-  function mini(section, el) {
+  // After every test: say how it went and ask what they want to do next. Never a dead end.
+  function nextStep(section, list, weak, idx, lesson) {
+    var last = list[list.length - 1], p = last.pct, btn = function (href, text, main) { return '<a class="st-go' + (main ? '' : ' st-alt') + '" href="' + href + '">' + esc(text) + ' →</a>'; };
+    var other = weak.filter(function (g) { return !(lesson && g.section === 'math' && g.key === lesson); })[0], out = [], head, codes, at, nxt;
+    if (section === 'math' && lesson && idx.math[lesson]) {
+      codes = Object.keys(idx.math); at = codes.indexOf(lesson); nxt = codes[at + 1];
+      if (p >= STRONG) {
+        head = (p >= 90 ? 'Excellent work on this lesson!' : 'You did well on this lesson.') + ' What do you want to do next?';
+        if (other) out.push(btn(link(other, idx).href, 'Work on my weak point: ' + other.title, true));
+        if (nxt) out.push(btn('lesson.html?subject=math&lesson=' + encodeURIComponent(nxt), 'Go on to the next lesson: ' + idx.math[nxt].title, !other));
+        if (!nxt) out.push(btn('practice.html?lesson=full', 'You reached the last lesson. Take the full practice test', !other));
+      } else {
+        head = p >= WEAK ? 'Almost there on this lesson. One more push?' : 'This lesson needs more work. Start with the lesson, then quiz again.';
+        out.push(btn('lesson.html?subject=math&lesson=' + encodeURIComponent(lesson), p >= WEAK ? 'Look at the lesson again' : 'Do the lesson first', p < WEAK));
+        out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson), 'Quiz on this lesson again', p >= WEAK));
+      }
+      out.push(btn('book.html?subject=math', 'All math lessons', false));
+    } else {
+      var home = section === 'math' ? 'book.html?subject=math' : 'ela.html', word = section === 'math' ? 'math lessons' : 'reading';
+      head = p >= STRONG ? (p >= 90 ? 'Excellent work!' : 'You did well on this one.') + ' What do you want to do next?' : p >= WEAK ? 'Almost at the goal. Work on a weak point, then try again.' : 'Work on a weak point first, then try again.';
+      if (other) out.push(btn(link(other, idx).href, 'Work on my weak point: ' + other.title, true));
+      out.push(btn(home, p >= STRONG ? 'Keep going in ' + word : 'Back to ' + word, !other));
+    }
+    var why = other && p >= STRONG ? '<p class="st-note">We suggest <b>' + esc(other.title) + '</b> next, because you scored ' + other.pct + '% on it. Or stay on your path and keep going.</p>' : '';
+    return '<div class="st-next"><h3>' + esc(head) + '</h3>' + why + '<div class="st-nextbtns">' + out.join('') + '</div></div>';
+  }
+
+  function mini(section, el, opts) {
     if (!el) return;
+    opts = opts || {};
     index().then(function (idx) {
       var list = sessions(section); if (!list.length || !idx) { el.innerHTML = ''; return; }
       var sk = skills(list, idx), weak = sk.filter(function (g) { return g.level === 'weak' || g.level === 'mid'; }).sort(function (a, b) { return (b.now > 0) - (a.now > 0) || worst(a, b); });
       var fromNow = weak.filter(function (g) { return g.now > 0; }).length;
-      el.innerHTML = '<div class="st-box"><h3>How you are doing in ' + SUBJECTS[section].toLowerCase() + '</h3><p class="st-gain">' + esc(gain(list, section)) + '</p>' + reward(list, section) + chart(list, section, { small: true, width: el.clientWidth - 36 }) +
+      el.innerHTML = nextStep(section, list, weak, idx, opts.lesson) + '<div class="st-box"><h3>How you are doing in ' + SUBJECTS[section].toLowerCase() + '</h3><p class="st-gain">' + esc(gain(list, section)) + '</p>' + reward(list, section) + chart(list, section, { small: true, width: el.clientWidth - 36 }) +
         '<h4>' + (weak.length ? 'Areas to work on' + (fromNow ? ', starting with this test' : '') : 'No weak areas right now') + '</h4>' + (weak.length ? rows(weak, idx, 3) : '<p class="st-note">Keep taking tests to keep every skill strong.</p>') +
         '<p class="st-more"><a href="progress.html">See all my progress →</a></p></div>';
     });
@@ -141,10 +169,10 @@
     index().then(function (idx) {
       var all = sessions();
       if (!idx) { el.innerHTML = '<div class="st-box"><p>Your progress could not be loaded. Check the connection and open this page again.</p></div>'; return; }
-      if (!all.length) { el.innerHTML = '<div class="st-box st-empty"><h3>Nothing to show yet</h3><p>Finish one practice or test and your scores, your progress and the areas to work on will show here.</p><p><a class="st-go" href="math.html">Start math →</a> <a class="st-go" href="ela.html">Start reading →</a></p></div>'; return; }
+      if (!all.length) { el.innerHTML = '<div class="st-box st-empty"><h3>Nothing to show yet</h3><p>Finish one practice or test and your scores, your progress and the areas to work on will show here.</p><p><a class="st-go" href="book.html?subject=math">Start math →</a> <a class="st-go" href="ela.html">Start reading →</a></p></div>'; return; }
       var html = '<div class="st-cards">';
       Object.keys(SUBJECTS).forEach(function (s) {
-        var mine = all.filter(function (x) { return x.section === s; }); if (!mine.length) { html += '<div class="st-card"><h3>' + SUBJECTS[s] + '</h3><p class="st-note">No ' + SUBJECTS[s].toLowerCase() + ' yet.</p><a class="st-go" href="' + (s === 'math' ? 'math.html' : 'ela.html') + '">Start ' + SUBJECTS[s].toLowerCase() + ' →</a></div>'; return; }
+        var mine = all.filter(function (x) { return x.section === s; }); if (!mine.length) { html += '<div class="st-card"><h3>' + SUBJECTS[s] + '</h3><p class="st-note">No ' + SUBJECTS[s].toLowerCase() + ' yet.</p><a class="st-go" href="' + (s === 'math' ? 'book.html?subject=math' : 'ela.html') + '">Start ' + SUBJECTS[s].toLowerCase() + ' →</a></div>'; return; }
         var last = mine[mine.length - 1], best = Math.max.apply(null, mine.map(function (x) { return x.pct; }));
         html += '<div class="st-card"><h3>' + SUBJECTS[s] + '</h3><div class="st-big st-t-' + tone(last.pct) + '">' + last.pct + '%' + (last.pct >= 90 ? ' <span class="st-ex">🌟 Excellent</span>' : '') + '</div><p class="st-note">Latest score · best ' + best + '% · ' + mine.length + (mine.length === 1 ? ' finished' : ' finished') + '</p><p class="st-gain">' + esc(gain(all, s)) + '</p>' + reward(all, s) + '</div>';
       });
