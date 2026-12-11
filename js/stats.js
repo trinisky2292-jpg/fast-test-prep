@@ -24,12 +24,12 @@
   function reward(list, section, opts) {
     var mine = list.filter(function (s) { return s.section === section; }); if (!mine.length) return '';
     var last = mine[mine.length - 1], p = last.pct, got = stars(p), name = SUBJECTS[section].toLowerCase();
-    var total = 0, cups = 0, brains = 0; mine.forEach(function (s) { total += stars(s.pct); cups += trophies(s.pct); brains += brain(s.pct); });
+    var total = 0, cups = 0, brains = 0; mine.forEach(function (s) { total += stars(s.pct); if (!s.mode) { cups += trophies(s.pct); brains += brain(s.pct); } });
     var count = function (n) { var w = Math.floor(n); return w ? w + (n % 1 ? ' and a half' : '') : 'half a'; };
-    var won = trophies(p), wonLine = brain(p) ? '🧠 Super Brain! 🏆🏆 A perfect score wins 2 trophies and the Super Brain.' : won === 2 ? '🏆🏆 You just won 2 trophies!' : won === 1 ? '🏆 You just won a trophy!' : '';
+    var soft = !!last.mode, won = soft ? 0 : trophies(p), wonLine = !soft && brain(p) ? '🧠 Super Brain! 🏆🏆 A perfect score wins 2 trophies and the Super Brain.' : won === 2 ? '🏆🏆 You just won 2 trophies!' : won === 1 ? '🏆 You just won a trophy!' : '';
     var earned = 'This test earned ' + starWord(got) + (won ? ' and ' + won + (won === 1 ? ' trophy' : ' trophies') : '') + '.';
     var have = 'You have ' + count(total) + ' ' + name + (total <= 1 ? ' star' : ' stars') + (cups ? (brains ? ', ' : ' and ') + cups + (cups === 1 ? ' trophy 🏆' : ' trophies 🏆') : '') + (brains ? ' and ' + brains + (brains === 1 ? ' Super Brain 🧠' : ' Super Brains 🧠') : '') + '.';
-    var next = p >= 100 ? 'That is the best score there is. Do it again!' : p >= 90 ? 'Score 100% to win the Super Brain 🧠.' : p >= 80 ? 'Score 90% or more next time to win 2 trophies 🏆🏆.' : 'Score 80% or more next time to win a trophy 🏆.';
+    var next = soft ? (last.mode === 'same' ? 'That was a retry of the same questions, so it earns stars only.' : 'That was a warm-up round, so it earns stars only.') + ' Trophies come from a quiz at full level.' : p >= 100 ? 'That is the best score there is. Do it again!' : p >= 90 ? 'Score 100% to win the Super Brain 🧠.' : p >= 80 ? 'Score 90% or more next time to win 2 trophies 🏆🏆.' : 'Score 80% or more next time to win a trophy 🏆.';
     return '<div class="st-reward">' + (opts && opts.noStars ? '' : starRow(got, 'st-stars')) + (wonLine ? '<p class="st-won">' + wonLine + '</p>' : '') + '<p><b>' + earned + '</b> ' + have + '</p><p>' + next + '</p></div>';
   }
   var SUBJECTS = { math: 'Math', reading: 'Reading' }, COLOR = { math: '#1f3a5f', reading: '#2e7d5b' };
@@ -46,7 +46,7 @@
   // Every finished practice and test, oldest first, for one subject or all.
   function sessions(section) {
     return read('fast-sessions-list', []).filter(function (s) { return s && s.sessionId && s.total && SUBJECTS[s.section] && (!section || s.section === section); })
-      .map(function (s) { return { id: s.sessionId, section: s.section, total: s.total, pct: s.percentage != null ? s.percentage : pct(s.score, s.total), at: s.completedAt || 0, full: s.total >= 30 }; })
+      .map(function (s) { return { id: s.sessionId, section: s.section, total: s.total, pct: s.percentage != null ? s.percentage : pct(s.score, s.total), at: s.completedAt || 0, full: s.total >= 30, mode: s.mode || '' }; })
       .sort(function (a, b) { return a.at - b.at; });
   }
 
@@ -123,7 +123,7 @@
   var worst = function (a, b) { return a.pct - b.pct || b.total - a.total; };
 
   // After every test: say how it went and ask what they want to do next. Never a dead end.
-  function nextStep(section, list, weak, idx, lesson) {
+  function nextStep(section, list, weak, idx, lesson, opts2) {
     var last = list[list.length - 1], p = last.pct, btn = function (href, text, main) { return '<a class="st-go' + (main ? '' : ' st-alt') + '" href="' + href + '">' + esc(text) + ' →</a>'; };
     var other = weak.filter(function (g) { return !(lesson && g.section === 'math' && g.key === lesson); })[0], out = [], head, codes, at, nxt;
     if (section === 'math' && lesson && idx.math[lesson]) {
@@ -135,7 +135,7 @@
         if (p < 100) out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson) + '&fix=1', 'Try the ones I missed, with new problems', false));
         if (!nxt) out.push(btn('practice.html?lesson=full', 'You reached the last lesson. Take the full practice test', !other));
       } else {
-        head = p >= WEAK ? 'Almost there on this lesson. One more push?' : 'This lesson needs more work. Do the lesson and come back, or retry right now.';
+        head = opts2 && opts2.low2 ? 'Two tough rounds in a row. The lesson will help more than another retry.' : p >= WEAK ? 'Almost there on this lesson. One more push?' : 'This lesson needs more work. Do the lesson and come back, or retry right now.';
         out.push(btn('lesson.html?subject=math&lesson=' + encodeURIComponent(lesson), p >= WEAK ? 'Look at the lesson again' : 'Do the lesson first', p < WEAK));
         out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson) + '&fix=1', 'Try my mistakes again, with new problems', p >= WEAK));
         out.push(btn('practice.html?lesson=' + encodeURIComponent(lesson) + '&again=1', 'Retry the same questions', false));
@@ -158,7 +158,7 @@
       var list = sessions(section); if (!list.length || !idx) { el.innerHTML = ''; return; }
       var sk = skills(list, idx), weak = sk.filter(function (g) { return g.level === 'weak' || g.level === 'mid'; }).sort(function (a, b) { return (b.now > 0) - (a.now > 0) || worst(a, b); });
       var fromNow = weak.filter(function (g) { return g.now > 0; }).length;
-      el.innerHTML = nextStep(section, list, weak, idx, opts.lesson) + '<div class="st-box"><h3>How you are doing in ' + SUBJECTS[section].toLowerCase() + '</h3><p class="st-gain">' + esc(gain(list, section)) + '</p>' + reward(list, section, { noStars: !!global.FastCelebrate }) + chart(list, section, { small: true, width: el.clientWidth - 36 }) +
+      el.innerHTML = nextStep(section, list, weak, idx, opts.lesson, opts) + '<div class="st-box"><h3>How you are doing in ' + SUBJECTS[section].toLowerCase() + '</h3><p class="st-gain">' + esc(gain(list, section)) + '</p>' + reward(list, section, { noStars: !!global.FastCelebrate }) + chart(list, section, { small: true, width: el.clientWidth - 36 }) +
         '<h4>' + (weak.length ? 'Areas to work on' + (fromNow ? ', starting with this test' : '') : 'No weak areas right now') + '</h4>' + (weak.length ? rows(weak, idx, 3) : '<p class="st-note">Keep taking tests to keep every skill strong.</p>') +
         '<p class="st-more"><a href="progress.html">See all my progress →</a></p></div>';
     });

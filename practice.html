@@ -30,6 +30,7 @@
 
 <script src="js/figure.js"></script>
 <script src="js/savescore.js"></script>
+<script src="js/retry.js"></script>
 <script src="js/stats.js"></script>
 <script src="js/speak.js"></script>
 <script src="js/celebrate.js"></script>
@@ -126,32 +127,33 @@
     }
     return shuffle(out);
   }
+  let roundMode = '', lowTwice = false;
   function build() {
     // "Retry the same questions": ?again=1 brings back the questions of the last quiz on this lesson, same order.
     const KEEP = 'fast-last-qs-' + lessonCode;
     let same = null;
     if (!FULL && P.get('again') === '1') { try { const ids = JSON.parse(sessionStorage.getItem(KEEP) || localStorage.getItem(KEEP) || '[]'); const got = ids.map(id => pool.find(q => q.id === id)).filter(Boolean); if (got.length === ids.length && got.length) same = got; } catch (e) {} }
-    // "Try my mistakes again": ?fix=1 gives a NEW problem of the same kind for each one missed in the last quiz on
-    // this lesson (same skill code, same difficulty, same wording pattern where one exists), never a repeat of that quiz.
-    if (!FULL && !same && P.get('fix') === '1') {
+    // "Try my mistakes again": ?fix=1 builds the next retry round with the ease-or-hold rule in js/retry.js.
+    // roundMode marks a round that cannot win a trophy: 'same' (identical questions) or 'eased' (made easier).
+    roundMode = same ? 'same' : '';
+    if (!FULL && !same && P.get('fix') === '1' && window.FastRetry) {
       try {
-        const list = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').slice().sort((a, b) => (b.completedAt || 0) > (a.completedAt || 0) ? 1 : -1);
-        let last = null;
-        for (const s of list.slice(0, 30)) { const d = JSON.parse(localStorage.getItem('fast-session-' + s.sessionId) || 'null'); if (d && d.answers && d.answers[0] && String(d.answers[0].questionId).indexOf(lessonCode + '-q') === 0) { last = d.answers; break; } }
-        if (last) {
-          const used = new Set(last.map(a => a.questionId)), start = q => String(q.question).split(/\s+/).slice(0, 4).join(' ').toLowerCase();
-          const missed = last.filter(a => !a.isCorrect).map(a => pool.find(q => q.id === a.questionId)).filter(Boolean), picked = [];
-          missed.forEach(m => {
-            let best = null, bestScore = -1;
-            pool.forEach(q => { if (used.has(q.id)) return; const sc = (q.standard === m.standard ? 4 : 0) + (q.difficulty === m.difficulty ? 2 : 0) + (start(q) === start(m) ? 3 : 0) + (!!q.figure === !!m.figure ? 1 : 0); if (sc > bestScore) { bestScore = sc; best = q; } });
-            if (best) { used.add(best.id); picked.push(best); }
-          });
-          // A retry round is never shorter than 5, so a perfect retry is a real score: fill up with other new problems.
-          if (picked.length) { pool.filter(q => !used.has(q.id)).sort(() => Math.random() - 0.5).slice(0, Math.max(0, 5 - picked.length)).forEach(q => picked.push(q)); same = picked; }
+        const list = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').slice().sort((a, b) => (b.completedAt || 0) - (a.completedAt || 0));
+        let last = null, lastId = null;
+        for (const s of list.slice(0, 30)) { const d = JSON.parse(localStorage.getItem('fast-session-' + s.sessionId) || 'null'); if (d && d.answers && d.answers[0] && String(d.answers[0].questionId).indexOf(lessonCode + '-q') === 0) { last = d.answers; lastId = s.sessionId; break; } }
+        const RK = 'fast-retry-' + lessonCode, kept = JSON.parse(localStorage.getItem(RK) || '{}');
+        if (last && kept.done === lastId && kept.ids) {           // page reloaded: the same round, not a second step
+          const got = kept.ids.map(id => pool.find(q => q.id === id)).filter(Boolean);
+          if (got.length) { same = got; roundMode = kept.eased ? 'eased' : ''; }
+        } else if (last) {
+          const res = FastRetry.plan(pool, last, kept.state || {});
+          if (res.qs.length) { same = res.qs; roundMode = res.eased ? 'eased' : ''; }
+          localStorage.setItem(RK, JSON.stringify({ state: res.state, done: lastId, ids: res.qs.map(q => q.id), eased: res.eased }));
         }
       } catch (e) {}
     }
     qs = FULL ? buildFull() : same || buildLesson();
+    if (!FULL && !same && qs.filter(q => q.difficulty === 'easy').length > qs.length / 2) roundMode = 'eased';   // a mostly-easy mix is a warm-up
     if (!FULL) { try { localStorage.setItem(KEEP, JSON.stringify(qs.map(q => q.id))); } catch (e) {} }
     let numericSeen = 0;
     qs.forEach(q => {
@@ -273,10 +275,10 @@
     const weak = Object.values(by).filter(g => g.missed).sort((a, b) => b.missed / b.total - a.missed / a.total || b.missed - a.missed).slice(0, 3);
     weak.forEach(g => { g.teach = g.missed >= 2 && g.missed / g.total >= 0.5; g.href = g.teach ? `lesson.html?subject=math&lesson=${encodeURIComponent(g.code)}` : `practice.html?lesson=${encodeURIComponent(g.code)}`; });
     const nextHtml = MODE !== 'test' ? '' : weak.length ? `<div class="nextbox"><h3>What to do next</h3>${weak.map(g => `<div class="nextrow"><div><b>${esc(g.les.title)}</b><span>Missed ${g.missed} of ${g.total}</span></div><a class="btn" href="${g.href}" style="text-decoration:none">${g.teach ? 'Do this lesson' : 'Practice this skill'}</a></div>`).join('')}<p class="nexthint">Your next test will bring these skills back with new questions.</p></div>` : `<div class="nextbox"><h3>What to do next</h3><p>Nothing missed. Take another test to keep it sharp.</p></div>`;
-    $('main').innerHTML = `<div class="card"><div class="score">${FastCelebrate.html(right, qs.length)}<p style="font-size:.85em">${savedNote}</p></div>
+    $('main').innerHTML = `<div class="card"><div class="score">${FastCelebrate.html(right, qs.length, { noTrophy: roundMode })}<p style="font-size:.85em">${savedNote}</p></div>
       <div class="actions" style="justify-content:center">${MODE === 'test' && weak.length ? `<a class="btn green" href="${weak[0].href}" style="text-decoration:none">Start my first lesson</a>` : ''}<button class="btn${MODE === 'test' && weak.length ? '' : ' green'}" id="newtest">${MODE === 'test' ? 'Take another test' : 'New practice'}</button><a class="btn ghost" href="book.html?subject=math" style="text-decoration:none">Back to lessons</a></div>
       ${nextHtml}<h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}<div id="mini"></div></div>`;
-    window.FastStats && FastStats.mini('math', $('mini'), { lesson: FULL ? null : lessonCode });
+    window.FastStats && FastStats.mini('math', $('mini'), { lesson: FULL ? null : lessonCode, low2: lowTwice });
     window._celebrated = FastCelebrate.celebrate(right, qs.length, FastSpeak.on());
     renderBar(); window.scrollTo(0, 0);
   }
@@ -291,7 +293,8 @@
     else {
       if (MODE === 'test') qs.forEach((_, i) => grade(i));
       finished = true;
-      const saved = window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })));
+      const saved = window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })), { mode: FULL ? '' : roundMode });
+      try { const lst = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').filter(x => x && x.section === 'math' && x.total < 30).sort((a, b) => (b.completedAt || 0) - (a.completedAt || 0)), mine = []; for (const x of lst.slice(0, 20)) { const d = JSON.parse(localStorage.getItem('fast-session-' + x.sessionId) || 'null'); if (d && d.answers && d.answers[0] && String(d.answers[0].questionId).indexOf(lessonCode + '-q') === 0) mine.push(x.percentage); if (mine.length === 2) break; } lowTwice = !FULL && mine.length === 2 && mine[0] < 50 && mine[1] < 50; } catch (e) {}
       if (MODE === 'test') {
         const seen = store.get(SEEN), due = store.get(DUE), now = Date.now(), res = {};
         qs.forEach((q, i) => { seen[q.id] = now; const k = q.standard || lesson.standard; res[k] = (res[k] === undefined ? true : res[k]) && !!st[i].correct; });
