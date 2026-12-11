@@ -152,3 +152,4 @@ ol.steps{margin:0 0 0 1.3em;padding:0} ol.steps li{margin-bottom:.45em;padding-l
 .nextrow:first-of-type{border-top:0}
 .nextrow b{display:block;color:var(--navy)} .nextrow span{font-size:.88em;color:#b42318;font-weight:700}
 .nexthint{margin:8px 0 0;font-size:.85em;color:#5b6b7f}
+.saybtn.reading{background:var(--navy);color:#fff;border-color:var(--navy)}

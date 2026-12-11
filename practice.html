@@ -130,6 +130,7 @@
   }
 
   function render() {
+    const shown = finished ? 'end' : (qs[idx] || {}).id; if (window._shownQ !== shown) { if (window._shownQ !== undefined) FastSpeak.stop(); window._shownQ = shown; }
     if (finished) return renderResults();
     const q = qs[idx], s = st[idx], locked = s.checked && MODE === 'learn';
     let body;
@@ -176,7 +177,12 @@
     const why = !s.correct && q._type !== 'type' && q.mistakes && q.mistakes[s.pick] ? ' ' + q.mistakes[s.pick] : '';
     FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' The answer is ' + ans + '.' + why);
   }
-  function speakSteps(q) { FastSpeak.say((q.steps && q.steps.length ? q.steps.map((x, i) => 'Step ' + (i + 1) + '. ' + x).join(' ') : q.explanation || '') + (q.check ? ' ' + q.check : '')); }
+  function speakSteps(q, btn) {
+    const reset = () => document.querySelectorAll('.saybtn.reading').forEach(b => { b.classList.remove('reading'); b.textContent = '🔊 Read the steps to me'; });
+    if (btn && btn.classList.contains('reading')) return FastSpeak.stop();
+    const ok = FastSpeak.say((q.steps && q.steps.length ? q.steps.map((x, i) => 'Step ' + (i + 1) + '. ' + x).join(' ') : q.explanation || '') + (q.check ? ' ' + q.check : ''), reset);
+    if (ok && btn) { btn.classList.add('reading'); btn.textContent = '⏹ Stop reading'; }
+  }
 
   function renderResults() {
     const right = st.filter(s => s.correct).length;
@@ -235,7 +241,7 @@
     if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); if (MODE === 'learn') { grade(idx); render(); return speakResult(); } } return render(); }
     if (t.dataset.k) { const k = t.dataset.k; if (k === 'del') s.typed = s.typed.slice(0, -1); else if (k === '−') s.typed = s.typed.startsWith('-') ? s.typed.slice(1) : '-' + s.typed; else if (!(k === '.' && s.typed.includes('.')) && s.typed.length < 12) s.typed += k; return render(); }
     if (t.id === 'check') { grade(idx); render(); return speakResult(); }
-    if (t.dataset.say !== undefined) { const i = +t.dataset.say; return speakSteps(qs[i]); }
+    if (t.dataset.say !== undefined) { const i = +t.dataset.say; return speakSteps(qs[i], t); }
     if (t.id === 'another') {
       const c = spare(q); if (!c.length) return;
       const nq = c[Math.floor(Math.random() * c.length)]; nq._type = 'mc';
