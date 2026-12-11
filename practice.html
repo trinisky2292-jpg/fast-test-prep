@@ -29,6 +29,7 @@
 <div class="modal hidden" id="modal"><div class="in"><p id="modaltext"></p><button class="btn" id="modalok">OK</button></div></div>
 
 <script src="js/figure.js"></script>
+<script src="js/graphtool.js"></script>
 <script src="js/savescore.js"></script>
 <script src="js/retry.js"></script>
 <script src="js/climb.js"></script>
@@ -134,9 +135,9 @@
   // The starting check grows one question at a time; a step practice test uses only that step's levels.
   let climb = null, placed = null, stepNow = null, stepMove = null, numericSeen = 0, levelEst = null;
   const STEP = () => (!START && FULL && window.FastClimb && FastClimb.read()) || null;
-  const blank = () => ({ pick: null, typed: '', checked: false, correct: null, flag: false, struck: new Set() });
+  const blank = () => ({ pick: null, typed: '', checked: false, correct: null, flag: false, struck: new Set(), g: FastGraph.blank() });
   // Some number questions become type-in answers, as on the state test.
-  function setType(q) { q._type = 'mc'; if (Object.values(q.choices).every(isNum)) { numericSeen++; if (numericSeen % 2 === 0) q._type = 'type'; } }
+  function setType(q) { q._type = 'mc'; if (q.interact && FastGraph.ok(q)) { q._type = 'graph'; return; } if (Object.values(q.choices).every(isNum)) { numericSeen++; if (numericSeen % 2 === 0) q._type = 'type'; } }
   function build() {
     // "Retry the same questions": ?again=1 brings back the questions of the last quiz on this lesson, same order.
     const KEEP = 'fast-last-qs-' + lessonCode;
@@ -176,15 +177,17 @@
     if (FULL && !START && stepNow && stepNow.step < 3) roundMode = 'step';   // a Step 1 or 2 test earns stars, not trophies
     if (!FULL && !same && qs.filter(q => q.difficulty === 'easy').length > qs.length / 2) roundMode = 'eased';   // a mostly-easy mix is a warm-up
     if (!FULL) { try { localStorage.setItem(KEEP, JSON.stringify(qs.map(q => q.id))); } catch (e) {} }
+    // ?q=7-1-q41,7-1-q42 puts those questions first, for checking a question on screen.
+    if (!FULL && P.get('q')) { const want = P.get('q').split(',').map(id => pool.find(x => x.id === id)).filter(Boolean); if (want.length) qs = want.concat(qs.filter(x => !want.includes(x))).slice(0, Math.max(qs.length, want.length)); }
     qs.forEach(setType);
     st = qs.map(blank);
     idx = 0; finished = false; render();
   }
 
-  function answered(i) { const s = st[i], q = qs[i]; return q._type === 'type' ? s.typed.trim() !== '' : s.pick !== null; }
+  function answered(i) { const s = st[i], q = qs[i]; return q._type === 'graph' ? FastGraph.answered(q, s) : q._type === 'type' ? s.typed.trim() !== '' : s.pick !== null; }
   function grade(i) {
     const s = st[i], q = qs[i];
-    s.correct = q._type === 'type' ? norm(s.typed) !== null && norm(s.typed) === norm(q.choices[q.correctAnswer]) : s.pick === q.correctAnswer;
+    s.correct = q._type === 'graph' ? FastGraph.correct(q, s) : q._type === 'type' ? norm(s.typed) !== null && norm(s.typed) === norm(q.choices[q.correctAnswer]) : s.pick === q.correctAnswer;
     s.checked = true;
   }
 
@@ -204,7 +207,7 @@
     ['t-flag', 't-strike'].forEach(t => $(t).disabled = finished);
   }
 
-  function ansText(q) { return q._type === 'type' ? esc(q.choices[q.correctAnswer]) : `${q.correctAnswer} — ${esc(q.choices[q.correctAnswer])}`; }
+  function ansText(q) { return q._type === 'graph' ? esc(FastGraph.answerText(q)) : q._type === 'type' ? esc(q.choices[q.correctAnswer]) : `${q.correctAnswer} — ${esc(q.choices[q.correctAnswer])}`; }
 
   function helpHtml(q, open, s) {
     let steps = esc(q.explanation || '').replace(/([.!?])\s+(?=[A-Z0-9(])/g, '$1<br>');
@@ -213,7 +216,7 @@
         `<ol class="steps">${q.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` +
         (q.check ? `<div class="check">${esc(q.check)}</div>` : '');
     }
-    const why = s && s.checked && !s.correct && q._type !== 'type' && q.mistakes && q.mistakes[s.pick]
+    const why = s && s.checked && !s.correct && q._type === 'mc' && q.mistakes && q.mistakes[s.pick]
       ? `<div class="wrongwhy"><b>Where you went wrong:</b> ${esc(q.mistakes[s.pick])}</div>` : '';
     const tip = lesson.teach ? `<div class="tip"><b>Remember:</b> ${esc(lesson.teach)}</div>` : '';
     const vid = L(q).videoId ? `<button class="vidbtn" data-video="${esc(L(q).videoId)}"><span class="play">▶</span>Watch a short lesson: ${esc(L(q).videoTitle || L(q).title)}</button><div class="vidslot"></div>` : '';
@@ -224,10 +227,13 @@
 
   function render() {
     const shown = finished ? 'end' : (qs[idx] || {}).id; if (window._shownQ !== shown) { if (window._shownQ !== undefined) FastSpeak.stop(); window._shownQ = shown; }
+    // A question answered on a graph says how to use the tool, once, when it first appears.
+    if (!finished && qs[idx] && qs[idx]._type === 'graph' && window._saidTool !== shown && MODE === 'learn' && FastSpeak.supported && FastSpeak.on() && !st[idx].checked) { window._saidTool = shown; try { FastSpeak.say(FastGraph.instruction(qs[idx])); } catch (e) {} }
     if (finished) return renderResults();
     const q = qs[idx], s = st[idx], locked = s.checked && MODE === 'learn';
     let body;
-    if (q._type === 'type') {
+    if (q._type === 'graph') body = FastGraph.html(q, s, locked);
+    else if (q._type === 'type') {
       const cls = locked ? (s.correct ? ' right' : ' wrong') : '';
       body = `<div class="typein"><div class="hint">Type your answer.</div><div class="row"><div class="box${cls}" id="typebox">${esc(s.typed) || '&nbsp;'}</div>${locked ? `<span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>` : ''}</div>
         ${locked ? '' : `<div class="keys" id="keys">${['1','2','3','4','5','6','7','8','9','.','0','−'].map(k => `<button data-k="${k}">${k}</button>`).join('')}<button data-k="del" style="grid-column:span 3">⌫ Delete</button></div>`}</div>`;
@@ -246,12 +252,12 @@
     const last = START ? idx === FastClimb.TOTAL - 1 : idx === qs.length - 1;
     const another = locked && !s.correct && spare(q).length ? '<button class="btn ghost" id="another">Try another one like this</button>' : '';
     const primary = MODE === 'learn' && !s.checked
-      ? (q._type === 'type' ? `<button class="btn" id="check"${answered(idx) ? '' : ' disabled'}>Check answer</button>` : '<span class="hint">Tap an answer to see if you are right.</span>')
+      ? (q._type !== 'mc' ? `<button class="btn" id="check"${answered(idx) ? '' : ' disabled'}>Check answer</button>` : '<span class="hint">Tap an answer to see if you are right.</span>')
       : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
     $('main').innerHTML = `<div class="card">
       <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Math</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span><span class="chip">${esc(START ? 'Starting check' : FULL ? (stepNow ? `Step ${stepNow.step} of 3 · ${FastClimb.NAMES[stepNow.step]}` : 'Full practice test') : lesson.title)}</span></div>
       <div class="qtext">${esc(q.question)}</div>${FastFigure.html(q.figure)}${body}${fb}
-      <div class="actions">${another || `<span class="hint">${strikeOn && q._type !== 'type' ? 'Cross out is on: tap a choice to rule it out.' : ''}</span>`}${primary}</div></div>`;
+      <div class="actions">${another || `<span class="hint">${strikeOn && q._type === 'mc' ? 'Cross out is on: tap a choice to rule it out.' : ''}</span>`}${primary}</div></div>`;
     renderBar();
   }
 
@@ -266,8 +272,8 @@
   function speakResult() {
     if (MODE !== 'learn') return;
     const q = qs[idx], s = st[idx];
-    const ans = q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer + ', ' + q.choices[q.correctAnswer];
-    const why = !s.correct && q._type !== 'type' && q.mistakes && q.mistakes[s.pick] ? ' ' + q.mistakes[s.pick] : '';
+    const ans = q._type === 'graph' ? FastGraph.answerText(q) : q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer + ', ' + q.choices[q.correctAnswer];
+    const why = !s.correct && q._type === 'mc' && q.mistakes && q.mistakes[s.pick] ? ' ' + q.mistakes[s.pick] : '';
     FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' The answer is ' + ans + '.' + why);
   }
   function speakSteps(q, btn) {
@@ -281,8 +287,8 @@
     const right = st.filter(s => s.correct).length;
     const rows = qs.map((q, i) => {
       const s = st[i];
-      const yours = q._type === 'type' ? esc(s.typed || '(blank)') : (s.pick ? `${s.pick} — ${esc(q.choices[s.pick])}` : '(blank)');
-      return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}</div>${FastFigure.html(q.figure)}
+      const yours = q._type === 'graph' ? esc(FastGraph.given(q, s)) : q._type === 'type' ? esc(s.typed || '(blank)') : (s.pick ? `${s.pick} — ${esc(q.choices[s.pick])}` : '(blank)');
+      return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}</div>${FastFigure.html(q.figure)}${q._type === 'graph' && q.interact.kind !== 'xy' ? FastGraph.html(q, s, true) : ''}
         <span class="tag ${s.correct ? 'ok' : 'no'}">${s.correct ? 'Correct' : 'Missed'}</span><span class="chip skill">${esc(q.standard || lesson.standard)}</span>
         <div class="yours">Your answer: ${yours}</div>${helpHtml(q, !s.correct, s)}</div>`;
     }).join('');
@@ -336,7 +342,7 @@
     FastSpeak.stop();
     if (finished) return;
     if (MODE === 'test' && !answered(idx)) return ask('You must answer this question before moving to the next one.');
-    if (MODE === 'learn' && !st[idx].checked) return ask(qs[idx]._type === 'type' ? 'Type your answer, then tap "Check answer".' : 'Choose an answer first.');
+    if (MODE === 'learn' && !st[idx].checked) return ask(qs[idx]._type === 'graph' ? 'Finish your answer on the graph, then tap "Check answer".' : qs[idx]._type === 'type' ? 'Type your answer, then tap "Check answer".' : 'Choose an answer first.');
     if (START && idx === qs.length - 1 && climb.hist.length === idx) {     // answer locked in: move that area's level, draw the next question
       grade(idx); FastClimb.record(climb, qs[idx], st[idx].correct);
       if (qs.length < FastClimb.TOTAL) { const nq = FastClimb.pick(climb, pool, store.get(SEEN)); if (nq) { setType(nq); qs.push(nq); st.push(blank()); } }
@@ -351,7 +357,7 @@
       // A state level is estimated only from a state-level test: Step 3, or a full test taken before any step was set.
       if (FULL && !START && (!stepNow || stepNow.step === 3) && window.FastScore) levelEst = FastScore.record(pctNow, 'math6');
       // The starting check is not saved as a score: a climbing test pulls every child toward the middle, so its percent would mislead.
-      const saved = START ? true : window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })), { mode: FULL && roundMode !== 'step' ? '' : roundMode });
+      const saved = START ? true : window.FastSave && FastSave.save('math', qs.map((q, i) => ({ questionId: q.id, selected: q._type === 'graph' ? (FastGraph.answered(q, st[i]) ? FastGraph.given(q, st[i]) : '') : q._type === 'type' ? st[i].typed : st[i].pick, correct: q._type === 'graph' ? FastGraph.answerText(q) : q._type === 'type' ? q.choices[q.correctAnswer] : q.correctAnswer, isCorrect: !!st[i].correct, standard: q.standard || lesson.standard, questionText: q.question })), { mode: FULL && roundMode !== 'step' ? '' : roundMode });
       try { const lst = JSON.parse(localStorage.getItem('fast-sessions-list') || '[]').filter(x => x && x.section === 'math' && x.total < 30).sort((a, b) => (b.completedAt || 0) - (a.completedAt || 0)), mine = []; for (const x of lst.slice(0, 20)) { const d = JSON.parse(localStorage.getItem('fast-session-' + x.sessionId) || 'null'); if (d && d.answers && d.answers[0] && String(d.answers[0].questionId).indexOf(lessonCode + '-q') === 0) mine.push(x.percentage); if (mine.length === 2) break; } lowTwice = !FULL && mine.length === 2 && mine[0] < 50 && mine[1] < 50; } catch (e) {}
       if (MODE === 'test') {
         const seen = store.get(SEEN), due = store.get(DUE), now = Date.now(), res = {};
@@ -375,14 +381,16 @@
     const s = st[idx], q = qs[idx];
     if (t.dataset.go !== undefined) { if (START) return; const g = +t.dataset.go; if (MODE === 'test' ? (g <= idx || answered(idx)) : (g <= idx || s.checked)) { idx = g; render(); } return; }
     if (t.dataset.pick) { const L = t.dataset.pick; if (strikeOn) { s.struck.has(L) ? s.struck.delete(L) : s.struck.add(L); if (s.pick === L) s.pick = null; } else { s.pick = L; s.struck.delete(L); if (MODE === 'learn') { grade(idx); render(); return speakResult(); } } return render(); }
+    if (t.dataset.gtb) { if (s.checked && MODE === 'learn') return; FastGraph.press(q, s, t.dataset.gtb); return render(); }
+    if (t.dataset.k && q._type === 'graph') { FastGraph.key(q, s, t.dataset.k); return render(); }
     if (t.dataset.k) { const k = t.dataset.k; if (k === 'del') s.typed = s.typed.slice(0, -1); else if (k === '−') s.typed = s.typed.startsWith('-') ? s.typed.slice(1) : '-' + s.typed; else if (!(k === '.' && s.typed.includes('.')) && s.typed.length < 12) s.typed += k; return render(); }
     if (t.id === 'check') { grade(idx); render(); return speakResult(); }
     if (t.dataset.say !== undefined) { const i = +t.dataset.say; return speakSteps(qs[i], t); }
     if (t.id === 'another') {
       const c = spare(q); if (!c.length) return;
-      const nq = c[Math.floor(Math.random() * c.length)]; nq._type = 'mc';
+      const nq = c[Math.floor(Math.random() * c.length)]; nq._type = nq.interact && FastGraph.ok(nq) ? 'graph' : 'mc';
       qs.splice(idx + 1, 0, nq);
-      st.splice(idx + 1, 0, { pick: null, typed: '', checked: false, correct: null, flag: false, struck: new Set() });
+      st.splice(idx + 1, 0, blank());
       idx++; render(); window.scrollTo(0, 0); return;
     }
     if (t.id === 'go' || t.id === 't-next') return next();
@@ -390,6 +398,10 @@
     if (t.id === 't-flag') { s.flag = !s.flag; return renderBar(); }
     if (t.id === 't-strike') { strikeOn = !strikeOn; return render(); }
   });
+  // Answering on a graph: the dot follows the pointer and jumps to the nearest grid crossing; a tap places it.
+  const gtSvg = e => { if (finished || !qs[idx] || qs[idx]._type !== 'graph' || (st[idx].checked && MODE === 'learn')) return null; return e.target.closest ? e.target.closest('svg[data-gt]') : null; };
+  document.addEventListener('pointermove', e => { const v = gtSvg(e); if (v && e.pointerType === 'mouse') FastGraph.ghost(qs[idx], v, FastGraph.where(qs[idx], v, e.clientX, e.clientY)); });
+  document.addEventListener('click', e => { const v = gtSvg(e); if (!v) return; const p = FastGraph.where(qs[idx], v, e.clientX, e.clientY); if (!p) return; FastGraph.tap(qs[idx], st[idx], p); render(); });
   $('t-calc').onclick = () => $('calc').classList.toggle('hidden');
   $('t-notes').onclick = () => $('notes').classList.toggle('hidden');
   const voiceBtn = $('t-voice');

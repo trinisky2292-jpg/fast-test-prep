@@ -30,6 +30,11 @@
         .fulltest a.start.alt { background:#fff; color:#1f3a5f; border:2px solid #1f3a5f; }
         .set-card a.start { background:var(--primary); color:#fff; text-align:center; padding:.65rem 1rem; border-radius:50px; text-decoration:none; font-weight:700; }
         .empty { background:var(--white); border-radius:12px; padding:2rem; text-align:center; color:var(--light); }
+        .doors { display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin:0 0 .6rem; }
+        .door { display:flex; flex-direction:column; gap:.4rem; background:#fff; border:2px solid #1f3a5f; border-radius:14px; padding:1rem; text-decoration:none; color:#1f3a5f; }
+        .door b { font-size:1.1rem; } .door span { color:#445; font-size:.92rem; line-height:1.4; } .door em { font-style:normal; font-weight:700; color:#0b6bcb; margin-top:auto; }
+        .doornote { color:#556; font-size:.9rem; margin:0 0 1rem; } .doornote a { color:#0b6bcb; font-weight:700; }
+        @media (max-width:560px){ .doors { grid-template-columns:1fr; } }
         @media (max-width:480px){ header{flex-direction:column;align-items:stretch;} }
     </style>
     <script src="js/grade.js"></script>
@@ -39,11 +44,16 @@
 <body>
     <div class="container">
         <header>
-            <h1>📖 ELA Reading</h1>
+            <h1>📖 Language Arts</h1>
             <a class="home" href="index.html">&larr; Home</a>
         </header>
-        <div class="intro">Read a story or article, then answer questions — just like the FAST test. Organized by the 3 reading skills the state tests (most important first). 📚</div>
-        <div class="cat fulltest">
+        <div class="intro">The state gives language arts as two separate tests. Pick the one you want to practice. 📚</div>
+        <div class="doors">
+            <a class="door" href="#reading-test"><b>📖 FAST Reading test</b><span>Stories, articles and poems with questions: theme, central idea, figurative language, word meaning and more. 36 to 40 questions, three times a year.</span><em>Practice the reading test ↓</em></a>
+            <a class="door" href="writing.html"><b>📝 Writing test (the essay)</b><span>Read 2 to 4 short texts, then type one essay that uses evidence from them. Grammar, spelling and punctuation are scored here, inside the essay.</span><em>Practice the essay →</em></a>
+        </div>
+        <p class="doornote">Grammar is not a separate state test in Grade 6. It counts as part of the essay score, so <a href="book.html?subject=grammar">grammar lessons</a> help the writing test.</p>
+        <div class="cat fulltest" id="reading-test">
             <div class="cat-head"><h2>Full Reading Practice Test</h2><span class="wt">36 questions · 6 passages · up to 120 minutes</span></div>
             <p>The whole grade in one test, in the same mix as the state test. Every test is different.</p>
             <div class="go"><a class="start" href="reading.html?test=full&mode=test">Real test (timed) →</a><a class="start alt" href="reading.html?test=full">Learn as you go →</a><a class="start alt" href="past.html">Past tests</a></div>

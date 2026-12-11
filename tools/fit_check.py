@@ -31,4 +31,32 @@ for c,q in qs: by[q.get('standard') or lessons[c]['standard']][q['difficulty']]+
 check('every skill has easy, medium and hard questions (the steps need all three)', [f"{k} missing {','.join(d for d in ('easy','medium','hard') if not v[d])}" for k,v in sorted(by.items()) if not all(v[d] for d in ('easy','medium','hard'))], 12)
 area=collections.Counter((q.get('standard') or lessons[c]['standard']).split('.')[2] for c,q in qs)
 print('NOTE questions by area:', dict(area), '| with a picture:', sum(1 for _,q in qs if q.get('figure')))
+# Questions answered on a graph or number line (js/graphtool.js). The drawn answer and the
+# lettered answer must be the same answer, because other pages still use the letters.
+def _g_ok(q):
+    it=q['interact']; k=it.get('kind'); a=it.get('answer'); b=it.get('base') or {}
+    num=lambda v: isinstance(v,(int,float)) and not isinstance(v,bool)
+    if k=='xy': return isinstance(a,list) and len(a)==2 and all(map(num,a)) and bool(q.get('figure'))
+    if k in ('plot','line'):
+        if not all(num(b.get(x)) for x in ('xmin','xmax','ymin','ymax')): return False
+        if not (isinstance(a,list) and a and all(isinstance(p,list) and len(p)==2 and all(float(v).is_integer() for v in p) and b['xmin']<=p[0]<=b['xmax'] and b['ymin']<=p[1]<=b['ymax'] for p in a)): return False
+        if k=='line' and (len(a)!=2 or a[0]==a[1]): return False
+        return not any([p.get('x'),p.get('y')] in a for p in b.get('points',[])) or k=='line'   # the picture must not show the answer
+    if k=='nl':
+        st=b.get('step',1)
+        return num(b.get('min')) and num(b.get('max')) and isinstance(a,list) and a and all(num(v) and b['min']<=v<=b['max'] and abs((v-b['min'])/st-round((v-b['min'])/st))<1e-9 for v in a) and not any(p.get('at') in a for p in b.get('points',[]))
+    if k=='ineq': return num(b.get('min')) and num(b.get('max')) and isinstance(a,dict) and num(a.get('from')) and a.get('dir') in ('left','right') and isinstance(a.get('open'),bool)
+    return False
+def _g_words(q):
+    it=q['interact']; a=it['answer']; M=lambda n: (str(int(n)) if float(n).is_integer() else str(n)).replace('-','−')
+    right=q['choices'][q['correctAnswer']]
+    if it['kind'] in ('plot','xy','line'):
+        pts=[a] if it['kind']=='xy' else a
+        return all(f"({M(p[0])}, {M(p[1])})" in right for p in pts)
+    if it['kind']=='nl': return all(M(v)==right for v in a)
+    return True
+gq=[q for _,q in qs if q.get('interact')]
+check('every graph question can be answered and checked by the graph tool', [q['id'] for q in gq if not _g_ok(q)])
+check('every graph question has the same answer drawn as lettered', [q['id'] for q in gq if _g_ok(q) and not _g_words(q)])
+print('NOTE questions answered on a graph or number line:', len(gq), dict(collections.Counter(q['interact']['kind'] for q in gq)))
 sys.exit(1 if bad else 0)

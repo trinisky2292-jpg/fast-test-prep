@@ -30,6 +30,7 @@
 <script src="js/stats.js"></script>
 <script src="js/speak.js"></script>
 <script src="js/celebrate.js"></script>
+<script src="js/fastscore.js"></script>
 <script src="js/readingtest.js"></script>
 <script>
 (() => {
@@ -47,7 +48,7 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
   let set = null, qs = [], st = [], idx = 0, strikeOn = false, zoom = 1, finished = false;
-  let curPassage = 0, proof = null, savedNote = ''; // proof = {passage, para, phrases[]}
+  let curPassage = 0, proof = null, savedNote = '', levelEst = null; // proof = {passage, para, phrases[]}
 
   $('modepill').textContent = MODE === 'test' ? 'Real test' : 'Learn as you go';
   $('modepill').classList.toggle('test', MODE === 'test');
@@ -224,12 +225,13 @@
         <div class="yours">Your answer: ${yourLines(q, s).map(esc).join('<br>')}</div>${helpHtml(q, false, i)}</div>`;
     }).join('');
     $('main').className = 'split';
-    $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score">${FastCelebrate.html(right, qs.length)}<p style="font-size:.85em">${savedNote}</p></div>
+    $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score">${FastCelebrate.html(right, qs.length, { level: levelEst ? levelEst.level : 0 })}<p style="font-size:.85em">${savedNote}</p></div>${levelEst ? FastScore.html(levelEst) : ''}
       ${FULL ? fullSummary() : ''}
       <div class="actions" style="justify-content:center"><button class="btn green" id="again">${FULL ? 'Take another test' : 'Try this passage again'}</button><a class="btn ghost" href="ela.html" style="text-decoration:none">${FULL ? 'Back to reading' : 'Pick a new passage'}</a></div>
       <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}<div id="mini"></div></div>`;
     window.FastStats && FastStats.mini('reading', $('mini'));
     window._celebrated = FastCelebrate.celebrate(right, qs.length, FastSpeak.on());
+    if (levelEst && !levelEst.said && FastSpeak.on()) { levelEst.said = true; try { FastSpeak.say(FastScore.spoken(levelEst)); } catch (e) {} }
     renderBar();
   }
 
@@ -266,6 +268,8 @@
     // The same test open in two tabs is scored once.
     if (FULL && store.get(DONE).t === startedAt) { savedNote = 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>'; store.del(PROG); render(); window.scrollTo(0, 0); return; }
     if (FULL) store.set(DONE, { t: startedAt });
+    // A full reading test in the state's mix gives an estimated state score and level (our estimate, not the state's).
+    levelEst = null; if (FULL && window.FastScore && qs.length) { try { levelEst = FastScore.record(Math.round(100 * st.filter(s => s.correct).length / qs.length), 'reading6'); } catch (e) { levelEst = null; } }
     const saved = window.FastSave && FastSave.save('reading', qs.map((q, i) => ({ questionId: q.id, selected: yourLines(q, st[i]).join(' | '), correct: answerLines(q).join(' | '), isCorrect: !!st[i].correct, standard: q.standard, questionText: q.question })));
     savedNote = saved ? 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>' : 'Your score could not be saved on this device.';
     if (FULL) {
@@ -296,7 +300,7 @@
       qs = made.questions; startedAt = now; endAt = now + T.MINUTES * 60000; idx = 0;
       st = qs.map(q => ({ picks: parts(q).map(p => isMulti(p) ? [] : null), rows: [], checked: false, correct: null, flag: false, struck: new Set() }));
     }
-    finished = false; timeUp = false; warned = false; proof = null; savedNote = '';
+    finished = false; timeUp = false; warned = false; proof = null; savedNote = ''; levelEst = null;
     document.title = 'Reading Practice Test — FAST Reading Practice';
     goPassage();
     // The clock ran out while the page was closed: score what was answered.

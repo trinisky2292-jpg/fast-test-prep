@@ -1015,6 +1015,102 @@
           "So the answer is: They are the same distance from zero."
         ],
         "check": "Check: try 5 and -5, and 12 and -12. Each pair is the same distance from zero."
+      },
+      {
+        "id": "2-1-q41",
+        "section": "math",
+        "question": "Plot −4 on the number line.",
+        "choices": {
+          "A": "4",
+          "B": "−5",
+          "C": "−4",
+          "D": "−3"
+        },
+        "correctAnswer": "C",
+        "explanation": "Negative numbers are to the left of 0. −4 is 4 units to the left of 0.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "easy",
+        "steps": [
+          "Find 0 on the number line.",
+          "−4 is negative, so count 4 units to the left of 0.",
+          "Place the point at −4."
+        ],
+        "check": "Check: your point is 4 tick marks to the left of 0.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": [
+            -4
+          ]
+        }
+      },
+      {
+        "id": "2-1-q42",
+        "section": "math",
+        "question": "A diver is 7 feet below the surface of the water. The surface is 0. Plot the integer that shows the diver's position.",
+        "choices": {
+          "A": "−7",
+          "B": "7",
+          "C": "−8",
+          "D": "0"
+        },
+        "correctAnswer": "A",
+        "explanation": "Below the surface is negative. 7 feet below is −7, which is 7 units to the left of 0.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Below the surface means a negative number: −7.",
+          "Count 7 units to the left of 0.",
+          "Place the point at −7."
+        ],
+        "check": "Check: your point is 7 tick marks to the left of 0.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": [
+            -7
+          ]
+        }
+      },
+      {
+        "id": "2-1-q43",
+        "section": "math",
+        "question": "Plot 8 on the number line.",
+        "choices": {
+          "A": "−8",
+          "B": "7",
+          "C": "9",
+          "D": "8"
+        },
+        "correctAnswer": "D",
+        "explanation": "Positive numbers are to the right of 0. 8 is 8 units to the right of 0.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "easy",
+        "steps": [
+          "Find 0 on the number line.",
+          "8 is positive, so count 8 units to the right of 0.",
+          "Place the point at 8."
+        ],
+        "check": "Check: your point is 8 tick marks to the right of 0.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": [
+            8
+          ]
+        }
       }
     ]
   },
@@ -2341,6 +2437,168 @@
           "A": "Ignored the 0 in 20 and used 3 out of 10. But 3/20 = 0.15.",
           "C": "Moved the decimal point the wrong way. 0.15 is 15%, not 1.5%.",
           "D": "Turned the bottom number, 20, into a percent. 3/20 is 3 out of 20, which is 15%."
+        }
+      },
+      {
+        "id": "2-2-q53",
+        "section": "math",
+        "question": "Plot −1.5 on the number line. Each tick mark is one half.",
+        "choices": {
+          "A": "1.5",
+          "B": "−1.5",
+          "C": "−2.5",
+          "D": "−0.5"
+        },
+        "correctAnswer": "B",
+        "explanation": "−1.5 is halfway between −1 and −2, to the left of 0.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Each tick mark is 0.5.",
+          "−1.5 is negative, so go left from 0: −0.5, −1, −1.5.",
+          "Place the point at −1.5, halfway between −1 and −2."
+        ],
+        "check": "Check: your point is 3 tick marks to the left of 0, and 3 halves is 1.5.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -3,
+            "max": 3,
+            "step": 0.5
+          },
+          "answer": [
+            -1.5
+          ]
+        }
+      },
+      {
+        "id": "2-2-q54",
+        "section": "math",
+        "question": "Plot 2 1/2 on the number line. Each tick mark is one half.",
+        "choices": {
+          "A": "−2.5",
+          "B": "2",
+          "C": "1.5",
+          "D": "2.5"
+        },
+        "correctAnswer": "D",
+        "explanation": "2 1/2 is halfway between 2 and 3, to the right of 0.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Each tick mark is one half.",
+          "Go right from 0 to 2, then one more half.",
+          "Place the point at 2 1/2, halfway between 2 and 3."
+        ],
+        "check": "Check: your point is 5 tick marks to the right of 0, and 5 halves is 2 1/2.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -3,
+            "max": 3,
+            "step": 0.5
+          },
+          "answer": [
+            2.5
+          ],
+          "label": "A point at 2 1/2"
+        }
+      },
+      {
+        "id": "2-2-q55",
+        "section": "math",
+        "question": "Plot −3/4 on the number line. Each tick mark is one fourth.",
+        "choices": {
+          "A": "−0.75",
+          "B": "0.75",
+          "C": "−1.25",
+          "D": "−0.25"
+        },
+        "correctAnswer": "A",
+        "explanation": "−3/4 is 3 fourths to the left of 0, between −1 and 0.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Each tick mark is one fourth.",
+          "−3/4 is negative, so count 3 tick marks to the left of 0.",
+          "Place the point at −3/4."
+        ],
+        "check": "Check: your point is one tick mark to the right of −1.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -2,
+            "max": 2,
+            "step": 0.25
+          },
+          "answer": [
+            -0.75
+          ],
+          "label": "A point at −3/4"
+        }
+      },
+      {
+        "id": "2-2-q56",
+        "section": "math",
+        "question": "Plot 1.25 on the number line. Each tick mark is 0.25.",
+        "choices": {
+          "A": "−1.25",
+          "B": "1.5",
+          "C": "1.25",
+          "D": "0.25"
+        },
+        "correctAnswer": "C",
+        "explanation": "1.25 is one tick mark to the right of 1.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Each tick mark is 0.25.",
+          "Go right from 0 to 1, then one more tick mark: 1.25.",
+          "Place the point at 1.25."
+        ],
+        "check": "Check: your point is 5 tick marks to the right of 0, and 5 × 0.25 = 1.25.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -2,
+            "max": 2,
+            "step": 0.25
+          },
+          "answer": [
+            1.25
+          ]
+        }
+      },
+      {
+        "id": "2-2-q57",
+        "section": "math",
+        "question": "Plot the number that is halfway between −2 and −1 on the number line. Each tick mark is one half.",
+        "choices": {
+          "A": "−0.5",
+          "B": "−1.5",
+          "C": "1.5",
+          "D": "−2.5"
+        },
+        "correctAnswer": "B",
+        "explanation": "Halfway between −2 and −1 is −1.5.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "−2 and −1 are 1 unit apart.",
+          "Half of 1 is 0.5. Start at −2 and move 0.5 to the right: −1.5.",
+          "Place the point at −1.5."
+        ],
+        "check": "Check: −1.5 is 0.5 from −2 and 0.5 from −1.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -3,
+            "max": 3,
+            "step": 0.5
+          },
+          "answer": [
+            -1.5
+          ]
         }
       }
     ]
@@ -10326,6 +10584,102 @@
           "A": "20 is what she owed before. Her balance is now 0, not 20.",
           "B": "That was her old balance. A balance of 0 means she owes nothing.",
           "C": "0 is to the right of -20, so she owes less now, not more."
+        }
+      },
+      {
+        "id": "2-9-q41",
+        "section": "math",
+        "question": "Plot the opposite of 6 on the number line.",
+        "choices": {
+          "A": "6",
+          "B": "0",
+          "C": "−5",
+          "D": "−6"
+        },
+        "correctAnswer": "D",
+        "explanation": "Opposites are the same distance from 0 on opposite sides. The opposite of 6 is −6.",
+        "standard": "MA.6.NSO.1.2",
+        "difficulty": "easy",
+        "steps": [
+          "6 is 6 units to the right of 0.",
+          "Its opposite is 6 units to the left of 0: −6.",
+          "Place the point at −6."
+        ],
+        "check": "Check: 6 and −6 are both 6 units from 0.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": [
+            -6
+          ]
+        }
+      },
+      {
+        "id": "2-9-q42",
+        "section": "math",
+        "question": "Plot the opposite of −2.5 on the number line. Each tick mark is one half.",
+        "choices": {
+          "A": "2.5",
+          "B": "−2.5",
+          "C": "2",
+          "D": "0.5"
+        },
+        "correctAnswer": "A",
+        "explanation": "Opposites are the same distance from 0 on opposite sides. The opposite of −2.5 is 2.5.",
+        "standard": "MA.6.NSO.1.2",
+        "difficulty": "medium",
+        "steps": [
+          "−2.5 is 2.5 units to the left of 0.",
+          "Its opposite is 2.5 units to the right of 0: 2.5.",
+          "Place the point at 2.5."
+        ],
+        "check": "Check: −2.5 and 2.5 are both 2.5 units from 0.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -3,
+            "max": 3,
+            "step": 0.5
+          },
+          "answer": [
+            2.5
+          ]
+        }
+      },
+      {
+        "id": "2-9-q43",
+        "section": "math",
+        "question": "Plot the opposite of the opposite of −3 on the number line.",
+        "choices": {
+          "A": "3",
+          "B": "0",
+          "C": "−3",
+          "D": "−6"
+        },
+        "correctAnswer": "C",
+        "explanation": "The opposite of −3 is 3. The opposite of 3 is −3. Taking the opposite twice brings you back to the starting number.",
+        "standard": "MA.6.NSO.1.2",
+        "difficulty": "hard",
+        "steps": [
+          "The opposite of −3 is 3.",
+          "The opposite of 3 is −3.",
+          "Place the point at −3."
+        ],
+        "check": "Check: the opposite of the opposite of a number is the number itself.",
+        "interact": {
+          "kind": "nl",
+          "base": {
+            "min": -10,
+            "max": 10,
+            "step": 1
+          },
+          "answer": [
+            -3
+          ]
         }
       }
     ]
