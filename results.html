@@ -274,6 +274,7 @@
         }
     </style>
     <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/stats.css">
 </head>
 <body>
     <div class="results-container">
@@ -308,6 +309,8 @@
         </div>
     </div>
 
+    <div id="mini" class="st-scope" style="max-width:640px;margin:0 auto 30px;padding:0 14px"></div>
+    <script src="js/stats.js"></script>
     <script>
     (function() {
         // Helper to get URL parameter
@@ -327,6 +330,7 @@
         // Load session data from localStorage
         const sessionKey = `fast-session-${sessionId}`;
         const sessionData = JSON.parse(localStorage.getItem(sessionKey));
+        (function () { var s = sessionData && String(sessionData.section || '').replace('ai-', ''); if (window.FastStats && (s === 'math' || s === 'reading')) FastStats.mini(s, document.getElementById('mini')); })();
 
         // If no session data, redirect to home
         if (!sessionData) {
