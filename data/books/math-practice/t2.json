@@ -1755,27 +1755,26 @@
       {
         "id": "2-2-q32",
         "section": "math",
-        "question": "Order from least to greatest: -0.5, -3/4, -0.1",
+        "question": "Order from least to greatest: -1/6, -5/6, -1/2",
         "choices": {
-          "A": "-3/4, -0.5, -0.1",
-          "B": "-0.1, -0.5, -3/4",
-          "C": "-0.5, -3/4, -0.1",
-          "D": "-0.1, -3/4, -0.5"
+          "A": "-5/6, -1/2, -1/6",
+          "B": "-1/6, -1/2, -5/6",
+          "C": "-1/2, -5/6, -1/6",
+          "D": "-1/6, -5/6, -1/2"
         },
         "correctAnswer": "A",
-        "explanation": "-3/4 = -0.75. Least to greatest: -0.75, -0.5, -0.1.",
+        "explanation": "In sixths, -1/2 = -3/6. Least to greatest: -5/6, -3/6, -1/6, which is -5/6, -1/2, -1/6.",
         "standard": "MA.6.NSO.1.1",
         "difficulty": "hard",
         "steps": [
-          "Write each number as a decimal: -0.5, -0.75, -0.1.",
-          "On the number line, numbers farther right are greater. Negative numbers are left of 0.",
-          "Order least to greatest: -0.75, -0.5, -0.1, which is -3/4, -1/2, -1/10.",
-          "So the answer is -3/4, -0.5, -0.1."
+          "Write every number with the same denominator, 6: -1/6, -5/6 and -1/2 = -3/6.",
+          "Numbers farther left are less. For negatives, the bigger size is farther left.",
+          "Least to greatest: -5/6, -3/6, -1/6.",
+          "So the order is -5/6, -1/2, -1/6."
         ],
-        "check": "Check: each number is to the right of the one before it.",
+        "check": "Check: add 5/6 to each number. You get 0, 2/6 and 4/6, which go up each time.",
         "mistakes": {
-          "B": "This order goes from greatest to least. The question asks for least to greatest.",
-          "C": "This is just the order the numbers were given in. They still need to be put in order."
+          "B": "Put the numbers in order by size and ignored the negative signs. With negatives, the biggest size is farthest to the left."
         }
       },
       {
@@ -1969,6 +1968,318 @@
         "check": "Check: -2 < -5/4 < -1.",
         "mistakes": {
           "B": "This ignores the negative sign. 5/4 is between 1 and 2, but -5/4 is on the LEFT side of zero."
+        }
+      },
+      {
+        "id": "2-2-q41",
+        "section": "math",
+        "question": "Which statement is true?",
+        "choices": {
+          "A": "1/4 = 0.4",
+          "B": "7/10 = 0.07",
+          "C": "3/5 < 0.65",
+          "D": "3/5 > 0.65"
+        },
+        "correctAnswer": "C",
+        "explanation": "3/5 = 0.60, and 0.60 is less than 0.65.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Write 3/5 as a decimal: 3 ÷ 5 = 0.6, which is 0.60.",
+          "Line up the places: 0.60 and 0.65.",
+          "60 hundredths is less than 65 hundredths.",
+          "So 3/5 < 0.65 is true."
+        ],
+        "check": "Check: change 0.65 to a fraction, 65/100. Then 3/5 = 60/100, and 60/100 is less than 65/100.",
+        "mistakes": {
+          "A": "Read 1/4 as 0.4. One-fourth is 0.25, not 0.4.",
+          "B": "7/10 is seven tenths, which is 0.7. The 0.07 puts the 7 in the hundredths place."
+        }
+      },
+      {
+        "id": "2-2-q42",
+        "section": "math",
+        "question": "Order from least to greatest: 40%, 1/4, 0.3",
+        "choices": {
+          "A": "1/4, 0.3, 40%",
+          "B": "40%, 0.3, 1/4",
+          "C": "0.3, 1/4, 40%",
+          "D": "40%, 1/4, 0.3"
+        },
+        "correctAnswer": "A",
+        "explanation": "As decimals the numbers are 0.40, 0.25 and 0.30. Least to greatest: 0.25, 0.30, 0.40, which is 1/4, 0.3, 40%.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "Write every number as a decimal: 40% = 0.40, 1/4 = 0.25 and 0.3 = 0.30.",
+          "Compare in hundredths: 25, 30 and 40.",
+          "Least to greatest: 0.25, 0.30, 0.40.",
+          "So the order is 1/4, 0.3, 40%."
+        ],
+        "check": "Check: 25, 30 and 40 hundredths go up each time, so each number sits to the right of the one before it.",
+        "mistakes": {
+          "B": "This goes from greatest to least. The question asks for least to greatest.",
+          "C": "Read 1/4 as 0.4, so it landed after 0.3. One-fourth is 0.25, which is less than 0.3.",
+          "D": "Read 40% as 0.04, which is the smallest. 40% is 0.40."
+        }
+      },
+      {
+        "id": "2-2-q43",
+        "section": "math",
+        "question": "Which fraction is equal to 35%?",
+        "choices": {
+          "A": "35/10",
+          "B": "3/5",
+          "C": "1/35",
+          "D": "7/20"
+        },
+        "correctAnswer": "D",
+        "explanation": "35% = 35/100. Dividing the top and bottom by 5 gives 7/20.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Percent means out of 100, so 35% = 35/100.",
+          "Both 35 and 100 can be divided by 5.",
+          "35 ÷ 5 = 7 and 100 ÷ 5 = 20.",
+          "So 35% is equal to 7/20."
+        ],
+        "check": "Check: 7 ÷ 20 = 0.35, and 0.35 is 35%.",
+        "mistakes": {
+          "A": "Put 35 over 10. A percent is out of 100, not out of 10.",
+          "B": "Used the digits 3 and 5 as the top and bottom. 35% means 35 out of 100."
+        }
+      },
+      {
+        "id": "2-2-q44",
+        "section": "math",
+        "question": "A laptop battery is at 70%. A tablet battery is at 3/4. A phone battery is at 0.65. Which device has the MOST charge?",
+        "choices": {
+          "A": "The laptop",
+          "B": "The tablet",
+          "C": "The phone",
+          "D": "They all have the same charge"
+        },
+        "correctAnswer": "B",
+        "explanation": "As decimals the charges are 0.70, 0.75 and 0.65. The greatest is 0.75, which is the tablet.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "Write each charge as a decimal: 70% = 0.70, 3/4 = 0.75 and 0.65.",
+          "Compare in hundredths: 70, 75 and 65.",
+          "75 is the greatest, and it belongs to the tablet.",
+          "So the tablet has the most charge."
+        ],
+        "check": "Check: 3/4 = 75/100. Both 70/100 and 65/100 are less than 75/100.",
+        "mistakes": {
+          "A": "Read 3/4 as 0.34, which is less than 70%. Three-fourths is 0.75."
+        }
+      },
+      {
+        "id": "2-2-q45",
+        "section": "math",
+        "question": "Four numbers are 0.5, 3/8, 45% and 2/5. Which list puts them in order from least to greatest?",
+        "choices": {
+          "A": "3/8, 2/5, 45%, 0.5",
+          "B": "2/5, 3/8, 45%, 0.5",
+          "C": "0.5, 45%, 2/5, 3/8",
+          "D": "3/8, 2/5, 0.5, 45%"
+        },
+        "correctAnswer": "A",
+        "explanation": "As decimals: 0.375, 0.4, 0.45, 0.5. That is 3/8, 2/5, 45%, 0.5.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "Write each as a decimal: 0.5, 3/8 = 0.375, 45% = 0.45 and 2/5 = 0.4.",
+          "Compare in thousandths: 0.500, 0.375, 0.450 and 0.400.",
+          "Least to greatest: 0.375, 0.400, 0.450, 0.500.",
+          "So the list is 3/8, 2/5, 45%, 0.5."
+        ],
+        "check": "Check: 3/8 is a little less than 0.4, and 0.4 is less than 0.45, which is less than 0.5. Each step goes up.",
+        "mistakes": {
+          "B": "Compared only the top numbers, 2 and 3. As decimals, 3/8 = 0.375 is less than 2/5 = 0.4.",
+          "C": "This goes from greatest to least. The question asks for least to greatest.",
+          "D": "Compared 0.5 and 45% by their digits, 5 and 45. But 0.5 = 50% is greater than 45%."
+        }
+      },
+      {
+        "id": "2-2-q46",
+        "section": "math",
+        "question": "A fence has 5 equal sections. Joel has painted the first 3 sections. Which decimal shows the part of the fence he painted?",
+        "choices": {
+          "A": "0.3",
+          "B": "0.35",
+          "C": "0.6",
+          "D": "3.5"
+        },
+        "correctAnswer": "C",
+        "explanation": "3 of 5 sections is 3/5, and 3 ÷ 5 = 0.6.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "He painted 3 of the 5 equal sections, which is the fraction 3/5.",
+          "A fraction is the top divided by the bottom: 3 ÷ 5.",
+          "3 ÷ 5 = 0.6.",
+          "So Joel painted 0.6 of the fence."
+        ],
+        "check": "Check: 0.6 = 6/10. Divide the top and bottom by 2 and you get 3/5.",
+        "mistakes": {
+          "A": "Used the 3 as tenths. He painted 3 of 5 sections, and 3 ÷ 5 = 0.6.",
+          "B": "Joined the 3 and the 5. The part painted is 3 ÷ 5 = 0.6.",
+          "D": "Joined the 3 and the 5 around a decimal point. 3/5 is less than 1, so it can't be 3.5."
+        }
+      },
+      {
+        "id": "2-2-q47",
+        "section": "math",
+        "question": "One recipe uses 0.75 cup of milk. A second recipe uses 7/8 cup of milk. Which recipe uses more milk?",
+        "choices": {
+          "A": "The recipe with 0.75 cup",
+          "B": "The recipe with 7/8 cup",
+          "C": "They use the same amount",
+          "D": "You cannot compare a fraction with a decimal"
+        },
+        "correctAnswer": "B",
+        "explanation": "7/8 = 0.875, which is more than 0.75.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Write 7/8 as a decimal: 7 ÷ 8 = 0.875.",
+          "Compare 0.875 with 0.75, which is 0.750.",
+          "875 thousandths is more than 750 thousandths.",
+          "So the recipe with 7/8 cup uses more milk."
+        ],
+        "check": "Check: change 0.75 to a fraction, 3/4 = 6/8. Then 7/8 is more than 6/8.",
+        "mistakes": {
+          "A": "Compared 75 with 8 and thought 75 was bigger. As a decimal, 7/8 = 0.875, which is more than 0.75.",
+          "D": "You can. Write both in the same form, as decimals or as fractions, and then compare."
+        }
+      },
+      {
+        "id": "2-2-q48",
+        "section": "math",
+        "question": "Which number is the greatest?",
+        "choices": {
+          "A": "0.7",
+          "B": "72%",
+          "C": "2/3",
+          "D": "3/4"
+        },
+        "correctAnswer": "D",
+        "explanation": "As decimals the numbers are 0.7, 0.72, about 0.67 and 0.75. The greatest is 0.75, which is 3/4.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "Write each as a decimal: 0.7, 72% = 0.72, 2/3 is about 0.67 and 3/4 = 0.75.",
+          "Compare: 0.67, 0.70, 0.72 and 0.75.",
+          "0.75 is the greatest.",
+          "So the greatest number is 3/4."
+        ],
+        "check": "Check: 3/4 = 75/100. The others are 70/100, 72/100 and about 67/100, which are all less than 75/100.",
+        "mistakes": {
+          "B": "Read 3/4 as 0.34, so 72% looked greatest. Three-fourths is 0.75."
+        }
+      },
+      {
+        "id": "2-2-q49",
+        "section": "math",
+        "question": "Store A has 25% of its shirts on sale. Store B has 1/5 of its shirts on sale. Store C has 0.3 of its shirts on sale. Which store has the GREATEST part of its shirts on sale?",
+        "choices": {
+          "A": "Store A",
+          "B": "Store B",
+          "C": "All three stores have the same part",
+          "D": "Store C"
+        },
+        "correctAnswer": "D",
+        "explanation": "The shares are 25%, 20% and 30%. The greatest is 30%, which is Store C.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "Write each as a percent: 25%, 1/5 = 20% and 0.3 = 30%.",
+          "Compare 25, 20 and 30.",
+          "30 is the greatest, and it belongs to Store C.",
+          "So Store C has the greatest part on sale."
+        ],
+        "check": "Check: write all three as decimals: 0.25, 0.20 and 0.30. The greatest is 0.30, which is 0.3.",
+        "mistakes": {
+          "A": "Compared 25 with 3 and thought 25 was greater. But 0.3 = 30%, which is more than 25%."
+        }
+      },
+      {
+        "id": "2-2-q50",
+        "section": "math",
+        "question": "What percent is the same as 0.06?",
+        "choices": {
+          "A": "6%",
+          "B": "60%",
+          "C": "0.06%",
+          "D": "600%"
+        },
+        "correctAnswer": "A",
+        "explanation": "0.06 is 6 hundredths, which is 6 out of 100, or 6%.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "medium",
+        "steps": [
+          "Percent means out of 100.",
+          "0.06 is 6 hundredths, which is 6/100.",
+          "6 out of 100 is 6%.",
+          "So 0.06 is the same as 6%."
+        ],
+        "check": "Check: 6% means 6 out of 100, and 6 ÷ 100 = 0.06.",
+        "mistakes": {
+          "B": "Read 0.06 as 0.6. Six hundredths is 6%, not 60%.",
+          "C": "Put a percent sign after 0.06 without moving the decimal point. 0.06 = 6/100 = 6%."
+        }
+      },
+      {
+        "id": "2-2-q51",
+        "section": "math",
+        "question": "Which number is between 3/10 and 0.5 on a number line?",
+        "choices": {
+          "A": "0.25",
+          "B": "0.55",
+          "C": "40%",
+          "D": "1/10"
+        },
+        "correctAnswer": "C",
+        "explanation": "3/10 = 0.30 and 40% = 0.40, and 0.30 < 0.40 < 0.50.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "Write 3/10 as a decimal: 0.3. The two ends are 0.30 and 0.50.",
+          "A number between them is greater than 0.30 and less than 0.50.",
+          "40% = 0.40, and 0.30 is less than 0.40, which is less than 0.50.",
+          "So 40% is between 3/10 and 0.5."
+        ],
+        "check": "Check: on a number line marked in tenths, 0.3 and 0.5 have 0.4 between them, and 0.4 = 40%.",
+        "mistakes": {
+          "A": "Thought 0.25 is greater than 0.3 because 25 is greater than 3. But 0.25 is less than 0.30."
+        }
+      },
+      {
+        "id": "2-2-q52",
+        "section": "math",
+        "question": "Which pair of numbers is equal?",
+        "choices": {
+          "A": "3/20 and 0.3",
+          "B": "3/20 and 15%",
+          "C": "3/20 and 1.5%",
+          "D": "3/20 and 20%"
+        },
+        "correctAnswer": "B",
+        "explanation": "3 ÷ 20 = 0.15, and 0.15 = 15%.",
+        "standard": "MA.6.NSO.1.1",
+        "difficulty": "hard",
+        "steps": [
+          "Write 3/20 as a decimal: 3 ÷ 20 = 0.15.",
+          "0.15 is 15 hundredths, which is 15/100 or 15%.",
+          "So 3/20 matches 15%.",
+          "The equal pair is 3/20 and 15%."
+        ],
+        "check": "Check: 15% = 15/100. Divide the top and bottom by 5 and you get 3/20.",
+        "mistakes": {
+          "A": "Ignored the 0 in 20 and used 3 out of 10. But 3/20 = 0.15.",
+          "C": "Moved the decimal point the wrong way. 0.15 is 15%, not 1.5%.",
+          "D": "Turned the bottom number, 20, into a percent. 3/20 is 3 out of 20, which is 15%."
         }
       }
     ]
@@ -2960,6 +3271,313 @@
         "check": "Check: -18 is 18 steps from zero and 11 is 11 steps from zero.",
         "mistakes": {
           "B": "11 is the greater number, but absolute value measures distance from zero, and 18 is a longer distance than 11."
+        }
+      },
+      {
+        "id": "2-3-q41",
+        "section": "math",
+        "question": "A scuba diver is at -2.5 meters. How far is the diver from the surface, which is at 0?",
+        "choices": {
+          "A": "-2.5 meters",
+          "B": "2.5 meters",
+          "C": "0.25 meters",
+          "D": "5 meters"
+        },
+        "correctAnswer": "B",
+        "explanation": "The distance from 0 to -2.5 is |-2.5| = 2.5 meters.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "The surface is 0, and the diver is at -2.5.",
+          "Absolute value is the distance from zero: |-2.5| = 2.5.",
+          "So the diver is 2.5 meters from the surface."
+        ],
+        "check": "Check: start at -2.5 and go up 2.5 meters. You land on 0.",
+        "mistakes": {
+          "A": "Kept the negative sign. A distance is never negative.",
+          "C": "Moved the decimal point. The distance is 2.5, not 0.25."
+        }
+      },
+      {
+        "id": "2-3-q42",
+        "section": "math",
+        "question": "A point on a horizontal number line is at -4.5. Its mirror image across 0 is at which number?",
+        "choices": {
+          "A": "-4.5",
+          "B": "0",
+          "C": "9",
+          "D": "4.5"
+        },
+        "correctAnswer": "D",
+        "explanation": "The mirror image of -4.5 is the number the same distance from 0 on the other side, 4.5.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "A mirror image is the same distance from 0, on the other side.",
+          "|-4.5| = 4.5, so the point is 4.5 from zero.",
+          "The other side of 0 from -4.5 is the positive side.",
+          "So the mirror image is at 4.5."
+        ],
+        "check": "Check: -4.5 and 4.5 are each 4.5 steps from 0, one to the left and one to the right.",
+        "mistakes": {
+          "A": "That is the same point. A mirror image across 0 is on the other side.",
+          "C": "Added the two distances, 4.5 + 4.5. The question asks for the position, not the total."
+        }
+      },
+      {
+        "id": "2-3-q43",
+        "section": "math",
+        "question": "On a number line, point M is at 2 3/4 and point N is at -2 3/4. Which statement is true?",
+        "choices": {
+          "A": "Both points are 2 3/4 units from zero.",
+          "B": "Point N is closer to zero than point M.",
+          "C": "Point M is 2 3/4 units from zero and point N is -2 3/4 units from zero.",
+          "D": "Point N is farther from zero than point M."
+        },
+        "correctAnswer": "A",
+        "explanation": "|2 3/4| = 2 3/4 and |-2 3/4| = 2 3/4, so the points are the same distance from zero.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Distance from zero is the absolute value.",
+          "|2 3/4| = 2 3/4.",
+          "|-2 3/4| = 2 3/4.",
+          "So both points are 2 3/4 units from zero."
+        ],
+        "check": "Check: point N is the mirror image of point M across zero, so the two points must be the same distance from zero.",
+        "mistakes": {
+          "B": "Thought the negative sign means closer. Both points are 2 3/4 units away.",
+          "C": "A distance can't be negative. Point N is 2 3/4 units from zero."
+        }
+      },
+      {
+        "id": "2-3-q44",
+        "section": "math",
+        "question": "Marco's bank account shows -$8.40. What does |-8.40| = 8.40 tell you?",
+        "choices": {
+          "A": "He has $8.40 to spend.",
+          "B": "His balance is -$8.40 away from $0.",
+          "C": "His balance is $8.40 away from $0.",
+          "D": "He owes $16.80."
+        },
+        "correctAnswer": "C",
+        "explanation": "Absolute value is distance from zero, so |-8.40| = 8.40 means the balance is $8.40 away from $0.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "The account shows -8.40, which is below $0.",
+          "|-8.40| = 8.40 is the distance from zero.",
+          "So his balance is $8.40 away from $0."
+        ],
+        "check": "Check: start at -8.40 and add 8.40. You land on 0, so the balance is 8.40 away from zero.",
+        "mistakes": {
+          "A": "Read the absolute value as money he has. The account is below zero, so he owes money.",
+          "B": "A distance can't be negative. The distance is 8.40."
+        }
+      },
+      {
+        "id": "2-3-q45",
+        "section": "math",
+        "question": "Which two readings are the same distance from 0 degrees?",
+        "choices": {
+          "A": "-1.75 degrees and 1.57 degrees",
+          "B": "-1.75 degrees and -0.75 degrees",
+          "C": "1.75 degrees and 7.5 degrees",
+          "D": "-1.75 degrees and 1.75 degrees"
+        },
+        "correctAnswer": "D",
+        "explanation": "|-1.75| = |1.75| = 1.75, so the two readings are the same distance from 0.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Find each distance from 0 with absolute value.",
+          "|-1.75| = 1.75 and |1.75| = 1.75, so these two are the same distance from 0.",
+          "The other pairs have different distances, such as 1.57, 0.75 or 7.5.",
+          "So the pair is -1.75 degrees and 1.75 degrees."
+        ],
+        "check": "Check: -1.75 and 1.75 are mirror images across 0, one on each side.",
+        "mistakes": {
+          "A": "Swapped two digits instead of changing the sign."
+        }
+      },
+      {
+        "id": "2-3-q46",
+        "section": "math",
+        "question": "A trail marker is at 0 on a number line along a path. Rosa walks 2 1/2 miles west, to -2 1/2. Tim walks 2 1/2 miles east, to 2 1/2. Which statement is true?",
+        "choices": {
+          "A": "Rosa is closer to the marker because her number is negative.",
+          "B": "They are the same distance from the marker, 2 1/2 miles.",
+          "C": "Tim is farther from the marker because his number is positive.",
+          "D": "Rosa is -2 1/2 miles from the marker."
+        },
+        "correctAnswer": "B",
+        "explanation": "|-2 1/2| and |2 1/2| are both 2 1/2, so Rosa and Tim are the same distance from the marker.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "The marker is at 0.",
+          "Rosa's distance is |-2 1/2| = 2 1/2 miles.",
+          "Tim's distance is |2 1/2| = 2 1/2 miles.",
+          "So they are the same distance from the marker, 2 1/2 miles."
+        ],
+        "check": "Check: each person walked 2 1/2 miles from the marker, one west and one east.",
+        "mistakes": {
+          "A": "A negative sign doesn't mean closer. Distance is the absolute value.",
+          "C": "A positive sign doesn't mean farther. Distance is the absolute value.",
+          "D": "A distance can't be negative. Rosa is 2 1/2 miles from the marker."
+        }
+      },
+      {
+        "id": "2-3-q47",
+        "section": "math",
+        "question": "A point is to the LEFT of 0, and its absolute value is 3.6. Which number is the point?",
+        "choices": {
+          "A": "3.6",
+          "B": "-0.36",
+          "C": "-3.6",
+          "D": "-36"
+        },
+        "correctAnswer": "C",
+        "explanation": "The point is 3.6 from 0 on the left side, so it is -3.6.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "An absolute value of 3.6 means the point is 3.6 from 0.",
+          "Left of 0 means the number is negative.",
+          "So the number is -3.6."
+        ],
+        "check": "Check: |-3.6| = 3.6, and -3.6 is to the left of 0.",
+        "mistakes": {
+          "A": "That point is to the right of 0. A point to the left of 0 is negative.",
+          "B": "Moved the decimal point. The distance from 0 is 3.6."
+        }
+      },
+      {
+        "id": "2-3-q48",
+        "section": "math",
+        "question": "A pool's water level is -1 1/4 inches compared with its normal level, which is 0. How many inches from normal is the water level?",
+        "choices": {
+          "A": "1 1/4 inches",
+          "B": "-1 1/4 inches",
+          "C": "1/4 inch",
+          "D": "0 inches"
+        },
+        "correctAnswer": "A",
+        "explanation": "|-1 1/4| = 1 1/4, so the water is 1 1/4 inches from normal.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "Normal is 0, and the water level is -1 1/4.",
+          "Distance from zero is the absolute value: |-1 1/4| = 1 1/4.",
+          "So the water level is 1 1/4 inches from normal."
+        ],
+        "check": "Check: from -1 1/4, move up 1 1/4 inches and you reach 0.",
+        "mistakes": {
+          "B": "Kept the negative sign. A distance is never negative.",
+          "C": "Dropped the whole number 1."
+        }
+      },
+      {
+        "id": "2-3-q49",
+        "section": "math",
+        "question": "Which statement correctly describes |-5.2|?",
+        "choices": {
+          "A": "It equals -5.2.",
+          "B": "It is the distance from 0 to -5.2 on a number line, 5.2 units.",
+          "C": "It equals 0.52.",
+          "D": "It is the opposite of 5.2."
+        },
+        "correctAnswer": "B",
+        "explanation": "|-5.2| is the distance from -5.2 to 0, which is 5.2 units.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "Absolute value is the distance from zero on a number line.",
+          "From -5.2 to 0 is 5.2 units.",
+          "So it is the distance from 0 to -5.2 on a number line, 5.2 units."
+        ],
+        "check": "Check: start at -5.2 and take 5.2 steps to the right. You land on 0.",
+        "mistakes": {
+          "A": "The absolute value of a negative number is positive.",
+          "D": "Mixed up absolute value with opposite. The opposite of 5.2 is -5.2, but |-5.2| = 5.2."
+        }
+      },
+      {
+        "id": "2-3-q50",
+        "section": "math",
+        "question": "A weather station reports a temperature that is 1.8 degrees from 0 degrees. Which two readings could it be?",
+        "choices": {
+          "A": "1.8 degrees only",
+          "B": "-1.8 degrees only",
+          "C": "-0.18 degrees or 0.18 degrees",
+          "D": "-1.8 degrees or 1.8 degrees"
+        },
+        "correctAnswer": "D",
+        "explanation": "Both 1.8 and -1.8 are 1.8 away from 0.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "A temperature 1.8 degrees from 0 has an absolute value of 1.8.",
+          "Two numbers have absolute value 1.8: 1.8 and -1.8.",
+          "One is above zero and one is below zero.",
+          "So the readings could be -1.8 degrees or 1.8 degrees."
+        ],
+        "check": "Check: |1.8| = 1.8 and |-1.8| = 1.8.",
+        "mistakes": {
+          "A": "Forgot that a reading on the other side of zero is also 1.8 degrees away.",
+          "B": "Forgot that a reading on the other side of zero is also 1.8 degrees away.",
+          "C": "Moved the decimal point. The distance from 0 is 1.8, not 0.18."
+        }
+      },
+      {
+        "id": "2-3-q51",
+        "section": "math",
+        "question": "On an ocean number line, sea level is 0. A shark is at -8.5 meters. A seabird is at the mirror image of the shark's position across 0. Where is the seabird?",
+        "choices": {
+          "A": "8.5 meters above sea level",
+          "B": "8.5 meters below sea level",
+          "C": "17 meters above sea level",
+          "D": "At sea level, 0 meters"
+        },
+        "correctAnswer": "A",
+        "explanation": "The seabird is 8.5 meters from 0 on the other side, so it is at 8.5 meters above sea level.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "medium",
+        "steps": [
+          "The shark's distance from 0 is |-8.5| = 8.5 meters.",
+          "A mirror image across 0 is the same distance on the other side.",
+          "The other side of sea level from below is above.",
+          "So the seabird is 8.5 meters above sea level."
+        ],
+        "check": "Check: -8.5 and 8.5 are each 8.5 from 0, on opposite sides.",
+        "mistakes": {
+          "B": "That is the shark's spot. The mirror image is on the other side of 0.",
+          "C": "Added the two distances. The mirror image is 8.5 from 0, not 17."
+        }
+      },
+      {
+        "id": "2-3-q52",
+        "section": "math",
+        "question": "Point P is to the LEFT of 0, and its distance from 0 is 7/8. Which number is point P?",
+        "choices": {
+          "A": "7/8",
+          "B": "-8/7",
+          "C": "-7/8",
+          "D": "-1/8"
+        },
+        "correctAnswer": "C",
+        "explanation": "P is 7/8 from 0 on the left side, so P is -7/8.",
+        "standard": "MA.6.NSO.1.3",
+        "difficulty": "hard",
+        "steps": [
+          "A distance of 7/8 means the absolute value is 7/8.",
+          "Left of 0 means negative.",
+          "So point P is -7/8."
+        ],
+        "check": "Check: |-7/8| = 7/8, and -7/8 is to the left of 0.",
+        "mistakes": {
+          "A": "That point is to the right of 0. Left of 0 means negative.",
+          "B": "Flipped the fraction. The distance is 7/8, not 8/7."
         }
       }
     ]
@@ -7141,7 +7759,7 @@
         },
         "correctAnswer": "D",
         "explanation": "Distance uses absolute value: |-60| = 60 feet.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -7165,7 +7783,7 @@
         },
         "correctAnswer": "B",
         "explanation": "The amount owed is the absolute value: |-18| = 18 dollars.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -7259,7 +7877,7 @@
         },
         "correctAnswer": "A",
         "explanation": "Distance is the absolute value: |-85| = 85 meters.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -7381,7 +7999,7 @@
         },
         "correctAnswer": "B",
         "explanation": "Distance uses absolute value: |-35| = 35 feet.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -7405,7 +8023,7 @@
         },
         "correctAnswer": "A",
         "explanation": "The amount owed is the absolute value: |-12| = 12 dollars.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -7429,7 +8047,7 @@
         },
         "correctAnswer": "C",
         "explanation": "Depth is the distance from the surface: |-9| = 9 feet.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -7453,7 +8071,7 @@
         },
         "correctAnswer": "A",
         "explanation": "Distance is the absolute value: |50| = 50 feet.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -7477,7 +8095,7 @@
         },
         "correctAnswer": "B",
         "explanation": "|-28| = 28 gives the distance from the surface: 28 feet.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "|-28| = 28.",
@@ -7499,7 +8117,7 @@
         },
         "correctAnswer": "D",
         "explanation": "Distance below the surface is |-120| = 120 meters.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "easy",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -7684,7 +8302,7 @@
         },
         "correctAnswer": "A",
         "explanation": "Distance is the absolute value: |-32| = 32 feet.",
-        "standard": "MA.6.NSO.1.4",
+        "standard": "MA.6.NSO.1.3",
         "difficulty": "medium",
         "steps": [
           "Distance from 0 is the absolute value, so ignore the sign.",
@@ -8076,6 +8694,214 @@
         "check": "Check: -16 is 16 steps from zero, more than the other distances.",
         "mistakes": {
           "B": "12 is the greatest number, but the question is about distance from 0. |12| = 12 is less than |-16| = 16."
+        }
+      },
+      {
+        "id": "2-8-q41",
+        "section": "math",
+        "question": "A diver is at -45 feet and a kite is at +30 feet. How many feet farther from sea level is the diver than the kite?",
+        "choices": {
+          "A": "15 feet",
+          "B": "75 feet",
+          "C": "45 feet",
+          "D": "-15 feet"
+        },
+        "correctAnswer": "A",
+        "explanation": "The diver is 45 feet from sea level and the kite is 30 feet, so the diver is 45 - 30 = 15 feet farther.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "Find each distance from sea level: |-45| = 45 and |30| = 30.",
+          "'How much farther' means subtract: 45 - 30 = 15.",
+          "So the diver is 15 feet farther from sea level."
+        ],
+        "check": "Check: 30 + 15 = 45.",
+        "mistakes": {
+          "B": "Added the two distances. 'How much farther' asks for the difference.",
+          "C": "Gave only the diver's distance from sea level.",
+          "D": "Subtracted the distances in the wrong order. A difference in distance is not negative here."
+        }
+      },
+      {
+        "id": "2-8-q42",
+        "section": "math",
+        "question": "Priya earned $25 (shown as +25) and spent $18 (shown as -18) at a bracelet sale. Using |25| and |-18|, how many more dollars did she earn than spend?",
+        "choices": {
+          "A": "$43",
+          "B": "$18",
+          "C": "$25",
+          "D": "$7"
+        },
+        "correctAnswer": "D",
+        "explanation": "She earned $25 and spent $18, so she earned 25 - 18 = $7 more.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "|25| = 25 and |-18| = 18.",
+          "'How many more' means subtract: 25 - 18 = 7.",
+          "So she earned $7 more than she spent."
+        ],
+        "check": "Check: 18 + 7 = 25.",
+        "mistakes": {
+          "A": "Added 25 and 18. 'How many more' asks for the difference.",
+          "B": "Gave only the amount spent.",
+          "C": "Gave only the amount earned."
+        }
+      },
+      {
+        "id": "2-8-q43",
+        "section": "math",
+        "question": "Two hikers are in a canyon. Hiker 1 is at -120 feet and Hiker 2 is at -85 feet, measured from the rim (0). How many feet farther from the rim is Hiker 1?",
+        "choices": {
+          "A": "205 feet",
+          "B": "35 feet",
+          "C": "-35 feet",
+          "D": "120 feet"
+        },
+        "correctAnswer": "B",
+        "explanation": "Hiker 1 is 120 feet from the rim and Hiker 2 is 85 feet, so Hiker 1 is 120 - 85 = 35 feet farther.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Find the distances from the rim: |-120| = 120 and |-85| = 85.",
+          "'How much farther' means subtract: 120 - 85 = 35.",
+          "So Hiker 1 is 35 feet farther from the rim."
+        ],
+        "check": "Check: 85 + 35 = 120.",
+        "mistakes": {
+          "A": "Added the two distances. 'How much farther' asks for the difference.",
+          "C": "Kept the sign from subtracting -85 from -120. A difference in distance is not negative here.",
+          "D": "Gave Hiker 1's distance only."
+        }
+      },
+      {
+        "id": "2-8-q44",
+        "section": "math",
+        "question": "A submarine is at -75 feet. A second submarine is twice as far from the surface. How far from the surface is the second submarine?",
+        "choices": {
+          "A": "-150 feet",
+          "B": "75 feet",
+          "C": "150 feet",
+          "D": "77 feet"
+        },
+        "correctAnswer": "C",
+        "explanation": "The first submarine is |-75| = 75 feet away. Twice that is 150 feet.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "|-75| = 75, so the first submarine is 75 feet from the surface.",
+          "Twice as far means multiply by 2: 2 × 75 = 150.",
+          "So the second submarine is 150 feet from the surface."
+        ],
+        "check": "Check: half of 150 is 75, the first submarine's distance.",
+        "mistakes": {
+          "A": "Kept the negative sign. A distance is never negative.",
+          "B": "Gave the first submarine's distance. The second is twice as far.",
+          "D": "Added 2 instead of multiplying by 2."
+        }
+      },
+      {
+        "id": "2-8-q45",
+        "section": "math",
+        "question": "Nora's bank balance changed by -$40 on Monday and by +$25 on Tuesday. What is the total size of the two changes, |-40| + |25|?",
+        "choices": {
+          "A": "$65",
+          "B": "$15",
+          "C": "-$65",
+          "D": "$1,000"
+        },
+        "correctAnswer": "A",
+        "explanation": "|-40| + |25| = 40 + 25 = 65 dollars.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "|-40| = 40 and |25| = 25.",
+          "Add the sizes: 40 + 25 = 65.",
+          "So the total size of the two changes is $65."
+        ],
+        "check": "Check: 65 - 25 = 40, the size of Monday's change.",
+        "mistakes": {
+          "B": "Subtracted the sizes. The question asks for the total, so add.",
+          "C": "Kept the negative sign. The size of a change is never negative.",
+          "D": "Multiplied 40 and 25 instead of adding."
+        }
+      },
+      {
+        "id": "2-8-q46",
+        "section": "math",
+        "question": "Compare |-12| + |5| and |-20| - |4|. Which statement is true?",
+        "choices": {
+          "A": "|-20| - |4| is greater than |-12| + |5|.",
+          "B": "|-12| + |5| is greater than |-20| - |4|.",
+          "C": "The two values are equal.",
+          "D": "You cannot tell without more information."
+        },
+        "correctAnswer": "B",
+        "explanation": "|-12| + |5| = 17 and |-20| - |4| = 16, and 17 > 16.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "|-12| + |5| = 12 + 5 = 17.",
+          "|-20| - |4| = 20 - 4 = 16.",
+          "17 is greater than 16.",
+          "So |-12| + |5| is greater than |-20| - |4|."
+        ],
+        "check": "Check: 16 + 1 = 17, so the first value is 1 more than the second.",
+        "mistakes": {
+          "A": "Compared 20 with 12 and stopped. After the operations, 16 is less than 17."
+        }
+      },
+      {
+        "id": "2-8-q47",
+        "section": "math",
+        "question": "What is the value of 2 × |-9| - 5?",
+        "choices": {
+          "A": "23",
+          "B": "-23",
+          "C": "4",
+          "D": "13"
+        },
+        "correctAnswer": "D",
+        "explanation": "|-9| = 9. Then 2 × 9 = 18 and 18 - 5 = 13.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "hard",
+        "steps": [
+          "Find the absolute value first: |-9| = 9.",
+          "Multiply: 2 × 9 = 18.",
+          "Subtract: 18 - 5 = 13.",
+          "So the value is 13."
+        ],
+        "check": "Check: work it backward. 13 + 5 = 18, and 18 ÷ 2 = 9, which is |-9|.",
+        "mistakes": {
+          "A": "Added 5 instead of subtracting it.",
+          "B": "Used -9 instead of |-9|. 2 × (-9) = -18, and -18 - 5 = -23.",
+          "C": "Did 9 - 5 and forgot to multiply by 2."
+        }
+      },
+      {
+        "id": "2-8-q48",
+        "section": "math",
+        "question": "A lake's level is 7 inches below normal (-7). After a storm it is 4 inches above normal (+4). When was the lake level farther from normal, and by how many inches?",
+        "choices": {
+          "A": "After the storm, by 3 inches",
+          "B": "Before the storm, by 11 inches",
+          "C": "Before the storm, by 3 inches",
+          "D": "After the storm, by 11 inches"
+        },
+        "correctAnswer": "C",
+        "explanation": "Before the storm the lake was 7 inches from normal, and after it was 4 inches, so it was 3 inches farther before.",
+        "standard": "MA.6.NSO.1.4",
+        "difficulty": "medium",
+        "steps": [
+          "The distances from normal are |-7| = 7 and |4| = 4.",
+          "7 is greater than 4, so the lake was farther from normal before the storm.",
+          "The difference is 7 - 4 = 3.",
+          "So it was farther before the storm, by 3 inches."
+        ],
+        "check": "Check: 4 + 3 = 7.",
+        "mistakes": {
+          "A": "Thought +4 is farther because +4 is greater than -7. Distance from normal uses absolute value.",
+          "B": "Added 7 and 4. 'How many inches farther' asks for the difference."
         }
       }
     ]
