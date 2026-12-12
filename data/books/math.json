@@ -97,12 +97,65 @@
           "standard": "MA.6.NSO.1.3",
           "talk": [
             "I am going to explain one thing to you. It is called absolute value.",
-            "Absolute value means how far a number is from zero.",
+            {
+              "text": "Absolute value means how far a number is from zero.",
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ]
+              }
+            },
             "It is a distance. And a distance is never negative.",
-            "Look at this. This is how I would do it. The problem asks, what is the absolute value of negative 8?",
+            {
+              "text": "Look at this. This is how I would do it. The problem asks, what is the absolute value of negative 8?",
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": -8,
+                    "label": "−8"
+                  },
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ]
+              }
+            },
             {
               "example": "|-8| = 8",
-              "say": "The absolute value of negative 8 is 8."
+              "say": "The absolute value of negative 8 is 8.",
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": -8,
+                    "label": "−8"
+                  },
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ],
+                "span": {
+                  "from": -8,
+                  "to": 0,
+                  "label": "8 steps"
+                }
+              }
             },
             "See? Negative 8 is 8 steps away from zero. So the answer is 8.",
             {
@@ -112,16 +165,116 @@
                 "-5",
                 "5"
               ],
-              "right": 1
+              "right": 1,
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": -5,
+                    "label": "−5"
+                  },
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ]
+              }
             },
-            "It is 5. Negative 5 is 5 steps away from zero.",
-            "Now a positive number. What is the absolute value of 3.5?",
+            {
+              "text": "It is 5. Negative 5 is 5 steps away from zero.",
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": -5,
+                    "label": "−5"
+                  },
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ],
+                "span": {
+                  "from": -5,
+                  "to": 0,
+                  "label": "5 steps"
+                }
+              }
+            },
+            {
+              "text": "Now a positive number. What is the absolute value of 3.5?",
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": 3.5,
+                    "label": "3.5"
+                  },
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ]
+              }
+            },
             {
               "example": "|3.5| = 3.5",
-              "say": "The absolute value of 3.5 is 3.5."
+              "say": "The absolute value of 3.5 is 3.5.",
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": 3.5,
+                    "label": "3.5"
+                  },
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ],
+                "span": {
+                  "from": 0,
+                  "to": 3.5,
+                  "label": "3.5 steps"
+                }
+              }
             },
             "See? A positive number stays the same. It is already that far from zero.",
-            "Here is the one that tricks people. Which is greater? The absolute value of negative 6, or the absolute value of 4?",
+            {
+              "text": "Here is the one that tricks people. Which is greater? The absolute value of negative 6, or the absolute value of 4?",
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": -6,
+                    "label": "−6"
+                  },
+                  {
+                    "at": 4,
+                    "label": "4"
+                  },
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ]
+              }
+            },
             "Find each one first. Negative 6 is 6 steps from zero. 4 is 4 steps from zero.",
             {
               "example": "|-6| = 6     |4| = 4     6 > 4",
@@ -135,10 +288,33 @@
                 "|-10|",
                 "|7|"
               ],
-              "right": 0
+              "right": 0,
+              "figure": {
+                "type": "numberline",
+                "min": -10,
+                "max": 10,
+                "step": 1,
+                "points": [
+                  {
+                    "at": -10,
+                    "label": "−10"
+                  },
+                  {
+                    "at": 7,
+                    "label": "7"
+                  },
+                  {
+                    "at": 0,
+                    "label": "0"
+                  }
+                ]
+              }
             },
             "The absolute value of negative 10. It is 10 steps from zero, and 10 is more than 7.",
-            "I am going to say the main thing again, because it is so important.",
+            {
+              "text": "I am going to say the main thing again, because it is so important.",
+              "figure": null
+            },
             "Absolute value is the distance from zero. It is never negative.",
             "Now you try. Do the quiz, and I will help you if you get stuck."
           ]

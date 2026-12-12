@@ -69,6 +69,12 @@
         out += '<circle cx="' + r1(a.X(p.at)) + '" cy="62" r="6.5" fill="' + (p.open ? '#fff' : NAVY) + '" stroke="' + NAVY + '" stroke-width="2.5"/>';
         if (p.label) out += text(a.X(p.at), 40, p.label, { bold: true, size: 15, fill: NAVY });
       });
+      // A teaching mark: a bracket over part of the line with words on it, such as "8 steps". Used by the teacher's talk, never on a question.
+      if (f.span && ok(f.span.from) && ok(f.span.to) && f.span.from >= f.min && f.span.to <= f.max) {
+        var sx = a.X(f.span.from), ex = a.X(f.span.to);
+        out += line(sx, 20, ex, 20, '#c2410c', 3) + line(sx, 14, sx, 30, '#c2410c', 3) + line(ex, 14, ex, 30, '#c2410c', 3);
+        if (f.span.label) out += text((sx + ex) / 2, 12, f.span.label, { bold: true, size: 14, fill: '#c2410c' });
+      }
       return bad ? '' : svg(W, 100, out, 'Number line');
     },
 
