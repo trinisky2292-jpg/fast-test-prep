@@ -6,14 +6,14 @@
     <title>FAST Test Prep — Results</title>
     <style>
         :root {
-            --primary: #4CAF50;
-            --secondary: #2196F3;
+            --primary: #2e7d5b;
+            --secondary: #1f3a5f;
             --accent: #FFC107;
-            --background: #F5F5F5;
+            --background: #f3f5f8;
             --text: #212121;
             --light-text: #757575;
             --white: #ffffff;
-            --correct: #4CAF50;
+            --correct: #2e7d5b;
             --incorrect: #F44336;
         }
         * {
@@ -94,7 +94,7 @@
             border: 1px solid var(--correct);
         }
         .encouragement.good {
-            background: #e3f2fd;
+            background: #eaf6f0;
             color: var(--secondary);
             border: 1px solid var(--secondary);
         }
@@ -209,7 +209,7 @@
             margin-top: 0.5rem;
         }
         .question-item {
-            background: #f5f5f5;
+            background: #f3f5f8;
             border-radius: 8px;
             padding: 0.75rem;
             margin-bottom: 0.5rem;
@@ -244,7 +244,7 @@
             color: var(--white);
         }
         .btn-back-home:hover {
-            background: #1976d2;
+            background: #1f3a5f;
         }
         .footer {
             text-align: center;
@@ -273,11 +273,13 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/stats.css">
 </head>
 <body>
     <div class="results-container">
         <header>
-            <h1>Great job! Here's how you did:</h1>
+            <h1 id="result-title">Here's how you did:</h1>
         </header>
 
         <div class="celebration" id="celebration"></div>
@@ -286,7 +288,7 @@
             <div class="score-percentage" id="score-percentage">--%</div>
         </div>
 
-        <div class="score-text" id="score-text">You got: -- / -- = --%</div>
+        <div class="score-text" id="score-text">Your score: --%</div>
 
         <div class="encouragement" id="encouragement"></div>
 
@@ -307,6 +309,8 @@
         </div>
     </div>
 
+    <div id="mini" class="st-scope" style="max-width:640px;margin:0 auto 30px;padding:0 14px"></div>
+    <script src="js/stats.js"></script>
     <script>
     (function() {
         // Helper to get URL parameter
@@ -326,6 +330,7 @@
         // Load session data from localStorage
         const sessionKey = `fast-session-${sessionId}`;
         const sessionData = JSON.parse(localStorage.getItem(sessionKey));
+        (function () { var s = sessionData && String(sessionData.section || '').replace('ai-', ''); if (window.FastStats && (s === 'math' || s === 'reading')) FastStats.mini(s, document.getElementById('mini')); })();
 
         // If no session data, redirect to home
         if (!sessionData) {
@@ -335,22 +340,24 @@
 
         // Update score circle percentage
         const percentage = Math.round((sessionData.score / sessionData.total) * 100);
-        document.getElementById('score-number').textContent = `${sessionData.score} / ${sessionData.total}`;
-        document.getElementById('score-percentage').textContent = `${percentage}%`;
+        document.getElementById('score-number').textContent = `${percentage}%`;
+        document.getElementById('score-number').style.color = percentage < 70 ? '#c0392b' : percentage < 75 ? '#b27400' : '#2e7d5b';
+        document.getElementById('score-percentage').textContent = 'Goal 75%';
+        if (percentage >= 75) document.getElementById('result-title').textContent = "Great job! Here's how you did:";
         document.getElementById('score-circle').style.setProperty('--percentage', percentage);
         
         // Update score text
-        document.getElementById('score-text').textContent = `You got: ${sessionData.score} / ${sessionData.total} = ${percentage}%`;
+        document.getElementById('score-text').textContent = `Your score: ${percentage}%`;
         
         // Update celebration emoji + encouragement message
         const celebrationEl = document.getElementById('celebration');
         const encouragementEl = document.getElementById('encouragement');
         if (percentage >= 90) {
             celebrationEl.textContent = '🎉🌟🏆';
-            encouragementEl.innerHTML = '✨ Amazing job! You\'re a math superstar! ✨';
+            encouragementEl.innerHTML = '✨ Amazing job! You\'re a superstar! ✨';
             encouragementEl.className = 'encouragement amazing';
             launchConfetti();
-        } else if (percentage >= 70) {
+        } else if (percentage >= 75) {
             celebrationEl.textContent = '💪😊👏';
             encouragementEl.innerHTML = '🎯 Good work! You\'re getting there!';
             encouragementEl.className = 'encouragement good';
@@ -443,9 +450,7 @@
                 const friendlyName = getStandardName(standard);
                 const topic = getTopicFromStandard(standard);
                 const section = sessionData.section.replace('ai-', '');
-                const practiceUrl = topic
-                    ? `ai-practice.html?section=${section}&topic=${topic}&standard=${encodeURIComponent(standard)}`
-                    : `ai-practice.html?section=${section}`;
+                const practiceUrl = section === 'math' ? 'book.html?subject=math' : section === 'grammar' ? 'book.html?subject=grammar' : section === 'vocab' ? 'book.html?subject=vocab' : section === 'reading' || section === 'figurative' ? 'ela.html' : 'index.html';
                 html += `
                     <div class="standard-item">
                         <div class="standard-header">
@@ -455,7 +460,7 @@
                             </div>
                             <a href="${practiceUrl}" class="practice-btn">Practice This</a>
                         </div>
-                        <div class="standard-stats">${data.count} wrong out of ${data.totalInStandard} (${wrongPct}% missed)</div>
+                        <div class="standard-stats">${wrongPct}% missed</div>
                         <div class="standard-questions">
                             ${data.questions.map(q => `
                                 <div class="question-item">"${q.text}"</div>
@@ -482,7 +487,7 @@
             const container = document.createElement('div');
             container.className = 'confetti-container';
             document.body.appendChild(container);
-            const colors = ['#4CAF50', '#2196F3', '#FFC107', '#F44336', '#9C27B0', '#FF9800', '#E91E63'];
+            const colors = ['#2e7d5b', '#1f3a5f', '#FFC107', '#F44336', '#9C27B0', '#1f3a5f', '#1f3a5f'];
             for (let i = 0; i < 60; i++) {
                 const piece = document.createElement('div');
                 piece.className = 'confetti';

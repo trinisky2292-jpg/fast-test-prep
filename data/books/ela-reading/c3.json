@@ -11,8 +11,8 @@
         {
           "id": "p1",
           "title": "Catching Sunlight: How a Solar Panel Works",
-          "author": null,
-          "text": "Paragraph 1: Every second, the Sun pours an enormous amount of energy onto Earth. In just one hour, our planet receives more solar energy than all the people on Earth use in an entire year. For a long time, that energy mostly went to waste. Then engineers found a way to capture it and turn it into electricity using a device called a solar panel.\n\nParagraph 2: A solar panel is made of many smaller pieces called solar cells. Most cells are built from silicon, the same material found in beach sand. Silicon is special because it is a semiconductor, which means it can conduct electricity under the right conditions but not all the time. This in-between quality is exactly what makes the whole process possible.\n\nParagraph 3: Here is how the steps unfold. First, sunlight strikes the surface of a cell. The light carries tiny packets of energy. When those packets hit the silicon, they knock electrons loose from their atoms. Because of the way the cell is built, the freed electrons cannot drift in random directions. Instead, they are pushed to flow in one direction, and a steady stream of moving electrons is exactly what we call an electric current.\n\nParagraph 4: That current does not stay trapped inside the panel. Thin metal lines printed across each cell collect the electrons and carry them out through wires. The electricity can then power a calculator, charge a phone, or even light up an entire house. When many panels are linked together on a rooftop, they can produce far more power than a single small device needs.\n\nParagraph 5: Solar panels have a clear advantage over fuels like coal and oil. Once a panel is built and installed, it makes electricity without burning anything and without releasing smoke into the air. The Sun provides the fuel for free, and it will keep shining for billions of years. For these reasons, scientists believe solar power will play a growing role in how the world meets its energy needs.\n\nParagraph 6: Solar panels are not perfect, however. They produce little electricity on cloudy days and none at night, so people must store extra power in batteries for later use. Even so, the technology keeps improving. Each new generation of cells captures more sunlight than the last, turning a once-wasted resource into a practical and dependable source of power."
+          "author": "Dana Whitfield",
+          "text": "## Energy From the Sun\n\nParagraph 1: Every second, the Sun pours an enormous amount of energy onto Earth. In less than two hours, our planet receives more solar energy than all the people on Earth use in an entire year. For a long time, that energy mostly went to waste. Then engineers found a way to capture it and turn it into electricity using a device called a solar panel.\n\n## Inside a Solar Cell\n\nParagraph 2: A solar panel is made of many smaller pieces called solar cells. Most cells are built from silicon, an element found in the quartz that makes up most sand. Silicon is special because it is a semiconductor, which means it can conduct electricity under the right conditions but not all the time. This in-between quality is exactly what makes the whole process possible.\n\nParagraph 3: Here is how the steps unfold. First, sunlight strikes the surface of a cell. The light carries tiny packets of energy. When those packets hit the silicon, they knock electrons loose from their atoms. Because of the way the cell is built, the freed electrons cannot drift in random directions. Instead, they are pushed to flow in one direction, and a steady stream of moving electrons is exactly what we call an electric current.\n\n## From Panel to Plug\n\nParagraph 4: That current does not stay trapped inside the panel. Thin metal lines printed across each cell collect the electrons and carry them out through wires. The electricity can then power a calculator, charge a phone, or even light up an entire house. When many panels are linked together on a rooftop, they can produce far more power than a single small device needs.\n\n## Strengths and Limits\n\nParagraph 5: Solar panels have a clear advantage over fuels like coal and oil. Once a panel is built and installed, it makes electricity without burning anything and without releasing smoke into the air. The Sun provides the fuel for free, and it will keep shining for billions of years. For these reasons, scientists believe solar power will play a growing role in how the world meets its energy needs.\n\nParagraph 6: Solar panels are not perfect, however. They produce little electricity on cloudy days and none at night, so people must store extra power in batteries for later use. Even so, the technology keeps improving. Each new generation of cells captures more sunlight than the last, turning a once-wasted resource into a practical and dependable source of power."
         }
       ],
       "questions": [
@@ -21,43 +21,38 @@
           "passageId": "p1",
           "question": "Which statement BEST expresses the central idea of the passage?",
           "choices": {
-            "A": "Silicon is the most common material found in ordinary beach sand.",
-            "B": "Solar panels capture energy from the Sun and turn it into usable electricity.",
-            "C": "Burning coal and oil releases smoke that pollutes the air people breathe.",
-            "D": "Electrons are tiny particles that are normally attached to their atoms."
-          },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The entire passage explains how a solar panel takes sunlight and converts it into electricity, which is the main point that all the paragraphs support. The other options are supporting details, not the central idea.",
-          "standard": "ELA.6.R.2.2",
-          "difficulty": "medium"
-        },
-        {
-          "id": "c3-s1-q2",
-          "passageId": "p1",
-          "question": "Which sentence from the passage BEST supports the answer to the previous question?",
-          "choices": {
-            "A": "\"Then engineers found a way to capture it and turn it into electricity using a device called a solar panel.\" (paragraph 1)",
-            "B": "\"Silicon is special because it is a semiconductor . . .\" (paragraph 2)",
-            "C": "\"They produce little electricity on cloudy days and none at night . . .\" (paragraph 6)",
-            "D": "\"Thin metal lines printed across each cell collect the electrons . . .\" (paragraph 4)"
+            "A": "Solar panels turn sunlight into electricity that people can use.",
+            "B": "Silicon is a special material that carries electricity only some of the time.",
+            "C": "Solar panels are the best energy source because they have no problems at all.",
+            "D": "Solar panels stop making electricity whenever clouds cover the sky."
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. This sentence directly states that engineers capture solar energy and turn it into electricity with a solar panel, which matches the central idea. The other sentences support smaller details about the process.",
-          "standard": "ELA.6.R.2.1",
+          "partB": {
+            "question": "Which sentence from the passage BEST supports the answer to Part A?",
+            "choices": {
+              "A": "\"Silicon is special because it is a semiconductor, which means it can conduct electricity under the right conditions but not all the time.\" (paragraph 2)",
+              "B": "\"Then engineers found a way to capture it and turn it into electricity using a device called a solar panel.\" (paragraph 1)",
+              "C": "\"Thin metal lines printed across each cell collect the electrons and carry them out through wires.\" (paragraph 4)",
+              "D": "\"The Sun provides the fuel for free, and it will keep shining for billions of years.\" (paragraph 5)"
+            },
+            "correctAnswer": "B"
+          },
+          "explanation": "Option A is correct for Part A, and option B is correct for Part B. Paragraph 1 says engineers found a way \"to capture it and turn it into electricity using a device called a solar panel\", which is the idea every paragraph builds on. The silicon choice is tempting, but it is only one detail from paragraph 2.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c3-s1-q3",
           "passageId": "p1",
-          "question": "Which text structure does the author use MAINLY in paragraph 3 to explain how a solar cell works?",
+          "question": "Which text structure does the author MAINLY use in paragraph 3 to explain how a solar cell works?",
           "choices": {
-            "A": "compare and contrast",
-            "B": "problem and solution",
-            "C": "sequence of steps in a process",
-            "D": "description of a single object"
+            "A": "a sequence of steps in a process",
+            "B": "a comparison of two kinds of solar cells",
+            "C": "a problem followed by its solution",
+            "D": "a description of a single object"
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Paragraph 3 walks through the process in order, using signal words such as \"First,\" \"When,\" and \"Instead\" to show the steps by which sunlight becomes an electric current.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Paragraph 3 begins \"Here is how the steps unfold\" and then tells what happens first, next, and last as sunlight becomes an electric current. The problem-and-solution choice fails because paragraph 3 never states a problem.",
           "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
@@ -66,59 +61,89 @@
           "passageId": "p1",
           "question": "Read this sentence from the passage: \"Silicon is special because it is a semiconductor, which means it can conduct electricity under the right conditions but not all the time.\" (paragraph 2) What does the word conduct mean as it is used in this sentence?",
           "choices": {
-            "A": "to lead a group of musicians",
-            "B": "to allow electricity to pass through",
-            "C": "to behave in a polite manner",
-            "D": "to store energy for later use"
+            "A": "to lead a group of musicians or singers",
+            "B": "to allow electricity to pass through it",
+            "C": "to behave in a polite and proper way",
+            "D": "to store energy so it can be used later"
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. The sentence explains that a semiconductor \"can conduct electricity under the right conditions,\" so in this context conduct means to let electricity pass through. The other meanings of conduct do not fit this scientific context.",
+          "explanation": "Option B is correct. The sentence in paragraph 2 says silicon \"can conduct electricity under the right conditions\", so conduct means to let electricity pass through. The musician meaning is a real meaning of the word, but it makes no sense with electricity.",
           "standard": "ELA.6.V.1.3",
-          "difficulty": "medium"
+          "difficulty": "easy"
         },
         {
           "id": "c3-s1-q5",
           "passageId": "p1",
-          "question": "What is the author's MAIN purpose in writing this passage?",
+          "question": "The heading \"Strengths and Limits\" appears above paragraphs 5 and 6. How does this heading help the reader?",
           "choices": {
-            "A": "to persuade readers to install solar panels on their own homes",
-            "B": "to entertain readers with a story about a sunny day at the beach",
-            "C": "to explain how a solar panel turns sunlight into electricity",
-            "D": "to compare the cost of solar power with the cost of coal"
+            "A": "It tells the reader that these paragraphs explain the steps for building a solar panel at home.",
+            "B": "It tells the reader that these paragraphs prove solar panels are too weak to be worth using.",
+            "C": "It tells the reader that these paragraphs describe who invented the first solar panel and when.",
+            "D": "It tells the reader that these paragraphs cover both the good and the weak points of solar panels."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. The passage is written to inform and explain, walking the reader through what a solar panel is made of and how it converts sunlight into electricity. It does not tell a story or argue that the reader should buy panels.",
-          "standard": "ELA.6.R.2.3",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 5 gives a strength, since a panel \"makes electricity without burning anything\", and paragraph 6 begins \"Solar panels are not perfect, however\". The heading does not mean the panels are useless, because paragraph 6 ends by calling them \"a practical and dependable source of power\".",
+          "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
         {
           "id": "c3-s1-q6",
           "passageId": "p1",
-          "question": "Based on paragraph 6, why must people connect solar panels to batteries?",
+          "question": "Read this sentence from paragraph 2: \"Silicon is special because it is a semiconductor, which means it can conduct electricity under the right conditions but not all the time.\" The prefix semi- means half or partly. Using the prefix and the sentence, what does semiconductor MOST likely mean?",
           "choices": {
-            "A": "Batteries make the silicon cells last for billions of years.",
-            "B": "Panels make little or no electricity at night and on cloudy days.",
-            "C": "Batteries are needed to knock electrons loose from their atoms.",
-            "D": "Panels would release smoke into the air without a battery."
+            "A": "a material that carries electricity during every hour of the day",
+            "B": "a machine that is only half finished",
+            "C": "a material that carries electricity only some of the time",
+            "D": "a material that never lets electricity pass"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 6 states that panels \"produce little electricity on cloudy days and none at night, so people must store extra power in batteries for later use.\" The other options are not supported by the text.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "easy"
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Semi- means half or partly, and the sentence in paragraph 2 says silicon can conduct electricity \"under the right conditions but not all the time\". The choice about never letting electricity pass fails because the sentence says silicon can conduct.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "hard"
         },
         {
           "id": "c3-s1-q7",
           "passageId": "p1",
-          "question": "Select TWO advantages of solar power that the author identifies in the passage.",
+          "question": "Select TWO details from paragraph 5 that the author uses to support the idea that solar power is a good energy source.",
           "choices": {
-            "A": "It makes electricity without burning anything.",
-            "B": "It works just as well at night as during the day.",
-            "C": "The Sun provides the fuel for free.",
-            "D": "It requires no panels or wires to operate.",
-            "E": "It stores its own power without using batteries."
+            "A": "Many panels linked together can make far more power than one small device needs.",
+            "B": "It makes electricity without burning anything.",
+            "C": "It keeps making electricity after the Sun goes down.",
+            "D": "The Sun provides the fuel for free.",
+            "E": "Each new generation of cells captures more sunlight than the last."
           },
-          "correctAnswer": ["A", "C"],
-          "explanation": "Options A and C are correct. Paragraph 5 states that a panel \"makes electricity without burning anything\" and that \"The Sun provides the fuel for free.\" The other choices contradict the passage, which says panels make no power at night and rely on batteries for storage.",
+          "correctAnswer": ["B", "D"],
+          "explanation": "Options B and D are correct. Paragraph 5 says a panel \"makes electricity without burning anything\" and that \"The Sun provides the fuel for free\". The linked-panels detail comes from paragraph 4 and the new-cells detail comes from paragraph 6, so neither belongs to paragraph 5.",
+          "standard": "ELA.6.R.2.2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s1-q8",
+          "passageId": "p1",
+          "question": "How does the author MAINLY develop the central idea in paragraphs 2 through 4?",
+          "choices": {
+            "A": "by telling the story of one family that decides to put solar panels on its roof",
+            "B": "by arguing that readers should buy solar panels for their homes as soon as they can",
+            "C": "by explaining what a solar panel is made of and how it turns light into power",
+            "D": "by comparing solar power with coal and oil, one point at a time, in each paragraph"
+          },
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Paragraph 2 explains that \"A solar panel is made of many smaller pieces called solar cells\", paragraph 3 walks through the steps, and paragraph 4 shows how the electricity leaves the panel. The comparison with coal and oil comes later, in paragraph 5, not in paragraphs 2 through 4.",
+          "standard": "ELA.6.R.2.2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s1-q9",
+          "passageId": "p1",
+          "question": "What job does paragraph 1 do in the passage as a whole?",
+          "choices": {
+            "A": "It explains how the electricity leaves a solar panel and travels out through wires.",
+            "B": "It shows how much energy reaches Earth from the Sun and why capturing it matters.",
+            "C": "It warns the reader that solar panels make no power on cloudy days or at night.",
+            "D": "It lists the steps a solar cell follows to turn light into an electric current."
+          },
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. Paragraph 1 begins \"Every second, the Sun pours an enormous amount of energy onto Earth\" and then says engineers found a way to capture it. That sets up the reason for the rest of the passage. The warning about clouds and night is tempting, but it belongs to paragraph 6.",
           "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         }
@@ -132,8 +157,8 @@
         {
           "id": "p1",
           "title": "Riding for the Mail: The Short Life of the Pony Express",
-          "author": null,
-          "text": "Paragraph 1: In 1860, sending a letter from the eastern United States to California could take weeks. Mail traveled by ship around the tip of South America or bounced across rough land in slow stagecoaches. As more people moved west, they wanted faster news from home. Three businessmen believed they had the answer: a relay of fast horses and brave riders that became known as the Pony Express.\n\nParagraph 2: The idea was simple but daring. Riders would carry mail nearly two thousand miles between Missouri and California. To keep the horses fresh, the company built more than one hundred stations spaced about ten to fifteen miles apart. A rider would gallop to a station, leap onto a waiting horse, and race off again within two minutes. After riding seventy-five miles or more, he would hand the mail to the next rider, who continued the journey.\n\nParagraph 3: The riders themselves were mostly young men, some as young as fourteen. The company looked for riders who were small and light so the horses could run faster. These young men faced harsh weather, steep mountains, and the constant risk of danger along lonely trails. In return, they earned good pay for the time, and they earned something harder to measure: a lasting place in American legend.\n\nParagraph 4: The results were remarkable. Before the Pony Express, mail crawled across the country in about three to four weeks. With the relay system, the same letters arrived in about ten days. When Abraham Lincoln gave an important speech, copies reached California in record time, helping westerners feel connected to the rest of the nation.\n\nParagraph 5: Yet the Pony Express lasted only about eighteen months. In October 1861, workers finished stringing telegraph wires all the way to California. Suddenly a message could travel across the country in mere minutes instead of days. The fast horses could not compete with the speed of electricity, and the company shut down two days after the telegraph line was completed.\n\nParagraph 6: Although it ran for such a short time, the Pony Express left a deep mark on history. It proved that people and animals working together could conquer enormous distances. More than a century later, the daring rides of those young messengers are still remembered as a symbol of courage and determination on the American frontier."
+          "author": "Robert Calloway",
+          "text": "Paragraph 1: In 1860, sending a letter from the eastern United States to California could take weeks. Mail traveled by ship around the tip of South America or bounced across rough land in slow stagecoaches. As more people moved west, they wanted faster news from home. Three businessmen believed they had the answer: a relay of fast horses and brave riders that became known as the Pony Express.\n\nParagraph 2: The idea was simple but daring. Riders would carry mail nearly two thousand miles between Missouri and California. To keep the horses fresh, the company built more than one hundred stations spaced about ten to fifteen miles apart. A rider would gallop to a station, leap onto a waiting horse, and race off again within two minutes. After riding seventy-five miles or more, he would hand the mail to the next rider, who continued the journey.\n\nParagraph 3: The riders themselves were mostly young men. The company looked for riders who were small and light so the horses could run faster. These young men faced harsh weather, steep mountains, and the constant risk of danger along lonely trails. In return, they earned good pay for the time, and they earned something harder to measure: a lasting place in American legend.\n\nParagraph 4: The results were remarkable. Before the Pony Express, mail crawled across the country in about three to four weeks. With the relay system, the same letters arrived in about ten days. When Abraham Lincoln gave an important speech, copies reached California in record time, helping westerners feel connected to the rest of the nation.\n\nParagraph 5: Yet the Pony Express lasted only about eighteen months. In October 1861, workers finished stringing telegraph wires all the way to California. Suddenly a message could travel across the country in mere minutes instead of days. The fast horses could not compete with the speed of electricity, and the company shut down two days after the telegraph line was completed.\n\nParagraph 6: Although it ran for such a short time, the Pony Express left a deep mark on history. It proved that people and animals working together could conquer enormous distances. More than a century later, the daring rides of those young messengers are still remembered as a symbol of courage and determination on the American frontier."
         }
       ],
       "questions": [
@@ -142,13 +167,13 @@
           "passageId": "p1",
           "question": "Which statement BEST expresses the central idea of the passage?",
           "choices": {
-            "A": "The Pony Express was a brief but daring mail system that was soon replaced by faster technology.",
-            "B": "Stagecoaches and ships were the only ways to send mail before 1860.",
-            "C": "Most Pony Express riders were small, light young men under the age of fifteen.",
-            "D": "Abraham Lincoln gave an important speech that was carried to California."
+            "A": "The Pony Express was a brief, daring mail service that faster technology soon replaced.",
+            "B": "Stagecoaches and ships were the only ways to send mail across the country before the year 1860.",
+            "C": "Most Pony Express riders were small, light young men who earned good pay.",
+            "D": "Abraham Lincoln's speech was the most important message the Pony Express ever carried."
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. The passage explains how the Pony Express delivered mail quickly, lasted only a short time, and was replaced by the telegraph. The other choices are supporting details rather than the overall central idea.",
+          "explanation": "Option A is correct. Paragraph 4 says \"the same letters arrived in about ten days\", and paragraph 5 says \"the company shut down two days after the telegraph line was completed\". The choice about riders is only one supporting detail from paragraph 3.",
           "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
@@ -157,43 +182,38 @@
           "passageId": "p1",
           "question": "Which text structure does the author use to organize the passage as a whole?",
           "choices": {
-            "A": "compare and contrast between two different countries",
+            "A": "compare and contrast, showing how two kinds of mail service were alike",
             "B": "chronological order, telling events in the order they happened",
-            "C": "spatial order, describing places from one side to the other",
-            "D": "a list of reasons supporting a single opinion"
+            "C": "spatial order, describing the route one place at a time",
+            "D": "a list of reasons that support one opinion about mail"
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage moves in time order, beginning in 1860, describing how the system worked, and ending when the telegraph replaced it in October 1861. This is chronological structure.",
+          "explanation": "Option B is correct. The passage starts with \"In 1860, sending a letter from the eastern United States to California could take weeks\", explains how the system worked, and ends after \"In October 1861, workers finished stringing telegraph wires all the way to California\". Spatial order is tempting because paragraph 2 describes stations, but the whole passage follows time.",
           "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
         {
           "id": "c3-s2-q3",
           "passageId": "p1",
-          "question": "According to the passage, what caused the Pony Express to shut down?",
+          "question": "Paragraph 5 explains why the Pony Express ended. Which text structure does the author use in this paragraph?",
           "choices": {
-            "A": "The riders were too young to continue the dangerous work.",
-            "B": "The horses became too tired to run between the stations.",
-            "C": "The completion of the telegraph line made the mail service unnecessary.",
-            "D": "People in California stopped wanting news from the eastern states."
+            "A": "spatial order, describing the stations one place at a time along the route",
+            "B": "compare and contrast, showing how the horses and the telegraph were alike",
+            "C": "problem and solution, with riders solving the problem of slow mail delivery",
+            "D": "cause and effect, with the telegraph leading to the end of the company"
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Paragraph 5 explains that once the telegraph wires reached California, messages could travel in minutes, so the company shut down two days after the line was completed.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "easy"
-        },
-        {
-          "id": "c3-s2-q4",
-          "passageId": "p1",
-          "question": "Which sentence from the passage BEST supports the answer to the previous question?",
-          "choices": {
-            "A": "\"The riders themselves were mostly young men, some as young as fourteen.\" (paragraph 3)",
-            "B": "\"The fast horses could not compete with the speed of electricity . . .\" (paragraph 5)",
-            "C": "\"The idea was simple but daring.\" (paragraph 2)",
-            "D": "\"As more people moved west, they wanted faster news from home.\" (paragraph 1)"
+          "correctAnswer": "D",
+          "partB": {
+            "question": "Which sentence from the passage BEST supports the answer to Part A?",
+            "choices": {
+              "A": "\"To keep the horses fresh, the company built more than one hundred stations spaced about ten to fifteen miles apart.\" (paragraph 2)",
+              "B": "\"The fast horses could not compete with the speed of electricity, and the company shut down two days after the telegraph line was completed.\" (paragraph 5)",
+              "C": "\"These young men faced harsh weather, steep mountains, and the constant risk of danger along lonely trails.\" (paragraph 3)",
+              "D": "\"Mail traveled by ship around the tip of South America or bounced across rough land in slow stagecoaches.\" (paragraph 1)"
+            },
+            "correctAnswer": "B"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence directly shows why the service ended: the telegraph's electric speed beat the horses, so the company closed. The other sentences describe the riders or the system, not the cause of the shutdown.",
+          "explanation": "Option D is correct for Part A, and option B is correct for Part B. Paragraph 5 says \"In October 1861, workers finished stringing telegraph wires all the way to California\" and then that \"the company shut down two days after the telegraph line was completed\", so one event causes the next. Compare and contrast is tempting because the paragraph sets horses against electricity, but it never lists how they are alike.",
           "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
@@ -202,45 +222,75 @@
           "passageId": "p1",
           "question": "Read this sentence from the passage: \"With the relay system, the same letters arrived in about ten days.\" (paragraph 4) What does the word relay mean as it is used in this sentence?",
           "choices": {
-            "A": "a single rider who completes the whole trip alone",
-            "B": "a system in which one rider passes the work to the next",
-            "C": "a kind of horse bred for very long journeys",
-            "D": "a written message sent across a long distance"
+            "A": "a plan in which one rider carries the mail the whole way alone",
+            "B": "a race between two riders to see who is faster",
+            "C": "a kind of horse that is trained for long trips",
+            "D": "a system in which one rider passes the mail along to the next rider"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 2 explains that a rider would \"hand the mail to the next rider, who continued the journey,\" showing that a relay means passing the task from one rider to the next.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 2 explains that a rider \"would hand the mail to the next rider, who continued the journey\", which is how a relay works. A race between two riders is tempting because of the phrase relay race, but no one races in this passage.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
         {
           "id": "c3-s2-q6",
           "passageId": "p1",
-          "question": "What is the author's MOST LIKELY purpose for including paragraph 6?",
+          "question": "How does paragraph 6 contribute to the passage as a whole?",
           "choices": {
-            "A": "to argue that the telegraph was a mistake for the country",
-            "B": "to explain how riders leaped onto fresh horses at each station",
-            "C": "to show why the Pony Express is still remembered even though it was brief",
-            "D": "to list the exact wages each young rider was paid"
+            "A": "It explains how the new telegraph wires put the Pony Express out of business.",
+            "B": "It shows why people still remember the Pony Express today after such a short time.",
+            "C": "It describes how riders changed horses at each station along the long route.",
+            "D": "It gives one more example of how much faster the mail could travel by horse."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. Paragraph 6 states that the Pony Express \"left a deep mark on history\" and is still remembered \"as a symbol of courage and determination,\" explaining its lasting importance despite its short life.",
-          "standard": "ELA.6.R.2.3",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. Paragraph 6 says the Pony Express \"left a deep mark on history\" and is remembered as \"a symbol of courage and determination on the American frontier\". The telegraph is explained earlier, in paragraph 5, so that choice describes the wrong paragraph.",
+          "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
         {
           "id": "c3-s2-q7",
           "passageId": "p1",
-          "question": "Select TWO details from the passage that help explain why the Pony Express was able to deliver mail quickly.",
+          "question": "Read this sentence from the passage: \"In October 1861, workers finished stringing telegraph wires all the way to California.\" (paragraph 5) The word part tele- means far, distant. The word part graph means write. Using these parts, what is a telegraph MOST likely used for?",
           "choices": {
-            "A": "Stations were spaced about ten to fifteen miles apart so horses could stay fresh.",
-            "B": "Riders changed horses within about two minutes at each station.",
-            "C": "The riders were mostly young men, some as young as fourteen.",
-            "D": "Mail had once traveled by ship around the tip of South America.",
-            "E": "The telegraph line was finished in October 1861."
+            "A": "writing a letter by hand while sitting at a quiet desk",
+            "B": "seeing a faraway place by watching it on a screen",
+            "C": "sending written messages to a place far away",
+            "D": "carrying heavy packages to towns that are far away"
           },
-          "correctAnswer": ["A", "B"],
-          "explanation": "Options A and B are correct. Paragraph 2 explains that closely spaced stations kept horses fresh and that riders switched horses in about two minutes, both of which kept the mail moving fast. The other choices do not explain the speed of delivery.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Tele- means far, distant and graph means write, so a telegraph sends writing to a faraway place. Paragraph 5 supports this: \"a message could travel across the country in mere minutes instead of days\". Seeing a faraway place matches tele- alone but ignores graph.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c3-s2-q8",
+          "passageId": "p1",
+          "question": "Select TWO details from paragraph 2 that help explain how the Pony Express could deliver mail quickly.",
+          "choices": {
+            "A": "Riders were mostly young men.",
+            "B": "Stations were spaced about ten to fifteen miles apart so horses stayed fresh.",
+            "C": "Mail had once traveled by ship around the tip of South America.",
+            "D": "Telegraph wires reached California in October 1861.",
+            "E": "Riders changed to a waiting horse within about two minutes."
+          },
+          "correctAnswer": ["B", "E"],
+          "explanation": "Options B and E are correct. Paragraph 2 says the stations were \"spaced about ten to fifteen miles apart\" and that a rider could \"race off again within two minutes\". The other choices come from paragraphs 1, 3, and 5 and do not explain the speed of delivery.",
+          "standard": "ELA.6.R.2.2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s2-q9",
+          "passageId": "p1",
+          "question": "In paragraph 4, how does the author show that the Pony Express made the mail faster?",
+          "choices": {
+            "A": "by comparing how long mail took before the relay with how long it took after",
+            "B": "by describing how tired each rider felt after crossing the mountains",
+            "C": "by listing the name of every station along the route to California",
+            "D": "by telling the story of one letter that was lost along the lonely trail"
+          },
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Paragraph 4 says mail \"crawled across the country in about three to four weeks\" before the Pony Express and that \"the same letters arrived in about ten days\" with the relay system. Setting the two times side by side shows the gain. The riders-and-trails choices are tempting because they come from paragraphs 2 and 3, but paragraph 4 does not describe them.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         }
       ]
@@ -253,7 +303,7 @@
         {
           "id": "p1",
           "title": "Let Students Sleep: Why School Should Start Later",
-          "author": null,
+          "author": "Maria Tennant",
           "text": "Paragraph 1: Each morning, millions of middle school students drag themselves out of bed long before the sun is fully up. Many sit through their first class barely awake, fighting to keep their eyes open. The problem is not that these students are lazy. The problem is that school starts too early. Schools should push their start times to at least 8:30 in the morning so that students can get the sleep their growing bodies truly need.\n\nParagraph 2: Scientists who study sleep have discovered something important about young people. During the teenage years, the body's internal clock shifts. Most teenagers cannot easily fall asleep before about eleven at night, no matter how early they climb into bed. Doctors recommend that students this age get between eight and ten hours of sleep. A student who falls asleep at eleven and must wake at six gets only seven hours, which is simply not enough.\n\nParagraph 3: The effects of this lost sleep are serious. Tired students have trouble paying attention, remembering lessons, and finishing their work. One large study found that schools which moved to later start times saw students earn better grades and miss fewer days of class. When the same students were allowed to sleep longer, their performance improved. The evidence shows a clear link between more rest and stronger schoolwork.\n\nParagraph 4: Better grades are not the only benefit. Sleep also protects students' health and safety. Teenagers who do not sleep enough are more likely to feel sad, anxious, or stressed. Among older students who drive, drowsy driving causes thousands of crashes every year. Researchers have found that towns which delayed their school start times saw fewer teen car accidents in the morning. A later bell could literally save lives.\n\nParagraph 5: Some people argue that later start times would cause problems for families and sports teams. They worry that buses, jobs, and after-school games would all have to change. These concerns are real, but they are not impossible to solve. Many districts that switched to later schedules simply adjusted their bus routes and game times, and families adapted within a few weeks. A short period of inconvenience is a small price to pay for healthier, more successful students.\n\nParagraph 6: The science is clear, and so is the choice. Students learn better, feel better, and stay safer when they are well rested. Schools exist to help young people succeed, and a later start time is a simple change that supports that goal. It is time for schools to listen to the research and let students get the sleep they need."
         }
       ],
@@ -265,27 +315,27 @@
           "choices": {
             "A": "Teenagers are lazy and need to try harder to wake up on time.",
             "B": "Schools should start later so students can get the sleep they need.",
-            "C": "Sports teams and bus routes should never be changed.",
-            "D": "Doctors disagree about how much sleep teenagers require."
+            "C": "Schools should start earlier so students can finish before the afternoon.",
+            "D": "Doctors should decide when each student starts school."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. In paragraph 1 the author states that \"Schools should push their start times to at least 8:30 in the morning,\" and the whole passage argues for this claim. The other options either contradict the author or are not the main claim.",
+          "explanation": "Option B is correct. Paragraph 1 states the claim: \"Schools should push their start times to at least 8:30 in the morning\". The lazy-teenager choice is the opposite of what the author says, since paragraph 1 says \"The problem is not that these students are lazy\".",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c3-s3-q2",
           "passageId": "p1",
-          "question": "Which sentence from the passage BEST states the author's claim?",
+          "question": "Read this sentence from paragraph 3: \"One large study found that schools which moved to later start times saw students earn better grades and miss fewer days of class.\" Which rhetorical appeal does the author use here?",
           "choices": {
-            "A": "\"Each morning, millions of middle school students drag themselves out of bed . . .\" (paragraph 1)",
-            "B": "\"Schools should push their start times to at least 8:30 in the morning so that students can get the sleep their growing bodies truly need.\" (paragraph 1)",
-            "C": "\"During the teenage years, the body's internal clock shifts.\" (paragraph 2)",
-            "D": "\"Some people argue that later start times would cause problems for families and sports teams.\" (paragraph 5)"
+            "A": "pathos, because it makes the reader feel sorry for students",
+            "B": "ethos, because it shows the author is a sleep expert",
+            "C": "logos, because it uses study results as evidence",
+            "D": "ethos, because it names a famous doctor as the source"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence directly states the position the author wants readers to accept. The other choices provide background, evidence, or an opposing view rather than the claim itself.",
-          "standard": "ELA.6.R.2.4",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Logos is an appeal to logic and reason, and paragraph 3 offers study results and then says \"The evidence shows a clear link between more rest and stronger schoolwork\". Pathos would use emotional words, and this sentence has none.",
+          "standard": "ELA.6.R.3.4",
           "difficulty": "medium"
         },
         {
@@ -293,28 +343,38 @@
           "passageId": "p1",
           "question": "Which piece of EVIDENCE does the author use to support the idea that later start times improve schoolwork?",
           "choices": {
-            "A": "Teenagers cannot easily fall asleep before about eleven at night.",
-            "B": "A study found that schools with later start times saw better grades and fewer absences.",
-            "C": "Buses, jobs, and games would all have to change their schedules.",
-            "D": "Schools exist to help young people succeed in life."
+            "A": "Teenagers who do not sleep enough are more likely to feel sad, anxious, or stressed.",
+            "B": "Many districts that switched to later schedules simply adjusted their bus routes and game times.",
+            "C": "Teenagers cannot easily fall asleep before about eleven at night.",
+            "D": "A study found that schools with later start times had better grades and fewer absences."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. In paragraph 3 the author cites a study showing that later start times led to better grades and fewer absences, which is evidence that more sleep improves schoolwork. The other options are background facts, counterargument, or general statements.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 3 reports that students \"earn better grades and miss fewer days of class\" when schools start later. The feelings detail from paragraph 4 is about health, not schoolwork.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c3-s3-q4",
           "passageId": "p1",
-          "question": "How does the author respond to people who argue that later start times would cause problems for families and sports?",
+          "question": "How does the author respond to people who argue that later start times would cause problems for families and sports teams?",
           "choices": {
-            "A": "The author ignores the concern and changes the subject entirely.",
-            "B": "The author agrees that the problems make later start times impossible.",
-            "C": "The author admits the concerns are real but says districts have solved them.",
-            "D": "The author claims that families never have any after-school activities."
+            "A": "The author says the worries are not real and are not worth discussing.",
+            "B": "The author agrees the problems are too big to fix and gives up the claim.",
+            "C": "The author says families and sports teams should decide the start time.",
+            "D": "The author admits the concerns are real but says they can be solved."
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. In paragraph 5 the author writes that these concerns \"are real, but they are not impossible to solve\" and explains that many districts adjusted bus routes and game times. This is how the author answers the counterargument.",
+          "correctAnswer": "D",
+          "partB": {
+            "question": "Which sentence from the passage BEST supports the answer to Part A?",
+            "choices": {
+              "A": "\"Some people argue that later start times would cause problems for families and sports teams.\" (paragraph 5)",
+              "B": "\"Schools exist to help young people succeed, and a later start time is a simple change that supports that goal.\" (paragraph 6)",
+              "C": "\"These concerns are real, but they are not impossible to solve.\" (paragraph 5)",
+              "D": "\"The evidence shows a clear link between more rest and stronger schoolwork.\" (paragraph 3)"
+            },
+            "correctAnswer": "C"
+          },
+          "explanation": "Option D is correct for Part A, and option C is correct for Part B. In paragraph 5 the author writes \"These concerns are real, but they are not impossible to solve\" and then explains that districts \"simply adjusted their bus routes and game times\". The sentence that begins \"Some people argue\" only states the opposing view and does not answer it.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "hard"
         },
@@ -323,29 +383,29 @@
           "passageId": "p1",
           "question": "Read this sentence from the passage: \"Among older students who drive, drowsy driving causes thousands of crashes every year.\" (paragraph 4) What does the word drowsy mean as it is used in this sentence?",
           "choices": {
-            "A": "sleepy and tired",
-            "B": "angry and upset",
-            "C": "careful and alert",
-            "D": "cheerful and excited"
+            "A": "dangerous and reckless",
+            "B": "sleepy and tired",
+            "C": "hurried and rushed",
+            "D": "nervous and worried"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The paragraph connects the crashes to students who \"do not sleep enough,\" so drowsy means sleepy and tired. The other choices do not fit the context of lost sleep causing crashes.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. The paragraph begins with students who \"do not sleep enough\", so drowsy driving means driving while sleepy. Reckless is tempting because crashes are dangerous, but the paragraph blames lost sleep, not careless driving.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "easy"
         },
         {
           "id": "c3-s3-q6",
           "passageId": "p1",
-          "question": "What is the author's MAIN purpose in writing this passage?",
+          "question": "Read this sentence from paragraph 4: \"A later bell could literally save lives.\" Which rhetorical appeal does the author use here?",
           "choices": {
-            "A": "to entertain readers with a funny story about oversleeping",
-            "B": "to persuade readers that schools should start later in the morning",
-            "C": "to describe the exact schedule of a typical middle school day",
-            "D": "to compare the sleep habits of teenagers in different countries"
+            "A": "pathos, because it makes readers worry about students' safety",
+            "B": "logos, because it gives exact numbers that the reader can check for themselves",
+            "C": "ethos, because it shows the author is a trusted doctor",
+            "D": "pathos, because it makes fun of students who stay up too late"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage is an argument that uses evidence and reasoning to convince readers that schools should begin later. It is meant to persuade, not to entertain, describe a schedule, or compare countries.",
-          "standard": "ELA.6.R.2.3",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Pathos is an appeal to emotion, and \"A later bell could literally save lives\" makes readers in paragraph 4 feel worry about teen drivers after the sentence about \"drowsy driving causes thousands of crashes every year\". The sentence gives no numbers to check, so logos does not fit.",
+          "standard": "ELA.6.R.3.4",
           "difficulty": "medium"
         },
         {
@@ -353,31 +413,31 @@
           "passageId": "p1",
           "question": "Select TWO reasons the author gives to support the claim that schools should start later.",
           "choices": {
-            "A": "Later start times can lead to better grades and fewer absences.",
-            "B": "Later start times can reduce drowsy-driving crashes and protect health.",
+            "A": "Teachers would have more time to plan their lessons before school begins.",
+            "B": "Later start times can lead to better grades and fewer absences.",
             "C": "Teenagers are naturally lazier than younger children.",
-            "D": "Sports teams should be removed from schools entirely.",
-            "E": "Buses are too expensive for most school districts to operate."
+            "D": "Later start times can reduce drowsy-driving crashes and protect health.",
+            "E": "Bus routes would cost the district less money."
           },
-          "correctAnswer": ["A", "B"],
-          "explanation": "Options A and B are correct. Paragraph 3 argues that later start times improve grades and reduce absences, and paragraph 4 argues that more sleep protects health and reduces drowsy-driving crashes. The other choices are not reasons the author gives.",
+          "correctAnswer": ["B", "D"],
+          "explanation": "Options B and D are correct. Paragraph 3 says students \"earn better grades and miss fewer days of class\", and paragraph 4 says \"drowsy driving causes thousands of crashes every year\". The other choices are not reasons the author gives; paragraph 1 even says \"The problem is not that these students are lazy\".",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c3-s3-q8",
           "passageId": "p1",
-          "question": "Based on paragraph 2, why is waking at six in the morning a problem for many teenagers?",
+          "question": "Read these sentences from paragraph 2: \"Doctors recommend that students this age get between eight and ten hours of sleep. A student who falls asleep at eleven and must wake at six gets only seven hours, which is simply not enough.\" What type of reasoning does the author use?",
           "choices": {
-            "A": "Their internal clock makes it hard to fall asleep before about eleven, so they lose sleep.",
-            "B": "They prefer to stay up late watching television instead of resting.",
-            "C": "They need only four hours of sleep to feel fully rested.",
-            "D": "They cannot wake up at six without help from their parents."
+            "A": "inductive reasoning, because it uses a few cases to make a broad rule",
+            "B": "deductive reasoning, because it applies a general rule to a specific case",
+            "C": "abductive reasoning, because it uses a pattern to guess what comes next",
+            "D": "a hasty generalization, because it draws a big conclusion from too little proof"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Paragraph 2 explains that a teenager's internal clock shifts so they cannot easily sleep before eleven, meaning a six o'clock wake-up gives only about seven hours, less than the recommended eight to ten.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "medium"
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. Paragraph 2 starts with a general rule, \"Doctors recommend that students this age get between eight and ten hours of sleep\", and applies it to a student who \"gets only seven hours\". Moving from a general rule to a specific case is deductive reasoning, while inductive reasoning moves the other way.",
+          "standard": "ELA.6.R.2.4",
+          "difficulty": "hard"
         }
       ]
     },
@@ -389,8 +449,8 @@
         {
           "id": "p1",
           "title": "The Science Behind a Blue Sky",
-          "author": null,
-          "text": "Paragraph 1: Look up on a clear afternoon and the sky stretches out in a brilliant shade of blue. People once thought the color came from the ocean reflecting upward, or from blue gases floating high above. Neither idea is correct. The true reason the sky looks blue has to do with sunlight and the tiny molecules of air that surround our planet.\n\nParagraph 2: Sunlight may appear white, but it is actually a mixture of every color of the rainbow. Each color travels as a wave, and the waves are not all the same size. Red and orange light move in long, lazy waves. Blue and violet light move in short, tight waves. This difference in wave size is the key to the whole mystery.\n\nParagraph 3: When sunlight enters Earth's atmosphere, it crashes into countless gas molecules, mostly nitrogen and oxygen. These molecules are very small. Short waves of light bounce off small molecules much more easily than long waves do. As a result, blue light scatters in every direction across the sky, while red and orange light mostly pass straight through. Scientists call this scattering of short waves the Rayleigh effect, named after the British scientist who first explained it.\n\nParagraph 4: Because blue light bounces all around the sky, your eyes catch it no matter which direction you look. That is why the whole dome above you glows blue rather than just the spot where the Sun sits. You might wonder why the sky does not look violet, since violet waves are even shorter than blue ones. The answer is twofold: the Sun sends out less violet light to begin with, and human eyes are simply more sensitive to blue.\n\nParagraph 5: The same science explains the fiery colors of sunset. When the Sun sinks toward the horizon, its light must travel through much more air to reach your eyes. Along that longer path, nearly all the blue light scatters away before it arrives. What remains are the long red and orange waves, which paint the evening sky in warm, glowing colors. The blue has not disappeared; it has simply been scattered out of your line of sight.\n\nParagraph 6: So the next time you admire a blue afternoon or a red sunset, remember that you are watching physics in action. The colors are not painted on the sky. They are the result of sunlight, air molecules, and the simple fact that short waves scatter more than long ones."
+          "author": "Owen Fairbanks",
+          "text": "Paragraph 1: Look up on a clear afternoon and the sky stretches out in a brilliant shade of blue. People once thought the color came from the ocean reflecting upward, or from blue gases floating high above. Neither idea is correct. The true reason the sky looks blue has to do with sunlight and the tiny molecules of air that surround our planet.\n\nParagraph 2: Sunlight may appear white, but it is actually a mixture of every visible color of the rainbow. Each color travels as a wave, and the waves are not all the same size. Red and orange light move in long, lazy waves. Blue and violet light move in short, tight waves. This difference in wave size is the key to the whole mystery.\n\nParagraph 3: When sunlight enters Earth's atmosphere, it crashes into countless gas molecules, mostly nitrogen and oxygen. These molecules are very small. Short waves of light bounce off small molecules much more easily than long waves do. As a result, blue light scatters in every direction across the sky, while red and orange light mostly pass straight through. Scientists call this scattering of short waves Rayleigh scattering, named after the British scientist who first explained it.\n\nParagraph 4: Because blue light bounces all around the sky, your eyes catch it no matter which direction you look. That is why the whole dome above you glows blue rather than just the spot where the Sun sits. You might wonder why the sky does not look violet, since violet waves are even shorter than blue ones. The answer is twofold: the Sun sends out less violet light to begin with, and human eyes are simply more sensitive to blue.\n\nParagraph 5: The same science explains the fiery colors of sunset. When the Sun sinks toward the horizon, its light must travel through much more air to reach your eyes. Along that longer path, nearly all the blue light scatters away before it arrives. What remains are the long red and orange waves, which paint the evening sky in warm, glowing colors. The blue has not disappeared; it has simply been scattered out of your line of sight.\n\nParagraph 6: So the next time you admire a blue afternoon or a red sunset, remember that you are watching physics in action. The colors are not painted on the sky. They are the result of sunlight, air molecules, and the simple fact that short waves scatter more than long ones."
         }
       ],
       "questions": [
@@ -399,29 +459,29 @@
           "passageId": "p1",
           "question": "Which statement BEST expresses the central idea of the passage?",
           "choices": {
-            "A": "The ocean reflects its blue color up onto the sky above it.",
-            "B": "The sky appears blue because air molecules scatter short blue waves of sunlight.",
+            "A": "The sky looks blue because tiny air molecules scatter short blue waves of sunlight.",
+            "B": "The ocean reflects its blue color up onto the sky above it.",
             "C": "Sunlight is made of only two colors, red and blue, mixed together.",
-            "D": "Human eyes cannot see violet light at any time of day."
+            "D": "Sunsets look red because the Sun gives off much more red light late in the day than at noon."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The whole passage explains that the sky looks blue because tiny air molecules scatter the short blue waves of sunlight in every direction. The other choices are either ideas the passage rejects or distortions of details in the text.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Paragraph 4 says \"blue light bounces all around the sky\", and paragraph 6 sums up that sky colors come from \"the simple fact that short waves scatter more than long ones\". The ocean idea is one that paragraph 1 says is not correct.",
           "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c3-s4-q2",
           "passageId": "p1",
-          "question": "Which sentence from the passage BEST supports the central idea?",
+          "question": "Which sentence from the passage BEST supports the idea that the sky looks blue because of how air scatters sunlight?",
           "choices": {
-            "A": "\"People once thought the color came from the ocean reflecting upward . . .\" (paragraph 1)",
-            "B": "\"Short waves of light bounce off small molecules much more easily than long waves do.\" (paragraph 3)",
-            "C": "\"Each color travels as a wave, and the waves are not all the same size.\" (paragraph 2)",
+            "A": "\"Each color travels as a wave, and the waves are not all the same size.\" (paragraph 2)",
+            "B": "\"People once thought the color came from the ocean reflecting upward, or from blue gases floating high above.\" (paragraph 1)",
+            "C": "\"Short waves of light bounce off small molecules much more easily than long waves do.\" (paragraph 3)",
             "D": "\"The colors are not painted on the sky.\" (paragraph 6)"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence states the heart of the explanation: short blue waves scatter off small air molecules far more than long waves, which is why the sky looks blue. The other sentences set up background or restate the idea more generally.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. In paragraph 3, \"Short waves of light bounce off small molecules much more easily than long waves do\" names the scattering that makes the sky blue. The sentence from paragraph 2 only sets up the idea that waves differ in size.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
@@ -429,90 +489,100 @@
           "passageId": "p1",
           "question": "Which text structure does the author MAINLY use in paragraph 3?",
           "choices": {
-            "A": "cause and effect",
-            "B": "compare and contrast between two countries",
+            "A": "compare and contrast, showing how two things differ",
+            "B": "a sequence of steps for making a color",
             "C": "a problem followed by several solutions",
-            "D": "a step-by-step recipe for making a color"
+            "D": "cause and effect, telling why something happens in nature"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Paragraph 3 shows a cause and its effect: because short waves bounce off small molecules easily, blue light scatters across the sky while red light passes through. The text explains why something happens, which is cause and effect.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 3 gives a cause, that short waves bounce off small molecules easily, and its result: \"As a result, blue light scatters in every direction across the sky\". The signal words \"As a result\" are the clue that shows cause and effect.",
           "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
         {
           "id": "c3-s4-q4",
           "passageId": "p1",
-          "question": "Read this sentence from the passage: \"As a result, blue light scatters in every direction across the sky . . .\" (paragraph 3) What does the word scatters mean as it is used in this sentence?",
+          "question": "Read this sentence from the passage: \"As a result, blue light scatters in every direction across the sky, while red and orange light mostly pass straight through.\" (paragraph 3) What does the word scatters mean as it is used in this sentence?",
           "choices": {
-            "A": "spreads out and bounces in many directions",
-            "B": "gathers tightly into one bright spot",
-            "C": "disappears completely from the sky",
-            "D": "changes from blue into red"
+            "A": "gathers tightly into one bright spot",
+            "B": "spreads out and bounces off in many different directions",
+            "C": "fades away until it is gone from the sky for good",
+            "D": "changes from blue into another color"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The sentence says the blue light goes \"in every direction across the sky,\" so scatters means it spreads out and bounces in many directions. The other meanings contradict the context.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. The sentence says the blue light goes \"in every direction across the sky\", so scatters means spreads out in many directions. Fading away is tempting, but paragraph 5 says \"The blue has not disappeared\".",
           "standard": "ELA.6.V.1.3",
-          "difficulty": "medium"
+          "difficulty": "easy"
         },
         {
           "id": "c3-s4-q5",
           "passageId": "p1",
-          "question": "Based on paragraph 4, why does the sky NOT appear violet even though violet waves are shorter than blue ones?",
+          "question": "According to paragraph 4, why does the sky look blue and not violet?",
           "choices": {
-            "A": "Violet light scatters less than red light does.",
-            "B": "The Sun sends out less violet light and human eyes are more sensitive to blue.",
-            "C": "Violet light cannot enter Earth's atmosphere at all.",
-            "D": "Air molecules absorb every bit of violet light before sunset."
+            "A": "The Sun sends out less violet light, and human eyes are more sensitive to blue.",
+            "B": "Violet light cannot get through Earth's atmosphere on its long way down to the ground.",
+            "C": "Violet light scatters less than red light does.",
+            "D": "Air molecules soak up all of the violet light before it can reach the ground."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 4 states the answer is twofold: \"the Sun sends out less violet light to begin with, and human eyes are simply more sensitive to blue.\" The other choices are not supported by the text.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": "A",
+          "partB": {
+            "question": "Which sentence from the passage BEST supports the answer to Part A?",
+            "choices": {
+              "A": "\"As a result, blue light scatters in every direction across the sky, while red and orange light mostly pass straight through.\" (paragraph 3)",
+              "B": "\"Along that longer path, nearly all the blue light scatters away before it arrives.\" (paragraph 5)",
+              "C": "\"The answer is twofold: the Sun sends out less violet light to begin with, and human eyes are simply more sensitive to blue.\" (paragraph 4)",
+              "D": "\"Blue and violet light move in short, tight waves.\" (paragraph 2)"
+            },
+            "correctAnswer": "C"
+          },
+          "explanation": "Option A is correct for Part A, and option C is correct for Part B. Paragraph 4 gives the answer in one sentence: \"the Sun sends out less violet light to begin with, and human eyes are simply more sensitive to blue\". The sentence from paragraph 2 only says violet waves are short, which is why a reader might expect a violet sky.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c3-s4-q6",
           "passageId": "p1",
-          "question": "What is the author's MAIN purpose in writing this passage?",
+          "question": "How does paragraph 5 add to the passage?",
           "choices": {
-            "A": "to persuade readers to watch the sunset every evening",
-            "B": "to tell an exciting story about a scientist's life",
-            "C": "to explain why the sky appears blue during the day and red at sunset",
-            "D": "to compare the sky on Earth with the sky on other planets"
+            "A": "It gives a new reason why the sky looks violet instead of blue.",
+            "B": "It repeats the main points of the passage in a short summary at the end of the text.",
+            "C": "It uses the same science to explain a second example, the colors of a sunset.",
+            "D": "It explains why people once believed the ocean made the sky blue."
           },
           "correctAnswer": "C",
-          "explanation": "Option C is correct. The passage informs and explains, walking the reader through how sunlight and air molecules produce a blue sky and a red sunset. It does not tell a story, argue a position, or compare planets.",
-          "standard": "ELA.6.R.2.3",
+          "explanation": "Option C is correct. Paragraph 5 begins \"The same science explains the fiery colors of sunset\" and applies the idea of scattering to the evening sky. The summary choice describes paragraph 6, not paragraph 5.",
+          "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
         {
           "id": "c3-s4-q7",
           "passageId": "p1",
-          "question": "According to the passage, why does the sky turn red and orange at sunset?",
+          "question": "Read this sentence from paragraph 2: \"Sunlight may appear white, but it is actually a mixture of every visible color of the rainbow.\" The root vis means to see, and the ending -ible means can be. What does visible MOST likely mean?",
           "choices": {
-            "A": "The Sun stops giving off blue light in the evening.",
-            "B": "Sunlight travels through much more air, so the blue scatters away and red remains.",
-            "C": "The ocean reflects red light upward as the Sun goes down.",
-            "D": "Air molecules grow larger at night and bounce red light around."
+            "A": "able to be heard by the ears",
+            "B": "able to be seen with the eyes",
+            "C": "able to be felt as heat",
+            "D": "able to be mixed with other colors"
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 5 explains that at sunset light \"must travel through much more air,\" so nearly all the blue scatters away and the long red and orange waves remain. The other choices contradict the passage.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "medium"
+          "explanation": "Option B is correct. The root vis means to see and -ible means can be, so visible means can be seen. The sentence in paragraph 2 talks about \"every visible color of the rainbow\", which people see with their eyes. The mixing choice is tempting because the sentence uses the word mixture, but that is a different word.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "hard"
         },
         {
           "id": "c3-s4-q8",
           "passageId": "p1",
-          "question": "Select TWO facts the author uses to explain why blue light, not red light, fills the daytime sky.",
+          "question": "Select TWO facts the author uses to explain why blue light, and not red light, fills the daytime sky.",
           "choices": {
-            "A": "Blue light travels in short waves while red light travels in long waves.",
-            "B": "Short waves bounce off small air molecules more easily than long waves do.",
-            "C": "The ocean reflects blue color upward into the sky.",
-            "D": "Sunlight is made of only red and orange colors.",
-            "E": "Violet light is brighter than every other color of sunlight."
+            "A": "Blue light travels in short waves, while red light travels in long waves.",
+            "B": "The ocean reflects blue color upward into the sky.",
+            "C": "Short waves bounce off small air molecules more easily than long waves do.",
+            "D": "Red light cannot travel through Earth's atmosphere at all.",
+            "E": "Sunlight is made of only red and orange colors."
           },
-          "correctAnswer": ["A", "B"],
-          "explanation": "Options A and B are correct. Paragraph 2 explains that blue light moves in short waves and red in long waves, and paragraph 3 explains that short waves scatter off small molecules more easily. Together these facts explain the blue daytime sky. The other choices contradict the passage.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": ["A", "C"],
+          "explanation": "Options A and C are correct. Paragraph 2 says \"Blue and violet light move in short, tight waves\" while red and orange move in long waves, and paragraph 3 says short waves \"bounce off small molecules much more easily\". The ocean idea is one the passage calls incorrect, and red light does not stop at the atmosphere, since it \"mostly pass straight through\".",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         }
       ]
@@ -525,8 +595,8 @@
         {
           "id": "p1",
           "title": "Joining a Nation by Rail",
-          "author": null,
-          "text": "Paragraph 1: In the middle of the 1800s, the United States stretched from the Atlantic Ocean to the Pacific, but the two coasts felt like separate worlds. A traveler heading from New York to California faced a journey of several months, either bouncing across the plains in a wagon or sailing all the way around South America. Leaders dreamed of a railroad that would link East and West, and in 1862 Congress finally approved the enormous project.\n\nParagraph 2: Two companies took on the work from opposite directions. The Union Pacific built westward from Nebraska, while the Central Pacific built eastward from California. The plan was for the two lines to meet somewhere in the middle. Each company raced to lay as much track as possible, because the government rewarded them with money and land for every mile completed.\n\nParagraph 3: The labor was brutally hard. Workers swung picks and shovels by hand, blasted tunnels through solid granite mountains, and built bridges across deep canyons. The Central Pacific faced the towering Sierra Nevada mountains, where crews had to carve a path through rock in bitter snow. Thousands of these workers were immigrants from China, who proved skilled and tireless even under dangerous conditions. The Union Pacific, meanwhile, hired many Irish immigrants and Civil War veterans to push its line across the open plains.\n\nParagraph 4: Progress was slow and the dangers were real. Explosions, falling rock, harsh winters, and exhaustion claimed many lives. Yet mile by mile the two lines crept toward each other. In the deserts of the West, some crews managed to lay an astonishing ten miles of track in a single day, a record that amazed the nation.\n\nParagraph 5: On May 10, 1869, the two railroads finally met at Promontory Summit in Utah. Leaders drove a golden spike into the ground to mark the moment the lines were joined. News of the event flashed across the country by telegraph, and people in distant cities celebrated in the streets. A trip that had once taken months could now be made in about a week.\n\nParagraph 6: The transcontinental railroad changed the country forever. Goods, mail, and travelers moved faster and more cheaply than ever before. New towns sprang up along the tracks, and the distant coasts no longer felt like separate worlds. The railroad was built by the muscle and sacrifice of thousands of ordinary workers, and it knit a vast nation together with bands of iron."
+          "author": "Linda Ashworth",
+          "text": "## Two Coasts, Far Apart\n\nParagraph 1: In the middle of the 1800s, the United States stretched from the Atlantic Ocean to the Pacific, but the two coasts felt like separate worlds. A traveler heading from New York to California faced a journey of several months, either bouncing across the plains in a wagon or sailing all the way around South America. Leaders dreamed of a railroad that would link East and West, and in 1862 Congress finally approved the enormous project.\n\n## A Race From Both Ends\n\nParagraph 2: Two companies took on the work from opposite directions. The Union Pacific built westward from Nebraska, while the Central Pacific built eastward from California. The plan was for the two lines to meet somewhere in the middle. Each company raced to lay as much track as possible, because the government rewarded them with money and land for every mile completed.\n\n## Work and Danger\n\nParagraph 3: The labor was brutally hard. Workers swung picks and shovels by hand, blasted tunnels through solid granite mountains, and built bridges across deep canyons. The Central Pacific faced the towering Sierra Nevada mountains, where crews had to carve a path through rock in bitter snow. Thousands of these workers were immigrants from China, who proved skilled and tireless even under dangerous conditions. The Union Pacific, meanwhile, hired many Irish immigrants and Civil War veterans to push its line across the open plains.\n\nParagraph 4: Progress was slow and the dangers were real. Explosions, falling rock, harsh winters, and exhaustion claimed many lives. Yet mile by mile the two lines crept toward each other. On April 28, 1869, Central Pacific crews laid an astonishing ten miles of track in a single day, a record that amazed the nation.\n\n## Joined at Last\n\nParagraph 5: On May 10, 1869, the two railroads finally met at Promontory Summit in Utah. Leaders drove a golden spike into the ground to mark the moment the lines were joined. News of the event flashed across the country by telegraph, and people in distant cities celebrated in the streets. A trip that had once taken months could now be made in about a week.\n\nParagraph 6: The transcontinental railroad changed the country forever. Goods, mail, and travelers moved faster and more cheaply than ever before. New towns sprang up along the tracks, and the distant coasts no longer felt like separate worlds. The railroad was built by the muscle and sacrifice of thousands of ordinary workers, and it knit a vast nation together with bands of iron."
         }
       ],
       "questions": [
@@ -535,13 +605,13 @@
           "passageId": "p1",
           "question": "Which statement BEST expresses the central idea of the passage?",
           "choices": {
-            "A": "The transcontinental railroad connected the country and was built by the hard labor of thousands of workers.",
-            "B": "The Union Pacific built its line westward from the state of Nebraska.",
-            "C": "A golden spike was driven into the ground at Promontory Summit in Utah.",
-            "D": "Traveling around South America by ship was the fastest route in the 1850s."
+            "A": "The Union Pacific and the Central Pacific were rivals who never agreed on anything.",
+            "B": "A golden spike was driven into the ground at Promontory Summit in Utah.",
+            "C": "Traveling by wagon was easier than building a railroad across the country.",
+            "D": "A railroad joined the East and West, built by thousands of hard-working ordinary people."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The passage explains how the railroad joined the East and West and how thousands of workers built it through difficult conditions. The other choices are supporting details, not the overall central idea.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 6 says \"The railroad was built by the muscle and sacrifice of thousands of ordinary workers\" and that it \"knit a vast nation together with bands of iron\". The golden spike in paragraph 5 is one event, not the idea of the whole passage.",
           "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
@@ -550,13 +620,13 @@
           "passageId": "p1",
           "question": "Which text structure does the author use to organize the passage as a whole?",
           "choices": {
-            "A": "compare and contrast between two railroads only",
-            "B": "chronological order, from the project's start to its completion and effects",
-            "C": "a list of opinions about whether the railroad was worth building",
-            "D": "spatial order, describing the railroad from top to bottom"
+            "A": "spatial order, describing the railroad from one coast to the other",
+            "B": "compare and contrast, showing how two railroad companies were alike",
+            "C": "chronological order, from the first plan to the finished line",
+            "D": "a list of opinions about whether the railroad was worth building"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage moves through time, beginning with the 1862 approval, describing the construction, reaching the 1869 meeting at Promontory Summit, and ending with the railroad's effects. This is chronological structure.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The passage begins in paragraph 1 with \"in 1862 Congress finally approved the enormous project\" and moves through the building to \"On May 10, 1869, the two railroads finally met at Promontory Summit in Utah\". Compare and contrast is tempting because two companies are named, but the passage tells events in time order.",
           "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
@@ -565,29 +635,39 @@
           "passageId": "p1",
           "question": "According to paragraph 2, why did each company race to lay as much track as possible?",
           "choices": {
-            "A": "The workers wanted to finish before winter arrived.",
+            "A": "Each company wanted to reach the Sierra Nevada mountains before the winter snow came.",
             "B": "The government rewarded them with money and land for every mile completed.",
-            "C": "They were afraid the telegraph would replace railroads.",
-            "D": "They needed to reach the Sierra Nevada before the snow melted."
+            "C": "The workers hoped to finish the line before the next winter arrived.",
+            "D": "The two companies wanted to meet at Promontory Summit first."
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 2 states that \"the government rewarded them with money and land for every mile completed,\" which is why each company rushed to build. The other choices are not given as the reason for the race.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "easy"
+          "explanation": "Option B is correct. Paragraph 2 explains that \"the government rewarded them with money and land for every mile completed\". The winter choice is tempting because paragraph 3 mentions \"bitter snow\", but the passage does not give weather as the reason for the race.",
+          "standard": "ELA.6.R.2.2",
+          "difficulty": "medium"
         },
         {
           "id": "c3-s5-q4",
           "passageId": "p1",
-          "question": "Which sentence from the passage BEST supports the idea that building the railroad was extremely difficult and dangerous?",
+          "question": "Which idea is developed MOST strongly in paragraphs 3 and 4?",
           "choices": {
-            "A": "\"Two companies took on the work from opposite directions.\" (paragraph 2)",
-            "B": "\"Explosions, falling rock, harsh winters, and exhaustion claimed many lives.\" (paragraph 4)",
-            "C": "\"News of the event flashed across the country by telegraph . . .\" (paragraph 5)",
-            "D": "\"New towns sprang up along the tracks . . .\" (paragraph 6)"
+            "A": "Building the railroad was easy once the workers had the right tools.",
+            "B": "Workers earned large rewards for taking such great risks.",
+            "C": "Only the Central Pacific had to face difficult conditions.",
+            "D": "Building the railroad was hard and dangerous work."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence lists the deadly dangers the workers faced, directly supporting the idea that the work was difficult and dangerous. The other sentences describe the companies, the celebration, or the results.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": "D",
+          "partB": {
+            "question": "Which sentence from the passage BEST supports the answer to Part A?",
+            "choices": {
+              "A": "\"Two companies took on the work from opposite directions.\" (paragraph 2)",
+              "B": "\"The Union Pacific, meanwhile, hired many Irish immigrants and Civil War veterans to push its line across the open plains.\" (paragraph 3)",
+              "C": "\"Goods, mail, and travelers moved faster and more cheaply than ever before.\" (paragraph 6)",
+              "D": "\"Explosions, falling rock, harsh winters, and exhaustion claimed many lives.\" (paragraph 4)"
+            },
+            "correctAnswer": "D"
+          },
+          "explanation": "Option D is correct for Part A, and option D is correct for Part B. Paragraph 3 says \"The labor was brutally hard\", and paragraph 4 lists the dangers that \"claimed many lives\". The reward choice is tempting because paragraph 2 mentions money, but that money went to the companies, not to the workers.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
@@ -595,60 +675,60 @@
           "passageId": "p1",
           "question": "Read this sentence from the passage: \"The labor was brutally hard.\" (paragraph 3) What does the word labor mean as it is used in this sentence?",
           "choices": {
-            "A": "physical work and effort",
-            "B": "a peaceful rest break",
-            "C": "a written agreement",
-            "D": "a kind of railroad car"
+            "A": "a group of workers who join together",
+            "B": "hard physical work",
+            "C": "the time when a baby is born",
+            "D": "a long and tiring trip"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Paragraph 3 goes on to describe workers swinging picks, blasting tunnels, and building bridges, showing that labor means physical work and effort. The other meanings do not fit the context.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. Paragraph 3 goes on to say that workers \"swung picks and shovels by hand\" and \"blasted tunnels through solid granite mountains\", so labor means hard physical work. The group-of-workers meaning is real, but this sentence is about the work itself.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
         {
           "id": "c3-s5-q6",
           "passageId": "p1",
-          "question": "What is the author's MOST LIKELY purpose for including paragraph 3?",
+          "question": "The heading \"Joined at Last\" appears above paragraph 5. How does this heading help the reader?",
           "choices": {
-            "A": "to argue that the railroad should never have been built",
-            "B": "to show the hard, dangerous work and the immigrants who performed it",
-            "C": "to compare the cost of trains with the cost of wagons",
-            "D": "to describe the celebration that took place at Promontory Summit"
+            "A": "It tells the reader that this paragraph describes how workers joined a railroad company.",
+            "B": "It tells the reader that this paragraph explains how the two coasts argued over the plan.",
+            "C": "It tells the reader that this paragraph shows the two railroad lines meeting.",
+            "D": "It tells the reader that this paragraph tells how train cars are fastened to each other."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 3 describes the backbreaking work of carving through mountains and identifies the Chinese and Irish immigrants and veterans who did it. The author's purpose is to show the difficult labor and the people behind it.",
-          "standard": "ELA.6.R.2.3",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Paragraph 5 sits under \"Joined at Last\" and says \"the two railroads finally met at Promontory Summit in Utah\". The choice about workers joining a company is tempting because of the word joined, but no one joins a company in paragraph 5.",
+          "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
         {
           "id": "c3-s5-q7",
           "passageId": "p1",
-          "question": "Based on the passage, how did the completed railroad change travel across the country?",
+          "question": "Read this sentence from paragraph 6: \"The transcontinental railroad changed the country forever.\" The prefix trans- means across. Using the prefix and the passage, what does transcontinental MOST likely mean?",
           "choices": {
-            "A": "A trip that had taken months could now be made in about a week.",
-            "B": "Travel became slower but much safer than before.",
-            "C": "People could no longer travel by ship around South America.",
-            "D": "The railroad made it impossible to send mail by telegraph."
+            "A": "going all the way across a continent",
+            "B": "crossing the ocean from one continent to another",
+            "C": "running between two nearby cities",
+            "D": "belonging to only one part of a continent"
           },
           "correctAnswer": "A",
-          "explanation": "Option A is correct. Paragraph 5 states that \"A trip that had once taken months could now be made in about a week.\" The other choices contradict or are not supported by the passage.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "easy"
+          "explanation": "Option A is correct. Trans- means across, and paragraph 1 says the country \"stretched from the Atlantic Ocean to the Pacific\", so the railroad went across the whole continent. The ocean choice is tempting because of the word across, but a railroad cannot cross an ocean.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "hard"
         },
         {
           "id": "c3-s5-q8",
           "passageId": "p1",
-          "question": "Select TWO effects of the transcontinental railroad that the author describes in paragraph 6.",
+          "question": "Select TWO changes the railroad brought to the country, according to paragraph 6.",
           "choices": {
-            "A": "Goods, mail, and travelers moved faster and more cheaply.",
-            "B": "New towns sprang up along the tracks.",
-            "C": "The Sierra Nevada mountains were flattened completely.",
-            "D": "The Union Pacific and Central Pacific stopped existing.",
-            "E": "Travel around South America became the most popular route."
+            "A": "Leaders drove a golden spike at Promontory Summit.",
+            "B": "The government paid the companies for every mile of track.",
+            "C": "Goods, mail, and travelers moved faster and more cheaply.",
+            "D": "Immigrants from China and Ireland were hired to build the line.",
+            "E": "New towns sprang up along the tracks."
           },
-          "correctAnswer": ["A", "B"],
-          "explanation": "Options A and B are correct. Paragraph 6 states that goods, mail, and travelers moved faster and cheaper, and that new towns sprang up along the tracks. The other choices are not stated in the passage.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": ["C", "E"],
+          "explanation": "Options C and E are correct. Paragraph 6 says \"Goods, mail, and travelers moved faster and more cheaply than ever before\" and that \"New towns sprang up along the tracks\". The spike, the payments, and the immigrant workers come from paragraphs 5, 2, and 3, and none of them is a change the finished railroad brought.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         }
       ]
@@ -661,130 +741,155 @@
         {
           "id": "p1",
           "title": "Measure the Rain: Build Your Own Rain Gauge",
-          "author": null,
-          "text": "Paragraph 1: Have you ever wondered exactly how much rain falls during a storm? Weather scientists answer that question with a tool called a rain gauge, which collects rainfall and measures its depth. You can build a simple version at home using items you probably already have. This guide will walk you through the project step by step.\n\nParagraph 2: Before you begin, gather your materials. You will need a clear plastic bottle, a pair of scissors, a ruler, a permanent marker, and a handful of small pebbles or marbles. The bottle should have straight sides in the middle so your measurements stay accurate. An adult should help with the cutting, since the scissors can be sharp. Once everything is on the table, you are ready to start.\n\nParagraph 3: First, carefully cut the top third of the bottle off, just below where the bottle begins to narrow toward the cap. Set this top piece aside, because you will use it again in a moment. You should now have two pieces: a tall bottom section and a funnel-shaped top section.\n\nParagraph 4: Next, drop the pebbles or marbles into the bottom of the tall section. This step is important. The weight keeps your rain gauge from tipping over in the wind. After adding the pebbles, pour in a little water until it just covers them, and mark this level on the bottle. This mark becomes your zero line, the starting point for measuring rainfall.\n\nParagraph 5: Then, take the top section you set aside, turn it upside down, and place it into the tall section like a funnel. The narrow neck should point downward into the bottle. This funnel guides rain into the gauge and slows down evaporation on hot days. Using your ruler and marker, draw a scale of evenly spaced lines, marking the centimeters or inches above your zero line.\n\nParagraph 6: Finally, set your finished gauge outside in an open spot, away from trees and buildings that might block the rain. After a storm, read the water level against your scale to see how much rain fell. Be sure to empty the gauge back to the zero line before the next storm. With this simple tool, you can track the weather in your own backyard and keep a record just like a real scientist."
+          "author": "Greg Holloway",
+          "text": "Paragraph 1: Have you ever wondered exactly how much rain falls during a storm? Weather scientists answer that question with a tool called a rain gauge, which collects rainfall and measures its depth. You can build a simple version at home using items you probably already have. This guide will walk you through the project step by step.\n\n## What You Will Need\n\nParagraph 2: Before you begin, gather your materials. You will need a clear plastic bottle, a pair of scissors, a ruler, a permanent marker, and a handful of small pebbles or marbles. The bottle should have straight sides in the middle so your measurements stay accurate. Once everything is on the table, you are ready to start.\n\n> Safety note: Ask an adult to help you cut the bottle, because scissors can be sharp.\n\n## Building the Gauge\n\nParagraph 3: First, carefully cut the top third of the bottle off, just below where the bottle begins to narrow toward the cap. Set this top piece aside, because you will use it again in a moment. You should now have two pieces: a tall bottom section and a funnel-shaped top section.\n\nParagraph 4: Next, drop the pebbles or marbles into the bottom of the tall section. This step is important. The weight keeps your rain gauge from tipping over in the wind. After adding the pebbles, pour in a little water until it just covers them, and mark this level on the bottle. This mark becomes your zero line, the starting point for measuring rainfall.\n\nParagraph 5: Then, take the top section you set aside, turn it upside down, and place it into the tall section like a funnel. The narrow neck should point downward into the bottle. This funnel guides rain into the gauge and slows down evaporation on hot days. Using your ruler and marker, draw a scale of evenly spaced lines, marking the centimeters or inches above your zero line.\n\n## Using Your Gauge\n\nParagraph 6: Finally, set your finished gauge outside in an open spot, away from trees and buildings that might block the rain. After a storm, read the water level against your scale to see how much rain fell. Be sure to empty the gauge back to the zero line before the next storm. With this simple tool, you can track the weather in your own backyard and keep a record just like a real scientist."
         }
       ],
       "questions": [
         {
           "id": "c3-s6-q1",
           "passageId": "p1",
-          "question": "What is the author's MAIN purpose in writing this passage?",
+          "question": "The heading \"What You Will Need\" appears above paragraph 2. What does this heading tell the reader about the paragraph?",
           "choices": {
-            "A": "to persuade readers that rain gauges are better than other weather tools",
-            "B": "to explain step by step how to build a rain gauge at home",
-            "C": "to tell an exciting story about a powerful rainstorm",
-            "D": "to compare the weather in two different cities"
+            "A": "It explains how to read the water level after a storm.",
+            "B": "It shows the reader how to cut the plastic bottle.",
+            "C": "It names the supplies the reader should gather before starting.",
+            "D": "It describes what scientists learn from rainfall."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage gives clear, ordered steps for building a rain gauge, which makes it a how-to, or procedural, text meant to explain a process. It does not argue, tell a story, or compare cities.",
-          "standard": "ELA.6.R.2.3",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Paragraph 2 begins \"Before you begin, gather your materials\" and then lists \"a clear plastic bottle, a pair of scissors, a ruler, a permanent marker\". The cutting is explained later, in paragraph 3, under the heading \"Building the Gauge\".",
+          "standard": "ELA.6.R.2.1",
           "difficulty": "easy"
         },
         {
           "id": "c3-s6-q2",
           "passageId": "p1",
-          "question": "Which text structure does the author use to organize the passage?",
+          "question": "Which text structure does the author use to organize paragraphs 3 through 6?",
           "choices": {
-            "A": "compare and contrast",
-            "B": "cause and effect",
-            "C": "sequence, or order of steps",
-            "D": "problem and solution"
+            "A": "sequence, with the steps told in the order to do them",
+            "B": "cause and effect, explaining why rain falls from the sky",
+            "C": "compare and contrast, with each step compared to the last",
+            "D": "problem and solution, with a new problem in each step"
           },
-          "correctAnswer": "C",
-          "explanation": "Option C is correct. The passage uses order words such as \"First,\" \"Next,\" \"Then,\" and \"Finally\" to present the steps in the order they should be done. This is a sequence, or step-by-step, structure.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Paragraphs 3, 4, and 6 give the steps in order: \"First, carefully cut the top third of the bottle off\", \"Next, drop the pebbles or marbles into the bottom of the tall section\", and \"Finally, set your finished gauge outside in an open spot\". These order words show a sequence.",
           "standard": "ELA.6.R.2.1",
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
           "id": "c3-s6-q3",
           "passageId": "p1",
-          "question": "According to paragraph 4, why does the author tell readers to add pebbles to the bottom of the bottle?",
+          "question": "Which statement BEST expresses the central idea of the passage?",
           "choices": {
-            "A": "The pebbles measure the depth of the rain.",
-            "B": "The weight keeps the rain gauge from tipping over in the wind.",
-            "C": "The pebbles turn the rainwater a darker color.",
-            "D": "The pebbles speed up evaporation on hot days."
+            "A": "People can build a simple rain gauge at home to measure how much rain falls.",
+            "B": "Weather scientists need very expensive tools in order to measure how much rain falls.",
+            "C": "A rain gauge shows what the weather will be like tomorrow.",
+            "D": "Rain gauges only work when an adult builds them."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 4 states that \"The weight keeps your rain gauge from tipping over in the wind.\" The other choices are not the reason given for adding the pebbles.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Paragraph 1 says \"You can build a simple version at home using items you probably already have\", and paragraph 6 ends \"you can track the weather in your own backyard\". The adult choice twists the safety note into the main idea.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c3-s6-q4",
           "passageId": "p1",
-          "question": "Which sentence from the passage BEST explains the job of the funnel-shaped top piece?",
+          "question": "According to paragraph 5, what job does the funnel-shaped top piece do?",
           "choices": {
-            "A": "\"Set this top piece aside, because you will use it again in a moment.\" (paragraph 3)",
-            "B": "\"This funnel guides rain into the gauge and slows down evaporation on hot days.\" (paragraph 5)",
-            "C": "\"The bottle should have straight sides in the middle so your measurements stay accurate.\" (paragraph 2)",
-            "D": "\"After a storm, read the water level against your scale to see how much rain fell.\" (paragraph 6)"
+            "A": "It keeps the gauge from tipping over when the wind blows hard.",
+            "B": "It marks the zero line for measuring rain.",
+            "C": "It keeps leaves from falling into the water.",
+            "D": "It guides rain into the bottle and slows evaporation."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence directly explains the funnel's two jobs: guiding rain into the gauge and slowing evaporation. The other sentences are about other steps or parts of the project.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": "D",
+          "partB": {
+            "question": "Which sentence from the passage BEST supports the answer to Part A?",
+            "choices": {
+              "A": "\"The weight keeps your rain gauge from tipping over in the wind.\" (paragraph 4)",
+              "B": "\"This funnel guides rain into the gauge and slows down evaporation on hot days.\" (paragraph 5)",
+              "C": "\"This mark becomes your zero line, the starting point for measuring rainfall.\" (paragraph 4)",
+              "D": "\"After adding the pebbles, pour in a little water until it just covers them, and mark this level on the bottle.\" (paragraph 4)"
+            },
+            "correctAnswer": "B"
+          },
+          "explanation": "Option D is correct for Part A, and option B is correct for Part B. Paragraph 5 says the funnel \"guides rain into the gauge and slows down evaporation on hot days\". Keeping the gauge from tipping is the job of the pebbles in paragraph 4, which is why that choice is tempting.",
+          "standard": "ELA.6.R.2.2",
           "difficulty": "medium"
         },
         {
           "id": "c3-s6-q5",
           "passageId": "p1",
-          "question": "Read this sentence from the passage: \"The narrow neck should point downward into the bottle.\" (paragraph 5) What does the word narrow mean as it is used in this sentence?",
+          "question": "Read this sentence from the passage: \"After adding the pebbles, pour in a little water until it just covers them, and mark this level on the bottle.\" (paragraph 4) What does the word level mean as it is used in this sentence?",
           "choices": {
-            "A": "thin or not wide",
-            "B": "broken into pieces",
-            "C": "filled with water",
-            "D": "very heavy"
+            "A": "a stage in a game",
+            "B": "a flat and even surface",
+            "C": "one floor of a building",
+            "D": "the height of the water"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The neck of a bottle is the thin part near the cap, so narrow means thin or not wide. The other meanings do not fit the description of a bottle neck.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. The sentence in paragraph 4 says to \"pour in a little water until it just covers them\" and then mark the spot, so level means how high the water reaches. A flat surface is another meaning of level, but nothing in the sentence is being made flat.",
           "standard": "ELA.6.V.1.3",
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
           "id": "c3-s6-q6",
           "passageId": "p1",
-          "question": "Why does the author advise placing the finished gauge away from trees and buildings?",
+          "question": "A boxed note after paragraph 2 gives a safety warning. Why does the author set the note apart in a box?",
           "choices": {
-            "A": "Trees and buildings might block the rain from reaching the gauge.",
-            "B": "Trees and buildings would make the pebbles float away.",
-            "C": "The gauge must stay in the shade to work correctly.",
-            "D": "The gauge needs to be close to a water faucet."
+            "A": "to show that the rest of the project is not very important to the writer",
+            "B": "to make sure readers notice the safety step before they begin cutting",
+            "C": "to explain how rain gauges were first invented",
+            "D": "to list the materials that are needed for the project"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Paragraph 6 says to set the gauge \"in an open spot, away from trees and buildings that might block the rain,\" so the gauge can catch all the rain that falls. The other choices are not supported by the text.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. The box says \"Ask an adult to help you cut the bottle\", and cutting does not start until paragraph 3. Setting the warning apart helps readers see it before they pick up the scissors. The materials list is tempting, but it is in paragraph 2, not in the box.",
           "standard": "ELA.6.R.2.1",
           "difficulty": "medium"
         },
         {
           "id": "c3-s6-q7",
           "passageId": "p1",
-          "question": "Based on the passage, what is the purpose of the zero line?",
+          "question": "Read this sentence from paragraph 5: \"Using your ruler and marker, draw a scale of evenly spaced lines, marking the centimeters or inches above your zero line.\" The root meter means measure. Using the root and the sentence, what are centimeters MOST likely?",
           "choices": {
-            "A": "It marks the level of the water after a storm has ended.",
-            "B": "It is the starting point from which rainfall is measured.",
-            "C": "It shows where to cut the top off the bottle.",
-            "D": "It marks how many pebbles to drop into the gauge."
+            "A": "tools that measure how hot the air is",
+            "B": "lines that show where to cut the bottle",
+            "C": "small units used for measuring length",
+            "D": "marks that count how many pebbles are used"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 4 explains that the mark covering the pebbles \"becomes your zero line, the starting point for measuring rainfall.\" The other choices misstate what the zero line is for.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "medium"
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. The root meter means measure, and the sentence puts centimeters beside inches on a ruler, so they are units for measuring length. The sentence says to mark \"the centimeters or inches above your zero line\", which does not involve heat or pebbles.",
+          "standard": "ELA.6.V.1.2",
+          "difficulty": "hard"
         },
         {
           "id": "c3-s6-q8",
           "passageId": "p1",
-          "question": "Select TWO materials the author lists as necessary for building the rain gauge.",
+          "question": "Select TWO details that show the rain gauge is simple to build.",
           "choices": {
-            "A": "a clear plastic bottle",
-            "B": "a permanent marker",
-            "C": "a garden hose",
-            "D": "a metal thermometer",
-            "E": "a roll of tape"
+            "A": "The gauge can be made with items many people already have at home.",
+            "B": "Weather scientists use a tool called a rain gauge to measure rainfall.",
+            "C": "Only a few common supplies, such as a bottle and a ruler, are needed.",
+            "D": "The weight of the pebbles keeps the gauge from tipping over.",
+            "E": "The gauge must be emptied back to the zero line before the next storm."
           },
-          "correctAnswer": ["A", "B"],
-          "explanation": "Options A and B are correct. Paragraph 2 lists \"a clear plastic bottle\" and \"a permanent marker\" among the needed materials. A garden hose, thermometer, and tape are not on the author's list.",
-          "standard": "ELA.6.R.2.1",
+          "correctAnswer": ["A", "C"],
+          "explanation": "Options A and C are correct. Paragraph 1 says you can build the gauge \"using items you probably already have\", and paragraph 2 lists only \"a clear plastic bottle, a pair of scissors, a ruler, a permanent marker\" and some pebbles. The pebble and emptying details are real steps, but they do not show the project is simple.",
+          "standard": "ELA.6.R.2.2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s6-q9",
+          "passageId": "p1",
+          "question": "What is the author's main purpose for writing this passage?",
+          "choices": {
+            "A": "to persuade readers that rain gauges work better than weather reports",
+            "B": "to teach readers how to make and use a tool that measures rainfall",
+            "C": "to describe how weather scientists first invented the rain gauge",
+            "D": "to entertain readers with a story about a stormy day in a backyard"
+          },
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. In paragraph 1 the author says, \"This guide will walk you through the project step by step\", and the rest of the passage gives the materials, the building steps, and how to read the gauge. The author does not compare the gauge with weather reports, tell how it was invented, or tell a story.",
+          "standard": "ELA.6.R.2.3",
           "difficulty": "easy"
         }
       ]
@@ -797,7 +902,7 @@
         {
           "id": "p1",
           "title": "Less Homework, More Learning",
-          "author": null,
+          "author": "Tamara Quinn",
           "text": "Paragraph 1: Picture a sixth grader who finishes a full day of school, rides the bus home, and then sits down to two or three more hours of homework. By the time the work is done, the evening is gone. Many people assume that piling on nightly homework makes students smarter. The truth is more surprising. Schools should sharply reduce the amount of nightly homework, because for middle school students, hours of daily homework do little to help learning and may even cause harm.\n\nParagraph 2: Consider what the research actually shows. Studies of homework have found that for younger and middle school students, large amounts of nightly homework have almost no effect on test scores or grades. A small amount of focused practice can help students review a lesson, but beyond about an hour, the benefits flatten out. In other words, the tenth math problem rarely teaches more than the second one did.\n\nParagraph 3: Meanwhile, heavy homework loads come with real costs. Students who spend their evenings buried in worksheets have less time for sleep, exercise, family meals, and play. Doctors point out that growing children need physical activity and rest to stay healthy. When homework crowds out these things, students can become stressed, tired, and even discouraged about school itself. A practice meant to help learning can end up working against it.\n\nParagraph 4: Reducing homework would also make learning fairer. Not every student goes home to a quiet room, a desk, and an adult who can help. Some students care for younger siblings, share crowded spaces, or lack a computer and internet. For these students, mountains of homework do not measure how smart they are; they measure who has the most support at home. Lighter, more thoughtful assignments give every student a fairer chance to succeed.\n\nParagraph 5: Of course, some people argue that homework teaches responsibility and prepares students for the heavier workload of high school. This is a fair point. Learning to manage time and finish tasks is valuable. But students can build these habits with shorter, meaningful assignments rather than hours of busywork. A single thoughtful project teaches responsibility far better than a stack of repetitive worksheets ever could.\n\nParagraph 6: The goal of school is learning, not simply staying busy. The evidence shows that for middle school students, less homework can mean healthier, happier kids who still learn just as much. Schools should trade quantity for quality, assigning homework that is short, purposeful, and worth a student's time. When we respect students' evenings, we help them love learning instead of dreading it."
         }
       ],
@@ -807,44 +912,44 @@
           "passageId": "p1",
           "question": "What is the author's central CLAIM in this passage?",
           "choices": {
-            "A": "Homework should be banned from every school completely.",
-            "B": "Schools should sharply reduce nightly homework for middle school students.",
-            "C": "Middle school students never need to study at home.",
-            "D": "High school is much harder than middle school."
+            "A": "Homework should be banned from every school in the country, starting this year.",
+            "B": "Middle school students never need to study at home.",
+            "C": "High school students should have less homework than middle schoolers.",
+            "D": "Schools should sharply reduce nightly homework for middle school students."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. In paragraph 1 the author states that \"Schools should sharply reduce the amount of nightly homework,\" and the whole passage argues for this position. The author does not call for banning homework entirely or claim students never need to study.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 1 states the claim: \"Schools should sharply reduce the amount of nightly homework\". The ban choice goes too far, because paragraph 2 says \"A small amount of focused practice can help students review a lesson\".",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c3-s7-q2",
           "passageId": "p1",
-          "question": "Which piece of EVIDENCE does the author use to support the claim?",
+          "question": "Which piece of EVIDENCE does the author use to show that nightly homework does little to help learning?",
           "choices": {
-            "A": "Studies show that large amounts of nightly homework have almost no effect on middle schoolers' grades.",
-            "B": "A sixth grader rides the bus home after a full day of school.",
-            "C": "Homework teaches students to manage their time responsibly.",
-            "D": "High school students have a heavier workload than younger students."
+            "A": "Homework teaches students to manage their time and to finish their tasks on their own.",
+            "B": "Studies found that large amounts of homework barely change test scores or grades.",
+            "C": "A sixth grader rides the bus home after a full day of school.",
+            "D": "Students who spend their evenings on worksheets have less time for sleep, exercise, and play."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Paragraph 2 cites studies finding that large amounts of homework have almost no effect on grades or test scores, which is evidence for the claim. The other choices are an example image, a counterargument point, or background.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. Paragraph 2 says that \"large amounts of nightly homework have almost no effect on test scores or grades\". The time-management point comes from paragraph 5, where the author answers the other side.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c3-s7-q3",
           "passageId": "p1",
-          "question": "Which sentence from the passage BEST states the author's claim?",
+          "question": "Read this sentence from paragraph 1: \"Picture a sixth grader who finishes a full day of school, rides the bus home, and then sits down to two or three more hours of homework.\" Which rhetorical appeal does the author MOST clearly use here?",
           "choices": {
-            "A": "\"Picture a sixth grader who finishes a full day of school . . .\" (paragraph 1)",
-            "B": "\"Schools should sharply reduce the amount of nightly homework, because for middle school students, hours of daily homework do little to help learning and may even cause harm.\" (paragraph 1)",
-            "C": "\"Doctors point out that growing children need physical activity and rest to stay healthy.\" (paragraph 3)",
-            "D": "\"This is a fair point.\" (paragraph 5)"
+            "A": "logos, because it gives numbers from a careful study",
+            "B": "ethos, because it shows the author is a teacher who has years of classroom experience",
+            "C": "none, because it only describes a normal school day",
+            "D": "pathos, because it makes the reader picture a tired student and feel sympathy"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence directly states the position the author wants readers to accept and gives the reason for it. The other choices are an opening image, a supporting fact, or a response to the counterargument.",
-          "standard": "ELA.6.R.2.4",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Pathos is an appeal to emotion, and the sentence in paragraph 1 asks readers to picture a worn-out student whose \"evening is gone\". The sentence names no study, so logos does not fit.",
+          "standard": "ELA.6.R.3.4",
           "difficulty": "medium"
         },
         {
@@ -852,13 +957,23 @@
           "passageId": "p1",
           "question": "How does the author respond to the argument that homework teaches responsibility and prepares students for high school?",
           "choices": {
-            "A": "The author ignores the argument and changes the subject.",
-            "B": "The author agrees it is a fair point but says short, meaningful assignments build those habits better.",
-            "C": "The author claims that responsibility cannot be taught at all.",
-            "D": "The author says high school does not require any homework."
+            "A": "The author agrees it is a fair point but says shorter assignments build the same good habits.",
+            "B": "The author ignores the argument and moves on to a completely new topic about school.",
+            "C": "The author claims that responsibility cannot be taught to students at any age.",
+            "D": "The author says high school will not need any homework from students at all."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. In paragraph 5 the author calls the point \"a fair point\" but argues that students can build responsibility \"with shorter, meaningful assignments rather than hours of busywork.\" This is how the author answers the counterargument.",
+          "correctAnswer": "A",
+          "partB": {
+            "question": "Which sentence from the passage BEST supports the answer to Part A?",
+            "choices": {
+              "A": "\"Of course, some people argue that homework teaches responsibility and prepares students for the heavier workload of high school.\" (paragraph 5)",
+              "B": "\"A small amount of focused practice can help students review a lesson, but beyond about an hour, the benefits flatten out.\" (paragraph 2)",
+              "C": "\"Not every student goes home to a quiet room, a desk, and an adult who can help.\" (paragraph 4)",
+              "D": "\"But students can build these habits with shorter, meaningful assignments rather than hours of busywork.\" (paragraph 5)"
+            },
+            "correctAnswer": "D"
+          },
+          "explanation": "Option A is correct for Part A, and option D is correct for Part B. In paragraph 5 the author calls the point \"a fair point\" and then says students \"can build these habits with shorter, meaningful assignments\". The sentence that begins \"Of course\" only states the other side and does not answer it.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "hard"
         },
@@ -867,44 +982,44 @@
           "passageId": "p1",
           "question": "Read this sentence from the passage: \"A single thoughtful project teaches responsibility far better than a stack of repetitive worksheets ever could.\" (paragraph 5) What does the word repetitive mean as it is used in this sentence?",
           "choices": {
-            "A": "doing the same kind of thing over and over",
-            "B": "very difficult and confusing",
-            "C": "brand new and exciting",
-            "D": "short and quick to finish"
+            "A": "so difficult that students cannot finish it on time",
+            "B": "doing the same kind of thing over and over",
+            "C": "meant to be done together with a partner or a group",
+            "D": "different every single time students sit down to do it"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. The author contrasts a single thoughtful project with a stack of repetitive worksheets, and earlier calls long homework \"busywork,\" showing that repetitive means doing the same kind of thing over and over. The other meanings do not fit the contrast.",
+          "correctAnswer": "B",
+          "explanation": "Option B is correct. In paragraph 5 the author sets a single thoughtful project against \"a stack of repetitive worksheets\" and elsewhere calls them \"hours of busywork\", so repetitive means the same thing over and over. The opposite choice fails because a stack of the same worksheet is not different each time.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
         {
           "id": "c3-s7-q6",
           "passageId": "p1",
-          "question": "According to paragraph 4, how would reducing homework make learning fairer?",
+          "question": "Read this sentence from paragraph 2: \"Studies of homework have found that for younger and middle school students, large amounts of nightly homework have almost no effect on test scores or grades.\" What type of reasoning does the author use?",
           "choices": {
-            "A": "It would give every student the same expensive computer.",
-            "B": "It would help students who lack a quiet room, a helper, or internet at home.",
-            "C": "It would force every family to hire a tutor.",
-            "D": "It would make all students finish at exactly the same time."
+            "A": "deductive reasoning, because it applies a general rule to one case",
+            "B": "abductive reasoning, because it uses a pattern to guess a likely cause",
+            "C": "the bandwagon fallacy, because it says homework is bad since so many people think so",
+            "D": "inductive reasoning, because it uses many results to reach a broad conclusion"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 4 explains that heavy homework favors students with quiet rooms, adult help, and computers, so lighter assignments give students who lack that support \"a fairer chance to succeed.\" The other choices are not what the author says.",
-          "standard": "ELA.6.R.2.1",
-          "difficulty": "medium"
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 2 reports that \"Studies of homework have found\" the same result for many students, then reaches a broad conclusion about \"large amounts of nightly homework\". Going from specific results to a general conclusion is inductive reasoning. The bandwagon choice fails because the author relies on studies, not on what is popular.",
+          "standard": "ELA.6.R.2.4",
+          "difficulty": "hard"
         },
         {
           "id": "c3-s7-q7",
           "passageId": "p1",
-          "question": "What is the author's MAIN purpose in writing this passage?",
+          "question": "Read this sentence from paragraph 2: \"Studies of homework have found that for younger and middle school students, large amounts of nightly homework have almost no effect on test scores or grades.\" Which rhetorical appeal does the author use here?",
           "choices": {
-            "A": "to entertain readers with a funny story about a forgotten assignment",
-            "B": "to persuade readers that schools should reduce nightly homework",
-            "C": "to explain the exact steps for completing a math worksheet",
-            "D": "to compare homework rules in several different countries"
+            "A": "pathos, because it makes readers feel sorry for students",
+            "B": "ethos, because it says the author has taught for many years",
+            "C": "logos, because it points to research findings as proof",
+            "D": "ethos, because it quotes a famous scientist by name"
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. The passage is an argument that uses evidence and reasoning to convince readers that schools should cut back on nightly homework. Its purpose is to persuade, not to entertain, give steps, or compare countries.",
-          "standard": "ELA.6.R.2.3",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Logos is an appeal to logic and reason, and this sentence offers what studies \"have found\" as proof. The author is not described as a teacher anywhere in the passage, so the ethos choice has nothing to stand on.",
+          "standard": "ELA.6.R.3.4",
           "difficulty": "medium"
         },
         {
@@ -913,13 +1028,13 @@
           "question": "Select TWO reasons the author gives to support the claim that schools should reduce homework.",
           "choices": {
             "A": "Heavy homework crowds out sleep, exercise, and family time, which can stress students.",
-            "B": "Reducing homework makes learning fairer for students with less support at home.",
-            "C": "Teachers do not want to grade so many assignments.",
-            "D": "Students should never have to attend high school.",
-            "E": "Computers are too expensive for schools to buy."
+            "B": "Teachers say they do not have time to grade so many assignments.",
+            "C": "Reducing homework makes learning fairer for students with less support at home.",
+            "D": "Homework makes students lose interest in going to high school.",
+            "E": "Schools can save money by buying fewer textbooks."
           },
-          "correctAnswer": ["A", "B"],
-          "explanation": "Options A and B are correct. Paragraph 3 argues that heavy homework harms students' health and well-being, and paragraph 4 argues that less homework makes learning fairer. The other choices are not reasons the author gives.",
+          "correctAnswer": ["A", "C"],
+          "explanation": "Options A and C are correct. Paragraph 3 says homework can leave students \"stressed, tired, and even discouraged\", and paragraph 4 says lighter assignments \"give every student a fairer chance to succeed\". The other choices are not reasons the author gives.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         }
@@ -933,14 +1048,14 @@
         {
           "id": "p1",
           "title": "Passage 1: Zoos Help Protect Wild Animals",
-          "author": null,
-          "text": "Paragraph 1: Around the world, many kinds of animals are disappearing as their wild homes are cleared for farms and cities. Modern zoos have become important partners in the effort to save these species. A good zoo is far more than a place to look at animals; it is a center for conservation, education, and scientific research.\n\nParagraph 2: One of the most important jobs a zoo does is protect endangered species. When too few of an animal remains in the wild, zoos can raise young animals safely and even return some of them to nature. The California condor, a huge bird that nearly vanished, was saved when zoos bred the last survivors and released their offspring back into the wild. Without zoos, that bird might be gone forever.\n\nParagraph 3: Zoos also teach millions of visitors each year. Seeing a real elephant or tiger up close helps children care about animals in a way that pictures cannot. People who feel connected to animals are more likely to support efforts to protect them. In this way, a single visit can plant the seed of a lifelong concern for wildlife.\n\nParagraph 4: Of course, zoos must treat their animals well, with spacious habitats, healthy food, and expert care. The best zoos work hard to meet these high standards. When they do, zoos become a powerful force for good, helping to protect the very animals that share our planet."
+          "author": "Elena Marsh",
+          "text": "Paragraph 1: Around the world, many kinds of animals are disappearing as their wild homes are cleared for farms and cities. Modern zoos have become important partners in the effort to save these species. A good zoo is far more than a place to look at animals; it is a center for conservation, education, and scientific research.\n\nParagraph 2: One of the most important jobs a zoo does is protect endangered species. When too few of an animal remains in the wild, zoos can raise young animals safely and even return some of them to nature. The California condor, a huge bird that nearly vanished, was saved when zoos bred the last survivors and released their offspring back into the wild. Without zoos, that bird might be gone forever.\n\nParagraph 3: Zoos also teach millions of visitors each year. Seeing a real elephant or tiger up close helps children care about animals in a way that pictures cannot. People who feel connected to animals are more likely to support efforts to protect them. In this way, a single visit can plant the seed of a lifelong concern for wildlife.\n\nParagraph 4: Zoos also support science. Keepers and veterinarians record how animals eat, sleep, and raise their young, and they share what they learn with wildlife experts. That knowledge helps people care for animals in zoos and for animals that still live in the wild. A zookeeper who learns why a young animal will not eat may help save an animal in another country. Each new discovery gives conservation groups better tools for saving species.\n\nParagraph 5: Of course, zoos must treat their animals well, with spacious habitats, healthy food, and expert care. The best zoos work hard to meet these high standards. When they do, zoos become a powerful force for good, helping to protect the very animals that share our planet."
         },
         {
           "id": "p2",
           "title": "Passage 2: Wild Animals Belong in the Wild",
-          "author": null,
-          "text": "Paragraph 1: A tiger in the wild may roam across many miles of forest each day. In a zoo, that same tiger paces back and forth in an enclosure a tiny fraction of that size. No matter how careful the keepers are, a cage can never truly replace the wild. For this reason, many people believe that keeping wild animals in zoos does more harm than good.\n\nParagraph 2: Animals in zoos often suffer from boredom and stress. Large, far-ranging creatures such as elephants, big cats, and dolphins are especially difficult to keep healthy in captivity. Some pace endlessly or repeat the same motions for hours, signs that scientists link to distress. An animal may be safe behind glass, yet still be deeply unhappy.\n\nParagraph 3: Supporters say zoos protect endangered species, but only a small number of zoo animals belong to threatened kinds, and few are ever returned to the wild. Most animals in zoos exist mainly for people to look at. Critics argue that the money spent on enclosures could instead protect animals in their natural homes, where whole habitats are saved at once.\n\nParagraph 4: There are better ways to learn about and protect wildlife. Films, online cameras, and protected reserves let people observe animals without caging them. If we truly respect wild creatures, the kindest choice is to help them thrive where they belong, in the wild."
+          "author": "Victor Lang",
+          "text": "Paragraph 1: A tiger in the wild may roam across many miles of forest each day. In a zoo, that same tiger paces back and forth in an enclosure a tiny fraction of that size. No matter how careful the keepers are, a cage can never truly replace the wild. For this reason, many people believe that keeping wild animals in zoos does more harm than good.\n\nParagraph 2: Animals in zoos often suffer from boredom and stress. Large, far-ranging creatures such as elephants, big cats, and dolphins are especially difficult to keep healthy in captivity. Some pace endlessly or repeat the same motions for hours, signs that scientists link to distress. An animal may be safe behind glass, yet still be deeply unhappy.\n\nParagraph 3: Supporters say zoos protect endangered species, but critics point out that many zoo animals do not belong to threatened kinds, and few are ever returned to the wild. Many animals in zoos are there mainly for people to look at. Critics argue that the money spent on enclosures could instead protect animals in their natural homes, where whole habitats are saved at once.\n\nParagraph 4: Zoo supporters say the public loves them, yet many of us have simply stopped going. Most people have decided zoos are cruel, so you should agree that zoos are wrong. Last year my cousin saw one unhappy elephant at a zoo, so it is clear that every zoo treats its animals badly. I no longer need a study to tell me what my own family has already shown me.\n\nParagraph 5: There are better ways to learn about and protect wildlife. Films, online cameras, and protected reserves let people observe animals without caging them. If we truly respect wild creatures, the kindest choice is to help them thrive where they belong, in the wild."
         }
       ],
       "questions": [
@@ -949,13 +1064,13 @@
           "passageId": "p1",
           "question": "What is the central claim of Passage 1?",
           "choices": {
-            "A": "Zoos are mainly places for people to be entertained.",
-            "B": "Modern zoos help protect wild animals through conservation, education, and research.",
-            "C": "The California condor has completely disappeared from the wild.",
-            "D": "Children learn more from pictures than from real animals."
+            "A": "Modern zoos help to protect wild animals through conservation, education, and research.",
+            "B": "Zoos are mainly places where visitors go to be entertained on a weekend or a day off.",
+            "C": "Every kind of endangered animal in the whole world has already been saved by zoos.",
+            "D": "Children learn more from pictures of animals than from real animals."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Passage 1 argues that a good zoo is \"a center for conservation, education, and scientific research\" and that zoos help protect wild animals. The other choices contradict the passage or distort its details.",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Paragraph 1 says a good zoo is \"a center for conservation, education, and scientific research\". The entertainment choice is tempting, but the same sentence says a zoo is \"far more than a place to look at animals\".",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
@@ -964,104 +1079,331 @@
           "passageId": "p2",
           "question": "What is the central claim of Passage 2?",
           "choices": {
-            "A": "Keeping wild animals in zoos does more harm than good.",
-            "B": "Zoos are the only way to save endangered animals.",
-            "C": "Tigers do not need much space to stay healthy.",
-            "D": "Films and reserves are worse than zoos for learning."
+            "A": "Zoos are the best way to save every endangered animal.",
+            "B": "Tigers need very little space to stay healthy.",
+            "C": "Keeping wild animals in zoos does more harm than good.",
+            "D": "Films and online cameras teach less than zoos do."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Passage 2 states that \"keeping wild animals in zoos does more harm than good\" and supports this throughout. The other choices contradict the author's argument.",
+          "correctAnswer": "C",
+          "partB": {
+            "question": "Which sentence from Passage 2 BEST states this claim?",
+            "choices": {
+              "A": "\"For this reason, many people believe that keeping wild animals in zoos does more harm than good.\" (paragraph 1)",
+              "B": "\"A tiger in the wild may roam across many miles of forest each day.\" (paragraph 1)",
+              "C": "\"Large, far-ranging creatures such as elephants, big cats, and dolphins are especially difficult to keep healthy in captivity.\" (paragraph 2)",
+              "D": "\"There are better ways to learn about and protect wildlife.\" (paragraph 5)"
+            },
+            "correctAnswer": "A"
+          },
+          "explanation": "Option C is correct for Part A, and option A is correct for Part B. The end of paragraph 1 says \"keeping wild animals in zoos does more harm than good\", and the later paragraphs support that claim. The sentence about elephants, big cats, and dolphins in paragraph 2 gives a reason for the claim, not the claim itself.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c3-s8-q3",
           "passageId": "p1",
-          "question": "How do the two passages differ in their points of view about zoos?",
+          "question": "How do the purposes of the two authors differ?",
           "choices": {
-            "A": "Passage 1 supports zoos, while Passage 2 argues against keeping animals in zoos.",
-            "B": "Both passages argue that zoos should be closed immediately.",
-            "C": "Passage 1 argues against zoos, while Passage 2 supports them.",
-            "D": "Both passages claim that zoos have no effect on wild animals."
+            "A": "The author of Passage 1 wants readers to close zoos, and the author of Passage 2 wants readers to support them.",
+            "B": "The author of Passage 1 wants to entertain readers, and the author of Passage 2 wants to teach a science lesson.",
+            "C": "The author of Passage 1 wants readers to value zoos, and the author of Passage 2 wants readers to question zoos.",
+            "D": "Both authors want to explain how zoos are built and how they are run."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Passage 1 argues that zoos help protect animals, while Passage 2 argues that zoos do more harm than good. The two authors hold opposite points of view on the topic.",
-          "standard": "ELA.6.R.2.4",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Passage 1 says \"Modern zoos have become important partners in the effort to save these species\", while Passage 2 says \"the kindest choice is to help them thrive where they belong, in the wild\". The reversed choice is tempting, but it swaps the two positions.",
+          "standard": "ELA.6.R.2.3",
           "difficulty": "medium"
         },
         {
           "id": "c3-s8-q4",
           "passageId": "p1",
-          "question": "Both passages mention endangered species, but they use this idea differently. Which statement BEST describes the difference?",
+          "question": "Both passages mention endangered species, but they use the idea differently. Which statement BEST describes the difference?",
           "choices": {
-            "A": "Passage 1 says zoos save endangered species; Passage 2 says only a few zoo animals are endangered and few are returned to the wild.",
-            "B": "Both passages agree that zoos return most of their animals to the wild.",
-            "C": "Passage 1 ignores endangered species, while Passage 2 focuses only on them.",
-            "D": "Both passages say endangered species cannot be helped at all."
+            "A": "Both passages agree that zoos return most of the animals they keep to the wild each year.",
+            "B": "Passage 1 does not mention endangered species at all, while Passage 2 is entirely about them.",
+            "C": "Passage 1 says endangered species cannot be helped by anyone, while Passage 2 says zoos can save them.",
+            "D": "Passage 1 says zoos save endangered animals; Passage 2 says many zoo animals are not endangered."
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Passage 1 uses the California condor to argue that zoos save endangered species, while Passage 2 counters that only a small number of zoo animals are endangered and few are ever released. This is the key difference in how they treat the idea.",
-          "standard": "ELA.6.R.2.4",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Passage 1 says the condor \"was saved when zoos bred the last survivors\", while Passage 2 answers that \"many zoo animals do not belong to threatened kinds, and few are ever returned to the wild\". The choice saying both passages agree fails because Passage 2 disputes the claim.",
+          "standard": "ELA.6.R.2.3",
           "difficulty": "hard"
         },
         {
           "id": "c3-s8-q5",
-          "passageId": "p2",
-          "question": "Which sentence from Passage 2 BEST supports its claim that zoos can harm animals?",
+          "passageId": "p1",
+          "question": "Which detail from Passage 1 is the strongest evidence for its claim that zoos help endangered species?",
           "choices": {
-            "A": "\"A tiger in the wild may roam across many miles of forest each day.\" (paragraph 1)",
-            "B": "\"Some pace endlessly or repeat the same motions for hours, signs that scientists link to distress.\" (paragraph 2)",
-            "C": "\"There are better ways to learn about and protect wildlife.\" (paragraph 4)",
-            "D": "\"Supporters say zoos protect endangered species . . .\" (paragraph 3)"
+            "A": "Seeing a real elephant or tiger up close helps children learn to care about animals.",
+            "B": "Zoos must treat their animals well with spacious habitats and expert care.",
+            "C": "Many kinds of animals are disappearing as their wild homes are cleared.",
+            "D": "Zoos bred the last California condors and released their young into the wild."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. This sentence gives direct evidence of harm, describing distressed behaviors that scientists link to stress in captive animals. The other sentences set up the topic, propose alternatives, or state the opposing view.",
+          "correctAnswer": "D",
+          "explanation": "Option D is correct. Paragraph 2 says the California condor \"was saved when zoos bred the last survivors and released their offspring back into the wild\". The elephant detail from paragraph 3 supports the claim about education, not about endangered species.",
           "standard": "ELA.6.R.2.4",
           "difficulty": "medium"
         },
         {
           "id": "c3-s8-q6",
           "passageId": "p1",
-          "question": "Read this sentence from Passage 1: \"It is a center for conservation, education, and scientific research.\" (paragraph 1) What does the word conservation mean as it is used in this sentence?",
+          "question": "Read this sentence from Passage 1: \"A good zoo is far more than a place to look at animals; it is a center for conservation, education, and scientific research.\" (paragraph 1) What does the word conservation mean as it is used in this sentence?",
           "choices": {
-            "A": "the protection of animals and nature",
-            "B": "a friendly talk between two people",
-            "C": "the building of large cities",
-            "D": "the sale of animals to the public"
+            "A": "a friendly talk between two people",
+            "B": "a collection of rare animals kept for display",
+            "C": "the protection of animals and nature",
+            "D": "the careful use of money and supplies"
           },
-          "correctAnswer": "A",
-          "explanation": "Option A is correct. Passage 1 is about saving wild animals, and it lists conservation alongside education and research, so conservation means the protection of animals and nature. The other meanings do not fit the context.",
+          "correctAnswer": "C",
+          "explanation": "Option C is correct. Paragraph 1 is about saving animals whose \"wild homes are cleared for farms and cities\", so conservation means protecting animals and nature. The careful-use choice is close to the idea of conserving, but this passage is about wildlife, not money.",
           "standard": "ELA.6.V.1.3",
           "difficulty": "medium"
         },
         {
           "id": "c3-s8-q7",
           "passageId": "p2",
-          "question": "Both passages agree on which ONE of the following ideas?",
+          "question": "Which idea do BOTH passages support?",
           "choices": {
-            "A": "Zoos should never spend money on animal habitats.",
-            "B": "Animals in zoos need spacious habitats and good care to be healthy.",
-            "C": "Most zoo animals are returned to the wild each year.",
-            "D": "Pictures teach children more than real animals do."
+            "A": "Protecting the places where wild animals live matters for their future.",
+            "B": "Most animals that live in zoos should be released back into the wild each year.",
+            "C": "Seeing animals in person teaches children more than any film can.",
+            "D": "Zoos should spend less money on animal habitats."
           },
-          "correctAnswer": "B",
-          "explanation": "Option B is correct. Passage 1 says zoos \"must treat their animals well, with spacious habitats, healthy food, and expert care,\" and Passage 2 stresses that small enclosures harm animals, implying they need more space and care. Both authors agree animals need good space and care, even though they disagree about zoos overall.",
-          "standard": "ELA.6.R.2.4",
+          "correctAnswer": "A",
+          "explanation": "Option A is correct. Passage 1 begins with animals disappearing as \"their wild homes are cleared for farms and cities\", and Passage 2 says money could \"protect animals in their natural homes\". The authors disagree about zoos, but both care about wild habitats.",
+          "standard": "ELA.6.R.2.3",
           "difficulty": "hard"
         },
         {
           "id": "c3-s8-q8",
           "passageId": "p2",
-          "question": "What alternative to zoos does the author of Passage 2 suggest for learning about wildlife?",
+          "question": "Select THREE details the author of Passage 2 uses to support the idea that zoos do more harm than good.",
           "choices": {
-            "A": "breeding endangered animals in cages",
-            "B": "films, online cameras, and protected reserves",
-            "C": "moving all animals into larger zoos",
-            "D": "keeping wild animals as household pets"
+            "A": "Tigers in zoos have far less room than tigers in the wild.",
+            "B": "Zoo keepers record how animals eat and sleep.",
+            "C": "Many zoo animals show signs of boredom and stress.",
+            "D": "Seeing a real elephant helps children care about animals.",
+            "E": "Few zoo animals are ever returned to the wild.",
+            "F": "Zoos bred the last California condors and set them free."
+          },
+          "correctAnswer": ["A", "C", "E"],
+          "explanation": "Options A, C, and E are correct. Paragraph 1 says a zoo tiger paces in \"an enclosure a tiny fraction of that size\", paragraph 2 says \"Animals in zoos often suffer from boredom and stress\", and paragraph 3 says \"few are ever returned to the wild\". The keepers, the elephant visit, and the condor come from Passage 1, which argues the other side.",
+          "standard": "ELA.6.R.2.2",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s8-q9",
+          "passageId": "p2",
+          "question": "Read each sentence from Passage 2. Choose the column that names the reasoning error the sentence makes, or choose Neither.",
+          "table": {
+            "columns": ["Bandwagon (ad populum)", "Hasty generalization", "Neither"],
+            "rows": [
+              {
+                "text": "Most people have decided zoos are cruel, so you should agree that zoos are wrong.",
+                "answer": 0
+              },
+              {
+                "text": "Last year my cousin saw one unhappy elephant at a zoo, so it is clear that every zoo treats its animals badly.",
+                "answer": 1
+              },
+              {
+                "text": "Films, online cameras, and protected reserves let people observe animals without caging them.",
+                "answer": 2
+              }
+            ]
+          },
+          "explanation": "The first sentence is a bandwagon (ad populum) error because it says zoos are wrong just because most people think so: \"Most people have decided zoos are cruel\". The second is a hasty generalization because one unhappy elephant cannot prove that \"every zoo treats its animals badly\". The third, from paragraph 5, is a plain statement about alternatives, so it makes neither error.",
+          "standard": "ELA.6.R.2.4",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "c3-s9",
+      "title": "The Monarch's Long Trip South",
+      "genre": "informational",
+      "passages": [
+        {
+          "id": "p1",
+          "title": "The Monarch's Long Trip South",
+          "author": "Marisol Hartwell",
+          "text": "Paragraph 1: Every autumn, an orange-and-black butterfly that weighs less than a gram sets off on a journey across a whole continent. Some monarchs travel as many as 3,000 miles before they reach the place where they spend the winter. Scientists who study them ask two big questions. How do such tiny insects find the way? And will enough of them keep making the trip?\n\n## A Trip Written in the Air\n\nParagraph 2: Monarchs from eastern North America cannot live through the cold winters of the north, so each fall they fly south. They do not flap their wings the whole way. Instead, they glide on air currents and thermals, covering huge stretches with little effort, the way a sailboat rides the wind.\n\nParagraph 3: Their goal is a group of mountains in central Mexico. From October until late March, eastern monarchs gather in a small set of 11 to 12 mountain areas, which lie in two Mexican states, México and Michoacán. The butterflies settle in forests of oyamel fir trees that grow 1.5 to 2 miles up in the mountains. The air there is cool but not freezing, with temperatures between 0 and 15 degrees Celsius. Imagine a mountain forest where the branches glow orange and bend under the weight of tens of thousands of resting wings. The monarchs huddle close to keep warm, and a single tree can hold tens of thousands of them.\n\n> Sidebar: How Do You Count Butterflies? Nobody counts them one by one. Researchers measure how many hectares of forest are covered by clusters of monarchs. One hectare equals 2.5 acres. How many monarchs fill one hectare changes from year to year, so scientists use a best estimate of about 21 million per hectare.\n\n## What the Numbers Say\n\nParagraph 4: Groups in Mexico keep careful records of the colonies. The World Wildlife Fund and Mexico's national commission for protected natural areas have counted since 2004, and the Monarch Butterfly Biosphere Reserve gathered similar numbers from 1993 to 2003. By December 2024, the colonies covered 1.79 hectares of forest, up from 0.9 hectares in December 2023. That is a rise of 99%, the biggest jump since the 2018 leap, when the area grew from 2.48 hectares in 2017 to 6.05 hectares in 2018.¹\n\n> Footnote: ¹ These figures are for the eastern monarchs, which spend the winter in Mexico. Monarchs that live in the west of the continent spend the winter in California. Source: Journey North, March 6, 2025.\n\nParagraph 5: Does a jump of 99% mean the monarchs are safe? Karen Oberhauser, a monarch researcher and the retired director of the Arboretum at the University of Wisconsin-Madison, says not yet. She wrote, \"While any increase is great news, this number is still below the average for the past decade, 2.81 hectares\". She added that even that average is far less than the area researchers measured in the early 1990s. In December 2024, a U.S. government agency, the Fish and Wildlife Service, recommended that monarchs be listed as threatened.\n\n## How People Can Help\n\nParagraph 6: Oberhauser explains that the amount of breeding habitat sets a ceiling on how many monarchs there can be. Habitat has been changing for a long time. In the late 1990s, farmers began growing crops built to survive herbicides, so they could spray their fields after the crops came up. Milkweed, the eastern monarch's most important food source, quickly disappeared from those fields. Insecticide use has also grown in the past few decades. Drought and stronger storms add more trouble.\n\nParagraph 7: Her best answer is to lift that ceiling by giving monarchs more places to feed and breed. Yards, school grounds, church lawns, roadsides, and railroad edges can all become habitat again, and so can farm fields that do not produce much. She adds that people must also work to slow climate change. One school garden will not save the monarchs. But thousands of small patches of flowers, added together, can give a tired butterfly the food it needs to finish a 3,000-mile trip.\n\nParagraph 8: Every fall, the trip begins again. Whether monarchs keep arriving on those Mexican mountainsides depends partly on what happens in places far from the oyamel forests, such as backyards, school lots, and fields across a continent. A flower planted today could become fuel for a butterfly that is still on its way south."
+        }
+      ],
+      "questions": [
+        {
+          "id": "c3-s9-q1",
+          "passageId": "p1",
+          "question": "Read the heading \"What the Numbers Say\" before paragraph 4. What does this heading tell the reader to expect in the section?",
+          "choices": {
+            "A": "A story about one monarch's trip",
+            "B": "Measurements of how many monarchs there are",
+            "C": "Directions for planting a butterfly garden",
+            "D": "A list of places where monarchs spend the summer"
           },
           "correctAnswer": "B",
-          "explanation": "Option B is correct. Paragraph 4 of Passage 2 states that \"Films, online cameras, and protected reserves let people observe animals without caging them.\" The other choices are not suggested by the author.",
-          "standard": "ELA.6.R.2.4",
+          "explanation": "The answer is B. The section that follows gives measurements such as \"1.79 hectares of forest\" and a \"a rise of 99%\" in paragraph 4. Choice C belongs to the later section called \"How People Can Help\", not this one.",
+          "standard": "ELA.6.R.2.1",
+          "difficulty": "easy"
+        },
+        {
+          "id": "c3-s9-q2",
+          "passageId": "p1",
+          "question": "The sidebar \"How Do You Count Butterflies?\" appears after paragraph 3. How does this sidebar help the reader?",
+          "choices": {
+            "A": "It tells a short story about a scientist's first trip to Mexico.",
+            "B": "It argues that people should stop counting monarchs.",
+            "C": "It lists the dangers monarchs face on the way south.",
+            "D": "It explains the unit of measure that the next section uses."
+          },
+          "correctAnswer": "D",
+          "explanation": "The answer is D. The sidebar says researchers measure \"how many hectares of forest are covered by clusters of monarchs\" and paragraph 4 then reports numbers in hectares. Choice C is tempting because the article does talk about dangers, but those appear in paragraph 6, not in the sidebar.",
+          "standard": "ELA.6.R.2.1",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s9-q3",
+          "passageId": "p1",
+          "question": "Select TWO pieces of information the footnote after paragraph 4 gives the reader.",
+          "choices": {
+            "A": "The numbers in paragraph 4 are about eastern monarchs.",
+            "B": "Monarchs in the west spend the winter in California.",
+            "C": "Monarchs were first counted in the year 1993.",
+            "D": "The U.S. government wants monarchs to be listed as threatened.",
+            "E": "Monarchs glide on air currents and thermals."
+          },
+          "correctAnswer": ["A", "B"],
+          "explanation": "The answers are A and B. The footnote says, \"These figures are for the eastern monarchs, which spend the winter in Mexico\", and that western monarchs \"spend the winter in California\". Choice D is in paragraph 5, not in the footnote.",
+          "standard": "ELA.6.R.2.1",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s9-q4",
+          "passageId": "p1",
+          "question": "The section \"How People Can Help\" includes paragraphs 6 and 7. What does this section add to the article?",
+          "choices": {
+            "A": "It moves from the monarchs' problem to what can be done.",
+            "B": "It repeats all of the counts of monarchs from the section that comes before it.",
+            "C": "It describes how monarchs find their way through the air on the trip.",
+            "D": "It compares monarchs with several other insects that also travel far."
+          },
+          "correctAnswer": "A",
+          "explanation": "The answer is A. Paragraph 6 explains why habitat is lost, and paragraph 7 says \"lift that ceiling by giving monarchs more places to feed and breed.\" Choice B is wrong because the counts appear earlier, in paragraph 4.",
+          "standard": "ELA.6.R.2.1",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s9-q5",
+          "passageId": "p1",
+          "question": "In paragraph 5, the author describes Karen Oberhauser as \"a monarch researcher and the retired director of the Arboretum at the University of Wisconsin-Madison\". Which appeal does this description mainly support?",
+          "choices": {
+            "A": "Pathos, because it makes the reader feel sorry for monarchs",
+            "B": "Logos, because it gives a number as proof",
+            "C": "Ethos, because it shows she is a trustworthy expert",
+            "D": "Kairos, because it tells readers to act quickly"
+          },
+          "correctAnswer": "C",
+          "explanation": "The answer is C. Naming her work as \"a monarch researcher\" and a \"retired director\" shows readers she knows the subject, which is ethos. Choice B is tempting because the paragraph has numbers, but this description gives none.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s9-q6",
+          "passageId": "p1",
+          "question": "Which appeal does the author use in paragraph 4 to show that monarch numbers rose?",
+          "choices": {
+            "A": "Ethos, by quoting a famous scientist about the trip",
+            "B": "Logos, by comparing counts from two years",
+            "C": "Pathos, by describing a sad and lonely scene",
+            "D": "Kairos, by saying the readers must act now"
+          },
+          "correctAnswer": "B",
+          "partB": {
+            "question": "Which sentence from the passage best supports the answer to Part A?",
+            "choices": {
+              "A": "By December 2024, the colonies covered 1.79 hectares of forest, up from 0.9 hectares in December 2023.",
+              "B": "Some monarchs travel as many as 3,000 miles before they reach the place where they spend the winter.",
+              "C": "Does a jump of 99% mean the monarchs are safe?",
+              "D": "Imagine a mountain forest where the branches glow orange and bend under the weight of tens of thousands of resting wings."
+            },
+            "correctAnswer": "A"
+          },
+          "explanation": "Part A is B and Part B is A. The sentence \"By December 2024, the colonies covered 1.79 hectares of forest, up from 0.9 hectares in December 2023\" uses measured numbers, which is logos. Choice D in Part B is tempting, but its picture of glowing branches is pathos, not logos.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c3-s9-q7",
+          "passageId": "p1",
+          "question": "Which sentence from paragraph 3 mainly appeals to the reader's feelings, or pathos?",
+          "choices": {
+            "A": "The butterflies settle in forests of oyamel fir trees that grow 1.5 to 2 miles up in the mountains.",
+            "B": "The air there is cool but not freezing, with temperatures between 0 and 15 degrees Celsius.",
+            "C": "The monarchs huddle close to keep warm, and a single tree can hold tens of thousands of them.",
+            "D": "Imagine a mountain forest where the branches glow orange and bend under the weight of tens of thousands of resting wings."
+          },
+          "correctAnswer": "D",
+          "explanation": "The answer is D. The sentence \"Imagine a mountain forest where the branches glow orange\" paints a beautiful picture meant to make the reader care. Choice B is only a measurement, so it appeals to logic, not feelings.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "medium"
+        },
+        {
+          "id": "c3-s9-q8",
+          "passageId": "p1",
+          "question": "Paragraph 4 says that the World Wildlife Fund and Mexico's national commission for protected natural areas have counted the colonies since 2004. How does naming these groups strengthen the author's argument?",
+          "choices": {
+            "A": "It shows the numbers come from trusted groups.",
+            "B": "It makes the reader feel afraid for the monarchs.",
+            "C": "It proves that no other group has ever counted monarchs.",
+            "D": "It gives a reason that people should plant milkweed."
+          },
+          "correctAnswer": "A",
+          "explanation": "The answer is A. Naming groups that have measured the colonies \"since 2004\" gives the numbers credibility, which is ethos. Choice B is wrong because the sentence is calm and factual and does not try to frighten anyone.",
+          "standard": "ELA.6.R.3.4",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c3-s9-q9",
+          "passageId": "p1",
+          "question": "The central idea of this article is that monarchs make a long trip each year, their numbers are still low, and people can help. Match each detail to the part of the central idea it supports.",
+          "table": {
+            "columns": ["The trip is long", "The numbers are still low", "People can help"],
+            "rows": [
+              {
+                "text": "Some monarchs travel as many as 3,000 miles before they reach the place where they spend the winter.",
+                "answer": 0
+              },
+              {
+                "text": "The December 2024 count is below the average for the past decade, 2.81 hectares.",
+                "answer": 1
+              },
+              {
+                "text": "School grounds and church lawns can become habitat for monarchs.",
+                "answer": 2
+              },
+              {
+                "text": "The journey stretches across a whole continent.",
+                "answer": 0
+              }
+            ]
+          },
+          "explanation": "Each detail supports one part of the central idea. The \"3,000 miles\" and the trip \"across a whole continent\" show how long the trip is. The 2.81 hectares average shows the count is still low, and \"school grounds, church lawns\" shows how people can help.",
+          "standard": "ELA.6.R.2.2",
+          "difficulty": "hard"
+        },
+        {
+          "id": "c3-s9-q10",
+          "passageId": "p1",
+          "question": "In paragraph 2, monarchs use \"air currents and thermals\" instead of flapping the whole way. The Greek root therm means \"heat.\" Based on the root and the sentence, what are thermals most likely?",
+          "choices": {
+            "A": "Cold winds that push the monarchs back to the north",
+            "B": "Tiny maps that guide the monarchs along the route",
+            "C": "Rising warm air that helps the monarchs glide",
+            "D": "Thick forests where the monarchs rest during the night"
+          },
+          "correctAnswer": "C",
+          "explanation": "The answer is C. The root therm means heat, so thermals are warm air that helps the monarchs cover \"huge stretches with little effort\" in paragraph 2. Choice A fails because therm points to heat, not cold.",
+          "standard": "ELA.6.V.1.2",
           "difficulty": "medium"
         }
       ]

@@ -6,14 +6,14 @@
     <title>FAST Test Prep — Quiz</title>
     <style>
         :root {
-            --primary: #4CAF50;
-            --secondary: #2196F3;
+            --primary: #2e7d5b;
+            --secondary: #1f3a5f;
             --accent: #FFC107;
-            --background: #F5F5F5;
+            --background: #f3f5f8;
             --text: #212121;
             --light-text: #757575;
             --white: #ffffff;
-            --correct: #4CAF50;
+            --correct: #2e7d5b;
             --incorrect: #F44336;
         }
         * {
@@ -195,6 +195,9 @@
     </style>
     <script src="js/grade.js"></script>
     <script src="js/funfx.js"></script>
+    <script src="js/speak.js"></script>
+    <script src="js/howboard.js"></script>
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 <body data-funfx-hud>
     <div class="quiz-container">
@@ -230,6 +233,16 @@
         let currentQuestionIndex = 0;
         let answers = []; // stores the selected answer for each question index
         let feedbackShown = false;
+        // Lesson quizzes (learning) give two tries, then the teacher shows how. Section tests give one try.
+        let tries = 0; const secondTry = [];
+        const RETRY_LINE = 'Not quite. Try one more time.', SECOND_LINE = 'Yes. You got it on the second try.', SHOW_LINE = 'Not quite. Tap Show me how to do it, and I will show you.', BOARD_LINE = 'Let me show you how to do it.', WHOLE_Q_LINE = 'Now look at the question and the answer together.';
+        const say = t => { try { if (window.FastSpeak && FastSpeak.supported) FastSpeak.say(t); } catch (e) {} };
+        function showHow(q) {
+            const c = q.correctAnswer, ansText = (Array.isArray(c) ? c : [c]).map(L => L + ', ' + q.choices[L]).join('; ');
+            const lines = ['Step 1. Read the question again. ' + q.question, 'Step 2. The right answer is ' + ansText + '.'].concat(q.explanation ? ['Step 3. Here is why. ' + q.explanation] : []);
+            FastHowBoard.show({ intro: BOARD_LINE, lines: lines, endLine: WHOLE_Q_LINE,
+                whole: [{ label: 'The question', text: q.question }, { label: 'The answer', text: ansText }].concat(q.explanation ? [{ label: 'Why', text: q.explanation }] : []) });
+        }
         let readingLayout = (section === 'reading'); // passage+question layout (reading section or ELA reading sets)
 
         // ---- Timer ----
@@ -358,7 +371,7 @@
             const questionObj = questions[currentQuestionIndex];
 
             // Reset feedback state
-            feedbackShown = false;
+            feedbackShown = false; tries = 0; if (window.FastHowBoard) FastHowBoard.close();
             document.getElementById('submit-btn').disabled = true;
             document.getElementById('submit-btn').textContent = 'Submit Answer';
 
@@ -373,7 +386,7 @@
                 mainContent.innerHTML = `
                     <div class="reading-layout">
                         <div class="passage-panel">
-                            <h3>${passage.title}</h3>
+                            <h3>${passage.title}</h3>${passage.author ? `<div style="color:#555;font-style:italic;margin:-4px 0 8px">by ${String(passage.author).replace(/[<>&]/g, '')}</div>` : ''}
                             <div class="passage-text">${passage.text}</div>
                         </div>
                         <div class="question-panel">
@@ -419,6 +432,7 @@
             }
             document.querySelectorAll('.choice-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
+                    if (feedbackShown || btn.classList.contains('tried')) return;
                     if (isMultiSelect) {
                         btn.classList.toggle('selected');
                     } else {
@@ -488,11 +502,35 @@
             } else if (isMulti ? (selectedChoice.length === correctChoice.length && selectedChoice.every((v,i) => v === [...correctChoice].sort()[i])) : selectedChoice === correctChoice) {
                 feedbackEl.className = 'feedback correct';
                 feedbackEl.textContent = '✅ ' + (window.FunFX ? FunFX.onCorrect() : 'Correct!');
+            } else if (lessonCode && tries === 0) {
+                // First wrong answer in a lesson quiz: one more try.
+                tries = 1;
+                document.querySelectorAll('.choice-btn.selected').forEach(b => { b.classList.remove('selected'); if (!isMulti) { b.classList.add('tried'); b.style.opacity = '.45'; b.style.textDecoration = 'line-through'; b.style.pointerEvents = 'none'; } });
+                feedbackEl.className = 'feedback incorrect';
+                feedbackEl.textContent = '❌ ' + RETRY_LINE;
+                document.getElementById('submit-btn').disabled = true;
+                say(RETRY_LINE); startTimer();
+                return;
             } else {
                 feedbackEl.className = 'feedback incorrect';
                 if (window.FunFX) FunFX.onWrong();
                 feedbackEl.textContent = `❌ Not quite — the correct answer was ${isMulti ? correctChoice.join(', ') : correctChoice}. Keep going, you've got this! 💪`;
+                if (lessonCode) {
+                    const b = document.createElement('button'); b.type = 'button'; b.id = 'showhow'; b.textContent = '👩‍🏫 Show me how to do it';
+                    b.style.cssText = 'display:block;width:100%;margin-top:10px;padding:14px;border:0;border-radius:12px;background:#2F6BFF;color:#fff;font-weight:800;font-size:1.05rem;cursor:pointer';
+                    b.addEventListener('click', () => showHow(questionObj)); feedbackEl.appendChild(b);
+                    say(SHOW_LINE);
+                }
             }
+            if (lessonCode && tries === 1 && feedbackEl.classList.contains('correct')) { secondTry[currentQuestionIndex] = true; feedbackEl.textContent = '✅ ' + SECOND_LINE; say(SECOND_LINE); }
+
+            // Lesson quiz: mark the right answer green and a wrong final pick red, so the screen agrees with the teacher.
+            if (lessonCode) document.querySelectorAll('.choice-btn').forEach(b => {
+                const L = b.getAttribute('data-choice'), right = isMulti ? correctChoice.includes(L) : L === correctChoice, picked = b.classList.contains('selected');
+                b.classList.remove('selected');
+                if (right) { b.style.background = '#e9f9ee'; b.style.borderColor = '#1f9d55'; b.style.opacity = '1'; b.style.textDecoration = 'none'; b.querySelector('.choice-letter').textContent = '✓'; }
+                else if (picked) { b.style.background = '#fdecec'; b.style.borderColor = '#d64545'; b.querySelector('.choice-letter').textContent = '✕'; }
+            });
 
             // Change button to Next Question
             document.getElementById('submit-btn').textContent = 'Next Question';
@@ -537,6 +575,7 @@
                         selected: selected,
                         correct: questions[idx].correctAnswer,
                         isCorrect: Array.isArray(questions[idx].correctAnswer) ? (Array.isArray(selected) && selected.length === questions[idx].correctAnswer.length && selected.every((v,i) => v === [...questions[idx].correctAnswer].sort()[i])) : selected === questions[idx].correctAnswer,
+                        secondTry: !!secondTry[idx],
                         standard: questions[idx].standard,
                         questionText: questions[idx].question
                     })),

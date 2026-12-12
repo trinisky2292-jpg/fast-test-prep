@@ -10,14 +10,14 @@
     <title>FAST Test Prep — AI Practice (v2)</title>
     <style>
         :root {
-            --primary: #4CAF50;
-            --secondary: #2196F3;
+            --primary: #2e7d5b;
+            --secondary: #1f3a5f;
             --accent: #FFC107;
-            --background: #F5F5F5;
+            --background: #f3f5f8;
             --text: #212121;
             --light-text: #757575;
             --white: #ffffff;
-            --correct: #4CAF50;
+            --correct: #2e7d5b;
             --incorrect: #F44336;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -69,7 +69,7 @@
             cursor: pointer;
             transition: background 0.2s;
         }
-        .section-btn:hover { background: #1976d2; }
+        .section-btn:hover { background: #1f3a5f; }
         .section-btn.active { background: var(--primary); }
         .status-banner {
             padding: 1rem;
@@ -84,7 +84,7 @@
             border: 1px solid var(--incorrect);
         }
         .status-banner.info {
-            background: #e3f2fd;
+            background: #eaf6f0;
             color: var(--secondary);
             border: 1px solid var(--secondary);
         }
@@ -121,8 +121,8 @@
             cursor: pointer;
             transition: all 0.2s;
         }
-        .choice-btn:hover { border-color: var(--secondary); background: #f5f5f5; }
-        .choice-btn.selected { border-color: var(--secondary); background: #e3f2fd; }
+        .choice-btn:hover { border-color: var(--secondary); background: #f3f5f8; }
+        .choice-btn.selected { border-color: var(--secondary); background: #eaf6f0; }
         .choice-btn.correct { border-color: var(--correct); background: #e8f5e9; color: var(--correct); }
         .choice-btn.incorrect { border-color: var(--incorrect); background: #ffebee; color: var(--incorrect); }
         .choice-btn:disabled { cursor: not-allowed; }
@@ -181,7 +181,7 @@
         .small-note { font-size: 0.85rem; color: var(--light-text); margin-top: 0.5rem; }
         .standard-tag {
             display: inline-block;
-            background: #e3f2fd;
+            background: #eaf6f0;
             color: var(--secondary);
             padding: 0.25rem 0.5rem;
             border-radius: 4px;
@@ -194,6 +194,7 @@
         }
     </style>
     <script src="js/grade.js"></script>
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
     <div class="container">
@@ -303,7 +304,9 @@
         const autoFallback = getStore('fast-auto-fallback', true);
 
         if (!apiKey) {
-            document.getElementById('api-warning').style.display = 'block';
+            // No key saved: this page cannot make questions. Send the child to the built-in practice for that subject.
+            var _sec = new URLSearchParams(location.search).get('section') || '';
+            location.replace(_sec === 'math' ? 'book.html?subject=math' : _sec === 'reading' || _sec === 'figurative' ? 'ela.html' : _sec === 'grammar' ? 'book.html?subject=grammar' : 'index.html');
         }
 
         // --- State ---

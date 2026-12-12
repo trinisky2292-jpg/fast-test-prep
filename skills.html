@@ -6,14 +6,14 @@
     <title>FAST Test Prep — Math Skills</title>
     <style>
         :root {
-            --primary: #4CAF50;
-            --secondary: #2196F3;
+            --primary: #2e7d5b;
+            --secondary: #1f3a5f;
             --accent: #FFC107;
-            --background: #F5F5F5;
+            --background: #f3f5f8;
             --text: #212121;
             --light-text: #757575;
             --white: #ffffff;
-            --correct: #4CAF50;
+            --correct: #2e7d5b;
             --incorrect: #F44336;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -112,6 +112,12 @@
         }
     </style>
     <script src="js/grade.js"></script>
+    <script>
+    // The topic cards on this page open questions written by an outside AI service. With no key saved they lead nowhere,
+    // so send the child to My progress, which lists the skills to work on from the built-in questions.
+    (function () { var k = null; try { k = JSON.parse(localStorage.getItem('fast-openrouter-key')); } catch (e) { k = localStorage.getItem('fast-openrouter-key'); } if (!k) location.replace('progress.html'); })();
+    </script>
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
     <div class="container">

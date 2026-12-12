@@ -1,0 +1,20 @@
+/* One look for the older pages: the practice test's navy, green and white. Loaded last so it wins. */
+:root{
+  --primary:#2e7d5b; --secondary:#1f3a5f; --accent:#e0a100; --background:#f3f5f8; --bg:#f3f5f8;
+  --text:#1c2733; --light:#5d6b7a; --light-text:#5d6b7a; --white:#fff;
+  --navy:#1f3a5f; --green:#2e7d5b; --line:#dfe4ea;
+}
+body{background:#f3f5f8 !important;color:#1c2733}
+header{background:#1f3a5f !important;color:#fff !important;border-radius:14px !important;box-shadow:none !important}
+header h1,header h2,header p,header .muted,header span,header label{color:#fff !important}
+header a{color:#fff !important}
+header a.back,header .back,header a.btn,header button{border:2px solid rgba(255,255,255,.45) !important;border-radius:10px !important;padding:6px 14px !important;background:transparent !important;color:#fff !important;text-decoration:none !important;font-weight:700 !important}
+header select{border:0 !important;color:#1f3a5f !important;border-radius:10px !important}
+.card,.section-card,.topic,.topic-card,.lesson,.set,.panel,.box{border:1px solid #dfe4ea;border-radius:16px !important;box-shadow:0 1px 3px rgba(20,40,70,.06) !important}
+.btn,.start-btn,.weak-areas,button.primary,.topic-practice,a.btn{border-radius:10px !important;font-weight:700 !important}
+h1,h2,h3{letter-spacing:0}
+.card h2,.section-card h2,.topic h2,main h2{color:#1f3a5f}
+
+.set-card a.start,.topic-practice,.modal-close,.submit-btn,#submit-btn,button[id*=submit],.next-btn,#next-btn{border-radius:10px !important}
+.btn.learn,.btn.watch,.btn.quiz,.btn.sheet{border:2px solid transparent;padding:.4rem .9rem !important}
+.btn.watch,.btn.sheet{border-color:#1f3a5f !important}

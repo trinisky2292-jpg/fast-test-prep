@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>FAST Reading Practice</title>
+<link rel="stylesheet" href="css/practice.css">
+<link rel="stylesheet" href="css/stats.css">
+</head>
+<body>
+<div class="bar">
+  <button class="tool" id="t-back"><span class="ic">←</span>Back</button>
+  <button class="tool" id="t-next"><span class="ic">→</span>Next</button>
+  <div class="mid"><div class="count" id="count"></div><div class="clock hidden" id="clock"></div></div>
+  <button class="tool" id="t-voice"><span class="ic">🔊</span>Voice</button>
+  <button class="tool flag" id="t-flag"><span class="ic">⚑</span>Flag</button>
+  <button class="tool" id="t-strike"><span class="ic">S̶</span>Cross out</button>
+  <button class="tool" id="t-notes"><span class="ic">✎</span>Notes</button>
+  <button class="tool" id="t-zo"><span class="ic">A−</span>Smaller</button>
+  <button class="tool" id="t-zi"><span class="ic">A+</span>Bigger</button>
+</div>
+<div class="modebar" style="max-width:1240px"><span class="pill" id="modepill"></span><span id="modehelp"></span></div>
+<main id="main" class="split"><div class="card">Loading…</div></main>
+
+<div class="panel notes hidden" id="notes"><h4>Notes <button data-close="notes">✕</button></h4><textarea id="notetext" placeholder="Jot down ideas here…"></textarea></div>
+<div class="modal hidden" id="modal"><div class="in"><p id="modaltext"></p><button class="btn" id="modalok">OK</button></div></div>
+
+<script src="js/savescore.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/speak.js"></script>
+<script src="js/howboard.js"></script>
+<script src="js/celebrate.js"></script>
+<script src="js/fastscore.js"></script>
+<script src="js/readingtest.js"></script>
+<script>
+(() => {
+  const P = new URLSearchParams(location.search);
+  const setId = (P.get('set') || 'c1-s1').replace(/[^a-z0-9-]/g, '');
+  // The starting check: three passage sets, no help, no score. It only picks where the child begins.
+  const START = P.get('test') === 'start';
+  const MODE = START || P.get('mode') === 'test' ? 'test' : 'learn';
+  // The full practice test: 36 questions over six passage sets, timed in real-test mode.
+  const FULL = P.get('test') === 'full', TIMED = FULL && MODE === 'test';
+  const T = window.FastReadingTest, PROG = 'fast-rfull-progress-' + MODE, DONE = 'fast-rfull-done-' + MODE, SEEN = 'fast-seen-reading', DUE = 'fast-due-reading';
+  const store = { get(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch (e) { return {}; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }, del(k) { try { localStorage.removeItem(k); } catch (e) {} } };
+  let files = null, endAt = 0, startedAt = 0, ticker = null, warned = false, timeUp = false;
+  const $ = id => document.getElementById(id);
+  // The same words are shown on the screen and spoken, so they can never disagree.
+  const OK_LINE = 'Correct. Nice work!', NO_LINE = 'Not quite. Here is the right answer.';
+  // Passage practice (Learn as you go, not the full test) gives two tries; a right second try counts. Then the teacher shows how.
+  const TWO = MODE === 'learn' && !FULL;
+  const RETRY_LINE = 'Not quite. Try one more time.', SECOND_LINE = 'Yes. You got it on the second try.', SHOW_LINE = 'Not quite. Tap Show me how to do it, and I will show you.', BOARD_LINE = 'Let me show you how to do it.', WHOLE_Q_LINE = 'Now look at the question and the answer together.';
+  let howQ = -1;
+  function showHow(i) {
+    const q = qs[i], ans = answerLines(q).join('. ').replace(/ — /g, ', ').replace(/[.!?]? → /g, ' goes with ');
+    const found = findProof(q); if (found) showProof(i, true); howQ = i;
+    const lines = ['Read the question again. ' + q.question + (q.partB ? ' Then: ' + q.partB.question : '')]
+      .concat(found ? ['Go back to the passage. I marked the part that answers it.'] : ['Go back to the passage and find the part that answers it.'])
+      .concat(['The right answer is ' + ans + '.']).concat(q.explanation ? ['Here is why. ' + q.explanation] : []).map((x, k) => 'Step ' + (k + 1) + '. ' + x);
+    FastHowBoard.show({ intro: BOARD_LINE, lines: lines, endLine: WHOLE_Q_LINE,
+      whole: [{ label: 'The question', text: q.question + (q.partB ? ' / ' + q.partB.question : '') }, { label: 'The answer', text: answerLines(q).join(' · ') }].concat(q.explanation ? [{ label: 'Why', text: q.explanation }] : []) });
+  }
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  let set = null, qs = [], st = [], idx = 0, strikeOn = false, zoom = 1, finished = false;
+  let curPassage = 0, proof = null, savedNote = '', levelEst = null; // proof = {passage, para, phrases[]}
+
+  $('modepill').textContent = MODE === 'test' ? 'Real test' : 'Learn as you go';
+  $('modepill').classList.toggle('test', MODE === 'test');
+  $('modehelp').textContent = MODE === 'test' ? 'No help until the end, just like test day.' : 'Tap an answer to see right away if you got it.';
+  if (FULL) $('modepill').textContent = MODE === 'test' ? 'Full practice test' : 'Full practice test · Learn as you go';
+  if (START) { $('modepill').textContent = 'Starting check'; $('modehelp').textContent = 'Three passages to find the best place for you to start. No score and no clock.'; }
+
+  // A passage is stored as "Paragraph 1: ... \n Paragraph 2: ..." or as plain lines (poems).
+  function paragraphs(text) {
+    let gap = false; const out = [];
+    for (const raw of String(text).split('\n')) {
+      const s = raw.trim();
+      if (!s) { gap = out.length > 0; continue; }
+      const m = s.match(/^\(?Paragraph (\d+)\)?:?\s*/);
+      let it;
+      if (s.startsWith('## ')) it = { n: null, t: s.slice(3), kind: 'sec' };        // section heading
+      else if (s.startsWith('> ')) it = { n: null, t: s.slice(2), kind: 'box' };   // caption, sidebar or footnote
+      else it = m ? { n: +m[1], t: s.slice(m[0].length) } : { n: null, t: s };
+      it.gap = gap; gap = false; out.push(it);
+    }
+    // A poem: short plain lines with no paragraph numbers. Number its lines and keep the stanza gaps.
+    const plain = out.filter(x => !x.kind);
+    if (plain.length >= 8 && plain.every(x => x.n === null && x.t.length < 90)) plain.forEach((x, i) => { x.ln = i + 1; });
+    return out;
+  }
+
+  // Find where the answer is proven: quoted words from the explanation, or a named paragraph.
+  function findProof(q) {
+    const S = q._set || set;
+    const pi = Math.max(0, S.passages.findIndex(p => p.id === q.passageId));
+    const paras = paragraphs(S.passages[pi].text);
+    const src = (q.explanation || '') + ' ' + (q.question || '');
+    const quoted = (q.explanation || '').match(/"[^"]{6,}"|“[^”]{6,}”/g) || [];
+    const phrases = [];
+    for (let ph of quoted) {
+      ph = ph.slice(1, -1).replace(/[.,;:!?]+$/, '').replace(/^\.\.\.|\.\.\.$/g, '').trim();
+      if (ph.length >= 6 && paras.some(p => p.t.includes(ph))) phrases.push(ph);
+    }
+    let para = null;
+    const pm = src.match(/paragraph (\d+)/i);
+    if (pm && paras.some(p => p.n === +pm[1])) para = +pm[1];
+    if (!phrases.length && para === null) return null;
+    return { passage: pi, para, phrases };
+  }
+
+  function passageHtml() {
+    const p = set.passages[curPassage];
+    const pr = proof && proof.passage === curPassage ? proof : null;
+    const tabs = set.passages.length > 1 ? `<div class="ptabs">${set.passages.map((x, i) => `<button class="${i === curPassage ? 'on' : ''}" data-ptab="${i}">Passage ${i + 1}</button>`).join('')}</div>` : '';
+    const body = paragraphs(p.text).map(par => {
+      let t = esc(par.t), hit = false;
+      if (pr) for (const ph of pr.phrases) { const e = esc(ph); if (t.includes(e)) { t = t.replace(e, `<mark>${e}</mark>`); hit = true; } }
+      const lit = pr && !pr.phrases.length && pr.para !== null && par.n === pr.para;
+      if (par.kind === 'sec') return `<h3 class="sec"${hit ? ' data-proof="1"' : ''}>${t}</h3>`;
+      return `<div class="para${lit ? ' lit' : ''}${par.kind ? ' ' + par.kind : ''}${par.ln ? ' verse' : ''}${par.gap && par.ln ? ' gap' : ''}"${hit || lit ? ' data-proof="1"' : ''}><span class="n">${par.n ?? par.ln ?? ''}</span><span class="t">${t}</span></div>`;
+    }).join('');
+    return `<div class="passage" id="passage">${tabs}<h2>${esc(p.title || set.title)}</h2>${p.author ? `<div class="by">by ${esc(p.author)}</div>` : '<div class="by"></div>'}${body}</div>`;
+  }
+
+  // Question kinds: one answer (a letter), pick several (correctAnswer is a list),
+  // two parts (q.partB holds Part B), and a table (q.table: columns + rows with the right column).
+  const isMulti = p => Array.isArray(p.correctAnswer);
+  const need = p => isMulti(p) ? p.correctAnswer.length : 1;
+  const parts = q => q.partB ? [q, q.partB] : [q];
+  const simple = q => !q.partB && !q.table && !isMulti(q);
+  const same = (a, b) => a.length === b.length && [...a].sort().join() === [...b].sort().join();
+  const NUM = ['', 'ONE', 'TWO', 'THREE', 'FOUR'];
+  function answered(i) {
+    const q = qs[i], s = st[i];
+    if (q.table) return q.table.rows.every((_, r) => s.rows[r] != null);
+    return parts(q).every((p, k) => isMulti(p) ? s.picks[k].length === need(p) : s.picks[k] !== null);
+  }
+  function grade(i) {
+    const q = qs[i], s = st[i];
+    s.correct = q.table ? q.table.rows.every((row, r) => s.rows[r] === row.answer)
+      : parts(q).every((p, k) => isMulti(p) ? same(s.picks[k], p.correctAnswer) : s.picks[k] === p.correctAnswer);
+    s.checked = true;
+  }
+  const lines = (p, picked) => (Array.isArray(picked) ? [...picked].sort() : picked ? [picked] : []).map(L => `${L} — ${p.choices[L]}`);
+  // The right answer as plain lines: shown on the screen and spoken, so they can never disagree.
+  function answerLines(q) {
+    if (q.table) return q.table.rows.map(r => `${r.text} → ${q.table.columns[r.answer]}`);
+    return parts(q).flatMap((p, k) => lines(p, p.correctAnswer).map(t => (q.partB ? `Part ${'AB'[k]}: ` : '') + t));
+  }
+  function yourLines(q, s) {
+    if (q.table) return q.table.rows.map((r, i) => `${r.text} → ${s.rows[i] == null ? '(blank)' : q.table.columns[s.rows[i]]}`);
+    return parts(q).flatMap((p, k) => { const l = lines(p, s.picks[k]); return (l.length ? l : ['(blank)']).map(t => (q.partB ? `Part ${'AB'[k]}: ` : '') + t); });
+  }
+
+  function helpHtml(q, open, i) {
+    const steps = esc(q.explanation || '').replace(/([.!?])\s+(?=[A-Z0-9(])/g, '$1<br>');
+    const pb = findProof(q) ? `<button class="proofbtn" data-proof-q="${i}">Show me in the passage</button>` : '';
+    return `<div class="ansbox"><b>Answer</b><span>${answerLines(q).map(esc).join('<br>')}</span></div>
+      <details class="how"${open ? ' open' : ''}><summary>How to find it</summary><div class="body">${steps}</div></details>${pb}`;
+  }
+
+  function qtabs() {
+    return `<div class="qtabs">${qs.map((q, i) => {
+      const s = st[i]; let c = '';
+      if (!finished && i === idx) c += ' cur';
+      if (s.checked && (MODE === 'learn' || finished)) c += s.correct ? ' ok' : ' no'; else if (answered(i)) c += ' done';
+      if (s.flag) c += ' flagged';
+      return `<button class="${c.trim()}" data-go="${i}">${i + 1}</button>`;
+    }).join('')}</div>`;
+  }
+
+  function renderBar() {
+    $('count').innerHTML = finished ? 'Review' : `<span class="ttl">${esc(FULL ? 'Reading Practice Test' : START ? 'Reading starting check' : set.title)} · </span>Question ${idx + 1} of ${qs.length}`;
+    $('t-back').disabled = finished || idx === 0;
+    $('t-next').disabled = finished;
+    $('t-flag').classList.toggle('on', !finished && st[idx].flag);
+    $('t-strike').classList.toggle('on', strikeOn);
+    ['t-flag', 't-strike'].forEach(t => $(t).disabled = finished);
+  }
+
+  function showProof(i, scroll) {
+    if (qs[i]._set) set = qs[i]._set;
+    proof = findProof(qs[i]);
+    if (!proof) return;
+    curPassage = proof.passage;
+    const old = $('passage'); if (old) old.outerHTML = passageHtml();
+    if (scroll) { const el = document.querySelector('#passage [data-proof]'); const box = $('passage'); if (el && box) box.scrollTo({ top: el.offsetTop - 80, behavior: 'smooth' }); }
+  }
+
+  function choicesHtml(p, k, s, locked) {
+    const pick = s.picks[k], multi = isMulti(p);
+    const has = L => multi ? pick.includes(L) : pick === L;
+    const good = L => multi ? p.correctAnswer.includes(L) : L === p.correctAnswer;
+    return Object.entries(p.choices).map(([L, t]) => {
+      let c = 'choice';
+      if (locked) { if (good(L)) c += ' right'; else if (has(L)) c += ' wrong'; }
+      else if (has(L)) c += ' sel';
+      if (s.struck.has(k + L) && !locked) c += ' struck';
+      const tried1 = !locked && s.tried === k + L; if (tried1) c += ' wrong';
+      const mark = tried1 ? '<span class="mark no">✕</span>' : !locked ? '' : good(L) ? '<span class="mark ok">✓</span>' : has(L) ? '<span class="mark no">✕</span>' : '';
+      return `<button class="${c}" data-pick="${L}" data-part="${k}"${locked || tried1 ? ' disabled' : ''}><span class="let">${L}</span><span class="txt">${esc(t)}</span>${mark}</button>`;
+    }).join('');
+  }
+
+  function tableHtml(q, s, locked) {
+    const T = q.table;
+    return `<div class="tm"><table><tr><th></th>${T.columns.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${T.rows.map((row, r) =>
+      `<tr><td class="rt">${esc(row.text)}</td>${T.columns.map((col, c) => {
+        const on = s.rows[r] === c; let k = 'cell';
+        if (locked) { if (c === row.answer) k += ' right'; else if (on) k += ' wrong'; } else if (on) k += ' sel';
+        return `<td><button class="${k}" data-row="${r}" data-col="${c}" aria-label="${esc(col)}"${locked ? ' disabled' : ''}>${on || (locked && c === row.answer) ? '●' : ''}</button></td>`;
+      }).join('')}</tr>`).join('')}</table></div>`;
+  }
+
+  function render() {
+    if (howQ !== -1 && (finished || howQ !== idx)) { howQ = -1; FastHowBoard.close(); }
+    if (finished) return renderResults();
+    const q = qs[idx], s = st[idx], locked = s.checked && MODE === 'learn';
+    const body = q.table ? `<div class="qtext">${esc(q.question)}</div>${tableHtml(q, s, locked)}`
+      : (q.partB ? '<div class="twoparts">This question has two parts. First, answer Part A. Then, answer Part B.</div>' : '') +
+        parts(q).map((p, k) => `${q.partB ? `<div class="partlab">Part ${'AB'[k]}</div>` : ''}<div class="qtext">${esc(p.question)}</div>${isMulti(p) ? `<div class="pickn">Choose ${NUM[need(p)] || need(p)} answers.</div>` : ''}${choicesHtml(p, k, s, locked)}`).join('');
+    let fb = '';
+    const showBtn = TWO && !s.correct ? '<button class="btn" id="showhow" style="display:block;width:100%;margin:6px 0 12px;font-size:1.05rem;padding:14px">👩‍🏫 Show me how to do it</button>' : '';
+    if (locked) fb = `<div class="fb ${s.correct ? 'ok' : 'no'}"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark ${s.correct ? 'ok' : 'no'}">${s.correct ? '✓' : '✕'}</span>${s.correct ? (s.second ? SECOND_LINE : OK_LINE) : NO_LINE}</h3>${showBtn}${helpHtml(q, !s.correct && !TWO, idx)}</div>`;
+    else if (TWO && s.tries) fb = `<div class="fb no"><h3 style="display:flex;align-items:center;gap:10px"><span class="mark no">✕</span>${RETRY_LINE}</h3><div style="font-size:.95rem">Go back to the passage and look again.</div></div>`;
+    const last = idx === qs.length - 1;
+    const primary = MODE === 'learn' && !s.checked
+      ? (simple(q) ? '<span class="hint">Tap an answer to see if you are right.</span>' : '<button class="btn" id="check">Check my answer</button>')
+      : `<button class="btn${last ? ' green' : ''}" id="go">${last ? 'Finish' : 'Next question'}</button>`;
+    $('main').className = 'split';
+    $('main').innerHTML = `${passageHtml()}<div class="card">${qtabs()}
+      <div class="qhead"><span class="qnum">${idx + 1}</span><span class="chip">Grade 6 Reading</span><span class="chip skill">${esc(q.standard || '')}</span></div>
+      ${body}${fb}
+      <div class="actions"><span class="hint">${strikeOn ? 'Cross out is on: tap a choice to rule it out.' : ''}</span>${primary}</div></div>`;
+    renderBar(); saveProgress();
+  }
+
+  // The starting check ends with a place to begin, never a percent, stars or a state level.
+  let placed = null;
+  const NEXT = [null,
+    ['Start with the shorter passages. They build one skill at a time.', 'ela.html#cat-e1', 'Go to my passages'],
+    ['Practice the full-length passages one at a time, with help as you go.', 'ela.html#cat-c1', 'Go to my passages'],
+    ['You are ready for the full reading practice test.', 'reading.html?test=full', 'Take the full practice test']];
+  function renderPlaced() {
+    const n = NEXT[placed.step];
+    $('main').className = '';
+    $('main').innerHTML = `<div class="card"><div class="score"><h2 style="color:var(--navy)">Your starting place</h2>
+      <p style="font-size:1.5em;font-weight:800;color:var(--navy);margin:.4em 0">Step ${placed.step}: ${esc(T.STEP_NAMES[placed.step])}</p>
+      <p>${n[0]}</p><p style="font-size:.9em">This check only picks where you begin. Your practice after this can move you up.</p></div>
+      <div class="actions" style="justify-content:center"><a class="btn green" href="${n[1]}" style="text-decoration:none">${n[2]}</a><a class="btn ghost" href="ela.html" style="text-decoration:none">Back to reading</a></div></div>`;
+    renderBar();
+  }
+  function renderResults() {
+    if (START) return renderPlaced();
+    const right = st.filter(s => s.correct).length;
+    const rows = qs.map((q, i) => {
+      const s = st[i];
+      return `<div class="rev"><div class="rq">${i + 1}. ${esc(q.question)}${q.partB ? '<br>' + esc(q.partB.question) : ''}</div>
+        <span class="tag ${s.correct ? 'ok' : 'no'}">${s.correct ? 'Correct' : 'Missed'}</span><span class="chip skill">${esc(q.standard || '')}</span>
+        <div class="yours">Your answer: ${yourLines(q, s).map(esc).join('<br>')}</div>${helpHtml(q, false, i)}</div>`;
+    }).join('');
+    $('main').className = 'split';
+    $('main').innerHTML = `${passageHtml()}<div class="card"><div class="score">${FastCelebrate.html(right, qs.length, { level: levelEst ? levelEst.level : 0 })}<p style="font-size:.85em">${savedNote}</p></div>${levelEst ? FastScore.html(levelEst) : ''}
+      ${FULL ? fullSummary() : ''}
+      <div class="actions" style="justify-content:center"><button class="btn green" id="again">${FULL ? 'Take another test' : 'Try this passage again'}</button><a class="btn ghost" href="ela.html" style="text-decoration:none">${FULL ? 'Back to reading' : 'Pick a new passage'}</a></div>
+      <h3 style="margin:22px 0 2px;color:var(--navy)">Review every question</h3>${rows}<div id="mini"></div></div>`;
+    window.FastStats && FastStats.mini('reading', $('mini'));
+    window._celebrated = FastCelebrate.celebrate(right, qs.length, FastSpeak.on());
+    if (levelEst && !levelEst.said && FastSpeak.on()) { levelEst.said = true; try { FastSpeak.say(FastScore.spoken(levelEst)); } catch (e) {} }
+    renderBar();
+  }
+
+  // Full test end screen: time note, score by the state's three areas, and up to three skills to work on next.
+  function fullSummary() {
+    const areas = {}, skills = {};
+    qs.forEach((q, i) => {
+      const a = areas[T.cat(q.standard)] = areas[T.cat(q.standard)] || { n: 0, ok: 0 }; a.n++; if (st[i].correct) a.ok++;
+      if (!answered(i)) return; // a blank is scored as missed, but it does not show what she finds hard
+      const k = skills[q.standard] = skills[q.standard] || { n: 0, miss: 0 }; k.n++; if (!st[i].correct) k.miss++;
+    });
+    const weak = Object.entries(skills).filter(([, k]) => k.miss).sort((x, y) => y[1].miss / y[1].n - x[1].miss / x[1].n || y[1].miss - x[1].miss).slice(0, 3);
+    const blank = qs.filter((_, i) => !answered(i)).length;
+    return `${timeUp ? `<p class="timeup">Time ran out. ${blank ? `${blank} ${blank === 1 ? 'question was' : 'questions were'} left blank and counted as missed.` : ''}</p>` : ''}
+      <div class="areas">${['PP', 'IN', 'AG'].filter(c => areas[c]).map(c => `<div class="area"><b>${Math.round(areas[c].ok / areas[c].n * 100)}%</b><span>${esc(T.CATS[c])}</span><small>${areas[c].ok} of ${areas[c].n} correct</small></div>`).join('')}</div>
+      ${weak.length ? `<div class="todo"><h3>What to do next</h3><ol>${weak.map(([s, k]) => `<li><b>${esc(T.NAMES[s] || s)}</b>: missed ${k.miss} of ${k.n}. Read "How to find it" on ${k.miss === 1 ? 'that question' : 'those questions'} below, then practice a passage.</li>`).join('')}</ol><p>Your next test will mix in some of these skills along with new ones.</p></div>` : ''}`;
+  }
+  function saveProgress() {
+    if (!FULL || finished || !qs.length || store.get(DONE).t === startedAt) return;
+    store.set(PROG, { at: Date.now(), endAt, startedAt, idx, ids: qs.map(q => q.id), st: st.map(s => ({ ...s, struck: [...s.struck] })) });
+  }
+  function clock() {
+    if (!TIMED || finished) return;
+    const left = Math.max(0, endAt - Date.now()), s = Math.ceil(left / 1000), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60);
+    $('clock').textContent = `${h}:${String(m).padStart(2, '0')}:${String(s % 60).padStart(2, '0')} left`;
+    $('clock').classList.toggle('low', left <= 10 * 60000);
+    if (left <= 10 * 60000 && left > 0 && !warned) { warned = true; ask('10 minutes left. Finish the question you are on and check the ones you flagged.'); }
+    if (left <= 0) { timeUp = true; finish(); ask('Time is up. Here is your score.'); }
+  }
+  function finish() {
+    if (finished) return;
+    if (MODE === 'test') qs.forEach((_, i) => grade(i)); else if (FULL) qs.forEach((_, i) => { if (!st[i].checked) grade(i); });
+    finished = true; proof = null; clearInterval(ticker); $('clock').classList.add('hidden');
+    if (START) {
+      placed = { step: T.place(qs.map((q, i) => ({ difficulty: q.difficulty, isCorrect: !!st[i].correct }))), at: Date.now(), up: 0, low: 0 };
+      store.set(T.STEP_KEY, placed);
+      const seen0 = store.get(SEEN); [...new Set(qs.map(q => q._set.id))].forEach(id => { seen0[id] = Date.now(); }); store.set(SEEN, seen0);
+      render(); window.scrollTo(0, 0); return;
+    }
+    // Practice at the child's own step can move the step.
+    if (qs.length && store.get(T.STEP_KEY).step) store.set(T.STEP_KEY, T.move(store.get(T.STEP_KEY), FULL ? 'full' : /^e\d/.test(set.id) ? 'short' : 'set', st.filter(s => s.correct).length / qs.length));
+    // The same test open in two tabs is scored once.
+    if (FULL && store.get(DONE).t === startedAt) { savedNote = 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>'; store.del(PROG); render(); window.scrollTo(0, 0); return; }
+    if (FULL) store.set(DONE, { t: startedAt });
+    // A full reading test in the state's mix gives an estimated state score and level (our estimate, not the state's).
+    levelEst = null; if (FULL && window.FastScore && qs.length) { try { levelEst = FastScore.record(Math.round(100 * st.filter(s => s.correct).length / qs.length), 'reading6'); } catch (e) { levelEst = null; } }
+    const saved = window.FastSave && FastSave.save('reading', qs.map((q, i) => ({ questionId: q.id, selected: yourLines(q, st[i]).join(' | '), correct: answerLines(q).join(' | '), isCorrect: !!st[i].correct, standard: q.standard, questionText: q.question })));
+    savedNote = saved ? 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>' : 'Your score could not be saved on this device.';
+    if (FULL) {
+      store.del(PROG);
+      const seen = store.get(SEEN); [...new Set(qs.map(q => q._set.id))].forEach(id => { seen[id] = Date.now(); }); store.set(SEEN, seen);
+      store.set(DUE, T.settle(store.get(DUE), qs.map((q, i) => ({ standard: q.standard, isCorrect: !!st[i].correct, blank: !answered(i) })).filter(r => !r.blank)));
+    }
+    render(); window.scrollTo(0, 0);
+  }
+  // A new full test, or the one in progress if the child left in the middle (a real test only while its clock still runs).
+  function startFull(fresh) {
+    const all = {}; files.forEach(f => f.sets.forEach(s => s.questions.forEach(q => { q._set = s; all[q.id] = q; })));
+    const p = store.get(PROG), now = Date.now();
+    let live = !fresh && p.ids && p.ids.length && p.st && p.st.length === p.ids.length && p.ids.every(id => all[id])
+      && store.get(DONE).t !== p.startedAt && (TIMED || now - p.at < 24 * 3600000);
+    if (live) {
+      try {
+        qs = p.ids.map(id => all[id]);
+        st = p.st.map(s => ({ ...s, rows: Array.from(s.rows || [], v => v == null ? undefined : v), struck: new Set(s.struck || []) }));
+        // Saved answers must still fit the questions (the bank may have changed since).
+        qs.forEach((q, i) => { const k = st[i].picks; if (!Array.isArray(k) || k.length !== parts(q).length || parts(q).some((pp, j) => isMulti(pp) !== Array.isArray(k[j]))) throw new Error('shape'); });
+        idx = Math.min(p.idx || 0, qs.length - 1); endAt = p.endAt; startedAt = p.startedAt;
+      } catch (e) { live = false; store.del(PROG); }
+    }
+    if (!live) {
+      const made = T.build(files, store.get(SEEN), store.get(DUE));
+      if (!made) throw new Error('no test');
+      qs = made.questions; startedAt = now; endAt = now + T.MINUTES * 60000; idx = 0;
+      st = qs.map(q => ({ picks: parts(q).map(p => isMulti(p) ? [] : null), rows: [], checked: false, correct: null, flag: false, struck: new Set() }));
+    }
+    finished = false; timeUp = false; warned = false; proof = null; savedNote = ''; levelEst = null;
+    document.title = 'Reading Practice Test — FAST Reading Practice';
+    goPassage();
+    // The clock ran out while the page was closed: score what was answered.
+    if (TIMED && live && endAt <= now) { timeUp = true; finish(); return ask('Time ran out while you were away. Here is your score.'); }
+    render();
+    if (live) {
+      const low = TIMED && endAt - now <= 10 * 60000; warned = low;
+      ask('Welcome back. Your test continues where you left off.' + (TIMED ? (low ? ' Less than 10 minutes are left.' : ' The clock kept running while you were away.') : ''));
+    }
+    if (TIMED) { $('clock').classList.remove('hidden'); clearInterval(ticker); ticker = setInterval(clock, 1000); clock(); }
+  }
+  function startCheck() {
+    const sets = T.pickStart(files, store.get(SEEN)); if (!sets) throw new Error('no check');
+    qs = sets.flatMap(s => s.questions.map(q => { q._set = s; return q; }));
+    document.title = 'Reading starting check — FAST Reading Practice';
+    start();
+  }
+  function start() { st = qs.map(q => ({ picks: parts(q).map(p => isMulti(p) ? [] : null), rows: [], checked: false, correct: null, flag: false, struck: new Set() })); idx = 0; finished = false; proof = null; goPassage(); render(); }
+  function goPassage() { if (qs[idx]._set) set = qs[idx]._set; const pi = set.passages.findIndex(p => p.id === qs[idx].passageId); curPassage = pi < 0 ? 0 : pi; proof = null; }
+  function ask(text) { $('modaltext').textContent = text; $('modal').classList.remove('hidden'); }
+  function next() {
+    FastSpeak.stop();
+    if (finished) return;
+    if (!answered(idx)) return ask(MODE === 'test' ? 'You must answer this question before moving to the next one.' : 'Answer every part first.');
+    if (MODE === 'learn' && !st[idx].checked) return checkNow();
+    if (idx < qs.length - 1) { idx++; goPassage(); render(); }
+    else {
+      const blanks = FULL ? qs.map((_, i) => i).filter(i => !answered(i)) : [];
+      if (blanks.length) { idx = blanks[0]; goPassage(); render(); return ask(`You still have ${blanks.length} ${blanks.length === 1 ? 'question' : 'questions'} to answer. Here is the first one.`); }
+      finish();
+    }
+  }
+  // Learn mode: mark the question, show the proof in the passage, and say the same words that are on the screen.
+  function checkNow() {
+    const s = st[idx], q = qs[idx];
+    if (TWO) {
+      grade(idx);
+      if (!s.correct && !s.tries) {   // first miss: clear the answer and let the child try once more
+        s.tries = 1; s.checked = false; s.correct = null;
+        if (simple(q)) s.tried = '0' + s.picks[0];
+        s.picks = parts(q).map(p => isMulti(p) ? [] : null); s.rows = [];
+        render(); return FastSpeak.say(RETRY_LINE);
+      }
+      if (s.correct && s.tries) { s.second = true; render(); return FastSpeak.say(SECOND_LINE); }
+      if (!s.correct) { proof = findProof(q); if (proof) curPassage = proof.passage; render(); FastSpeak.say(SHOW_LINE); const el0 = document.querySelector('#passage [data-proof]'), box0 = $('passage'); if (el0 && box0) box0.scrollTo({ top: el0.offsetTop - 80 }); return; }
+      render(); return FastSpeak.say(OK_LINE);
+    }
+    grade(idx); if (!s.correct) proof = findProof(q); if (proof) curPassage = proof.passage;
+    render();
+    FastSpeak.say(s.correct ? OK_LINE : NO_LINE + ' ' + answerLines(q).join('. ').replace(/ — /g, ', ').replace(/[.!?]? → /g, ' goes with ') + '.');
+    if (!s.correct && proof) { const el = document.querySelector('#passage [data-proof]'); const box = $('passage'); if (el && box) box.scrollTo({ top: el.offsetTop - 80 }); }
+  }
+
+  document.addEventListener('click', e => {
+    const t = e.target.closest('button'); if (!t) return;
+    if (t.dataset.close) return $(t.dataset.close).classList.add('hidden');
+    if (t.id === 'modalok') return $('modal').classList.add('hidden');
+    if (t.id === 'again') { if (START) return location.reload(); if (!FULL) return start(); try { return startFull(true); } catch (err) { return fail(); } }
+    if (t.dataset.ptab !== undefined) { curPassage = +t.dataset.ptab; $('passage').outerHTML = passageHtml(); return; }
+    if (t.dataset.proofQ !== undefined) return showProof(+t.dataset.proofQ, true);
+    if (finished) return;
+    const s = st[idx], q = qs[idx];
+    if (t.dataset.go !== undefined) { const g = +t.dataset.go; if (g <= idx || answered(idx)) { idx = g; goPassage(); render(); } return; }
+    if (t.dataset.pick) {
+      const L = t.dataset.pick, k = +(t.dataset.part || 0), p = parts(q)[k], multi = isMulti(p);
+      const drop = () => { if (multi) { const j = s.picks[k].indexOf(L); if (j >= 0) s.picks[k].splice(j, 1); } else if (s.picks[k] === L) s.picks[k] = null; };
+      if (strikeOn) { s.struck.has(k + L) ? s.struck.delete(k + L) : s.struck.add(k + L); drop(); return render(); }
+      if (multi) { if (s.picks[k].includes(L)) drop(); else { if (s.picks[k].length >= need(p)) s.picks[k].shift(); s.picks[k].push(L); } }
+      else s.picks[k] = L;
+      s.struck.delete(k + L);
+      if (MODE === 'learn' && simple(q)) return checkNow();
+      return render();
+    }
+    if (t.dataset.row !== undefined) { s.rows[+t.dataset.row] = +t.dataset.col; return render(); }
+    if (t.id === 'check') { if (!answered(idx)) return ask('Answer every part first.'); return checkNow(); }
+    if (t.id === 'showhow') return showHow(idx);
+    if (t.id === 'go' || t.id === 't-next') return next();
+    if (t.id === 't-back') { if (idx > 0) { idx--; goPassage(); render(); } return; }
+    if (t.id === 't-flag') { s.flag = !s.flag; return render(); }
+    if (t.id === 't-strike') { strikeOn = !strikeOn; return render(); }
+  });
+  $('t-notes').onclick = () => $('notes').classList.toggle('hidden');
+  const voiceBtn = $('t-voice');
+  function paintVoice() { const v = FastSpeak.on(); voiceBtn.classList.toggle('on', v); voiceBtn.querySelector('.ic').textContent = v ? '🔊' : '🔇'; voiceBtn.lastChild.textContent = v ? 'Voice on' : 'Voice off'; }
+  if (MODE === 'test' || !FastSpeak.supported) voiceBtn.classList.add('hidden'); else paintVoice();
+  voiceBtn.onclick = () => { FastSpeak.setOn(!FastSpeak.on()); paintVoice(); if (FastSpeak.on()) FastSpeak.say('Voice on.'); };
+  const setZoom = z => { zoom = Math.min(1.4, Math.max(0.85, z)); document.documentElement.style.setProperty('--zoom', zoom); };
+  $('t-zi').onclick = () => setZoom(zoom + 0.1); $('t-zo').onclick = () => setZoom(zoom - 0.1);
+
+  const fail = () => { $('main').className = ''; $('main').innerHTML = '<div class="card">We could not load this passage. <a href="ela.html">Back to reading</a></div>'; };
+  if (START) return Promise.all(['e1', 'c1', 'c2', 'c3'].map(c => fetch(`data/books/ela-reading/${c}.json`).then(r => r.json()))).then(d => { files = d; startCheck(); }).catch(fail);
+  if (FULL) return Promise.all(['c1', 'c2', 'c3'].map(c => fetch(`data/books/ela-reading/${c}.json`).then(r => r.json()))).then(d => { files = d; startFull(false); }).catch(fail);
+  fetch(`data/books/ela-reading/${setId.split('-')[0]}.json`).then(r => r.json()).then(d => {
+    set = (d.sets || []).find(s => s.id === setId);
+    if (!set || !set.questions || !set.questions.length) throw new Error('missing');
+    qs = set.questions; document.title = `${set.title} — FAST Reading Practice`;
+    start();
+  }).catch(fail);
+})();
+</script>
+</body>
+</html>

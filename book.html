@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FAST Test Prep — Learn by the Book</title>
     <style>
-        :root { --primary:#4CAF50; --secondary:#2196F3; --accent:#FFC107; --background:#F5F5F5; --text:#212121; --light-text:#757575; --white:#fff; }
+        :root { --primary:#2e7d5b; --secondary:#1f3a5f; --accent:#FFC107; --background:#f3f5f8; --text:#212121; --light-text:#757575; --white:#fff; }
         * { box-sizing:border-box; margin:0; padding:0; }
         body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--background); color:var(--text); line-height:1.6; padding:1rem; }
         .container { max-width:900px; margin:0 auto; }
@@ -29,10 +29,10 @@
         .lesson .teach { font-size:.93rem; color:#37474f; margin:.4rem 0 .6rem; }
         .lesson .actions { display:flex; gap:.5rem; flex-wrap:wrap; }
         .btn { display:inline-block; padding:.45rem 1rem; border-radius:50px; text-decoration:none; font-weight:700; font-size:.85rem; border:none; cursor:pointer; }
-        .btn.learn { background:#7E57C2; color:#fff; }
-        .btn.watch { background:#F44336; color:#fff; }
+        .btn.learn { background:#1f3a5f; color:#fff; }
+        .btn.watch { background:#fff; color:#1f3a5f; border:2px solid #1f3a5f; }
         .btn.quiz { background:var(--primary); color:#fff; }
-        .btn.sheet { background:var(--secondary); color:#fff; }
+        .btn.sheet { background:#fff; color:#1f3a5f; border:2px solid #1f3a5f; }
         /* player modal */
         .modal-overlay { display:none; position:fixed; inset:0; z-index:9999; background:rgba(0,0,0,.85); align-items:center; justify-content:center; padding:1rem; }
         .modal-overlay.open { display:flex; }
@@ -44,6 +44,8 @@
         @media (max-width:480px){ header{flex-direction:column;align-items:stretch;} }
     </style>
     <script src="js/grade.js"></script>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/stats.css">
 </head>
 <body>
     <div class="container">
@@ -52,9 +54,22 @@
             <a class="home" href="index.html">&larr; Home</a>
         </header>
         <div class="intro" id="intro"></div>
+        <a id="startcheck" href="practice.html?lesson=start" style="display:none;margin:0 0 10px;padding:14px 18px;border-radius:12px;background:#1f8a4c;color:#fff;font-weight:800;text-decoration:none;text-align:center">Find my starting point (24 questions) →</a>
+        <a id="fulltest" href="practice.html?lesson=full" style="display:none;margin:0 0 16px;padding:14px 18px;border-radius:12px;background:#1f3a5f;color:#fff;font-weight:800;text-decoration:none;text-align:center">Take the full practice test (36 questions) →</a>
+        <script>if (new URLSearchParams(location.search).get('subject') === 'math') {
+          // No step yet: offer the starting check first. With a step: the practice test names it.
+          var ft = document.getElementById('fulltest'), sc = document.getElementById('startcheck'), st = null;
+          try { st = JSON.parse(localStorage.getItem('fast-step-math') || 'null'); } catch (e) {}
+          ft.style.display = 'block';
+          if (st && st.step >= 1 && st.step <= 3) ft.textContent = 'Take my Step ' + st.step + ' practice test (36 questions) →';
+          else sc.style.display = 'block';
+        }</script>
+        <div id="weak" class="st-scope"></div>
         <div id="topics"></div>
     </div>
 
+    <script src="js/stats.js"></script>
+    <script>(function () { var s = new URLSearchParams(location.search).get('subject') || 'math'; if (s === 'math') FastStats.start('math', document.getElementById('weak')); })();</script>
     <div class="modal-overlay" id="player-modal">
         <div class="modal-box">
             <div class="modal-head"><h3 id="player-title"></h3><button class="modal-close" id="player-close">✕ Close</button></div>
@@ -84,7 +99,7 @@
             const topicsHtml = (data.topics || []).map(function (t) {
                 let practice = '';
                 if (subject === 'math' && t.practiceTopic) {
-                    practice = '<a class="topic-practice" href="ai-practice.html?section=math&topic=' + t.practiceTopic + '">✏️ Practice this topic</a><br>';
+                    practice = '';   // each lesson below has its own practice; the old topic link needed an outside AI key
                 } else if (data.practiceSection) {
                     practice = '<a class="topic-practice" href="quiz.html?section=' + data.practiceSection + '">✏️ Practice this topic</a><br>';
                 }
@@ -93,7 +108,7 @@
                     const watch = L.videoId
                         ? '<button class="btn watch" data-vid="' + esc(L.videoId) + '" data-vtitle="' + esc(L.videoTitle || L.title) + '">📺 Watch</button>'
                         : '';
-                    const practice = '<a class="btn quiz" href="quiz.html?subject=' + subject + '&lesson=' + encodeURIComponent(L.code) + '">✏️ Practice</a>';
+                    const practice = '<a class="btn quiz" href="' + (subject === 'math' ? 'practice.html?lesson=' : 'quiz.html?subject=' + subject + '&lesson=') + encodeURIComponent(L.code) + '">✏️ Practice</a>';
                     const sheet = '<a class="btn sheet" href="worksheet.html?subject=' + subject + '&lesson=' + encodeURIComponent(L.code) + '">🖨️ Worksheet</a>';
                     return '<div class="lesson"><div class="lh"><span class="code">' + esc(L.code) + '</span><span class="lt">' + esc(L.title) + '</span></div>' +
                         '<div class="teach">' + esc(L.teach) + '</div>' +
