@@ -76,5 +76,47 @@
     return due;
   }
 
-  global.FastReadingTest = { build: build, settle: settle, cat: cat, NAMES: NAMES, CATS: CATS, TOTAL: TOTAL, MINUTES: 120 };
+  // ---- The reading starting check and the three steps (same idea as math, js/climb.js) ----
+  // Reading questions belong to a passage, so the check is three whole sets: one short first-level set, then two
+  // full-length sets from two different parts of the test. It only decides where the child BEGINS.
+  // Steps: 1 Foundations (the short sets), 2 Building (full-length passages one at a time), 3 State level (the full test).
+  var STEP_KEY = 'fast-step-reading', STEP_NAMES = ['', 'Foundations', 'Building', 'State level'];
+  function pickStart(files, seen, rnd) {
+    rnd = rnd || Math.random; seen = seen || {};
+    var one = function (sets) {
+      var c = sets.filter(function (s) { return s.questions && s.questions.length >= 4 && s.questions.length <= 8; });
+      var un = c.filter(function (s) { return !seen[s.id]; }), from = un.length ? un : c;
+      return from.length ? from[Math.floor(rnd() * from.length)] : null;
+    };
+    var first = one((files[0] || {}).sets || []), rest = shuffle(files.slice(1), rnd).slice(0, 2).map(function (f) { return one(f.sets || []); });
+    var sets = [first].concat(rest).filter(Boolean);
+    return sets.length === 3 ? sets : null;
+  }
+  // Placement counts proof, as in math: a middle-level question right is 1 point, a hard one right is 2.
+  // Step 3 needs 55% of the points and 2 hard ones right. Under 20% of the points, or under half of the
+  // first-level questions right, is Step 1. Between is Step 2. (Cut lines are ours; tune them with real children.)
+  function place(rows) {
+    var pts = 0, max = 0, hardOk = 0, easyN = 0, easyOk = 0;
+    rows.forEach(function (r) {
+      if (r.difficulty === 'hard') { max += 2; if (r.isCorrect) { pts += 2; hardOk++; } }
+      else if (r.difficulty === 'easy') { easyN++; if (r.isCorrect) easyOk++; }
+      else { max += 1; if (r.isCorrect) pts++; }
+    });
+    if ((easyN && easyOk / easyN < 0.5) || !max || pts < 0.2 * max) return 1;
+    return pts >= 0.55 * max && hardOk >= 2 ? 3 : 2;
+  }
+  // After practice at the child's own step: two results of 75% or more move up one step; two in a row under 40% move back one.
+  // kind: 'short' (a Start-here set), 'set' (a full-length passage set), 'full' (the full test).
+  function move(state, kind, pct) {
+    var s = { step: state.step, at: state.at, up: state.up || 0, low: state.low || 0, moved: '' };
+    if (!s.step) return s;
+    var mine = s.step === 1 ? kind === 'short' : s.step === 2 ? kind === 'set' : kind === 'full';
+    if (!mine) return s;
+    if (pct >= 0.75) { s.up++; s.low = 0; if (s.step < 3 && s.up >= 2) { s.step++; s.up = 0; s.moved = 'up'; } }
+    else if (pct < 0.4) { s.low++; s.up = 0; if (s.step > 1 && s.low >= 2) { s.step--; s.low = 0; s.moved = 'down'; } }
+    else { s.low = 0; }
+    return s;
+  }
+
+  global.FastReadingTest = { pickStart: pickStart, place: place, move: move, STEP_KEY: STEP_KEY, STEP_NAMES: STEP_NAMES, build: build, settle: settle, cat: cat, NAMES: NAMES, CATS: CATS, TOTAL: TOTAL, MINUTES: 120 };
 })(typeof window !== 'undefined' ? window : globalThis);

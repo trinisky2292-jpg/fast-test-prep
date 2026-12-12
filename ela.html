@@ -53,6 +53,7 @@
             <a class="door" href="writing.html"><b>📝 Writing test (the essay)</b><span>Read 2 to 4 short texts, then type one essay that uses evidence from them. Grammar, spelling and punctuation are scored here, inside the essay.</span><em>Practice the essay →</em></a>
         </div>
         <p class="doornote">Grammar is not a separate state test in Grade 6. It counts as part of the essay score, so <a href="book.html?subject=grammar">grammar lessons</a> help the writing test.</p>
+        <div class="cat fulltest" id="startcheck"></div>
         <div class="cat fulltest" id="reading-test">
             <div class="cat-head"><h2>Full Reading Practice Test</h2><span class="wt">36 questions · 6 passages · up to 120 minutes</span></div>
             <p>The whole grade in one test, in the same mix as the state test. Every test is different.</p>
@@ -67,6 +68,16 @@
     <script>
     (function () {
         if (window.FastGrade && FastGrade.get() !== '6') FastGrade.set('6');
+        // The reading starting check: before it is taken the card invites it; after, the card shows the step and what to do next.
+        (function () {
+            var s = {}; try { s = JSON.parse(localStorage.getItem('fast-step-reading') || '{}'); } catch (e) {}
+            var names = ['', 'Foundations', 'Building', 'State level'];
+            var next = [null, ['Start with the shorter passages below. They build one skill at a time.', '#cat-e1', 'Go to my passages ↓'], ['Practice the full-length passages below, one at a time.', '#cat-c1', 'Go to my passages ↓'], ['You are ready for the full reading practice test.', 'reading.html?test=full', 'Take the full practice test →']];
+            var box = document.getElementById('startcheck');
+            box.innerHTML = s.step >= 1 && s.step <= 3
+                ? '<div class="cat-head"><h2>You are on Step ' + s.step + ': ' + names[s.step] + '</h2><span class="wt">Reading</span></div><p>' + next[s.step][0] + '</p><div class="go"><a class="start" href="' + next[s.step][1] + '">' + next[s.step][2] + '</a><a class="start alt" href="reading.html?test=start">Take the starting check again</a></div>'
+                : '<div class="cat-head"><h2>Start here: the reading starting check</h2><span class="wt">3 passages · about 22 questions · no clock</span></div><p>Find the best place for you to begin. There is no score.</p><div class="go"><a class="start" href="reading.html?test=start">Start the check →</a></div>';
+        })();
         const CATS = ['e1', 'c1', 'c2', 'c3'];   // e1 = short, easier warm-up sets; the full test uses c1-c3 only
         function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
         Promise.all(CATS.map(function (c) {
@@ -84,7 +95,7 @@
                         '<div class="meta">' + (pn > 1 ? pn + ' passages · ' : '') + qn + ' questions</div>' +
                         '<a class="start" href="reading.html?set=' + encodeURIComponent(s.id) + '">Start Reading →</a> <a class="start" style="background:#fff;color:#1f3a5f;border:2px solid #1f3a5f" href="reading.html?mode=test&set=' + encodeURIComponent(s.id) + '">Real test →</a></div>';
                 }).join('');
-                return '<div class="cat"><div class="cat-head"><h2>' + esc(cat.name) + '</h2>' +
+                return '<div class="cat" id="cat-' + esc(((cat.sets || [])[0] || {}).id || '').split('-')[0] + '"><div class="cat-head"><h2>' + esc(cat.name) + '</h2>' +
                     (cat.weight ? '<span class="wt">' + esc(cat.weight) + ' of the test</span>' : '') + '</div>' +
                     '<div class="sets">' + sets + '</div></div>';
             }).join('');

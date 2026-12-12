@@ -450,9 +450,7 @@
                 const friendlyName = getStandardName(standard);
                 const topic = getTopicFromStandard(standard);
                 const section = sessionData.section.replace('ai-', '');
-                const practiceUrl = topic
-                    ? `ai-practice.html?section=${section}&topic=${topic}&standard=${encodeURIComponent(standard)}`
-                    : `ai-practice.html?section=${section}`;
+                const practiceUrl = section === 'math' ? 'book.html?subject=math' : section === 'grammar' ? 'book.html?subject=grammar' : section === 'vocab' ? 'book.html?subject=vocab' : section === 'reading' || section === 'figurative' ? 'ela.html' : 'index.html';
                 html += `
                     <div class="standard-item">
                         <div class="standard-header">

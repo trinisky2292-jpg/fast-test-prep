@@ -37,7 +37,9 @@
 (() => {
   const P = new URLSearchParams(location.search);
   const setId = (P.get('set') || 'c1-s1').replace(/[^a-z0-9-]/g, '');
-  const MODE = P.get('mode') === 'test' ? 'test' : 'learn';
+  // The starting check: three passage sets, no help, no score. It only picks where the child begins.
+  const START = P.get('test') === 'start';
+  const MODE = START || P.get('mode') === 'test' ? 'test' : 'learn';
   // The full practice test: 36 questions over six passage sets, timed in real-test mode.
   const FULL = P.get('test') === 'full', TIMED = FULL && MODE === 'test';
   const T = window.FastReadingTest, PROG = 'fast-rfull-progress-' + MODE, DONE = 'fast-rfull-done-' + MODE, SEEN = 'fast-seen-reading', DUE = 'fast-due-reading';
@@ -68,6 +70,7 @@
   $('modepill').classList.toggle('test', MODE === 'test');
   $('modehelp').textContent = MODE === 'test' ? 'No help until the end, just like test day.' : 'Tap an answer to see right away if you got it.';
   if (FULL) $('modepill').textContent = MODE === 'test' ? 'Full practice test' : 'Full practice test · Learn as you go';
+  if (START) { $('modepill').textContent = 'Starting check'; $('modehelp').textContent = 'Three passages to find the best place for you to start. No score and no clock.'; }
 
   // A passage is stored as "Paragraph 1: ... \n Paragraph 2: ..." or as plain lines (poems).
   function paragraphs(text) {
@@ -169,7 +172,7 @@
   }
 
   function renderBar() {
-    $('count').innerHTML = finished ? 'Review' : `<span class="ttl">${esc(FULL ? 'Reading Practice Test' : set.title)} · </span>Question ${idx + 1} of ${qs.length}`;
+    $('count').innerHTML = finished ? 'Review' : `<span class="ttl">${esc(FULL ? 'Reading Practice Test' : START ? 'Reading starting check' : set.title)} · </span>Question ${idx + 1} of ${qs.length}`;
     $('t-back').disabled = finished || idx === 0;
     $('t-next').disabled = finished;
     $('t-flag').classList.toggle('on', !finished && st[idx].flag);
@@ -234,7 +237,23 @@
     renderBar(); saveProgress();
   }
 
+  // The starting check ends with a place to begin, never a percent, stars or a state level.
+  let placed = null;
+  const NEXT = [null,
+    ['Start with the shorter passages. They build one skill at a time.', 'ela.html#cat-e1', 'Go to my passages'],
+    ['Practice the full-length passages one at a time, with help as you go.', 'ela.html#cat-c1', 'Go to my passages'],
+    ['You are ready for the full reading practice test.', 'reading.html?test=full', 'Take the full practice test']];
+  function renderPlaced() {
+    const n = NEXT[placed.step];
+    $('main').className = '';
+    $('main').innerHTML = `<div class="card"><div class="score"><h2 style="color:var(--navy)">Your starting place</h2>
+      <p style="font-size:1.5em;font-weight:800;color:var(--navy);margin:.4em 0">Step ${placed.step}: ${esc(T.STEP_NAMES[placed.step])}</p>
+      <p>${n[0]}</p><p style="font-size:.9em">This check only picks where you begin. Your practice after this can move you up.</p></div>
+      <div class="actions" style="justify-content:center"><a class="btn green" href="${n[1]}" style="text-decoration:none">${n[2]}</a><a class="btn ghost" href="ela.html" style="text-decoration:none">Back to reading</a></div></div>`;
+    renderBar();
+  }
   function renderResults() {
+    if (START) return renderPlaced();
     const right = st.filter(s => s.correct).length;
     const rows = qs.map((q, i) => {
       const s = st[i];
@@ -283,6 +302,14 @@
     if (finished) return;
     if (MODE === 'test') qs.forEach((_, i) => grade(i)); else if (FULL) qs.forEach((_, i) => { if (!st[i].checked) grade(i); });
     finished = true; proof = null; clearInterval(ticker); $('clock').classList.add('hidden');
+    if (START) {
+      placed = { step: T.place(qs.map((q, i) => ({ difficulty: q.difficulty, isCorrect: !!st[i].correct }))), at: Date.now(), up: 0, low: 0 };
+      store.set(T.STEP_KEY, placed);
+      const seen0 = store.get(SEEN); [...new Set(qs.map(q => q._set.id))].forEach(id => { seen0[id] = Date.now(); }); store.set(SEEN, seen0);
+      render(); window.scrollTo(0, 0); return;
+    }
+    // Practice at the child's own step can move the step.
+    if (qs.length && store.get(T.STEP_KEY).step) store.set(T.STEP_KEY, T.move(store.get(T.STEP_KEY), FULL ? 'full' : /^e\d/.test(set.id) ? 'short' : 'set', st.filter(s => s.correct).length / qs.length));
     // The same test open in two tabs is scored once.
     if (FULL && store.get(DONE).t === startedAt) { savedNote = 'Your score is saved. <a href="past.html" style="color:var(--navy);font-weight:700">See past tests</a>'; store.del(PROG); render(); window.scrollTo(0, 0); return; }
     if (FULL) store.set(DONE, { t: startedAt });
@@ -330,6 +357,12 @@
     }
     if (TIMED) { $('clock').classList.remove('hidden'); clearInterval(ticker); ticker = setInterval(clock, 1000); clock(); }
   }
+  function startCheck() {
+    const sets = T.pickStart(files, store.get(SEEN)); if (!sets) throw new Error('no check');
+    qs = sets.flatMap(s => s.questions.map(q => { q._set = s; return q; }));
+    document.title = 'Reading starting check — FAST Reading Practice';
+    start();
+  }
   function start() { st = qs.map(q => ({ picks: parts(q).map(p => isMulti(p) ? [] : null), rows: [], checked: false, correct: null, flag: false, struck: new Set() })); idx = 0; finished = false; proof = null; goPassage(); render(); }
   function goPassage() { if (qs[idx]._set) set = qs[idx]._set; const pi = set.passages.findIndex(p => p.id === qs[idx].passageId); curPassage = pi < 0 ? 0 : pi; proof = null; }
   function ask(text) { $('modaltext').textContent = text; $('modal').classList.remove('hidden'); }
@@ -370,7 +403,7 @@
     const t = e.target.closest('button'); if (!t) return;
     if (t.dataset.close) return $(t.dataset.close).classList.add('hidden');
     if (t.id === 'modalok') return $('modal').classList.add('hidden');
-    if (t.id === 'again') { if (!FULL) return start(); try { return startFull(true); } catch (err) { return fail(); } }
+    if (t.id === 'again') { if (START) return location.reload(); if (!FULL) return start(); try { return startFull(true); } catch (err) { return fail(); } }
     if (t.dataset.ptab !== undefined) { curPassage = +t.dataset.ptab; $('passage').outerHTML = passageHtml(); return; }
     if (t.dataset.proofQ !== undefined) return showProof(+t.dataset.proofQ, true);
     if (finished) return;
@@ -403,6 +436,7 @@
   $('t-zi').onclick = () => setZoom(zoom + 0.1); $('t-zo').onclick = () => setZoom(zoom - 0.1);
 
   const fail = () => { $('main').className = ''; $('main').innerHTML = '<div class="card">We could not load this passage. <a href="ela.html">Back to reading</a></div>'; };
+  if (START) return Promise.all(['e1', 'c1', 'c2', 'c3'].map(c => fetch(`data/books/ela-reading/${c}.json`).then(r => r.json()))).then(d => { files = d; startCheck(); }).catch(fail);
   if (FULL) return Promise.all(['c1', 'c2', 'c3'].map(c => fetch(`data/books/ela-reading/${c}.json`).then(r => r.json()))).then(d => { files = d; startFull(false); }).catch(fail);
   fetch(`data/books/ela-reading/${setId.split('-')[0]}.json`).then(r => r.json()).then(d => {
     set = (d.sets || []).find(s => s.id === setId);
