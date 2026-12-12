@@ -123,14 +123,20 @@
   const cat = q => ((q.standard || '').split('.')[2] || '');
   function buildFull() {
     const seen = store.get(SEEN), due = store.get(DUE), out = [], used = new Set();
-    const fresh = list => { const c = list.filter(q => !used.has(q.id)); if (!c.length) return null; const un = c.filter(q => !seen[q.id]); const q = un.length ? un[Math.floor(Math.random() * un.length)] : c.slice().sort((a, b) => seen[a.id] - seen[b.id])[0]; used.add(q.id); return q; };
+    const fresh = (list, d) => { const c0 = list.filter(q => !used.has(q.id)); if (!c0.length) return null; const c = d && c0.some(q => q.difficulty === d) ? c0.filter(q => q.difficulty === d) : c0; const un = c.filter(q => !seen[q.id]); const q = un.length ? un[Math.floor(Math.random() * un.length)] : c.slice().sort((a, b) => seen[a.id] - seen[b.id])[0]; used.add(q.id); return q; };
+    // On the state's released Grade 6 test about 14 of 36 questions were answered right by fewer than 4 in 10 students,
+    // 16 by 4 to 6 in 10, and 6 by more than 6 in 10. A test that may use every level keeps that mix.
+    const mixOn = !stepNow || !!FastClimb.allowed(stepNow.step).hard;
     for (const [c, n] of Object.entries(SHARES)) {
+      const need = mixOn ? { hard: Math.round(n * 14 / 36), easy: Math.round(n * 6 / 36) } : null;
+      if (need) need.medium = n - need.hard - need.easy;
+      const want = () => { if (!need) return null; const d = shuffle(['hard', 'medium', 'easy']).find(x => need[x] > 0) || null; if (d) need[d]--; return d; };
       const inCat = pool.filter(q => cat(q) === c && (!stepNow || FastClimb.allowed(stepNow.step)[q.difficulty])), byStd = {};
       inCat.forEach(q => (byStd[q.standard] = byStd[q.standard] || []).push(q));
       const dueStd = shuffle(Object.keys(byStd).filter(s => due[s])), back = Math.min(dueStd.length ? Math.max(1, Math.round(n / 4)) : 0, n);
-      for (let i = 0; i < back; i++) { const q = fresh(byStd[dueStd[i % dueStd.length]]); if (q) { q._back = true; out.push(q); } }
+      for (let i = 0; i < back; i++) { const q = fresh(byStd[dueStd[i % dueStd.length]], want()); if (q) { q._back = true; out.push(q); } }
       const stds = shuffle(Object.keys(byStd)); let k = 0, guard = 0;
-      while (out.filter(q => cat(q) === c).length < n && guard++ < 500) { const q = fresh(byStd[stds[k++ % stds.length]]); if (q) { q._back = false; out.push(q); } }
+      while (out.filter(q => cat(q) === c).length < n && guard++ < 500) { const q = fresh(byStd[stds[k++ % stds.length]], want()); if (q) { q._back = false; out.push(q); } }
     }
     return shuffle(out);
   }
@@ -193,7 +199,7 @@
   function tryAnswer() {
     const s = st[idx], q = qs[idx];
     if (isRight(idx)) { s.second = s.tries > 0; s.checked = true; s.correct = true; render(); return FastSpeak.say(s.second ? SECOND_LINE : OK_LINE); }
-    if (!s.tries && q._type !== 'graph') { s.tries = 1; s.tried = q._type === 'type' ? s.typed : s.pick; s.pick = null; s.typed = ''; render(); return FastSpeak.say(RETRY_LINE); }
+    if (!s.tries) { s.tries = 1; s.tried = q._type === 'graph' ? null : q._type === 'type' ? s.typed : s.pick; s.pick = null; s.typed = ''; if (q._type === 'graph') s.g = FastGraph.blank(); render(); return FastSpeak.say(RETRY_LINE); }
     s.tries++; s.checked = true; s.correct = false; render(); FastSpeak.say(SHOW_LINE);
   }
   function grade(i) {
