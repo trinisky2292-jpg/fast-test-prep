@@ -45,6 +45,8 @@
         @media (max-width:640px){body{font-size:16px}.card{padding:16px}.hero h2{font-size:1.3rem}header .sp{display:none}.btn{flex:1 1 100%;text-align:center}}
     </style>
     <script src="js/grade.js"></script>
+    <script src="js/speak.js"></script>
+    <script src="js/teachertalk.js"></script>
 </head>
 <body>
     <header>
@@ -138,7 +140,19 @@
                 '<a class="btn sheet" href="worksheet.html?subject=' + subject + '&lesson=' + encodeURIComponent(code) + '">Print a worksheet</a>' +
                 '</div>' + (hasPractice ? '<p class="hint">Practice shows the answer and the steps after each question. ' + (p.questions.length > 10 ? 'There are ' + p.questions.length + ' questions, so each practice is different.' : '') + '</p>' : '<p class="muted" style="margin-top:.6rem;">Practice questions for this lesson are being prepared.</p>') + '</div>';
 
+            // The teacher teaches the lesson first, out loud, in short lines with think-pauses.
+            var talk = L && L.talk && L.talk.length ? L.talk : null;
+            if (talk) html = '<div class="card" id="teachcard" style="display:flex;gap:.8rem;align-items:center;border:3px solid #10203F"><img src="img/coach-still.png" alt="Your teacher" style="width:84px;height:84px;flex:0 0 auto">' +
+                '<div style="flex:1"><h2 style="margin:0 0 .2rem;color:#10203F">Let me teach you this lesson</h2><p class="hint" style="margin:0 0 .6rem">About 2 minutes. I explain it, show you an example, and ask you to think.</p>' +
+                '<button type="button" class="btn practice" id="teachme">▶ Teach me this lesson</button></div></div>' + html;
             document.getElementById('content').innerHTML = html;
+            var tb = document.getElementById('teachme');
+            if (tb) tb.addEventListener('click', function () {
+                if (FastTalk.playing()) return FastTalk.stop();
+                if (!FastSpeak.on()) FastSpeak.setOn(true);
+                tb.textContent = '⏹ Stop';
+                FastTalk.play(talk, function (finished) { tb.textContent = finished ? '▶ Teach me again' : '▶ Teach me this lesson'; var q = document.querySelector('.quiznow'); if (finished && q) q.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+            });
         });
     })();
     </script>

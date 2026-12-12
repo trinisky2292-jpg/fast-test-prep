@@ -10,7 +10,12 @@ const add = (text, parts) => { const t = S.spoken(text); if (t) out.set(S.key(t)
 add(OK); add('Voice on.'); add('Now look at the question and the answer together.');   // quiz.html
 for (const k of ['RETRY_LINE', 'SECOND_LINE', 'SHOW_LINE', 'BOARD_LINE', 'WHOLE_LINE']) { const x = page.match(new RegExp(k + " = '([^']+)'")); if (!x) throw new Error(k + ' not found in practice.html'); add(x[1]); }
 // "reading" lists the lines the reading page speaks: the result line plus the right answer for every question.
-const lessons = process.argv.slice(2).filter(c => c !== 'reading' && c !== 'essay');
+// "talk" lists what the teacher says when she teaches a lesson (lesson.html): every line of every lesson's talk, plus her two replies.
+if (process.argv.includes('talk')) {
+  add('Yes. You got it.'); add('Not quite. Listen to this.');
+  for (const b of ['math', 'grammar', 'vocab']) for (const t of JSON.parse(fs.readFileSync(path.join(root, 'data/books/' + b + '.json'), 'utf8')).topics || []) for (const l of t.lessons || []) for (const p of l.talk || []) add(typeof p === 'string' ? p : (p.say || p.ask || p.example));
+}
+const lessons = process.argv.slice(2).filter(c => c !== 'reading' && c !== 'essay' && c !== 'talk');
 if (process.argv.includes('reading')) {
   const rp = fs.readFileSync(path.join(root, 'reading.html'), 'utf8').match(/const OK_LINE = '([^']+)', NO_LINE = '([^']+)'/);
   if (!rp) throw new Error('OK_LINE / NO_LINE not found in reading.html');

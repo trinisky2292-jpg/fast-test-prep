@@ -39,12 +39,15 @@
   }
   if (synth) { pickVoice(); try { synth.addEventListener('voiceschanged', pickVoice); } catch (e) { synth.onvoiceschanged = pickVoice; } }
   // Recorded voice. Each recorded line is stored as audio/voice/<key>.mp3, where the key is made from the
-  // exact words spoken. A line with no recording (or a changed line) falls back to the device voice.
+  // exact words spoken. A line with no recording (or a changed line) is not spoken (see tts below).
   var clips = null, player = null;
   function h32(bytes, seed) { var h = seed >>> 0; for (var i = 0; i < bytes.length; i++) { h ^= bytes[i]; h = Math.imul(h, 16777619) >>> 0; } return ('0000000' + h.toString(16)).slice(-8); }
   function key(t) { var b; try { b = new TextEncoder().encode(t); } catch (e) { return ''; } return h32(b, 2166136261) + h32(b, 84696351); }
   try { global.fetch('audio/voice/manifest.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (a) { clips = {}; (a || []).forEach(function (k) { clips[k] = 1; }); }).catch(function () {}); } catch (e) {}
+  // Owner's rule (2026-12-12): no robot voice anywhere in the app. Only the recorded teacher's voice is ever played.
+  // A line with no recording stays silent; its words are always on the screen.
   function tts(onDone) {
+    return false;
     if (!synth || !global.SpeechSynthesisUtterance) return false;
     try {
       var u = new SpeechSynthesisUtterance(last);
@@ -74,5 +77,5 @@
     }
     return tts(onDone);
   }
-  global.FastSpeak = { on: on, setOn: setOn, say: say, stop: stop, speaking: speaking, voiceName: function () { return voice ? voice.name : ''; }, spoken: spoken, supported: !!synth || !!global.Audio, key: key, recorded: function () { return !!player; }, has: function (x) { var s = spoken(x); return !!(clips && s && clips[key(s)]); }, progress: function () { return player && player.duration > 0 ? player.currentTime / player.duration : null; }, last: function () { return last; } };
+  global.FastSpeak = { on: on, setOn: setOn, say: say, stop: stop, speaking: speaking, voiceName: function () { return voice ? voice.name : ''; }, spoken: spoken, supported: !!global.Audio, key: key, recorded: function () { return !!player; }, has: function (x) { var s = spoken(x); return !!(clips && s && clips[key(s)]); }, progress: function () { return player && player.duration > 0 ? player.currentTime / player.duration : null; }, last: function () { return last; } };
 })(window);
